@@ -4,7 +4,7 @@
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/time-study-stopwatch/
-- Coming soon to Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.timestudystopwatch&hl=en
 - Privacy policy: https://apps.schimpf.es/time-study-stopwatch/privacy/
 - Productivity
 - Contact: apps@schimpf.es
