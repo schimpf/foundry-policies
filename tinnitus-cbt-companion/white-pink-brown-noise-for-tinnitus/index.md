@@ -1,10 +1,10 @@
-# White, Pink and Brown Noise for Tinnitus Compared
+# Tinnitus Sound Therapy: White, Pink, Brown Noise
 
-> How white, pink and brown noise differ, how each sounds, and how to pick one for tinnitus, with a comparison table and a simple way to test them.
+> Tinnitus relief sound therapy with white, pink or brown noise: how they differ, a comparison table and a simple way to test which one suits you.
 
 - Web: https://apps.schimpf.es/tinnitus-cbt-companion/white-pink-brown-noise-for-tinnitus/
-- App: Tinnitus Sounds & CBT Program, https://apps.schimpf.es/tinnitus-cbt-companion/index.md
-## White, pink and brown noise at a glance
+- App: Tinnitus CBT Companion, https://apps.schimpf.es/tinnitus-cbt-companion/index.md
+## Tinnitus sound therapy with white, pink and brown noise
 
 White, pink and brown noise are three kinds of steady background sound. They differ in how much energy sits in the low pitches compared with the high pitches. That difference decides how each one sounds, and it is the main reason people prefer one over another when they use sound with tinnitus.
 
@@ -40,14 +40,14 @@ Do the same test on two or three different days. Tinnitus changes from day to da
 
 Keep the volume comfortable. Loud sound over long periods can damage hearing, and it can make tinnitus more noticeable afterward. If the noise is so loud that you cannot hear your own surroundings, turn it down.
 
-## What the research says about sound and CBT
+## What the research says about tinnitus sound therapy and CBT for tinnitus
 
 The clinical practice guideline *Tinnitus*, published by the American Academy of Otolaryngology–Head and Neck Surgery Foundation in 2014 (Tunkel et al., *Otolaryngology–Head and Neck Surgery*, 151(2 Suppl)), says clinicians may recommend sound therapy. It lists it as an option. The same guideline recommends cognitive behavioral therapy (CBT) for people with persistent, bothersome tinnitus.
 See a doctor before you rely on any self-help tool if your tinnitus is new, changed suddenly, is in one ear only, beats in time with your pulse, or comes with hearing loss, dizziness or pain.
 
-## How Tinnitus CBT Companion makes these sounds
+## A sound therapy app for tinnitus: how the app makes these sounds
 
-Tinnitus CBT Companion generates all three noises on your phone, so they work without a connection.
+Tinnitus CBT Companion is a tinnitus CBT app with built-in sound therapy. It generates all three noises on your phone, so they work without a connection.
 
 - **White noise:** random values at every sample, so every frequency has equal energy.
 - **Pink noise:** white noise run through a filter that lowers the level by 3 dB per octave (the Paul Kellet filter).
@@ -59,4 +59,4 @@ White, pink and brown noise, plus rain, work without a purchase, one sound at a 
 
 A sleep timer runs for 15, 30, 60 or 90 minutes. The volume fades out over the last 60 seconds. Playback continues with the screen off and has lock-screen controls.
 
-To see which noise works for you over weeks, use the daily check-in and read the [tinnitus symptom diary guide](../tinnitus-symptom-diary-template/).
+The app also includes a tinnitus 8 week program of short lessons. To see which noise works for you over weeks, use the daily tinnitus symptom log and read the [tinnitus symptom log template guide](../tinnitus-symptom-diary-template/).

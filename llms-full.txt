@@ -43,7 +43,7 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Time Blocking Planner](https://apps.schimpf.es/time-blocking/index.md): Time blocking planner, 24 hour planner and color coded planner for each day
 - [Time Study Stopwatch](https://apps.schimpf.es/time-study-stopwatch/index.md): Time study stopwatch and standard time calculator for work element timing
 - [Tinag2: Icinga & Nagios Alerts](https://apps.schimpf.es/tinag2/index.md): Watch Icinga 2 and Nagios problems, acknowledge them and get alerts.
-- [Tinnitus Sounds & CBT Program](https://apps.schimpf.es/tinnitus-cbt-companion/index.md): Tinnitus sound therapy, 8-week CBT lessons and a daily symptom log
+- [Tinnitus CBT Companion](https://apps.schimpf.es/tinnitus-cbt-companion/index.md): Tinnitus CBT, tinnitus sound therapy and a tinnitus symptom log
 - [Unsent: Grief Letters](https://apps.schimpf.es/grief-letter-journal/index.md): Write unsent grief letters to a loved one who died. Private and encrypted.
 - [WiFi Scanner & Network Tools](https://apps.schimpf.es/wifi-manager-and-test-tool/index.md): See who is on your WiFi. Ping, traceroute, DNS lookup and port checks.
 - [Wire Gauge Calculator: NEC](https://apps.schimpf.es/offline-wire-gauge-calculator/index.md): Size wire by NEC ampacity, voltage drop and breaker rules
@@ -206,8 +206,10 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Standard Time Calculator and Formula Example](https://apps.schimpf.es/time-study-stopwatch/standard-time-formula-example/index.md): Time Study Stopwatch, Standard time calculator and formula: turn time study stopwatch readings, performance rating and PF&D allowance into standard time, with a worked example.
 - [SHA-256 fingerprint of a self-signed Icinga certificate](https://apps.schimpf.es/tinag2/icinga-self-signed-certificate-fingerprint/index.md): Tinag2: Icinga & Nagios Alerts, How to read the SHA-256 fingerprint of an Icinga 2 or Thruk server certificate with openssl, and how to use it to connect a mobile app safely.
 - [Nagios and Icinga soft vs hard states explained](https://apps.schimpf.es/tinag2/nagios-soft-vs-hard-states-explained/index.md): Tinag2: Icinga & Nagios Alerts, What soft and hard states mean in Nagios and Icinga 2, how check attempts work, and how long a failure takes to become hard. With a worked example.
-- [Tinnitus Symptom Diary: Template and Trend Calculator](https://apps.schimpf.es/tinnitus-cbt-companion/tinnitus-symptom-diary-template/index.md): Tinnitus Sounds & CBT Program, What to rate in a daily tinnitus diary, how to read the trend, and a small calculator for your average and direction, with a worked example.
-- [White, Pink and Brown Noise for Tinnitus Compared](https://apps.schimpf.es/tinnitus-cbt-companion/white-pink-brown-noise-for-tinnitus/index.md): Tinnitus Sounds & CBT Program, How white, pink and brown noise differ, how each sounds, and how to pick one for tinnitus, with a comparison table and a simple way to test them.
+- [Sleep Timer for Tinnitus Sound Therapy Calculator](https://apps.schimpf.es/tinnitus-cbt-companion/sleep-timer-for-tinnitus-sound-therapy/index.md): Tinnitus CBT Companion, Tinnitus sound therapy at bedtime: see when the sleep timer fades out and whether the sound still plays after you fall asleep.
+- [Tinnitus 8 Week Program Finish Date Calculator](https://apps.schimpf.es/tinnitus-cbt-companion/tinnitus-8-week-program-finish-date-calculator/index.md): Tinnitus CBT Companion, How long does a tinnitus CBT program take? Enter your start date and sessions per week to see the finish date of the 8 week program.
+- [Tinnitus Symptom Log Template and Trend Calculator](https://apps.schimpf.es/tinnitus-cbt-companion/tinnitus-symptom-diary-template/index.md): Tinnitus CBT Companion, Tinnitus symptom log template: what to rate each day, how to read the trend, and a calculator for average and direction, with a worked example.
+- [Tinnitus Sound Therapy: White, Pink, Brown Noise](https://apps.schimpf.es/tinnitus-cbt-companion/white-pink-brown-noise-for-tinnitus/index.md): Tinnitus CBT Companion, Tinnitus relief sound therapy with white, pink or brown noise: how they differ, a comparison table and a simple way to test which one suits you.
 - [Birthday or Death Anniversary: Which Comes First?](https://apps.schimpf.es/grief-letter-journal/birthday-or-death-anniversary-calculator/index.md): Unsent: Grief Letters, Compare the next birthday and death anniversary of a loved one who died, see the days left for each, and plan a grief letter.
 - [Death Anniversary Date Calculator and Leap Day Rule](https://apps.schimpf.es/grief-letter-journal/death-anniversary-date-calculator/index.md): Unsent: Grief Letters, Find the next death anniversary or birthday of a loved one who died, count the days left, and see the 29 February rule. Pairs with a grief journal.
 - [Grief Anniversary Reminder Time Calculator](https://apps.schimpf.es/grief-letter-journal/grief-anniversary-reminder-calculator/index.md): Unsent: Grief Letters, See the day and hour your grief anniversary reminder arrives, how long until it, and when a 1-day snooze comes back. For unsent letters.
@@ -4137,97 +4139,123 @@ Yes. Paste the server certificate's SHA-256 fingerprint into the instance settin
 
 ---
 
-# Tinnitus Sounds & CBT Program
+# Tinnitus CBT Companion
 
-> Tinnitus sound therapy, 8-week CBT lessons and a daily symptom log
+> Tinnitus CBT, tinnitus sound therapy and a tinnitus symptom log
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/tinnitus-cbt-companion/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.tinnituscbtcompanion&hl=en
 - Privacy policy: https://apps.schimpf.es/tinnitus-cbt-companion/privacy/
-- Health & Fitness
+- Health &Amp; Fitness
 - Contact: apps@schimpf.es
 - DE: https://apps.schimpf.es/tinnitus-cbt-companion/de/index.md
 - ES: https://apps.schimpf.es/tinnitus-cbt-companion/es/index.md
 
 ## About
 
-Tinnitus CBT Companion puts three self-help tools on your phone: calming sounds, an 8-week lesson program and a daily check-in. It is written for adults who live with tinnitus and have no clinic program nearby.
+Tinnitus CBT Companion is a tinnitus CBT app with three parts: tinnitus sound therapy, an 8 week program of short daily lessons, and a daily tinnitus symptom log. It works on your phone, needs no account and keeps your data on the device.
+
+The program teaches the ideas behind tinnitus habituation: how to notice the sound less and react to it with less stress. It is self-help education and does not replace medical care.
 
 ## Features
 
-### Sounds
+### Tinnitus cbt program
 
-White, pink and brown noise are generated on your phone. Eight nature loops sit next to them: rain, waves, stream, wind, fan, birds, fire and night. You can layer up to 3 sounds, set a volume for each one, and shape the mix with a 3-band tone control (low, mid, high). A sleep timer runs for 15, 30, 60 or 90 minutes and fades out at the end. Playback continues with the screen off and has lock-screen controls. You can save mixes by name and start the last one from the home screen.
+- 8 weeks with 5 sessions per week, about 10 minutes each (40 sessions)
+- Each session has a short lesson and one exercise: reflection, thought reframe, relaxation or attention shifting
+- A session opens when you finish the one before it, and finished sessions can be replayed
+- The answers you type into exercises are saved on your phone
 
-### 8-Week program
+### Lessons read aloud
 
-The tinnitus program has 40 short sessions, 5 per week, about 10 minutes each. Week titles include Understanding tinnitus, Calming the body, Shifting attention, Unhelpful thoughts, Better sleep, Setbacks and spikes, and Keeping it going. Your phone's text-to-speech voice reads each lesson aloud while the text stays on screen, and the current paragraph is highlighted. Each session ends with one exercise: a reflection prompt, a thought reframe, a relaxation or an attention exercise. Your written answers are saved on your phone. The lessons draw on ideas from cognitive behavioral therapy (CBT).
+- The phone's text to speech voice reads each lesson, and the text stays on screen with the current paragraph highlighted
+- Reading continues with the screen off
+- Three speeds: 0.75x, 1.0x and 1.25x
+- An English voice must be installed. If none is, the app shows the text and a button to install voice data
 
-### Daily check-in
+### Tinnitus sound therapy
 
-Rate loudness, annoyance, sleep and stress from 0 to 10 and add a note if you like. Every slider has minus and plus buttons. Trend charts cover 7 days, 30 days or the whole program, and a table view shows the same numbers. You can export the log as a CSV file to share with your doctor. A home screen widget shows whether you checked in today and draws a 7-day annoyance line.
+- White, pink and brown noise, made on your phone
+- Nature sounds for a tinnitus sound therapy mix: rain, waves, stream, wind, fan, birds, fire and night
+- Layer up to 3 sounds, each with its own volume, and shape the mix with a 3-band tone control
+- Sleep timer with 15, 30, 60 or 90 minutes and a fade out
+- Save favorite mixes and replay the last one from Home
 
-### Reminder and help
+### Daily symptom log
 
-An optional daily reminder is off until you turn it on, and it never shows your scores. If you rate loudness or annoyance 9 or 10, the app shows a link to a list of helplines. The same list is always available in Settings.
+- Score loudness, annoyance, sleep quality and stress from 0 to 10 once a day, with an optional note
+- Charts for the last 7 days, the last 30 days and the whole program, plus a table view
+- Export your log as a CSV file through the share sheet
+- A home screen widget shows today's status and a 7 day annoyance line
 
-### Built for readability
+### Reminders and crisis help
 
-Large text, large buttons, a light and a dark theme that follow your phone, layouts for phones and tablets, and screen reader labels.
+- An optional daily reminder at a time you choose. It is off until you turn it on and never shows your scores
+- If loudness or annoyance reaches 9 or 10, the app offers a list of helplines that works without a connection
+- An encrypted backup file protected by your own passphrase lets you move your data to another phone
 
-### Your data
+### Privacy
 
-There is no account, no ads and no analytics. Check-ins, answers and mixes are stored in an encrypted database on your phone. You can make an encrypted backup file with a passphrase you choose and restore it later. The internet permission is used only for Google Play purchases and the review prompt.
+- No account and no analytics
+- Your log, answers and mixes sit in an encrypted database on your phone
+- The internet is used only for Google Play purchases and the rating prompt
 
-### What needs a purchase
+### Basic part and full access
 
-Free: week 1 of the program (5 sessions), white, pink and brown noise plus rain, one sound at a time, the daily check-in, trends, widget, backup and helplines. Full access, bought once through Google Play: weeks 2 to 8 (35 more sessions), all 8 nature sounds, layering of up to 3 sounds and the tone control.
+- Basic: program week 1, white, pink and brown noise and rain, one sound at a time, the daily log, trends, widget, crisis help and backup
+- Full access, bought through Google Play: program weeks 2 to 8, all nature sounds, up to 3 layers and the tone control
+- Restore your purchase on another phone with the same Google account
 
-### Important
+### Before you start
 
-This app is a self-help tool. It is not a medical device and does not diagnose, cure or treat tinnitus. The lessons are general education written by the developer and have not been reviewed by a clinician. See a doctor first if your tinnitus is new, changed suddenly, is in one ear only, beats in time with your pulse, or comes with hearing loss, dizziness or pain.
+- This app is not a medical device. It does not diagnose, cure or treat tinnitus
+- The lessons were written by the app's developer without clinician review
+- See a doctor first if your tinnitus started recently, changed suddenly, is in one ear only, beats with your pulse, or comes with hearing loss, dizziness or pain
 
 ## Screenshots
 
-- [Home with a first check-in](https://apps.schimpf.es/tinnitus-cbt-companion/screen-1.png)
-- [Daily check-in](https://apps.schimpf.es/tinnitus-cbt-companion/screen-2.png)
-- [Sound mixer](https://apps.schimpf.es/tinnitus-cbt-companion/screen-3.png)
-- [Program overview](https://apps.schimpf.es/tinnitus-cbt-companion/screen-4.png)
-- [Lesson session](https://apps.schimpf.es/tinnitus-cbt-companion/screen-5.png)
-- [Trends](https://apps.schimpf.es/tinnitus-cbt-companion/screen-6.png)
-- [Settings](https://apps.schimpf.es/tinnitus-cbt-companion/screen-7.png)
+- [home-checkin](https://apps.schimpf.es/tinnitus-cbt-companion/screen-1.png)
+- [program-progress](https://apps.schimpf.es/tinnitus-cbt-companion/screen-2.png)
+- [sound-pick](https://apps.schimpf.es/tinnitus-cbt-companion/screen-3.png)
+- [sound-mix](https://apps.schimpf.es/tinnitus-cbt-companion/screen-4.png)
+- [lesson](https://apps.schimpf.es/tinnitus-cbt-companion/screen-5.png)
+
+## Calculators
+
+- [Will my tinnitus sound still play after I fall asleep?](https://apps.schimpf.es/tinnitus-cbt-companion/sleep-timer-for-tinnitus-sound-therapy/index.md): Sleep Timer for Tinnitus Sound Therapy Calculator
+- [When will I finish an 8 week tinnitus CBT program?](https://apps.schimpf.es/tinnitus-cbt-companion/tinnitus-8-week-program-finish-date-calculator/index.md): Tinnitus 8 Week Program Finish Date Calculator
 
 ## Guides
 
-- [Tinnitus Symptom Diary: Template and Trend Calculator](https://apps.schimpf.es/tinnitus-cbt-companion/tinnitus-symptom-diary-template/index.md): What to rate in a daily tinnitus diary, how to read the trend, and a small calculator for your average and direction, with a worked example.
-- [White, Pink and Brown Noise for Tinnitus Compared](https://apps.schimpf.es/tinnitus-cbt-companion/white-pink-brown-noise-for-tinnitus/index.md): How white, pink and brown noise differ, how each sounds, and how to pick one for tinnitus, with a comparison table and a simple way to test them.
+- [Tinnitus Symptom Log Template and Trend Calculator](https://apps.schimpf.es/tinnitus-cbt-companion/tinnitus-symptom-diary-template/index.md): Tinnitus symptom log template: what to rate each day, how to read the trend, and a calculator for average and direction, with a worked example.
+- [Tinnitus Sound Therapy: White, Pink, Brown Noise](https://apps.schimpf.es/tinnitus-cbt-companion/white-pink-brown-noise-for-tinnitus/index.md): Tinnitus relief sound therapy with white, pink or brown noise: how they differ, a comparison table and a simple way to test which one suits you.
 
 ## Questions and answers
 
 ### What does Tinnitus CBT Companion do?
 
-It has white, pink and brown noise plus 8 nature sounds, an 8-week program of 40 short lessons read aloud, and a daily check-in for loudness, annoyance, sleep and stress. It also has trend charts, a home screen widget and a CSV export.
+It has three parts: sound therapy (white, pink and brown noise plus 8 nature sounds, with a sleep timer), an 8 week program of 40 short lessons with one exercise each, and a daily log of loudness, annoyance, sleep and stress from 0 to 10.
 
-### Does it cure or treat tinnitus?
+### Does it treat or cure tinnitus?
 
-No. It is a self-help tool, not a medical device, and the lessons are written by the developer without clinician review. See a doctor first if your tinnitus is new, sudden, in one ear only, pulsing, or comes with hearing loss, dizziness or pain.
+No. It is self-help education, not a medical device, and the lessons were written by the developer without clinician review. See a doctor first if your tinnitus is new, changed suddenly, is in one ear only, beats with your pulse or comes with hearing loss, dizziness or pain.
 
-### Where is my data stored?
+### Where is my data stored, and do I need an account?
 
-On your phone, in an encrypted database. There is no account, no ads and no analytics. You can make an encrypted backup file with a passphrase you choose.
+There is no account and no analytics. Your log, exercise answers and mixes stay in an encrypted database on your phone. The internet is used only for Google Play purchases and the rating prompt.
 
-### What needs a purchase?
+### What is free and what needs a purchase?
 
-Free: week 1 of the program, white, pink and brown noise plus rain (one sound at a time), the daily check-in, trends, widget, backup and helplines. One purchase through Google Play opens weeks 2 to 8, all 8 nature sounds, layering of up to 3 sounds and the 3-band tone control.
-
-### Does it work without internet?
-
-Yes. The sounds are generated on your phone, and the check-in and trends need no connection. The internet permission is used only for Google Play purchases and the review prompt.
+Free: program week 1, white, pink and brown noise and rain (one sound at a time), the daily log, trends, widget, crisis help and backup. A one-time full access purchase through Google Play opens program weeks 2 to 8, all nature sounds, up to 3 layered sounds and the tone control. There is no subscription.
 
 ### Which Android versions does it run on?
 
-Android 8.0 and newer, on phones and tablets.
+Android 8.0 (API 26) and newer, on phones and tablets.
+
+### Which language are the lessons in?
+
+The app and the lessons are in English. Your phone needs an English text to speech voice to read them aloud, and if none is installed the app shows the text and a button to install voice data.
 
 ---
 

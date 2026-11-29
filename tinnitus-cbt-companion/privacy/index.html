@@ -5,70 +5,87 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy - Tinnitus CBT Companion</title>
 <style>
-  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.55; color: #1b1f1e; background: #f4fbf9; margin: 0; padding: 24px; }
-  main { max-width: 720px; margin: 0 auto; background: #fff; padding: 24px 28px; border-radius: 12px; }
-  h1 { font-size: 1.6rem; margin-top: 0; }
-  h2 { font-size: 1.15rem; margin-top: 1.8rem; color: #006A65; }
-  a { color: #006A65; }
-  li { margin-bottom: .3rem; }
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; font-size: 1.05rem; }
+  h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.25rem; margin-top: 2rem; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; vertical-align: top; padding: 0.4rem 0.6rem; border-bottom: 1px solid rgba(128,128,128,0.4); }
+  code { font-size: 0.95em; }
+  .meta { opacity: 0.75; }
 </style>
 <meta name="robots" content="noindex"><link rel="canonical" href="https://apps.schimpf.es/tinnitus-cbt-companion/privacy/"></head>
 <body>
-<main>
-<h1>Privacy Policy: Tinnitus CBT Companion</h1>
-<p>Effective 2026-11-27. App: Tinnitus CBT Companion (es.schimpf.tinnituscbtcompanion). Developer: Gerrit Schimpf. Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a>.</p>
+<h1>Privacy Policy</h1>
+<p class="meta">Tinnitus CBT Companion (package <code>es.schimpf.tinnituscbtcompanion</code>)<br>
+Effective 2026-11-29<br>
+Developer: Gerrit Schimpf<br>
+Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>
 
-<h2>Short version</h2>
+<h2>Summary</h2>
 <ul>
-  <li>The app has no account, no analytics, no crash reporting and no ads.</li>
-  <li>Everything you enter stays on your phone. The developer receives none of it.</li>
-  <li>The only network use is Google Play, for the purchase and the review prompt.</li>
+  <li>The developer does not collect, receive or store any of your data. There is no server, no account and no analytics.</li>
+  <li>Everything you enter stays on your phone, in an encrypted database.</li>
+  <li>The app uses the internet only so Google Play can handle the purchase and the rating prompt.</li>
+  <li>The app has no ads and no tracking or crash-reporting libraries.</li>
 </ul>
 
 <h2>What the app stores on your phone</h2>
-<ul>
-  <li>Daily check-ins: loudness, annoyance, sleep and stress scores from 0 to 10, plus an optional note.</li>
-  <li>Program progress and the free-text answers you write in exercises.</li>
-  <li>Saved sound mixes (sounds, volumes, tone settings).</li>
-  <li>Settings: reminder on or off and time, reading speed, whether you accepted the medical disclaimer, and whether full access is active.</li>
-</ul>
-<p>The check-ins, answers and mixes are kept in a database encrypted with SQLCipher. Its key is protected by the Android Keystore. Settings are stored in a separate app file and contain no check-in or exercise text. Automatic Android cloud backup and device-to-device transfer are turned off for this app.</p>
+<table>
+  <tr><th>Data</th><th>Purpose</th></tr>
+  <tr><td>Daily check-ins: loudness, annoyance, sleep quality and stress (0 to 10) and an optional note</td><td>Trend charts, the widget and the CSV export</td></tr>
+  <tr><td>Program progress and the answers you type into exercises</td><td>Unlocking the next session and showing your answers again</td></tr>
+  <tr><td>Saved sound mixes (sounds, volumes, tone settings, name)</td><td>Quick play and favorites</td></tr>
+  <tr><td>Settings: reminder on or off and time, reading speed, last mix, the date you accepted the disclaimer, whether full access is active, and timing for the rating prompt</td><td>Running the app</td></tr>
+</table>
+<p>The check-ins, progress, answers and mixes are kept in a database encrypted with SQLCipher. The key is generated on your phone and protected by the Android Keystore. Settings are kept in a plain app preferences file and contain no check-in scores or notes. This data can concern your health, so it is treated as sensitive. It never leaves your phone unless you send it yourself (see below).</p>
+<p>The app does not allow Android cloud backup or device-to-device transfer of its data. If you uninstall the app or clear its storage, the data is deleted. The developer cannot recover it.</p>
 
-<h2>What leaves your phone</h2>
+<h2>What leaves your phone, and only when you choose</h2>
 <ul>
-  <li><strong>Google Play Billing.</strong> To sell and verify the one-time purchase, the app talks to Google Play. Google handles payment and your Google account. The app receives whether the purchase exists and the local price. Google's own privacy policy applies to this.</li>
-  <li><strong>Google Play in-app review.</strong> The app may show the Google Play review prompt. Google controls that prompt and the app does not see your rating or text.</li>
-  <li><strong>Exports you start.</strong> The CSV export and the encrypted backup file are handed to the Android share sheet. You choose where they go. The CSV file is not encrypted and is readable by anyone who gets it. The backup file is encrypted with AES-256-GCM using a passphrase you choose. The app never stores that passphrase, and it cannot be recovered if you forget it.</li>
-  <li><strong>More apps link.</strong> Settings has a link to apps.schimpf.es. It opens in your browser only when you tap it. The link includes the tags utm_source=tinnitus-cbt-companion, utm_medium=app and utm_campaign=more_apps. It contains no personal data.</li>
+  <li><strong>CSV export.</strong> You can export your check-ins. The app warns you first that the file is plain text. The file is handed to the app you pick in the Android share sheet. The developer does not see it.</li>
+  <li><strong>Encrypted backup.</strong> You can create a backup file protected with a passphrase you choose (AES-256-GCM, key derived with PBKDF2). The passphrase is never stored. Lose it and the backup cannot be opened. You choose where the file goes.</li>
+  <li><strong>Helpline numbers.</strong> The crisis help screen opens your phone dialer with the number filled in. You press call yourself. The app does not call anyone.</li>
+  <li><strong>More apps.</strong> A row in Settings opens the developer's apps page in your browser. Your browser then deals with that site under its own rules. The link carries a campaign tag in the address that names this app, and no personal data.</li>
 </ul>
-<p>The app does not sell data, does not share data with third parties for advertising and does not build profiles.</p>
+
+<h2>Network use and third parties</h2>
+<ul>
+  <li><strong>Google Play Billing.</strong> The one-time purchase of full access is processed by Google Play. Google handles your payment details and purchase records under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The app asks Google Play whether the purchase is active and reads the localized price. The developer receives no payment details from you through the app.</li>
+  <li><strong>Google Play In-App Review.</strong> After you have finished a few sessions, the app may show the Google Play rating sheet. Google runs that sheet. The app does not see your rating or review text.</li>
+  <li><strong>Text to speech.</strong> Lessons are read aloud by the text-to-speech engine installed on your phone. The app sends the lesson text, which is bundled with the app and contains none of your data, to that engine. Whether the engine works on the device or online depends on the engine and the voice you installed. Its own privacy policy applies.</li>
+</ul>
+<p>The app contains no advertising, analytics, attribution or crash-reporting code. Cleartext (non-HTTPS) traffic is disabled.</p>
 
 <h2>Permissions</h2>
-<ul>
-  <li>Internet and Google Play billing: only for the purchase and the review prompt.</li>
-  <li>Notifications: for the optional daily reminder and the playback notification. Reminder text never contains your scores.</li>
-  <li>Foreground service (media playback): keeps sounds and lessons playing with the screen off.</li>
-  <li>Receive boot completed: sets the reminder again after a restart.</li>
-</ul>
-<p>The app does not ask for location, contacts, camera, microphone, files or phone permissions. Lessons are read aloud by the text-to-speech engine installed on your phone, which runs on the device.</p>
+<table>
+  <tr><th>Permission</th><th>Why</th></tr>
+  <tr><td>Internet and Google Play billing</td><td>Purchase and restore of full access through Google Play, and the rating sheet</td></tr>
+  <tr><td>Notifications</td><td>Optional daily reminder. Asked only if you turn the reminder on. The text never shows your scores.</td></tr>
+  <tr><td>Foreground service (media playback)</td><td>Keeps sounds and lessons playing with the screen off, with a media notification</td></tr>
+  <tr><td>Receive boot completed</td><td>Sets the reminder and widget refresh again after a restart or a time change</td></tr>
+</table>
+<p>The app does not ask for location, contacts, microphone, camera, photos, files, phone or accounts.</p>
 
 <h2>Home screen widget</h2>
-<p>The optional widget shows whether you checked in today and a 7-day annoyance chart. Anyone who can see your unlocked home screen can see it.</p>
+<p>The optional widget shows whether you checked in today and a 7-day annoyance line. Anyone who can see your home screen can see it. Remove the widget if you do not want that.</p>
+
+<h2>Medical note</h2>
+<p>The app is not a medical device. It does not diagnose, cure or treat tinnitus. The lessons are general education written by the developer without clinician review. See a doctor if your tinnitus is new, changed suddenly, is in one ear only, beats with your pulse, or comes with hearing loss, dizziness or pain.</p>
 
 <h2>Retention and deletion</h2>
-<p>Data stays until you delete it. Uninstalling the app, or clearing its storage in Android settings, removes all of it from the phone. Restoring a backup replaces the data on the phone. Files you exported and shared are outside the app, and you delete them yourself. Because the developer holds no copy of your data, there is nothing on a server to delete.</p>
+<p>Your data stays until you delete it. You can delete it by uninstalling the app or clearing its storage in Android settings. Importing a backup replaces the data in the app. There is nothing for the developer to delete, because the developer holds no copy.</p>
 
-<h2>Health information</h2>
-<p>Your scores and notes are health-related. They are used only inside the app to show your trends. The app is a self-help tool and not a medical device.</p>
+<h2>Your rights</h2>
+<p>Because the developer holds no personal data about you, access, correction, export and deletion requests are met by the app itself: you see your data in the app, edit check-ins, export CSV and delete by uninstalling. For questions, write to <a href="mailto:apps@schimpf.es">apps@schimpf.es</a>. Data handled by Google (payments, Play Store account) is subject to Google's policy and your rights toward Google.</p>
 
 <h2>Children</h2>
-<p>The app is not directed at children under 13 and collects no personal data from anyone.</p>
+<p>The app is written for adults and is not directed at children.</p>
 
 <h2>Changes</h2>
-<p>If this policy changes, the new version will be posted at this address with a new effective date.</p>
+<p>If the app starts to handle data differently, this page changes before the update ships and the effective date at the top changes with it.</p>
 
 <h2>Contact</h2>
 <p>Gerrit Schimpf, <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>
-</main>
 </body>
 </html>
