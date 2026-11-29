@@ -42,6 +42,13 @@ Gut zu wissen - Nur Spanien, in Euro. - Auf Deutsch, Spanisch und Englisch. - Ke
 - [Schedule](https://apps.schimpf.es/morgage-calc/screen-7.png)
 - [Prepay](https://apps.schimpf.es/morgage-calc/screen-8.png)
 
+## Rechner
+
+- [Rate oder Laufzeit senken, wenn ich vorzeitig zurückzahle?](https://apps.schimpf.es/morgage-calc/de/early-mortgage-repayment-calculator-spain/index.md): Hypothekenrechner Spanien: Sondertilgung berechnen
+- [Fest oder variabel: was kostet mich die Hypothek weniger?](https://apps.schimpf.es/morgage-calc/de/fixed-or-variable-mortgage-calculator/index.md): Festzins oder variabel: Hypothekenrechner Spanien
+- [Wie viel Hypothek kann ich mir in Spanien leisten?](https://apps.schimpf.es/morgage-calc/de/spain-mortgage-affordability-calculator/index.md): Hypothekenrechner Spanien: Wie viel Kredit bekomme ich?
+- [Wie viel Bargeld brauche ich für den Immobilienkauf in Spanien?](https://apps.schimpf.es/morgage-calc/de/spanish-property-purchase-costs-calculator/index.md): Kaufnebenkosten Spanien: ITP-AJD-Rechner nach Region
+
 ## Ratgeber
 
 - [Hypothekenrechner Spanien: Formel für die Monatsrate](https://apps.schimpf.es/morgage-calc/de/mortgage-monthly-payment-formula/index.md): Hypothekenrechner Spanien: Formel der Monatsrate mit Beispiel für 200.000 Euro, 2,60 % und 30 Jahre. Festzins oder variabel, Euribor-Rechner.

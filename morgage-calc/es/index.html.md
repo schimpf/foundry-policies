@@ -42,6 +42,13 @@ Conviene saber - Solo España, en euros. - Disponible en español, inglés y ale
 - [Schedule](https://apps.schimpf.es/morgage-calc/screen-7.png)
 - [Prepay](https://apps.schimpf.es/morgage-calc/screen-8.png)
 
+## Calculadoras
+
+- [¿Reducir la cuota o el plazo al amortizar antes?](https://apps.schimpf.es/morgage-calc/es/early-mortgage-repayment-calculator-spain/index.md): Amortización anticipada hipoteca: cuota o plazo
+- [¿Fija o variable: cuál sale más barata mi hipoteca?](https://apps.schimpf.es/morgage-calc/es/fixed-or-variable-mortgage-calculator/index.md): Hipoteca fija o variable: simulador con euríbor
+- [¿Cuánta hipoteca puedo pagar en España?](https://apps.schimpf.es/morgage-calc/es/spain-mortgage-affordability-calculator/index.md): Cuánta hipoteca me dan: simulador de hipoteca en España
+- [¿Cuánto dinero necesito para comprar una vivienda en España?](https://apps.schimpf.es/morgage-calc/es/spanish-property-purchase-costs-calculator/index.md): Gastos de compra de vivienda en España: ITP por comunidad
+
 ## Guías
 
 - [Fórmula de la cuota de la hipoteca: euríbor y ejemplo](https://apps.schimpf.es/morgage-calc/es/mortgage-monthly-payment-formula/index.md): Fórmula de la cuota mensual de una hipoteca con ejemplo de 200.000 euros al 2,60 % a 30 años. Hipoteca fija o variable y efecto del euríbor.

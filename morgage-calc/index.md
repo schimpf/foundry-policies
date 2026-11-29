@@ -42,6 +42,13 @@ Good to know - Spain only, in euros. - Available in English, Spanish and German.
 - [Schedule](https://apps.schimpf.es/morgage-calc/screen-7.png)
 - [Prepay](https://apps.schimpf.es/morgage-calc/screen-8.png)
 
+## Calculators
+
+- [Reduce the payment or the term when I repay early?](https://apps.schimpf.es/morgage-calc/early-mortgage-repayment-calculator-spain/index.md): Early Mortgage Repayment Calculator Spain
+- [Fixed or variable rate: which costs less for my mortgage?](https://apps.schimpf.es/morgage-calc/fixed-or-variable-mortgage-calculator/index.md): Fixed vs Variable Mortgage Calculator for Spain
+- [How much mortgage can I afford in Spain?](https://apps.schimpf.es/morgage-calc/spain-mortgage-affordability-calculator/index.md): Spain Mortgage Calculator: How Much Can I Afford?
+- [How much cash do I need to buy a home in Spain?](https://apps.schimpf.es/morgage-calc/spanish-property-purchase-costs-calculator/index.md): ITP Tax Calculator: Spanish Property Purchase Costs
+
 ## Guides
 
 - [Mortgage Calculator Spain: Monthly Payment Formula](https://apps.schimpf.es/morgage-calc/mortgage-monthly-payment-formula/index.md): Mortgage calculator Spain formula: a worked example for 200,000 euros at 2.60 % over 30 years, plus variable vs fixed mortgage and Euríbor effects.
