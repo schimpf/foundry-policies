@@ -15,7 +15,7 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [DevManager: Play Console Stats](https://apps.schimpf.es/android-developer-manager/index.md): Play console stats, app revenue tracker and crash and ANR alerts for your apps
 - [Dyslexia Reader: Book Reader](https://apps.schimpf.es/dyslexia-reader-android/index.md): Read books with dyslexia-friendly fonts, a line ruler and read aloud.
 - [Field Forms: Job Sheet App](https://apps.schimpf.es/offline-trades-field-forms/index.md): Job sheet app: inspection checklist, photos, signatures and quote to invoice
-- [Fire Extinguisher Inspection](https://apps.schimpf.es/offline-fire-extinguisher-tagging/index.md): NFPA 10 checklists, QR tag scanning and signed PDF reports for extinguishers
+- [Fire Extinguisher Inspection](https://apps.schimpf.es/offline-fire-extinguisher-tagging/index.md): Fire extinguisher inspection: NFPA 10 checklist, extinguisher QR tag scanner
 - [GLP Mate: GLP-1 Diary](https://apps.schimpf.es/glp1/index.md): GLP-1 diary with injection site rotation and a food noise tracker.
 - [Grief Letter Journal](https://apps.schimpf.es/grief-letter-journal/index.md): Write unsent letters to someone you lost. Private and encrypted on your phone.
 - [Hive Log: Beekeeping Journal](https://apps.schimpf.es/beekeeping-hive-log/index.md): Log hive inspections, treatments and feedings, track varroa, set reminders.
@@ -81,9 +81,12 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Invoice Due Date and Overdue: Quote to Invoice](https://apps.schimpf.es/offline-trades-field-forms/invoice-due-date-and-overdue/index.md): Field Forms: Job Sheet App, Set payment terms, work out the invoice due date and tell when it is overdue, with a worked example and a routine from quote to invoice.
 - [Quote and Invoice Total With Tax: Calculator](https://apps.schimpf.es/offline-trades-field-forms/invoice-total-with-tax-calculator/index.md): Field Forms: Job Sheet App, Work out a quote and invoice total from line items: subtotal, tax, discounts and rounding, with a worked example and a small calculator.
 - [Job Sheet Template: Fields for a Job Sheet App](https://apps.schimpf.es/offline-trades-field-forms/job-sheet-template/index.md): Field Forms: Job Sheet App, Job sheet template for tradespeople: the fields to include, what to write in each, and how to get a client signature and send it the same day.
-- [Fire Extinguisher Due Date Calculator (NFPA 10)](https://apps.schimpf.es/offline-fire-extinguisher-tagging/fire-extinguisher-due-date-calculator/index.md): Fire Extinguisher Inspection, Enter an extinguisher's type and last service dates to get its next monthly, annual, 6-year and hydrostatic test dates, with the formulas explained.
-- [Fire Extinguisher Hydrostatic Test Interval Chart](https://apps.schimpf.es/offline-fire-extinguisher-tagging/fire-extinguisher-maintenance-and-hydrostatic-test-intervals/index.md): Fire Extinguisher Inspection, Chart of NFPA 10 monthly, annual, 6-year maintenance and hydrostatic test intervals for ABC, CO2, water, foam, wet chemical and other extinguishers.
-- [NFPA 10 Monthly and Annual Inspection Checklist](https://apps.schimpf.es/offline-fire-extinguisher-tagging/nfpa-10-monthly-annual-inspection-checklist/index.md): Fire Extinguisher Inspection, The 8 monthly and 16 annual fire extinguisher checks under NFPA 10, which items change by extinguisher type, and what to record when one fails.
+- [Fire Extinguisher Inspection Due Date Calculator](https://apps.schimpf.es/offline-fire-extinguisher-tagging/fire-extinguisher-due-date-calculator/index.md): Fire Extinguisher Inspection, Find when the next fire extinguisher inspection is due: monthly, annual, 6-year and hydrostatic test dates under NFPA 10, with a worked example.
+- [Fire Extinguisher Inspection Intervals and Hydro Test Chart](https://apps.schimpf.es/offline-fire-extinguisher-tagging/fire-extinguisher-maintenance-and-hydrostatic-test-intervals/index.md): Fire Extinguisher Inspection, NFPA 10 monthly and annual fire extinguisher inspection intervals, 6-year maintenance and hydro test intervals by type: ABC, CO2, water, foam.
+- [Fire Extinguisher Hydrostatic Test Due Date Calculator](https://apps.schimpf.es/offline-fire-extinguisher-tagging/hydrostatic-test-fire-extinguisher-due-date/index.md): Fire Extinguisher Inspection, Find the next hydrostatic test date for a fire extinguisher under NFPA 10, from the type and the manufacture date or the last test.
+- [Monthly Fire Extinguisher Inspection Due Date](https://apps.schimpf.es/offline-fire-extinguisher-tagging/monthly-fire-extinguisher-inspection-due-date/index.md): Fire Extinguisher Inspection, Check whether your monthly fire extinguisher inspection is overdue. NFPA 10 sets intervals of at most 31 days, so the calculator adds 31 days.
+- [NFPA 10 Checklist: Monthly and Annual Inspection](https://apps.schimpf.es/offline-fire-extinguisher-tagging/nfpa-10-monthly-annual-inspection-checklist/index.md): Fire Extinguisher Inspection, NFPA 10 checklist for monthly and annual fire extinguisher inspection: 8 monthly and 16 annual items, CO2 changes and what to record on a fail.
+- [6-Year Fire Extinguisher Maintenance Calculator](https://apps.schimpf.es/offline-fire-extinguisher-tagging/six-year-fire-extinguisher-maintenance-calculator/index.md): Fire Extinguisher Inspection, Find out if a fire extinguisher needs 6-year maintenance under NFPA 10 and when it is due, from the type and the manufacture date or last service.
 - [BMI Calculator and Chart in kg/cm and lb/in](https://apps.schimpf.es/glp1/bmi-calculator-kg-cm-lb-in/index.md): GLP Mate: GLP-1 Diary, Calculate BMI in kg and cm or lb and inches, with the WHO chart and a worked example. Then log weight in a GLP-1 diary. For adults only.
 - [Semaglutide Tirzepatide Half-Life Chart and Tracker](https://apps.schimpf.es/glp1/semaglutide-tirzepatide-half-life-chart/index.md): GLP Mate: GLP-1 Diary, Half-life of semaglutide, tirzepatide and liraglutide with a decay table, formula and worked example. Use it in a GLP-1 diary or shot tracker.
 - [Death Anniversary Date Calculator and Leap Day Rule](https://apps.schimpf.es/grief-letter-journal/death-anniversary-date-calculator/index.md): Grief Letter Journal, Find the next death anniversary or birthday of someone you lost, count the days left, and see how a 29 February date is handled.
@@ -1070,7 +1073,7 @@ Android 8.0 or newer, on phones and tablets.
 
 # Fire Extinguisher Inspection
 
-> NFPA 10 checklists, QR tag scanning and signed PDF reports for extinguishers
+> Fire extinguisher inspection: NFPA 10 checklist, extinguisher QR tag scanner
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-fire-extinguisher-tagging/
@@ -1083,98 +1086,105 @@ Android 8.0 or newer, on phones and tablets.
 
 ## About
 
-Fire extinguisher inspection for service techs and facility managers who work to NFPA 10. Extinguisher Tagging keeps your clients, sites and extinguishers on your phone, walks you through the monthly and annual checklists, and builds a signed PDF report for each site.
+FETag is a fire extinguisher inspection app for service technicians and facility managers who work to NFPA 10. It keeps your clients, sites and extinguishers on your phone, walks you through the NFPA 10 checklist and builds a signed PDF report for each site.
 
-The app needs no account and has no internet permission, so it works in basements and plant rooms without signal. Use it as an extinguisher inspection checklist and log.
+The app needs no account and has no internet permission, so it works in basements and plant rooms without signal.
 
 ## Features
 
-### Scan and inspect
+### Fire extinguisher inspection by scan
 
 - Scan the QR code or barcode on an existing tag with the camera. A known tag opens that extinguisher.
-- An unknown tag offers to add a new extinguisher with the code already filled in. If a label is damaged, type the code by hand.
+- An unknown tag offers to add the extinguisher with the code already filled in. If a label is damaged, type the code by hand.
 - Start an inspection round at a site to scan, inspect and move to the next unit without going back to the list.
+- Codes are read on the device. The camera image is not sent anywhere.
 
-### Nfpa 10 checklists
+### Nfpa 10 checklist
 
-- The monthly checklist follows NFPA 10 section 7.2 and the annual checklist follows section 7.3.
+- The monthly NFPA 10 checklist follows section 7.2. The annual checklist follows section 7.3.
 - Mark each item pass or fail. A failed item needs a reason.
 - Add a corrective action and mark the unit as replaced.
 - Attach up to 3 photos to each inspection.
 
-### Due dates
+### Due dates for every extinguisher
 
-- For every extinguisher the app records the last monthly, annual, 6-year maintenance and hydrostatic test dates, and works out the next dates from the extinguisher type.
+- The app stores the last monthly, annual, 6-year maintenance and hydrostatic test dates for each unit.
+- It works out the next dates from the extinguisher type, for example 12 years for ABC dry chemical and 5 years for CO2.
 - Each unit, site and client shows OK, due soon or overdue.
-- The app sends one reminder per site once a day.
-- The home screen widget shows the overdue count, the due soon count and the next site to visit.
+- You get one reminder per site once a day, and a home screen widget shows the next site to visit.
 
-### Reports and qr stickers
+### Fire extinguisher inspection report
 
-- Every fire extinguisher inspection ends up in the site report: each extinguisher with its result, failure details and photo thumbnails, plus your logo, company name, technician name and license number.
+- The site report lists every extinguisher with its result, failure details and photo thumbnails.
+- It carries your logo, company name, technician name and license number.
 - Sign on the screen, then send the PDF through the share sheet.
-- For untagged units, the app creates sheets of new QR codes for Avery 22806, 5160 and 94102 labels.
-- A code is never used twice.
 
-### Your data
+### Fire extinguisher tagging with qr codes
 
-- Clients, photos and signatures stay on your device in an encrypted database.
+- Create sheets of QR codes for units that have no tag. Layouts for Avery 22806, 5160 and 94102.
+- A fire extinguisher QR code is never used twice.
+- Stickers use a prefix you choose, for example KFP-000101.
+
+### Your data stays on the device
+
+- Clients, photos and signatures are stored in an encrypted database on your phone.
 - Create a backup .zip with an optional AES-256 password and restore it later.
 - Export and import your extinguisher list as a CSV file.
 
-### Free version and pro
+### Limits and pro
 
-- The free version has 1 client, 25 extinguishers and a FREE VERSION watermark on report PDFs.
-- Pro is a one-time purchase through Google Play with no subscription. It removes the limits on clients and extinguishers and removes the watermark.
-- If you reach a limit, your existing data is not deleted or hidden.
+The app records inspections. It does not replace a qualified technician or the rules of your authority having jurisdiction.
 
-### Device and scope
-
-- The app also works on tablets and follows the light or dark system theme.
-- It uses large touch targets for work with gloves.
-- It records inspections and does not replace a qualified technician or the rules of your authority having jurisdiction.
+- Without Pro, the app holds 1 client and 25 extinguishers, and report PDFs carry a watermark.
+- Pro is bought through Google Play. It removes the limit on clients and extinguishers and removes the watermark.
+- If you reach a limit, existing data is not deleted or hidden.
 
 ## Screenshots
 
-- [Company profile](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-1.png)
-- [Site with extinguishers](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-2.png)
-- [Dashboard](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-3.png)
-- [Extinguisher detail](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-4.png)
-- [Monthly inspection](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-5.png)
-- [QR sticker sheets](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-6.png)
-- [Backup and CSV](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-7.png)
+- [Site with extinguishers](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-1.png)
+- [Monthly inspection](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-2.png)
+- [Extinguisher detail](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-3.png)
+- [Dashboard](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-4.png)
+- [QR sticker sheets](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-5.png)
+- [Backup and CSV](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-6.png)
+
+## Calculators
+
+- [When is my fire extinguisher's hydrostatic test due?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/hydrostatic-test-fire-extinguisher-due-date/index.md): Fire Extinguisher Hydrostatic Test Due Date Calculator
+- [Is my monthly fire extinguisher inspection overdue?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/monthly-fire-extinguisher-inspection-due-date/index.md): Monthly Fire Extinguisher Inspection Due Date
+- [Does my fire extinguisher need 6-year maintenance, and when?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/six-year-fire-extinguisher-maintenance-calculator/index.md): 6-Year Fire Extinguisher Maintenance Calculator
 
 ## Guides
 
-- [Fire Extinguisher Due Date Calculator (NFPA 10)](https://apps.schimpf.es/offline-fire-extinguisher-tagging/fire-extinguisher-due-date-calculator/index.md): Enter an extinguisher's type and last service dates to get its next monthly, annual, 6-year and hydrostatic test dates, with the formulas explained.
-- [Fire Extinguisher Hydrostatic Test Interval Chart](https://apps.schimpf.es/offline-fire-extinguisher-tagging/fire-extinguisher-maintenance-and-hydrostatic-test-intervals/index.md): Chart of NFPA 10 monthly, annual, 6-year maintenance and hydrostatic test intervals for ABC, CO2, water, foam, wet chemical and other extinguishers.
-- [NFPA 10 Monthly and Annual Inspection Checklist](https://apps.schimpf.es/offline-fire-extinguisher-tagging/nfpa-10-monthly-annual-inspection-checklist/index.md): The 8 monthly and 16 annual fire extinguisher checks under NFPA 10, which items change by extinguisher type, and what to record when one fails.
+- [Fire Extinguisher Inspection Due Date Calculator](https://apps.schimpf.es/offline-fire-extinguisher-tagging/fire-extinguisher-due-date-calculator/index.md): Find when the next fire extinguisher inspection is due: monthly, annual, 6-year and hydrostatic test dates under NFPA 10, with a worked example.
+- [Fire Extinguisher Inspection Intervals and Hydro Test Chart](https://apps.schimpf.es/offline-fire-extinguisher-tagging/fire-extinguisher-maintenance-and-hydrostatic-test-intervals/index.md): NFPA 10 monthly and annual fire extinguisher inspection intervals, 6-year maintenance and hydro test intervals by type: ABC, CO2, water, foam.
+- [NFPA 10 Checklist: Monthly and Annual Inspection](https://apps.schimpf.es/offline-fire-extinguisher-tagging/nfpa-10-monthly-annual-inspection-checklist/index.md): NFPA 10 checklist for monthly and annual fire extinguisher inspection: 8 monthly and 16 annual items, CO2 changes and what to record on a fail.
 
 ## Questions and answers
 
-### What does the app do?
+### What does the app do for fire extinguisher inspection?
 
-It runs the NFPA 10 monthly and annual checklists for each extinguisher, tracks the next monthly, annual, 6-year and hydrostatic test dates, and builds a signed PDF report for each site. You scan the QR code or barcode on a tag with the camera to open a unit.
+It keeps your clients, sites and extinguishers on the phone and runs the monthly (8 items) and annual (16 items) NFPA 10 checklist. It scans QR codes and barcodes with the extinguisher QR tag scanner, attaches up to 3 photos per inspection and builds a signed PDF inspection report for each site.
 
-### Does it work without a signal or an account?
+### Does it need an account or an internet connection?
 
-Yes. There is no account or login, and the app has no internet permission, so it works in basements and plant rooms.
+It needs no account and no signal, so it works in basements and plant rooms. Codes are read on the device and the camera image is not sent anywhere.
 
 ### Where is my data stored?
 
-Clients, sites, photos and signatures stay on your phone in an encrypted database. You can save a backup .zip with an optional AES-256 password, or export and import the extinguisher list as a CSV file.
+On your phone, in an encrypted database. You can create a backup .zip with an optional AES-256 password, and export or import the extinguisher list as a CSV file.
 
-### What is free and what needs Pro?
+### What does fire extinguisher tagging cover, and what does it not do?
 
-The free version has 1 client, 25 extinguishers and a FREE VERSION watermark on report PDFs. Pro is a one-time purchase through Google Play, with no subscription, and removes the limits and the watermark.
+It prints sheets of QR code stickers (Avery 22806, 5160 and 94102) and tracks the monthly, annual, 6-year and hydrostatic test due dates by extinguisher type. It records those dates only, with no checklist for 6-year maintenance or hydro tests, and it does not replace a qualified technician or your local rules.
 
-### What does the app not do?
+### What needs a purchase?
 
-It has no cloud sync and no checklists for 6-year maintenance and hydrostatic tests, only their dates. It follows the US standard NFPA 10, the checklists are in English, and it does not replace a qualified technician or the rules of your authority having jurisdiction.
+The free version holds 1 client and 25 extinguishers and puts a watermark on report PDFs. Pro is a one-time purchase through Google Play that removes both limits and the watermark. If you reach a limit, your data is not deleted or hidden.
 
-### Which Android versions are supported?
+### Which Android versions does it run on?
 
-Android 8.0 (API 26) and newer, on phones and tablets.
+Android 8.0 (API 26) or newer, on phones and tablets. It follows the system light or dark theme.
 
 ---
 

@@ -1,6 +1,6 @@
-# Feuerlöscher-Prüfprotokoll
+# Feuerlöscher Prüfprotokoll
 
-> Feuerlöscher prüfen, QR-Tags scannen und PDF-Berichte unterschreiben (NFPA 10)
+> Feuerlöscher Prüfprotokoll, Feuerlöscher QR-Code, Feuerlöscher Checkliste
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-fire-extinguisher-tagging/de/
@@ -13,96 +13,103 @@
 
 ## Über die App
 
-Feuerlöscher prüfen und dokumentieren nach NFPA 10: für Wartungstechniker und Gebäudeverwalter. Extinguisher Tagging speichert Kunden, Standorte und Feuerlöscher auf Ihrem Handy, führt Sie durch die monatliche und die jährliche Checkliste und erstellt für jeden Standort einen unterschriebenen PDF-Bericht.
+Mit FETag erstellen Sie ein Feuerlöscher Prüfprotokoll nach NFPA 10. Die App ist für Wartungstechniker und Gebäudeverwalter gedacht. Sie speichert Kunden, Standorte und Feuerlöscher auf Ihrem Handy, führt Sie durch die Feuerlöscher Checkliste und erstellt für jeden Standort einen unterschriebenen PDF-Bericht.
 
-Die App braucht kein Konto und hat keine Internetberechtigung. Sie funktioniert deshalb auch im Keller oder im Technikraum ohne Empfang. Sie dient als Checkliste und Protokoll für die Feuerlöscher-Prüfung.
+Die App braucht kein Konto und hat keine Internetberechtigung. Sie läuft deshalb auch im Keller oder im Technikraum ohne Empfang.
 
 ## Funktionen
 
-### Scannen und prüfen
+### Feuerlöscher qr-code scannen
 
 - Scannen Sie den QR-Code oder Barcode eines vorhandenen Etiketts mit der Kamera. Ein bekanntes Etikett öffnet den passenden Feuerlöscher.
-- Bei einem unbekannten Etikett legt die App auf Wunsch einen neuen Feuerlöscher an und trägt den Code schon ein. Ist ein Etikett beschädigt, tippen Sie den Code von Hand ein.
-- Mit einem Prüfrundgang scannen Sie am Standort ein Gerät nach dem anderen, prüfen es und springen direkt zum nächsten, ohne zur Liste zurückzugehen.
+- Bei einem unbekannten Etikett legt die App auf Wunsch den Feuerlöscher an und trägt den Code schon ein.
+- Ist ein Etikett beschädigt, tippen Sie den Code von Hand ein.
+- Mit einem Prüfrundgang scannen Sie am Standort ein Gerät nach dem anderen und springen direkt zum nächsten.
 
-### Checklisten nach nfpa 10
+### Feuerlöscher checkliste nach nfpa 10
 
-- Die monatliche Checkliste folgt NFPA 10 Abschnitt 7.2, die jährliche Abschnitt 7.3.
-- Jeder Punkt wird mit bestanden oder nicht bestanden bewertet.
-- Bei einem Mangel tragen Sie einen Grund ein, auf Wunsch auch eine Korrekturmaßnahme und den Vermerk "ersetzt".
+- Die monatliche Feuerlöscher Inspektion folgt NFPA 10 Abschnitt 7.2, die jährliche Abschnitt 7.3.
+- Jeder Punkt wird mit bestanden oder nicht bestanden bewertet. Bei einem Mangel tragen Sie einen Grund ein.
+- Dazu kommen eine Korrekturmaßnahme und der Vermerk "ersetzt".
 - Zu jeder Prüfung gehören bis zu 3 Fotos.
 - Die Checklisten folgen dem US-Standard NFPA 10 und sind auf Englisch.
 
-### Fälligkeiten
+### Feuerlöscher fälligkeit im blick
 
-- Für jeden Feuerlöscher speichert die App die letzten Termine für monatliche Prüfung, jährliche Wartung, 6-Jahres-Wartung und Druckprüfung und berechnet die nächsten Termine nach Löschertyp.
+- Pro Gerät speichert die App die letzten Termine für monatliche Prüfung, jährliche Wartung, 6-Jahres-Wartung und Druckprüfung.
+- Die nächste Fälligkeit richtet sich nach dem Löschertyp, zum Beispiel 12 Jahre bei ABC-Pulver und 5 Jahre bei CO2.
 - Jedes Gerät, jeder Standort und jeder Kunde zeigt OK, bald fällig oder überfällig.
-- Einmal am Tag erinnert die App mit einer Meldung pro Standort.
-- Das Widget auf dem Startbildschirm zeigt die überfälligen und die bald fälligen Geräte und den nächsten Standort.
+- Einmal am Tag erinnert die App mit einer Meldung pro Standort. Das Widget zeigt den nächsten Standort.
 
-### Berichte und qr-sticker
+### Prüfbericht als pdf
 
-- Jede Feuerlöscher-Prüfung landet im Standortbericht: jedes Gerät mit Ergebnis, Mängeln und Foto-Vorschau, dazu Ihr Logo, Firmenname, Technikername und Lizenznummer.
+- Der Standortbericht listet jedes Gerät mit Ergebnis, Mängeln und Foto-Vorschau.
+- Er enthält Ihr Logo, Firmenname, Technikername und Lizenznummer.
 - Unterschreiben Sie auf dem Bildschirm und senden Sie das PDF über das Teilen-Menü.
-- Für Geräte ohne Etikett erstellt die App Bögen mit neuen QR-Codes für Avery 22806, 5160 und 94102.
+
+### Qr-etiketten für unmarkierte geräte
+
+- Die App erstellt Bögen mit QR-Codes für Avery 22806, 5160 und 94102.
 - Jeder Code wird nur einmal vergeben.
+- Das Präfix wählen Sie selbst, zum Beispiel KFP-000101.
 
-### Ihre daten
+### Ihre daten bleiben auf dem gerät
 
-- Kunden, Fotos und Unterschriften bleiben in einer verschlüsselten Datenbank auf Ihrem Gerät.
-- Sie können ein Backup als .zip mit optionalem AES-256-Passwort anlegen und später zurückspielen.
-- Ihre Geräteliste exportieren und importieren Sie als CSV-Datei.
+- Kunden, Fotos und Unterschriften liegen in einer verschlüsselten Datenbank auf Ihrem Handy.
+- Ein Backup als .zip mit optionalem AES-256-Passwort lässt sich später zurückspielen.
+- Die Geräteliste exportieren und importieren Sie als CSV-Datei.
 
-### Gratisversion und pro
+### Grenzen und pro
 
-- Die Gratisversion enthält 1 Kunden, 25 Feuerlöscher und ein Wasserzeichen FREE VERSION auf den PDF-Berichten.
-- Pro ist ein einmaliger Kauf über Google Play ohne Abo. Er hebt die Grenzen für Kunden und Feuerlöscher auf und entfernt das Wasserzeichen.
-- Erreichen Sie eine Grenze, bleiben Ihre vorhandenen Daten erhalten und sichtbar.
+Die App hält Prüfungen fest. Sie ersetzt weder eine Fachkraft noch die Vorgaben der zuständigen Behörde.
 
-### Gerät und grenzen
-
-- Die App läuft auch auf Tablets und folgt dem hellen oder dunklen Systemdesign.
-- Große Schaltflächen erleichtern die Arbeit mit Handschuhen.
-- Sie hält Prüfungen fest und ersetzt weder eine Fachkraft noch die Vorgaben der zuständigen Behörde.
+- Ohne Pro gelten 1 Kunde, 25 Feuerlöscher und ein Wasserzeichen auf den PDF-Berichten.
+- Pro kaufen Sie über Google Play. Es hebt die Grenzen für Kunden und Feuerlöscher auf und entfernt das Wasserzeichen.
+- Erreichen Sie eine Grenze, bleiben Ihre Daten erhalten und sichtbar.
 
 ## Screenshots
 
-- [Company profile](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-1.png)
-- [Site with extinguishers](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-2.png)
-- [Dashboard](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-3.png)
-- [Extinguisher detail](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-4.png)
-- [Monthly inspection](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-5.png)
-- [QR sticker sheets](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-6.png)
-- [Backup and CSV](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-7.png)
+- [Site with extinguishers](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-1.png)
+- [Monthly inspection](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-2.png)
+- [Extinguisher detail](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-3.png)
+- [Dashboard](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-4.png)
+- [QR sticker sheets](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-5.png)
+- [Backup and CSV](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-6.png)
+
+## Rechner
+
+- [Wann ist die Druckprüfung meines Feuerlöschers fällig?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/de/hydrostatic-test-fire-extinguisher-due-date/index.md): Feuerlöscher Druckprüfung: Fälligkeit berechnen
+- [Ist die monatliche Kontrolle meines Feuerlöschers überfällig?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/de/monthly-fire-extinguisher-inspection-due-date/index.md): Feuerlöscher Kontrolle: Monatliche Prüfung fällig?
+- [Braucht mein Feuerlöscher eine 6-Jahres-Wartung, und wann?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/de/six-year-fire-extinguisher-maintenance-calculator/index.md): 6-Jahres-Wartung Feuerlöscher: Fälligkeit berechnen
 
 ## Ratgeber
 
-- [Feuerlöscher Prüffristen berechnen (NFPA 10)](https://apps.schimpf.es/offline-fire-extinguisher-tagging/de/fire-extinguisher-due-date-calculator/index.md): Löschertyp und letzte Termine eingeben und die nächsten Fristen für monatliche Prüfung, Wartung, 6-Jahres-Wartung und Druckprüfung berechnen.
-- [Feuerlöscher Prüffristen und Druckprüfung im Überblick](https://apps.schimpf.es/offline-fire-extinguisher-tagging/de/fire-extinguisher-maintenance-and-hydrostatic-test-intervals/index.md): Tabelle der NFPA-10-Fristen für monatliche Prüfung, Wartung, 6-Jahres-Wartung und Druckprüfung bei ABC-, CO2-, Wasser- und Schaumlöschern.
-- [Feuerlöscher Prüfliste nach NFPA 10 (monatlich, jährlich)](https://apps.schimpf.es/offline-fire-extinguisher-tagging/de/nfpa-10-monthly-annual-inspection-checklist/index.md): Die 8 monatlichen und 16 jährlichen Prüfpunkte nach NFPA 10, was sich je Löschertyp ändert und was bei einem Mangel zu notieren ist.
+- [Feuerlöscher Fälligkeit berechnen: Prüffrist-Rechner](https://apps.schimpf.es/offline-fire-extinguisher-tagging/de/fire-extinguisher-due-date-calculator/index.md): Wann ist die Feuerlöscher Inspektion fällig? Monatliche Kontrolle, jährliche und 6-Jahres-Wartung, Druckprüfung nach NFPA 10, mit Beispiel.
+- [Feuerlöscher Prüfung: Fristen für Wartung und Druckprüfung](https://apps.schimpf.es/offline-fire-extinguisher-tagging/de/fire-extinguisher-maintenance-and-hydrostatic-test-intervals/index.md): Feuerlöscher Prüfung nach NFPA 10: Fristen für monatliche Kontrolle, jährliche und 6-Jahres-Wartung und Druckprüfung je Typ, mit Tabelle.
+- [NFPA 10 Checkliste für Feuerlöscher: monatlich und jährlich](https://apps.schimpf.es/offline-fire-extinguisher-tagging/de/nfpa-10-monthly-annual-inspection-checklist/index.md): NFPA 10 Checkliste für die Feuerlöscher Inspektion: 8 monatliche und 16 jährliche Punkte, CO2-Besonderheit und Eintrag bei Mängeln.
 
 ## Häufige Fragen
 
-### Was macht die App?
+### Was kann die App für das Feuerlöscher Prüfprotokoll?
 
-Sie führt die monatliche und die jährliche NFPA-10-Checkliste für jeden Feuerlöscher, verfolgt die nächsten Termine für monatliche Prüfung, jährliche Wartung, 6-Jahres-Wartung und Druckprüfung und erstellt für jeden Standort einen unterschriebenen PDF-Bericht. Sie scannen den QR-Code oder Barcode am Etikett mit der Kamera, um ein Gerät zu öffnen.
+Sie speichert Kunden, Standorte und Feuerlöscher auf dem Handy und führt Sie durch die monatliche (8 Punkte) und jährliche (16 Punkte) NFPA-10-Feuerlöscher Checkliste. Sie scannt Feuerlöscher QR-Codes und Barcodes, hängt bis zu 3 Fotos an jede Prüfung und erstellt für jeden Standort einen unterschriebenen PDF-Prüfbericht.
 
-### Funktioniert die App ohne Empfang oder Konto?
+### Brauche ich ein Konto oder Internet?
 
-Ja. Es gibt kein Konto und keinen Login, und die App hat keine Internetberechtigung. Sie funktioniert deshalb auch im Keller oder im Technikraum.
+Die App braucht kein Konto und keinen Empfang, sie läuft also auch im Keller oder Technikraum. Die Codes werden auf dem Gerät gelesen, das Kamerabild wird nirgendwohin gesendet.
 
 ### Wo werden meine Daten gespeichert?
 
-Kunden, Standorte, Fotos und Unterschriften bleiben in einer verschlüsselten Datenbank auf Ihrem Handy. Sie können ein Backup als .zip mit optionalem AES-256-Passwort speichern oder die Geräteliste als CSV-Datei exportieren und importieren.
+Auf Ihrem Handy, in einer verschlüsselten Datenbank. Sie können ein Backup als .zip mit optionalem AES-256-Passwort erstellen und die Geräteliste als CSV-Datei exportieren oder importieren.
 
-### Was ist gratis und was braucht Pro?
+### Was deckt die App bei Feuerlöscher Fälligkeit und Kennzeichnung ab, und was nicht?
 
-Die Gratisversion enthält 1 Kunden, 25 Feuerlöscher und ein Wasserzeichen FREE VERSION auf den PDF-Berichten. Pro ist ein einmaliger Kauf über Google Play ohne Abo und hebt die Grenzen und das Wasserzeichen auf.
+Sie erstellt Bögen mit QR-Etiketten (Avery 22806, 5160 und 94102) und verfolgt die Fälligkeit von monatlicher Kontrolle, jährlicher Wartung, 6-Jahres-Wartung und Druckprüfung je nach Löschertyp. Sie hält nur diese Termine fest, ohne Checkliste für 6-Jahres-Wartung oder Druckprüfung, und ersetzt weder eine Fachkraft noch die Vorgaben vor Ort. Die Checklisten folgen der US-Norm NFPA 10 und sind auf Englisch.
 
-### Was macht die App nicht?
+### Was kostet etwas?
 
-Sie hat keine Cloud-Synchronisierung und keine Checklisten für 6-Jahres-Wartung und Druckprüfung, nur deren Termine. Sie folgt dem US-Standard NFPA 10, die Checklisten sind auf Englisch, und sie ersetzt weder eine Fachkraft noch die Vorgaben der zuständigen Behörde.
+Die kostenlose Version fasst einen Kunden und 25 Feuerlöscher und setzt ein Wasserzeichen auf die PDF-Berichte. Pro ist ein einmaliger Kauf über Google Play, der beide Grenzen und das Wasserzeichen aufhebt. Erreichen Sie eine Grenze, werden Ihre Daten nicht gelöscht oder ausgeblendet.
 
 ### Welche Android-Versionen werden unterstützt?
 
-Android 8.0 (API 26) und neuer, auf Smartphones und Tablets.
+Android 8.0 (API 26) oder neuer, auf Handys und Tablets. Die App folgt dem hellen oder dunklen Design des Systems.

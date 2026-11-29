@@ -1,16 +1,16 @@
-# NFPA 10 Monthly and Annual Inspection Checklist
+# NFPA 10 Checklist: Monthly and Annual Inspection
 
-> The 8 monthly and 16 annual fire extinguisher checks under NFPA 10, which items change by extinguisher type, and what to record when one fails.
+> NFPA 10 checklist for monthly and annual fire extinguisher inspection: 8 monthly and 16 annual items, CO2 changes and what to record on a fail.
 
 - Web: https://apps.schimpf.es/offline-fire-extinguisher-tagging/nfpa-10-monthly-annual-inspection-checklist/
 - App: Fire Extinguisher Inspection, https://apps.schimpf.es/offline-fire-extinguisher-tagging/index.md
-## What NFPA 10 asks for
+## What an NFPA 10 inspection asks for
 
 NFPA 10, Standard for Portable Fire Extinguishers (2022 edition), sets two routine checks for every portable extinguisher. Section 7.2 covers the monthly inspection, at intervals not longer than 31 days. Section 7.3 covers the annual maintenance check, once every 12 months. Your local authority having jurisdiction (AHJ) can add rules, so check them as well.
 
 The checklists below are the ones the app uses. The monthly list has 8 items. The annual list repeats those 8 and adds 8 more, so a full annual check has 16 items.
 
-## Monthly checklist (8 items)
+## NFPA 10 monthly inspection checklist (8 items)
 
 Each item is pass or fail.
 
@@ -27,7 +27,7 @@ Each item is pass or fail.
 
 CO2 extinguishers have no pressure gauge, so item 7 does not apply to them. The app leaves it out for CO2 and shows 7 monthly items and 15 annual items. Every other type in the app (ABC, BC, clean agent, Class D dry powder, water, foam and Class K wet chemical) keeps the gauge item.
 
-## Annual checklist (8 more items)
+## NFPA 10 annual inspection checklist (8 more items)
 
 The annual check includes everything in the monthly list, plus:
 
@@ -72,9 +72,9 @@ During an inspection round the app suggests the kind of check for each unit:
 
 You can switch the kind before you answer the first item.
 
-## Using the checklist in the app
+## Extinguisher QR tag scanner and checklist in the app
 
-Offline fire extinguisher tagging has both lists built in. Scan the QR code or barcode on the tag, and the app opens that extinguisher and its checklist. Failed items ask for a reason, and you can add a corrective action and the replaced flag. Everything stays on the phone, so it works in a basement or plant room with no signal. When the round is done, the app builds a PDF site report with every unit's result, which you sign on the screen.
+Offline fire extinguisher tagging has both lists built in. Scan the QR code or barcode on the tag with the extinguisher QR tag scanner, and the app opens that extinguisher and its checklist. Failed items ask for a reason, and you can add a corrective action and the replaced flag. Everything stays on the phone, so it works in a basement or plant room with no signal. When the round is done, the app builds a PDF fire extinguisher inspection report for the site with every unit's result, which you sign on the screen.
 
 The app records inspections. It does not replace a qualified technician or the rules of your AHJ.
 

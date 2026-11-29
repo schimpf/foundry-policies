@@ -1,6 +1,6 @@
-# Fire Extinguisher Due Date Calculator (NFPA 10)
+# Fire Extinguisher Inspection Due Date Calculator
 
-> Enter an extinguisher's type and last service dates to get its next monthly, annual, 6-year and hydrostatic test dates, with the formulas explained.
+> Find when the next fire extinguisher inspection is due: monthly, annual, 6-year and hydrostatic test dates under NFPA 10, with a worked example.
 
 - Web: https://apps.schimpf.es/offline-fire-extinguisher-tagging/fire-extinguisher-due-date-calculator/
 - App: Fire Extinguisher Inspection, https://apps.schimpf.es/offline-fire-extinguisher-tagging/index.md
@@ -10,7 +10,7 @@ Pick the extinguisher type and enter the dates you have. Leave a field empty if 
 
 An interactive calculator is on the web page: https://apps.schimpf.es/offline-fire-extinguisher-tagging/fire-extinguisher-due-date-calculator/
 
-## The formulas
+## Monthly and annual fire extinguisher inspection formulas
 
 Each next date starts from the last date on record.
 
@@ -44,7 +44,7 @@ A water extinguisher was made on 14 May 2019. The last monthly check was on 1 No
 3. **6-year:** water does not need it, so it is not required.
 4. **Hydro:** no hydro date, so 14 May 2019 + 5 years = 14 May 2024. That is past, so it is overdue by 927 days.
 
-The unit shows as overdue, driven by the hydro test, because overdue ranks above due soon.
+The unit shows as overdue because the hydro test is overdue and overdue ranks above due soon.
 
 ## Edge cases
 
@@ -52,8 +52,8 @@ The unit shows as overdue, driven by the hydro test, because overdue ranks above
 - **A failed inspection:** in the app, a failed latest inspection ranks above overdue in the unit's status. The calculator here only shows dates.
 - **Stricter local rules:** your authority having jurisdiction can require shorter intervals. Use the shorter one.
 
-## Doing it for a whole site
+## Fire extinguisher tagging and due dates for a whole site
 
-Typing dates into a calculator works for one unit. For a site with 40 extinguishers, Offline fire extinguisher tagging stores the dates on the phone, works out each next date from the type with these formulas, and lists the overdue units first. You scan the QR code or barcode on the tag to open a unit. It works without a signal and has no account. The free version holds 25 extinguishers, so a site of 40 needs Pro.
+Typing dates into a calculator works for one unit. For a site with 40 extinguishers, Offline fire extinguisher tagging stores the dates on the phone, works out each next date from the type with these formulas, and lists the overdue units first. The extinguisher QR tag scanner opens a unit when you scan the QR code or barcode on its tag. It works without a signal and has no account. Without Pro the app holds 25 extinguishers, so a site of 40 needs Pro.
 
 The [NFPA 10 checklist page](../nfpa-10-monthly-annual-inspection-checklist/) covers the monthly and annual checks that update these dates.

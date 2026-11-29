@@ -1,10 +1,10 @@
-# Fire Extinguisher Hydrostatic Test Interval Chart
+# Fire Extinguisher Inspection Intervals and Hydro Test Chart
 
-> Chart of NFPA 10 monthly, annual, 6-year maintenance and hydrostatic test intervals for ABC, CO2, water, foam, wet chemical and other extinguishers.
+> NFPA 10 monthly and annual fire extinguisher inspection intervals, 6-year maintenance and hydro test intervals by type: ABC, CO2, water, foam.
 
 - Web: https://apps.schimpf.es/offline-fire-extinguisher-tagging/fire-extinguisher-maintenance-and-hydrostatic-test-intervals/
 - App: Fire Extinguisher Inspection, https://apps.schimpf.es/offline-fire-extinguisher-tagging/index.md
-## Interval chart by extinguisher type
+## Fire extinguisher inspection interval chart by type
 
 NFPA 10, Standard for Portable Fire Extinguishers (2022 edition), sets how often each portable extinguisher needs inspection, maintenance and a hydrostatic test. The intervals depend on the type. The table lists the ones the app uses.
 
@@ -23,11 +23,11 @@ Sources: NFPA 10 (2022), section 7.2 for monthly inspection, section 7.3 for ann
 
 ## What each interval means
 
-### Monthly: every 31 days
+### Monthly fire extinguisher inspection: every 31 days
 
 A quick visual check of location, seal, gauge, condition and tag. The app counts 31 days from the last monthly date.
 
-### Annual: 12 months
+### Annual fire extinguisher inspection: 12 months
 
 A fuller maintenance check, including mechanical parts, agent condition and the hose and nozzle. The next date is 12 months after the last annual date. The [checklist page](../nfpa-10-monthly-annual-inspection-checklist/) lists every item.
 
@@ -67,6 +67,6 @@ An extinguisher shows its worst item. A failed latest inspection ranks above ove
 
 Use the calculator on the [due date calculator page](../fire-extinguisher-due-date-calculator/) to enter the dates for one extinguisher and see all four next dates.
 
-## Tracking it for a whole site
+## Fire extinguisher tagging and tracking for a whole site
 
 Offline fire extinguisher tagging stores the last monthly, annual, 6-year and hydro dates for every extinguisher and works out the next dates from the type, using the rules above. Each unit, site and client shows OK, due soon or overdue. It sends one reminder per site once a day, and the home screen widget shows the overdue and due soon counts and the next site to visit. It records the dates only. It has no checklists for the 6-year and hydro work.

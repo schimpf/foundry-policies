@@ -1,6 +1,6 @@
 # Inspección de extintores
 
-> Revisión de extintores: listas NFPA 10, etiquetas QR e informes PDF firmados
+> Inspección de extintores, etiquetas QR extintores e informe PDF extintores
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-fire-extinguisher-tagging/es/
@@ -13,96 +13,103 @@
 
 ## Acerca de la app
 
-Inspección de extintores para técnicos de mantenimiento y responsables de edificios que trabajan con la norma NFPA 10. Extinguisher Tagging guarda tus clientes, instalaciones y extintores en el móvil, te guía por las listas de comprobación mensual y anual y crea un informe PDF firmado para cada instalación.
+FETag es una app para la inspección de extintores pensada para técnicos de mantenimiento y responsables de edificios que trabajan con NFPA 10. Guarda tus clientes, instalaciones y extintores en el móvil, te guía por el checklist de extintores y crea un informe PDF firmado para cada instalación.
 
-La app no pide cuenta y no tiene permiso de internet, así que funciona en sótanos y salas de máquinas sin cobertura. Sirve como lista de comprobación y registro de la inspección de extintores.
+La app no pide cuenta y no tiene permiso de internet, así que funciona en sótanos y salas de máquinas sin cobertura.
 
 ## Funciones
 
-### Escanear e inspeccionar
+### Etiquetas qr extintores y escáner
 
-- Escanea con la cámara el código QR o de barras de una etiqueta que ya tengas. Si la etiqueta es conocida, se abre ese extintor.
-- Si es nueva, la app te propone añadir un extintor con el código ya rellenado. Si la etiqueta está dañada, escribe el código a mano.
-- Con una ronda de inspección escaneas, inspeccionas y pasas al siguiente equipo de la instalación sin volver a la lista.
+- Escanea con la cámara el código QR o de barras de una etiqueta que ya tengas. Si está registrada, se abre ese extintor.
+- Si no lo está, la app te propone añadir el extintor con el código ya rellenado.
+- Si la etiqueta está dañada, escribe el código a mano.
+- Con una ronda de inspección escaneas, inspeccionas y pasas al siguiente equipo sin volver a la lista.
 
-### Listas según nfpa 10
+### Lista de verificación según nfpa 10
 
-- La lista mensual sigue la sección 7.2 de NFPA 10 y la anual la sección 7.3.
+- La inspección mensual de extintores sigue la sección 7.2 de NFPA 10 y la anual la sección 7.3.
 - Marca cada punto como correcto o fallo. Un fallo necesita un motivo.
 - Puedes añadir una acción correctiva y marcar el extintor como sustituido.
 - Cada inspección admite hasta 3 fotos.
-- Las listas siguen la norma estadounidense NFPA 10 y están en inglés.
+- Las listas siguen la norma estadounidense y están en inglés.
 
-### Fechas de vencimiento
+### Vencimientos de cada extintor
 
-- Para cada extintor la app guarda las últimas fechas de revisión mensual, mantenimiento anual, mantenimiento de 6 años y prueba hidrostática, y calcula las siguientes según el tipo de extintor.
+- Para cada equipo, la app guarda las últimas fechas de revisión mensual, mantenimiento anual, mantenimiento de 6 años y prueba hidrostática.
+- Calcula las siguientes según el tipo, por ejemplo 12 años para polvo ABC y 5 años para CO2.
 - Cada equipo, instalación y cliente aparece como correcto, próximo a vencer o vencido.
-- Una vez al día la app envía un aviso por instalación.
-- El widget de la pantalla de inicio muestra los equipos vencidos, los próximos a vencer y la siguiente instalación que visitar.
+- Recibes un aviso al día por instalación, y el widget muestra la siguiente visita.
 
-### Informes y pegatinas qr
+### Informe pdf extintores
 
-- Cada inspección de extintores acaba en el informe de la instalación: cada extintor con su resultado, los fallos y miniaturas de las fotos, junto con tu logotipo, el nombre de la empresa, el del técnico y el número de licencia.
+- El informe de la instalación lista cada extintor con su resultado, los fallos y miniaturas de las fotos.
+- Incluye tu logotipo, el nombre de la empresa, el del técnico y el número de licencia.
 - Firma en la pantalla y envía el PDF desde el menú de compartir.
-- Para los equipos sin etiqueta, la app crea hojas con códigos QR nuevos para etiquetas Avery 22806, 5160 y 94102.
+
+### Etiquetado de extintores sin código
+
+- La app crea hojas con códigos QR para etiquetas Avery 22806, 5160 y 94102.
 - Ningún código se usa dos veces.
+- Eliges el prefijo, por ejemplo KFP-000101.
 
-### Tus datos
+### Tus datos se quedan en el dispositivo
 
-- Los clientes, las fotos y las firmas se quedan en una base de datos cifrada de tu dispositivo.
-- Puedes crear una copia de seguridad en .zip con contraseña AES-256 opcional y restaurarla después.
+- Clientes, fotos y firmas están en una base de datos cifrada de tu móvil.
+- Puedes crear una copia en .zip con contraseña AES-256 opcional y restaurarla después.
 - Exporta e importa tu lista de extintores en un archivo CSV.
 
-### Versión gratuita y pro
+### Límites y pro
 
-- La versión gratuita incluye 1 cliente, 25 extintores y una marca de agua FREE VERSION en los informes PDF.
-- Pro es una compra única en Google Play, sin suscripción. Quita el límite de clientes y de extintores y elimina la marca de agua.
+La app registra inspecciones. No sustituye a un técnico cualificado ni a la normativa de tu autoridad competente.
+
+- Sin Pro, la app admite 1 cliente y 25 extintores, y los informes PDF llevan una marca de agua.
+- Pro se compra en Google Play. Quita el límite de clientes y extintores y elimina la marca de agua.
 - Si llegas a un límite, tus datos no se borran ni se ocultan.
-
-### Dispositivo y alcance
-
-- La app funciona también en tabletas y sigue el tema claro u oscuro del sistema.
-- Tiene botones grandes para trabajar con guantes.
-- Registra inspecciones y no sustituye a un técnico cualificado ni a la normativa de tu autoridad competente.
 
 ## Capturas
 
-- [Company profile](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-1.png)
-- [Site with extinguishers](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-2.png)
-- [Dashboard](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-3.png)
-- [Extinguisher detail](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-4.png)
-- [Monthly inspection](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-5.png)
-- [QR sticker sheets](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-6.png)
-- [Backup and CSV](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-7.png)
+- [Site with extinguishers](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-1.png)
+- [Monthly inspection](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-2.png)
+- [Extinguisher detail](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-3.png)
+- [Dashboard](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-4.png)
+- [QR sticker sheets](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-5.png)
+- [Backup and CSV](https://apps.schimpf.es/offline-fire-extinguisher-tagging/screen-6.png)
+
+## Calculadoras
+
+- [¿Cuándo vence la prueba hidrostática de mi extintor?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/es/hydrostatic-test-fire-extinguisher-due-date/index.md): Prueba hidrostática de extintores: calcula el vencimiento
+- [¿Está vencida la inspección mensual de mi extintor?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/es/monthly-fire-extinguisher-inspection-due-date/index.md): Inspección mensual de extintores: ¿está vencida?
+- [¿Necesita mi extintor el mantenimiento de 6 años y cuándo?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/es/six-year-fire-extinguisher-maintenance-calculator/index.md): Mantenimiento de 6 años de extintores: calculadora
 
 ## Guías
 
-- [Calculadora de fechas de revisión de extintores (NFPA 10)](https://apps.schimpf.es/offline-fire-extinguisher-tagging/es/fire-extinguisher-due-date-calculator/index.md): Indica el tipo de extintor y sus últimas revisiones para calcular la próxima revisión mensual, anual, de 6 años y la prueba hidrostática.
-- [Intervalos de revisión y prueba hidrostática de extintores](https://apps.schimpf.es/offline-fire-extinguisher-tagging/es/fire-extinguisher-maintenance-and-hydrostatic-test-intervals/index.md): Tabla de intervalos NFPA 10 de revisión mensual, mantenimiento anual, de 6 años y prueba hidrostática para extintores ABC, CO2, de agua y espuma.
-- [Lista de comprobación NFPA 10: revisión mensual y anual](https://apps.schimpf.es/offline-fire-extinguisher-tagging/es/nfpa-10-monthly-annual-inspection-checklist/index.md): Los 8 puntos mensuales y 16 anuales de NFPA 10 para extintores, qué cambia según el tipo y qué anotar cuando un punto falla.
+- [Calculadora de vencimiento de extintores: NFPA 10](https://apps.schimpf.es/offline-fire-extinguisher-tagging/es/fire-extinguisher-due-date-calculator/index.md): Calcula cuándo vence la inspección de extintores: revisión mensual, mantenimiento anual y de 6 años y prueba hidrostática según NFPA 10.
+- [Inspección de extintores: plazos de revisión y retimbrado](https://apps.schimpf.es/offline-fire-extinguisher-tagging/es/fire-extinguisher-maintenance-and-hydrostatic-test-intervals/index.md): Plazos de inspección mensual y anual de extintores, mantenimiento de 6 años y prueba hidrostática según NFPA 10, por tipo: ABC, CO2, agua, espuma.
+- [Checklist extintores NFPA 10: inspección mensual y anual](https://apps.schimpf.es/offline-fire-extinguisher-tagging/es/nfpa-10-monthly-annual-inspection-checklist/index.md): Lista de verificación de extintores según NFPA 10: 8 puntos mensuales y 16 anuales, el cambio en CO2 y qué anotar cuando un punto falla.
 
 ## Preguntas frecuentes
 
-### ¿Qué hace la app?
+### ¿Qué hace la app en la inspección de extintores?
 
-Lleva las listas de comprobación mensual y anual de NFPA 10 para cada extintor, controla las próximas fechas de revisión mensual, mantenimiento anual, mantenimiento de 6 años y prueba hidrostática, y crea un informe PDF firmado para cada instalación. Escaneas con la cámara el código QR o de barras de la etiqueta para abrir un equipo.
+Guarda tus clientes, instalaciones y extintores en el móvil y te guía por el checklist de extintores NFPA 10, con 8 puntos mensuales y 16 anuales. Escanea códigos QR y de barras con el escáner QR de extintores, adjunta hasta 3 fotos por inspección y crea un informe PDF firmado de cada instalación.
 
-### ¿Funciona sin cobertura o sin cuenta?
+### ¿Necesita una cuenta o conexión a internet?
 
-Sí. No hay cuenta ni inicio de sesión, y la app no tiene permiso de internet, así que funciona en sótanos y salas de máquinas.
+No necesita cuenta ni cobertura, así que funciona en sótanos y salas de máquinas. Los códigos se leen en el dispositivo y la imagen de la cámara no se envía a ningún sitio.
 
 ### ¿Dónde se guardan mis datos?
 
-Los clientes, las instalaciones, las fotos y las firmas se quedan en una base de datos cifrada de tu móvil. Puedes guardar una copia de seguridad en .zip con contraseña AES-256 opcional, o exportar e importar la lista de extintores en un archivo CSV.
+En tu móvil, en una base de datos cifrada. Puedes crear una copia en .zip con contraseña AES-256 opcional y exportar o importar la lista de extintores en un archivo CSV.
 
-### ¿Qué es gratis y qué necesita Pro?
+### ¿Qué cubre el etiquetado de extintores y qué no hace la app?
 
-La versión gratuita incluye 1 cliente, 25 extintores y una marca de agua FREE VERSION en los informes PDF. Pro es una compra única en Google Play, sin suscripción, y quita los límites y la marca de agua.
+Crea hojas de etiquetas QR extintores (Avery 22806, 5160 y 94102) y controla los vencimientos de la revisión mensual, el mantenimiento anual, el de 6 años y la prueba hidrostática según el tipo. Solo registra esas fechas, sin lista de verificación para el mantenimiento de 6 años ni para la prueba hidrostática, y no sustituye a un técnico cualificado ni a la normativa local. Las listas siguen la norma estadounidense NFPA 10 y están en inglés.
 
-### ¿Qué no hace la app?
+### ¿Qué hay que comprar?
 
-No tiene sincronización en la nube ni listas de comprobación para el mantenimiento de 6 años y la prueba hidrostática, solo sus fechas. Sigue la norma estadounidense NFPA 10, las listas están en inglés y no sustituye a un técnico cualificado ni a la normativa de tu autoridad competente.
+La versión gratuita admite 1 cliente y 25 extintores y pone una marca de agua en los informes PDF. Pro es una compra única en Google Play que quita ambos límites y la marca de agua. Si llegas a un límite, tus datos no se borran ni se ocultan.
 
-### ¿Qué versiones de Android admite?
+### ¿Con qué versiones de Android funciona?
 
-Android 8.0 (API 26) y posteriores, en móviles y tabletas.
+Con Android 8.0 (API 26) o posterior, en móviles y tabletas. Sigue el tema claro u oscuro del sistema.
