@@ -1,30 +1,30 @@
-# Reuerate berechnen: Wie oft bereust du ein Nein?
+# Reue-Tracker: Reuequote für deine Neins berechnen
 
-> Berechne, wie oft du eine Absage bereust. Formel, Rechenbeispiel und ein kleiner Rechner zum Ausprobieren direkt auf dieser Seite.
+> Berechne, wie oft du ein Nein bereust: Formel der Reuequote, Rechenbeispiel und ein kleiner Rechner für dein Nein-Tagebuch.
 
 - Web: https://apps.schimpf.es/anti-bucket-list/de/regret-rate-calculator/
-- App: Anti-Bucket-Liste: Tagebuch, https://apps.schimpf.es/anti-bucket-list/de/index.md
-Wenn du bewusst Nein sagst, kannst du später ausrechnen, wie oft du dir ein Ja gewünscht hast. Dieser Anteil ist deine Reuerate. Diese Seite zeigt die Formel, ein Rechenbeispiel und einen kleinen Rechner. Sie erklärt auch, wie du die Zahl liest.
+- App: Anti-Bucket: Nein-Tagebuch, https://apps.schimpf.es/anti-bucket-list/de/index.md
+Wenn du in einem Entscheidungstagebuch festhältst, wozu du Nein gesagt hast, kannst du später ausrechnen, wie oft du dir ein Ja gewünscht hast. Dieser Anteil ist deine Reuequote. Diese Seite zeigt die Formel, ein Rechenbeispiel und einen kleinen Rechner für den Check-in. Sie erklärt auch, wie du die Zahl liest.
 
-## Die Formel
+## Die Formel der Reuequote
 
-Schau auf die Entscheidungen zurück, die du schon geprüft hast. Ordne jede einer von drei Antworten zu:
+Sieh dir die Entscheidungen in deinem Nein-Tagebuch an, die du schon überprüft hast. Ordne jede einer von drei Antworten zu:
 
-- **Froh:** Du findest weiterhin, dass das Nein richtig war.
-- **Unsicher:** Du kannst es noch nicht sagen.
-- **Bereut:** Du wünschst dir, du hättest Ja gesagt.
+- **Froh (Glad):** Du bist noch froh, weil du das Nein weiterhin für richtig hältst.
+- **Unsicher (Unsure):** Du kannst es noch nicht sagen.
+- **Bereut (Regret):** Du wünschst dir, du hättest Ja gesagt.
 
 Dann gilt:
 
-**Reuerate = bereute Neins ÷ beantwortete Neins × 100**
+**Reuequote = bereute Neins ÷ beantwortete Neins × 100**
 
-„Beantwortet“ heißt alle drei Gruppen zusammen: froh + unsicher + bereut. Unsichere Antworten bleiben im Nenner, sodass ein Haufen „unsicher“ die Rate senkt, ohne zu behaupten, alles sei gut gewesen.
+"Beantwortet" heißt alle drei Gruppen zusammen: froh + unsicher + bereut. Unsichere Antworten stehen im Nenner. Viele "unsicher" drücken die Quote also nach unten, ohne zu behaupten, dass alles in Ordnung war.
 
-Entscheidungen, die du noch nicht geprüft hast, bleiben außen vor. Sie haben keine Antwort und zählen deshalb weder für noch gegen dich.
+Entscheidungen, die du noch nicht überprüft hast, bleiben draußen. Sie haben keine Antwort und zählen daher weder für noch gegen dich.
 
 ## Rechenbeispiel
 
-In sechs Monaten hast du 15 Dinge abgelehnt und 12 davon geprüft. Die anderen 3 sind noch nicht fällig.
+In sechs Monaten hast du 15 Dinge abgelehnt und 12 davon überprüft. Die übrigen 3 sind noch nicht fällig.
 
 | Antwort | Anzahl |
 | --- | --- |
@@ -34,10 +34,10 @@ In sechs Monaten hast du 15 Dinge abgelehnt und 12 davon geprüft. Die anderen 3
 | **Beantwortet** | **12** |
 
 1. Beantwortet = 8 + 3 + 1 = 12
-2. Reuerate = 1 ÷ 12 = 0,0833
+2. Reuequote = 1 ÷ 12 = 0,0833
 3. In Prozent: 0,0833 × 100 = 8,3 %
 
-Die 3 offenen Neins gehören nicht zu den 12. Sobald du sie prüfst, wird die Rate neu berechnet.
+Die 3 offenen Neins gehören nicht zu den 12. Sobald du sie überprüfst, wird die Quote neu berechnet.
 
 ## Rechner
 
@@ -47,26 +47,24 @@ An interactive calculator is on the web page: https://apps.schimpf.es/anti-bucke
 
 Eine einzelne Zahl sagt wenig. Drei Dinge machen sie nützlicher:
 
-- **Stichprobe.** Eine Reue bei zwei Antworten sind 50 %, aber das sind nur zwei Datenpunkte. Warte auf etwa zehn Antworten, bevor du viel hineinliest.
-- **Pro Grund.** Berechne die Rate für jeden Grund einzeln: Zeit, Geld, Energie, Werte oder Grenzen. Vielleicht enttäuschen dich deine Neins beim Geld fast nie, die beim Thema Zeit dagegen manchmal.
-- **Anteil „unsicher“.** Sind viele Antworten „unsicher“, kam der Check-in womöglich zu früh. Sieh dir dieselbe Entscheidung später noch einmal an.
+- **Stichprobe.** Eine Reue bei zwei Antworten sind 50 % aus nur zwei Datenpunkten. Warte auf etwa zehn Antworten, bevor du viel daraus liest.
+- **Pro Grund.** Berechne die Quote getrennt für jeden Grund, den du angegeben hast: Zeit, Geld, Energie, Werte oder Grenzen. Vielleicht enttäuschen dich Neins zu Geld fast nie, Neins zu Zeit dagegen manchmal.
+- **Anteil unsicher.** Wenn viele Antworten "unsicher" lauten, kam der Check-in vielleicht zu früh. Sieh dir dieselbe Entscheidung später noch einmal an.
 
-Eine Rate von null ist nicht das Ziel. Wenn du nie ein Nein bereust, sagst du vielleicht zu vorsichtig Nein. Wenn du oft bereust, lohnt ein neuer Blick auf deine Gründe. Die Zahl ist ein Anlass für eine Frage.
+Eine Quote von null ist nicht das Ziel. Wenn du nie ein Nein bereust, sagst du vielleicht zu vorsichtig Nein. Wenn du oft bereust, sollten deine Gründe noch einmal auf den Tisch.
 
-## Wann du fragst: 30 und 90 Tage
+## Wann der Check-in dran ist: 30 und 90 Tage
 
-Eine Reue-Prüfung funktioniert am besten, wenn etwas Zeit vergangen ist. Die Anti-Bucket-Liste fragt zweimal, 30 und 90 Tage nach dem Datum deiner Entscheidung. Die erste Prüfung fängt die schnellen Zweifel ein. Die zweite zeigt, ob das Gefühl geblieben ist.
+Ein Check-in wirkt am besten, wenn etwas Zeit vergangen ist. Anti-Bucket List fragt zweimal, 30 und 90 Tage nach dem Datum deiner Entscheidung. Der erste Check fängt schnelle Zweifel ab. Der zweite zeigt, ob das Gefühl geblieben ist.
 
-Hast du für dieselbe Entscheidung zweimal geantwortet, verwendet die App die letzte Antwort als Ergebnis des Eintrags. Ein „unsicher“ nach 30 Tagen, das nach 90 Tagen zu „froh“ wird, zählt also als froh.
+Wenn du dieselbe Entscheidung zweimal beantwortet hast, nutzt die App die letzte Antwort als Ergebnis des Eintrags. Ein "unsicher" nach 30 Tagen, das nach 90 Tagen zu "froh" wird, zählt also als froh.
 
 Auf Papier geht das genauso: Schreib das Datum jeder Entscheidung auf und trag 30 und 90 Tage später einen Termin in deinen Kalender ein.
 
-## Die Daten in der App
+## Reue im privaten Tagebuch erfassen
 
-Von Hand zu zählen klappt bei wenigen Entscheidungen. Nach ein paar Dutzend wird es mühsam. Die Anti-Bucket-Liste ist ein Offline-Tagebuch für das, wozu du Nein gesagt hast. Jeder Eintrag enthält deinen Grund, Tags, wie sich das Nein angefühlt hat (auf einer Skala mit fünf Stufen von erleichtert bis unwohl) und optional gesparte Euro und Stunden. Nach 30 und 90 Tagen fragt sie „Noch froh darüber?“, und du antwortest mit froh, unsicher oder bereut, auf Wunsch mit Notiz.
+Von Hand zählen funktioniert bei wenigen Entscheidungen. Bei einigen Dutzend wird es mühsam. Anti-Bucket List ist eine Anti-Bucket-List: ein Offline-Entscheidungstagebuch für alles, wozu du Nein gesagt hast. Jeder Eintrag hat deinen Grund, Tags, das Gefühl bei dem Nein auf einer Skala mit fünf Stufen von erleichtert bis unwohl sowie optional gespartes Geld und gesparte Stunden. Nach 30 und 90 Tagen fragt die App "Still glad?", und du antwortest Glad, Unsure oder Regret, auf Wunsch mit einer Notiz.
 
-Du kannst dein Tagebuch nach Ergebnis filtern: offen, fällig, froh, unsicher oder bereut. Der Tab „Statistik“ zeigt deine Antworten als froh, unsicher und bereut. Pro ergänzt die Reuerate pro Tag, berechnet wie oben: bereute Antworten geteilt durch beantwortete, für die Einträge mit diesem Tag.
+Du kannst dein Tagebuch nach Ergebnis filtern: Pending, Due, Glad, Unsure oder Regret. Der Tab Stats zeigt deine Antworten als Glad, Unsure und Regret. Pro ergänzt die Reuequote pro Tag, berechnet wie oben: bereute Antworten geteilt durch beantwortete, für die Einträge mit diesem Tag.
 
-Die App hat kein Konto und keine Internetberechtigung. Dein Tagebuch bleibt auf deinem Telefon.
-
-Du findest Anti-Bucket-Liste: Tagebuch bei Google Play.
+Die App hat kein Konto und keine Internet-Berechtigung. Dein Tagebuch bleibt auf deinem Handy. Die App-Oberfläche ist derzeit auf Englisch.

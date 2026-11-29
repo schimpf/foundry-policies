@@ -3,74 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anti-Bucket List: Privacy Policy</title>
+<title>Privacy Policy - Anti-Bucket List</title>
 <style>
   :root { color-scheme: light dark; }
-  body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f4fbf9; color: #161d1c; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
-  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 4px; color: #006a63; }
-  h2 { font-size: 1.2rem; margin: 32px 0 8px; color: #006a63; }
-  p, li { margin: 8px 0; }
-  ul { padding-left: 22px; }
-  .meta { color: #3f4947; margin: 0 0 24px; }
-  a { color: #006a63; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #0e1514; color: #dde4e2; }
-    h1, h2, a { color: #6bd8cb; }
-    .meta { color: #a9b4b2; }
-  }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  h1 { font-size: 1.7rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; vertical-align: top; padding: 0.4rem 0.5rem; border-bottom: 1px solid #8884; }
+  .meta { opacity: 0.75; }
 </style>
 <meta name="robots" content="noindex"><link rel="canonical" href="https://apps.schimpf.es/anti-bucket-list/privacy/"></head>
 <body>
-<main>
-  <h1>Anti-Bucket List: Privacy Policy</h1>
-  <p class="meta">App: Anti-Bucket List (es.schimpf.antibucketlist)<br>
-  Developer: Gerrit Schimpf<br>
-  Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
-  Effective: 2026-11-13</p>
+<h1>Privacy Policy</h1>
+<p class="meta">Anti-Bucket List (package es.schimpf.antibucketlist)<br>
+Developer: Gerrit Schimpf<br>
+Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
+Effective: 2026-11-29</p>
 
-  <h2>Short version</h2>
-  <p>Anti-Bucket List is a private journal. The developer does not collect, receive, store or share any of your data. The app has no account, no analytics, no advertising and no crash reporting. It does not have permission to use the internet.</p>
+<h2>Summary</h2>
+<ul>
+  <li>The developer collects no data from you. There is no account, no analytics, no advertising and no crash reporting.</li>
+  <li>The app has no internet permission. It cannot send your journal anywhere.</li>
+  <li>Your entries stay in the app's private storage on your device.</li>
+</ul>
 
-  <h2>What the app stores on your device</h2>
-  <ul>
-    <li>Your journal entries: title, reason, tags, how it felt, optional money and hours saved, and dates.</li>
-    <li>Your check-in answers (glad, unsure, regret) and optional notes.</li>
-    <li>Settings: whether app lock and reminders are on, and whether Pro is unlocked.</li>
-  </ul>
-  <p>All of this is kept in the app's private storage on your phone. It is protected by Android's own device encryption, not by extra encryption inside the app. It is excluded from Android cloud backup and from device-to-device transfer, so it does not move to a new phone by itself. Deleting an entry removes it. Clearing the app's storage or uninstalling the app removes everything.</p>
+<h2>What the app stores</h2>
+<p>Everything you enter is saved in a local database on your device:</p>
+<ul>
+  <li>Entries: title, reason, tags, how it felt, optional money and hours saved, the date you decided, and the currency of your device's region.</li>
+  <li>Check-ins: the 30-day and 90-day due dates, your answer (Glad, Unsure or Regret) and your optional note.</li>
+  <li>Settings: whether app lock and reminders are on, whether Pro is active, and counters used to decide when to ask for a rating (number of saved entries, the last days you saved one, and the time of the last request).</li>
+</ul>
+<p>This data is not sent to the developer or to any server. The app turns off Android's cloud backup and device-to-device transfer for its data, so Google's backup does not copy it either. Android's file-based encryption protects app storage when your device has a screen lock. The app adds no extra database encryption.</p>
+<p>Deleting an entry removes it together with its check-ins. Uninstalling the app removes all of its data from your device.</p>
 
-  <h2>Network use</h2>
-  <p>The app does not declare the internet permission, so it cannot open network connections itself. There is no server behind the app.</p>
+<h2>Permissions</h2>
+<table>
+  <tr><th>Permission</th><th>Why</th></tr>
+  <tr><td>Notifications (POST_NOTIFICATIONS)</td><td>Shows the "Still glad you said no?" reminder at 30 and 90 days. Reminders are created on your device. You can refuse the permission or switch reminders off in Settings. When app lock is on, the notification text is generic and does not show the entry title.</td></tr>
+  <tr><td>Google Play Billing (com.android.vending.BILLING)</td><td>Lets the Google Play Store app handle the optional Pro purchase.</td></tr>
+</table>
+<p>The app does not request the INTERNET permission, location, contacts, camera, microphone or storage permissions.</p>
 
-  <h2>Permissions</h2>
-  <ul>
-    <li><strong>Notifications:</strong> used only for local "Still glad you said no?" reminders after 30 and 90 days. They are created on your device. You can turn them off in Settings or in Android.</li>
-    <li><strong>Google Play Billing:</strong> used for the optional Pro purchase (see below).</li>
-    <li><strong>Biometrics / device lock:</strong> not a permission the app holds. If you turn on app lock (Pro), Android shows its own unlock prompt. The app only learns whether it succeeded. It never sees your fingerprint, face or PIN.</li>
-  </ul>
+<h2>Services outside the app</h2>
+<ul>
+  <li><strong>Google Play Billing.</strong> If you buy Pro, the purchase runs through the Google Play Store app and is covered by Google's privacy policy. The app checks with Google Play whether Pro is owned and keeps that result on your device. The developer does not receive your payment details. Google may show the developer sales reports under its own terms.</li>
+  <li><strong>Google Play In-App Review.</strong> After you have saved several entries on different days, the Play Store app may show a rating dialog, at most once every 60 days. The Play Store app shows it and handles your answer. Anti-Bucket List does not see your rating.</li>
+  <li><strong>"More apps" in Settings.</strong> This row opens https://apps.schimpf.es in your browser only when you tap it. The app sends nothing with it. The browser and the website follow their own privacy rules.</li>
+</ul>
 
-  <h2>Purchases</h2>
-  <p>Pro is an optional one-time purchase made through Google Play. Google handles payment and its own records under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. The app only asks the Play Store on your device which purchases you own and keeps that result on your device. The app sends nothing about you or your purchase to the developer. As with any Play app, the developer can see sales reports that Google provides in Play Console.</p>
-  <p>Pro can also be unlocked with an unlock code. The code is checked on your device only. Nothing is sent anywhere.</p>
+<h2>Backup and export</h2>
+<ul>
+  <li>Backup (JSON) and CSV export (Pro) are written only to the file location you pick in Android's file picker. The app shows a warning that the backup file is not encrypted. Anyone who can open the file can read your journal.</li>
+  <li>Restore reads only the file you choose and replaces the current journal after you confirm.</li>
+  <li>The developer never receives these files.</li>
+</ul>
 
-  <h2>Files you create</h2>
-  <p>Backup (JSON) and CSV export (Pro) are written only to a location you pick with the Android file picker. These files are not encrypted. Anyone who can open them can read your journal. The app warns you before every backup. Restoring a backup replaces everything in the app with the file you choose. Once you save a file, it is under your control and outside the app.</p>
+<h2>App lock</h2>
+<p>App lock (Pro) uses Android's own biometric prompt or your device PIN, pattern or password. Android does the check. The app only learns whether it succeeded and never receives fingerprint, face or PIN data. While app lock is on, the home-screen widget shows "Locked" instead of numbers, and the Recents thumbnail is hidden on Android 13 and newer.</p>
 
-  <h2>Widget and notifications</h2>
-  <p>The home-screen widget shows this month's counts, money and hours saved. Notifications can show the title of an entry. Both are visible to anyone who can see your screen. When app lock is on, the widget shows "Locked" and notifications show a generic text instead.</p>
+<h2>Home-screen widget</h2>
+<p>The optional widget shows this month's count of no's and the money and hours saved. The numbers come from the local database. Anyone who can see your home screen can see them while app lock is off.</p>
 
-  <h2>Sharing</h2>
-  <p>The developer does not share data with anyone, because the developer has none. The app contains no advertising or analytics code.</p>
+<h2>Sharing and selling data</h2>
+<p>The developer does not collect, share or sell personal data, and does not use it for advertising.</p>
 
-  <h2>Children</h2>
-  <p>The app is not directed at children and does not knowingly collect data from anyone.</p>
+<h2>Children</h2>
+<p>The app is not aimed at children. The developer collects no data from anyone, including children.</p>
 
-  <h2>Your rights</h2>
-  <p>Because no personal data reaches the developer, there is nothing for the developer to access, correct or delete. You control your data in the app. If you have a question or believe something here is wrong, write to <a href="mailto:apps@schimpf.es">apps@schimpf.es</a>.</p>
+<h2>Your choices</h2>
+<ul>
+  <li>Edit or delete any entry in the app.</li>
+  <li>Switch reminders off in Settings or in Android's notification settings.</li>
+  <li>Remove all data by uninstalling the app.</li>
+</ul>
+<p>The developer holds none of your data, so there is nothing to request from the developer. For questions, write to <a href="mailto:apps@schimpf.es">apps@schimpf.es</a>.</p>
 
-  <h2>Changes</h2>
-  <p>If the app's data handling changes, this page will be updated and the effective date above will change. Check the date to see when the policy last changed.</p>
-</main>
+<h2>Changes</h2>
+<p>If the app starts handling data differently, this page is updated before the change ships, and the effective date at the top changes.</p>
 </body>
 </html>

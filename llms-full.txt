@@ -9,7 +9,7 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 
 - [Alarm Clock: Wake-Up Missions](https://apps.schimpf.es/alarm-clock/index.md): Reliable alarms for heavy sleepers. Solve a task to switch the alarm off.
 - [Allotment Club Ledger](https://apps.schimpf.es/german-allotment-club-ledger/index.md): Allotment club ledger for allotment treasurers: plot rent, dues, cash audit
-- [Anti-Bucket List: No Journal](https://apps.schimpf.es/anti-bucket-list/index.md): Write down what you said no to and check later if you're still glad.
+- [Anti-Bucket: Decision Journal](https://apps.schimpf.es/anti-bucket-list/index.md): Decision journal, not to do list, say no journal: log your nos, check in later
 - [Boat Trailer Tongue Weight](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/index.md): Check tongue weight, axle loads and tow ratings of your boat trailer rig.
 - [BP: Blood Pressure Report](https://apps.schimpf.es/health-connect-pdf-reports/index.md): Blood pressure report, Health Connect PDF and heart rate report for your doctor
 - [DevManager: Play Console Stats](https://apps.schimpf.es/android-developer-manager/index.md): Play console stats, app revenue tracker and crash and ANR alerts for your apps
@@ -61,8 +61,11 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Allotment partial payment: which charges it covers](https://apps.schimpf.es/german-allotment-club-ledger/partial-payment-allotment-calculator/index.md): Allotment Club Ledger, A tenant pays only part of the yearly invoice. See which allotment charges the payment clears, what stays open and what becomes credit.
 - [Plot rent per m² or flat amount: allotment calculator](https://apps.schimpf.es/german-allotment-club-ledger/plot-rent-per-m2-or-flat-rent-calculator/index.md): Allotment Club Ledger, Compare plot rent per m² with a flat amount per plot. See the break-even size and the plot rent income of your allotment club under both ways.
 - [Allotment yearly invoice calculator: plot rent and fees](https://apps.schimpf.es/german-allotment-club-ledger/yearly-plot-invoice-calculator/index.md): Allotment Club Ledger, Add plot rent, levy, dues, water, electricity and the community work fee into one yearly invoice total for a tenant. Made for the allotment treasurer.
-- [How to Keep a Journal of Things You Said No To](https://apps.schimpf.es/anti-bucket-list/how-to-keep-a-decision-journal-of-no/index.md): Anti-Bucket List: No Journal, A step-by-step way to record what you declined, why it felt that way, and when to review it. Includes a 30 and 90 day check-in schedule.
-- [Regret Rate Calculator: How Often Do You Regret No?](https://apps.schimpf.es/anti-bucket-list/regret-rate-calculator/index.md): Anti-Bucket List: No Journal, Work out your regret rate for the things you declined. Formula, a worked example and a small calculator you can use right here.
+- [Decision Journal: Keep a Journal of Your Nos](https://apps.schimpf.es/anti-bucket-list/how-to-keep-a-decision-journal-of-no/index.md): Anti-Bucket: Decision Journal, Keep a decision journal of things you said no to: what to write, a 30 and 90 day regret check-in schedule, and how to read your say no journal.
+- [Regret Tracker: Regret Rate by Reason Calculator](https://apps.schimpf.es/anti-bucket-list/reason-regret-rate-calculator/index.md): Anti-Bucket: Decision Journal, See which reason for saying no you regret most: time, money, energy, values or boundaries. Regret rate per reason from your journal of nos.
+- [Regret Check-In Date Calculator: 30 and 90 Days](https://apps.schimpf.es/anti-bucket-list/regret-check-in-date-calculator/index.md): Anti-Bucket: Decision Journal, Find the dates of your 30 and 90 day regret check-in after you said no. The same dates the Anti-Bucket List decision journal uses.
+- [Regret Tracker: Regret Rate Calculator for Nos](https://apps.schimpf.es/anti-bucket-list/regret-rate-calculator/index.md): Anti-Bucket: Decision Journal, Regret tracker for your nos: the regret rate formula, a worked example and a small calculator to see whether you are still glad you said no.
+- [Say No Tracker: Money and Hours Saved Calculator](https://apps.schimpf.es/anti-bucket-list/say-no-savings-calculator/index.md): Anti-Bucket: Decision Journal, Add up the money and hours you saved by saying no, in total and per reason, the way a say no journal counts them.
 - [Boat Fuel and Water Weight per Gallon Chart](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/boat-fuel-and-water-weight-per-gallon/index.md): Boat Trailer Tongue Weight, How much gasoline, diesel and water weigh per gallon, with a chart by tank size and a worked example of how they change trailer tongue weight.
 - [Boat Trailer Tongue Weight Calculator and Formula](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/boat-trailer-tongue-weight-calculator/index.md): Boat Trailer Tongue Weight, Estimate boat trailer tongue weight from item weights and positions. Formula, worked example, the 7 to 10 percent target and a small calculator.
 - [How to Increase Boat Trailer Tongue Weight](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/how-to-increase-boat-trailer-tongue-weight/index.md): Boat Trailer Tongue Weight, Four ways to fix low boat trailer tongue weight, with formulas and a worked example. The same math works in reverse for a heavy tongue.
@@ -427,115 +430,111 @@ No. You send members their invoice PDFs and the auditor the cash audit report th
 
 ---
 
-# Anti-Bucket List: No Journal
+# Anti-Bucket: Decision Journal
 
-> Write down what you said no to and check later if you're still glad.
+> Decision journal, not to do list, say no journal: log your nos, check in later
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/anti-bucket-list/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.antibucketlist&hl=en
 - Privacy policy: https://apps.schimpf.es/anti-bucket-list/privacy/
-- Productivity
+- Lifestyle
 - Contact: apps@schimpf.es
 - DE: https://apps.schimpf.es/anti-bucket-list/de/index.md
 - ES: https://apps.schimpf.es/anti-bucket-list/es/index.md
 
 ## About
 
-Every "no" protects a "yes". Anti-Bucket List is a private journal for your deliberate declines: the invitation you turned down, the upgrade you skipped, the extra project you didn't take on. Write down what you said no to and why, then check back later to see if you are still glad you did.
+Anti-Bucket List is a decision journal for the things you said no to. Write down what you declined, why, and how it felt. After 30 and 90 days the app asks whether you are still glad.
+
+Every entry in this private journal stays on your phone. There is no account, and the app has no internet permission.
 
 ## Features
 
-### Write it down in seconds
+### Log every no in a minute
 
-- What you declined and why, in your own words
-- Reason tags: Time, Money, Energy, Values and Boundaries, plus tags of your own
-- How saying no felt, on a scale from relieved to uneasy
-- The date you decided
-- Optional money saved and hours saved
+- Record declined invitations, purchases, extra work and favors you turned down
+- Add a title (up to 120 characters), the reason and the date you decided
+- Pick reason tags (Time, Money, Energy, Values, Boundaries) or create your own
+- Rate how it felt on 5 steps, from Relieved to Uneasy
 
-### "Still glad?" check-ins
+### A not to do list you can search
 
-After 30 and 90 days, a reminder asks how you feel now: still glad, unsure, or regret it. Add a short note if you like. Over time you see which kinds of no serve you well. If notifications are off, due check-ins also show at the top of your journal.
+- Search your journal of nos by title or reason
+- Filter by tag or by check-in result: Pending, Due, Glad, Unsure, Regret
+- Open an entry to read your original reason next to your later answers
+- Use it as a say no journal for work, money, time and family
 
-### Your journal
+### Regret check-in after 30 and 90 days
 
-- Search the titles and reasons you wrote
-- Filter by tag
-- Filter by check-in result: pending, due, glad, unsure or regret
-- Open any entry to see its full reason and its check-in history
+- A reminder asks "Still glad you said no?"
+- Answer Glad, Unsure or Regret and add a note
+- A banner in the journal lists due check-ins, even with reminders switched off
+- Reminders can arrive up to a day after the due date
 
-### Stats
+### Stats for your nos
 
-- Total no's, money saved and hours saved
-- No's per tag
-- Your check-in results as glad, unsure and regret
+- Totals for no's, money saved and hours saved
+- No's per tag and a split of Glad, Unsure and Regret answers
+- Home-screen widget with this month's count and a quick-add button
 
-### Home-screen widget
+### Private journal on your device
 
-See this month's no's and what you saved, and add a new entry with one tap.
-
-### Backup and restore
-
-Save your journal to a JSON file in a place you choose, and restore it later. The file is not encrypted, and the app warns you before every backup.
-
-### Private by design
-
-- No account and no sign-up
-- No analytics and no advertising
-- The app has no internet permission. Your journal stays on your phone.
-- Excluded from Android cloud backup and device transfer
+- No account, no cloud sync, no internet permission
+- Back up to a JSON file you choose and restore it later (the file is not encrypted)
+- Light and dark theme, phone and tablet layouts
 
 ### Pro features
 
-Everything described above works without a purchase and has no limits. Pro is an optional one-time purchase through Google Play, not a subscription. It adds:
-
-Made for people working on boundaries, minimalism or better decisions, and for anyone who wants a record that saying no was the right call.
-
-Works on phones and tablets, in light and dark mode, with screen reader support.
-
-- App lock with fingerprint, face or device PIN. It also hides the widget numbers and notification text.
-- Advanced stats: no's per month for the last 12 months, regret rate per tag, and money and hours saved per tag
-- CSV export for spreadsheets
+- Pro, bought through Google Play, adds app lock, CSV export and advanced stats
+- App lock uses fingerprint, face or device PIN
+- Advanced stats show no's per month, regret rate per tag, and money and hours per tag
+- The decision journal, check-ins, basic stats, widget and backup need no purchase
 
 ## Screenshots
 
-- [Journal](https://apps.schimpf.es/anti-bucket-list/screen-1.png)
-- [Entry detail](https://apps.schimpf.es/anti-bucket-list/screen-2.png)
-- [Stats](https://apps.schimpf.es/anti-bucket-list/screen-3.png)
-- [New entry form](https://apps.schimpf.es/anti-bucket-list/screen-4.png)
-- [Settings](https://apps.schimpf.es/anti-bucket-list/screen-5.png)
+- [Journal with entries](https://apps.schimpf.es/anti-bucket-list/screen-1.png)
+- [Stats with totals](https://apps.schimpf.es/anti-bucket-list/screen-2.png)
+- [Entry detail with check-ins](https://apps.schimpf.es/anti-bucket-list/screen-3.png)
+- [Journal filtered by tag](https://apps.schimpf.es/anti-bucket-list/screen-4.png)
+- [New entry form](https://apps.schimpf.es/anti-bucket-list/screen-5.png)
+
+## Calculators
+
+- [Which of my reasons for saying no do I regret most?](https://apps.schimpf.es/anti-bucket-list/reason-regret-rate-calculator/index.md): Regret Tracker: Regret Rate by Reason Calculator
+- [When is my regret check-in due after I said no?](https://apps.schimpf.es/anti-bucket-list/regret-check-in-date-calculator/index.md): Regret Check-In Date Calculator: 30 and 90 Days
+- [How much money and time did saying no save me?](https://apps.schimpf.es/anti-bucket-list/say-no-savings-calculator/index.md): Say No Tracker: Money and Hours Saved Calculator
 
 ## Guides
 
-- [How to Keep a Journal of Things You Said No To](https://apps.schimpf.es/anti-bucket-list/how-to-keep-a-decision-journal-of-no/index.md): A step-by-step way to record what you declined, why it felt that way, and when to review it. Includes a 30 and 90 day check-in schedule.
-- [Regret Rate Calculator: How Often Do You Regret No?](https://apps.schimpf.es/anti-bucket-list/regret-rate-calculator/index.md): Work out your regret rate for the things you declined. Formula, a worked example and a small calculator you can use right here.
+- [Decision Journal: Keep a Journal of Your Nos](https://apps.schimpf.es/anti-bucket-list/how-to-keep-a-decision-journal-of-no/index.md): Keep a decision journal of things you said no to: what to write, a 30 and 90 day regret check-in schedule, and how to read your say no journal.
+- [Regret Tracker: Regret Rate Calculator for Nos](https://apps.schimpf.es/anti-bucket-list/regret-rate-calculator/index.md): Regret tracker for your nos: the regret rate formula, a worked example and a small calculator to see whether you are still glad you said no.
 
 ## Questions and answers
 
-### What does the app do?
+### What does Anti-Bucket List do?
 
-It is a journal of the things you said no to. You write what you declined and why, add tags and how it felt, and after 30 and 90 days it asks "Still glad?".
+It is a decision journal for the things you said no to. You log what you declined, why, how it felt, and optionally the money and hours saved. After 30 and 90 days it asks "Still glad?" and you answer glad, unsure or regret.
 
-### Does it need an account or internet?
+### Where is my journal stored?
 
-No. There is no account, no analytics and no ads, and the app has no internet permission.
+On your phone only. There is no account, no cloud sync and no internet permission. The app is also excluded from Android cloud backup and device transfer.
 
-### Where is my data stored?
+### Can I back up my entries?
 
-Only on your phone. The journal is excluded from Android cloud backup and device transfer. You can save it to a JSON file you choose and restore it later, but that file is not encrypted.
+Yes, for free. You save a JSON file to a place you choose and restore it later. The file is not encrypted, and the app warns you about that.
 
 ### What needs a purchase?
 
-Entries, tags, check-ins, search, basic stats, the widget and backup are free and have no limits. Pro is an optional one-time purchase through Google Play, not a subscription. It adds app lock, CSV export and advanced stats.
+Only Pro, a one-time purchase through Google Play. It adds app lock (fingerprint, face or device PIN), CSV export and advanced stats. The journal, check-ins, basic stats, widget and backup are free.
 
-### Which Android versions does it support?
+### Which Android versions are supported?
 
-Android 8.0 or newer. It works on phones and tablets, in light and dark mode.
+Android 8.0 (API 26) and newer, on phones and tablets. The app follows your light or dark setting.
 
-### Can I move my journal to a new phone?
+### Can I change the 30 and 90 day check-ins?
 
-Yes, with a backup. Save a JSON file on the old phone, copy it over, and restore it in Settings on the new one.
+No. Every entry gets check-ins at 30 and 90 days after the date you decided. If you edit that date, both check-ins move by the same number of days.
 
 ---
 
