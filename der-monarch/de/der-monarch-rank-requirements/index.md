@@ -3,7 +3,7 @@
 > Alle Ränge in Der Monarch von Landvogt bis Kaiser mit den nötigen Untertanen, Morgen Land, Palastflügeln, Kathedralenteilen und Marktplätzen.
 
 - Web: https://apps.schimpf.es/der-monarch/de/der-monarch-rank-requirements/
-- App: Der Monarch, https://apps.schimpf.es/der-monarch/de/index.md
+- App: Der Monarch: Rundenstrategie, https://apps.schimpf.es/der-monarch/de/index.md
 In Der Monarch, einem Android-Strategiespiel zwischen 1720 und 1760, beginnst du als Landvogt und willst Kaiser werden. Jeder Rang hat feste Voraussetzungen. Diese Seite listet alle auf und zeigt, was sie kosten.
 
 ## Die Rangtabelle

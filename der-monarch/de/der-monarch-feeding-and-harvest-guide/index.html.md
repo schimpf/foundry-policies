@@ -3,7 +3,7 @@
 > So viel Korn braucht dein Volk in Der Monarch, wie Felder und Boden die Ernte bestimmen und was Ernähren bewirkt. Mit Formeln und Rechenbeispielen.
 
 - Web: https://apps.schimpf.es/der-monarch/de/der-monarch-feeding-and-harvest-guide/
-- App: Der Monarch, https://apps.schimpf.es/der-monarch/de/index.md
+- App: Der Monarch: Rundenstrategie, https://apps.schimpf.es/der-monarch/de/index.md
 Wie viel Korn du dem Volk gibst und was du anbaust, entscheidet in Der Monarch über die meisten Jahre. Diese Anleitung zeigt die Formeln aus dem Spiel und rechnet die Startsituation durch.
 
 ## Wie viel Korn das Volk braucht

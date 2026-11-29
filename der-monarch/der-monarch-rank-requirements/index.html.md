@@ -3,7 +3,7 @@
 > Table of every rank in Der Monarch, from Landvogt to Kaiser, with the people, land, palace, cathedral and markets each one needs.
 
 - Web: https://apps.schimpf.es/der-monarch/der-monarch-rank-requirements/
-- App: Der Monarch, https://apps.schimpf.es/der-monarch/index.md
+- App: Monarch: Economic Strategy, https://apps.schimpf.es/der-monarch/index.md
 In Der Monarch, an Android strategy game set between 1720 and 1760, you start as a *Landvogt* (reeve) and try to become *Kaiser* (emperor). Each rank has fixed requirements. This page lists all of them and shows what they cost.
 
 ## The rank table

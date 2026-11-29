@@ -3,7 +3,7 @@
 > How much grain your people need in Der Monarch, how crops and soil set the harvest, and how feeding changes population. With worked examples.
 
 - Web: https://apps.schimpf.es/der-monarch/der-monarch-feeding-and-harvest-guide/
-- App: Der Monarch, https://apps.schimpf.es/der-monarch/index.md
+- App: Monarch: Economic Strategy, https://apps.schimpf.es/der-monarch/index.md
 How much grain you feed your people and what you plant decide most years in Der Monarch. This guide gives the formulas from the game and works through the starting position.
 
 ## How much grain people need

@@ -1,44 +1,87 @@
-# Der Monarch
+# Monarch: Estrategia por turnos
 
-> Estrategia económica por turnos desde 1720: de alguacil a emperador.
+> Estrategia económica por turnos: juego de gestión de reino, de barón a emperador
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/der-monarch/es/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.dermonarch&hl=es
 - Privacidad: https://apps.schimpf.es/der-monarch/privacy/
-- Strategy
+- Game Strategy
 - Contacto: apps@schimpf.es
 - EN: https://apps.schimpf.es/der-monarch/index.md
 - DE: https://apps.schimpf.es/der-monarch/de/index.md
 
 ## Acerca de la app
 
-Der Monarch es un juego de estrategia económica por turnos ambientado en el siglo XVIII. Corre el año 1720 y gobiernas un pequeño territorio alemán como un modesto Landvogt (alguacil). Antes de 1760 quieres ceñir la corona imperial.
+Monarch es un juego de estrategia económica por turnos ambientado en 1720. Empiezas como Landvogt (alguacil) de un pequeño territorio alemán y tienes hasta 1760 para llegar a emperador.
 
-Ten en cuenta que el juego solo está disponible en alemán.
+El texto del juego está solo en alemán. En este juego de siglo XVIII cada año tiene nueve pasos.
 
-Cada año tiene nueve pasos: - Lee el informe anual: cosecha, dinero, población, sucesos y batallas. - Alimenta a tu pueblo. Con poco grano, la gente pasa hambre o se marcha. Con abundancia, llegan colonos del extranjero. - Siembra patatas, grano y avena, o deja tierras en barbecho para que el suelo se recupere. - Fija aduanas, impuesto sobre ventas e impuesto sobre la renta, y decide la dureza de tus tribunales. - Compra y vende grano y tierras a los precios de este año. - Construye mercados, molinos, alas de palacio y partes de la catedral, o recluta nuevas compañías. - Marcha contra un vecino neutral o un soberano rival, o mantén la paz. - Envía barcos por rutas que van del mar del Norte a China. Algunos vuelven cargados de oro, grano o colonos. Otros no regresan nunca. - Cierra el año y descubre qué han dado tus órdenes.
+## Funciones
 
-Asciende de Landvogt a barón, conde, príncipe, duque, rey y, por fin, emperador. Cada rango exige suficiente población, tierras, palacio, catedral y mercados. Pero el tiempo apremia: tu soberano envejece y, a partir de los 60, cualquier año puede ser el último.
+### Informe anual y cultivos
 
-Juega solo o con hasta cuatro soberanos en un mismo dispositivo, pasándolo por turnos. Brandeburgo, Baviera, Sajonia y Wurtemberg se disputan la corona. Una pantalla de relevo protege cada turno y una clasificación muestra quién va en cabeza.
+- Lee el informe anual: cosecha, dinero, población, sucesos y batallas.
+- Alimenta a tu pueblo. Con poco grano, la gente pasa hambre o se marcha. Con abundancia llegan colonos.
+- Siembra patatas, grano y avena, o deja tierras en barbecho para que el suelo se recupere.
 
-Tres niveles de dificultad cambian lo buenas que son las cosechas y cuánto grano se comen los ratones.
+### Impuestos y comercio
 
-Además: - Guardado automático tras cada jugada; continúa cuando quieras. - Ilustraciones dibujadas a mano y efectos de sonido de 8 bits, con opción de silenciar. - Diseño claro y oscuro según el ajuste del sistema. - Para móviles y tablets. - Widget para la pantalla de inicio: a quién le toca, año, rango, táleros y población.
+- Fija aduanas, impuesto sobre ventas e impuesto sobre la renta, y decide lo duros que son tus tribunales.
+- Compra y vende grano y tierras a los precios de este año.
 
-Sin anuncios, sin compras dentro de la aplicación, sin cuenta, sin acceso a internet y sin recogida de datos. Tu partida se queda en tu dispositivo.
+### Construir, guerra y rutas marítimas
+
+- Construye mercados, molinos, alas de palacio y partes de la catedral, o recluta una compañía de 100 soldados.
+- Marcha contra un vecino neutral o un soberano rival, o mantén la paz.
+- Envía barcos por 3 de 10 rutas marítimas, del mar del Norte a China. Algunos vuelven con oro, grano o colonos. Otros se pierden.
+- Cierra el año y comprueba qué han dado tus órdenes.
+
+### Juego de gestión de reino
+
+- Comerciar grano es parte central de este juego de gestión de reino.
+- Cada persona necesita 7 fanegas de grano y cada siervo puede trabajar 6 Morgen de tierra.
+- Los cultivos agotan el suelo y el barbecho lo recupera.
+- Si conoces el juego tipo Hammurabi, aquí se suman impuestos, comercio, guerra, barcos y rangos.
+
+### Rangos y edad
+
+- Al gobernar un reino subes de Landvogt a barón, conde, príncipe, duque, rey y emperador.
+- Cada rango exige suficiente población, tierras, palacio, catedral y mercados, y solo puedes ascender un rango por año.
+- Tu soberano empieza con 25 años y, a partir de los 60, la probabilidad de morir aumenta cada año.
+- El camino de barón a emperador debe estar completo antes de que acabe 1760.
+
+### Multijugador en un dispositivo
+
+- Hasta cuatro soberanos juegan en un mismo dispositivo, pasándolo por turnos.
+- Brandeburgo, Baviera, Sajonia y Wurtemberg se disputan la corona.
+- Una pantalla de relevo separa los turnos y una clasificación muestra quién va en cabeza.
+- No hace falta cuenta ni un segundo móvil.
+
+### Guardado y dificultad
+
+- Esta estrategia económica por turnos se guarda tras cada jugada, así que puedes parar y seguir otro día.
+- Tres niveles de dificultad cambian lo buenas que son las cosechas y cuánto grano se comen los ratones.
+- Como juego de Alemania histórica, usa Landvogt, Taler y Morgen en lugar de equivalentes modernos.
+
+### Más funciones
+
+- Ilustraciones dibujadas a mano y efectos de sonido de 8 bits, con opción de silenciar.
+- Diseño claro y oscuro según el ajuste del sistema.
+- Móviles y tablets.
+- Widget para la pantalla de inicio con a quién le toca, año, rango, táleros y población.
+- Sin cuenta y sin permiso de internet. El juego no recoge datos.
 
 ## Capturas
 
-- [start](https://apps.schimpf.es/der-monarch/screen-1.png)
-- [report](https://apps.schimpf.es/der-monarch/screen-2.png)
-- [feed](https://apps.schimpf.es/der-monarch/screen-3.png)
-- [fields](https://apps.schimpf.es/der-monarch/screen-4.png)
+- [report](https://apps.schimpf.es/der-monarch/screen-1.png)
+- [feed](https://apps.schimpf.es/der-monarch/screen-2.png)
+- [fields](https://apps.schimpf.es/der-monarch/screen-3.png)
+- [taxes](https://apps.schimpf.es/der-monarch/screen-4.png)
 - [trade](https://apps.schimpf.es/der-monarch/screen-5.png)
-- [build](https://apps.schimpf.es/der-monarch/screen-6.png)
-- [ships](https://apps.schimpf.es/der-monarch/screen-7.png)
-- [year_end](https://apps.schimpf.es/der-monarch/screen-8.png)
+- [ships](https://apps.schimpf.es/der-monarch/screen-6.png)
+- [year_end](https://apps.schimpf.es/der-monarch/screen-7.png)
+- [Screenshot 8](https://apps.schimpf.es/der-monarch/screen-8.png)
 
 ## Guías
 

@@ -3,7 +3,7 @@
 > Alle 10 Seerouten in Der Monarch mit Kosten, Dauer, Rückkehrchance und Beute sowie dem durchschnittlichen Gewinn jeder Fahrt.
 
 - Web: https://apps.schimpf.es/der-monarch/de/der-monarch-sea-routes-chart/
-- App: Der Monarch, https://apps.schimpf.es/der-monarch/de/index.md
+- App: Der Monarch: Rundenstrategie, https://apps.schimpf.es/der-monarch/de/index.md
 In Der Monarch machst du mit Schiffen aus Talern mehr Taler, Korn oder Siedler. Die Schiffe können auch verschollen gehen. Diese Tabelle zeigt alle zehn Seerouten und welche im Schnitt am meisten bringen.
 
 ## So funktionieren Schiffe

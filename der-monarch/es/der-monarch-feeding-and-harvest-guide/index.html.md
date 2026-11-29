@@ -3,7 +3,7 @@
 > Cuánto grano necesita tu pueblo en Der Monarch, cómo cultivos y suelo fijan la cosecha y cómo la comida cambia la población. Con ejemplos.
 
 - Web: https://apps.schimpf.es/der-monarch/es/der-monarch-feeding-and-harvest-guide/
-- App: Der Monarch, https://apps.schimpf.es/der-monarch/es/index.md
+- App: Monarch: Estrategia por turnos, https://apps.schimpf.es/der-monarch/es/index.md
 El grano que das a tu pueblo y lo que siembras deciden la mayoría de los años en Der Monarch. Esta guía recoge las fórmulas del juego y calcula la situación de partida.
 
 ## Cuánto grano necesita la gente

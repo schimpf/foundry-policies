@@ -1,44 +1,86 @@
-# Der Monarch
+# Monarch: Economic Strategy
 
-> Turn-based economic strategy in 1720s Germany: rise from reeve to emperor.
+> Turn based economic strategy with hotseat multiplayer. Rise to emperor by 1760.
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/der-monarch/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.dermonarch&hl=en
 - Privacy policy: https://apps.schimpf.es/der-monarch/privacy/
-- Strategy
+- Game Strategy
 - Contact: apps@schimpf.es
 - DE: https://apps.schimpf.es/der-monarch/de/index.md
 - ES: https://apps.schimpf.es/der-monarch/es/index.md
 
 ## About
 
-Der Monarch is a turn-based economic strategy game set in the 18th century. It is Anno 1720 and you rule a small German realm as a humble Landvogt (reeve). By 1760 you want to wear the emperor's crown.
+Monarch is a turn based economic strategy game set in 1720. You start as a Landvogt (reeve) of a small German territory and have until 1760 to rise to emperor.
 
-Please note: the game is in German only.
+The game text is in German only. This 18th century strategy game gives every year nine steps.
 
-Every year has nine steps: - Read the year report: harvest, money, people, events and battles. - Feed your people. Too little grain and they starve or leave. Plenty draws settlers from abroad. - Plant your fields with potatoes, grain and oats, or let land lie fallow so the soil recovers. - Set customs, sales and income tax, and choose how harsh your courts are. - Buy and sell grain and land at this year's prices. - Build markets, mills, palace wings, cathedral parts, or raise new companies of soldiers. - March against a neutral neighbour or a rival ruler, or keep the peace. - Send ships on sea routes from the North Sea to China. Some come home rich with gold, grain or settlers. Some never return. - End the year and see what your orders brought.
+## Features
 
-Climb the ranks from Landvogt to Baron, Graf, Fürst, Herzog, König and finally Kaiser. Each rank needs enough people, land, palace, cathedral and markets. But time is short: your ruler ages, and from 60 on every year could be the last.
+### Year report and farming
 
-Play alone or with up to four rulers on one device, passing the phone in turn. Brandenburg, Bayern, Sachsen and Württemberg compete for the crown. A handoff screen keeps each turn private, and a standings table shows who leads.
+- Read the year report: harvest, money, people, events and battles.
+- Feed your people. Too little grain and they starve or leave. Plenty draws settlers from abroad.
+- Plant potatoes, grain and oats, or leave fields fallow so the soil recovers.
 
-Three difficulty levels change how good harvests are and how much grain the rats eat.
+### Taxes and trade
 
-Also included: - Automatic save after every move; resume any time. - Hand-drawn illustrations and 8-bit sound effects, with a mute switch. - Light and dark design that follows your system setting. - Works on phones and tablets. - Home screen widget showing whose turn it is, the year, rank, gold and people.
+- Set customs, sales tax and income tax, and choose how harsh your courts are.
+- Buy and sell grain and land at this year's prices.
 
-No ads, no in-app purchases, no account, no internet access, no data collection. Your game stays on your device.
+### Building, war and sea routes
+
+- Build markets, mills, palace wings and cathedral parts, or raise a company of 100 soldiers.
+- March against a neutral neighbor or a rival ruler, or keep the peace.
+- Send ships on 3 of 10 sea routes, from the North Sea to China. Some return with gold, grain or settlers. Some are lost.
+- End the year and see what your orders brought.
+
+### Feed your people
+
+- Feeding the people is the core of this feed your people game.
+- Each person needs 7 bushels of grain, and each serf can work 6 Morgen of land.
+- Crops drain soil strength, fallow land restores it.
+- If you know Hammurabi, this game adds taxes, trade, war, ships and rank.
+
+### Ranks and age
+
+- Climb from Landvogt to Baron, Graf, Fürst, Herzog, König and Kaiser.
+- Each rank needs enough people, land, palace, cathedral and markets, and you can be promoted once per year.
+- Your ruler starts at 25, and from 60 on the chance of death rises with every year.
+- Rise to emperor before 1760 ends or age catches up with you.
+
+### Hotseat multiplayer
+
+- Hotseat multiplayer for 1 to 4 rulers on one device.
+- Brandenburg, Bayern, Sachsen and Württemberg compete for the crown.
+- A handoff screen separates the turns and a standings table shows who leads.
+- It needs no accounts and no second device, so it works as a pass and play strategy game for a group around one phone.
+
+### Saving and difficulty
+
+- The game saves after every move, so you can stop and continue later.
+- Three difficulty levels change how good the harvests are and how much grain the rats eat.
+
+### More features
+
+- Hand-drawn illustrations and 8-bit sound effects, with a mute switch.
+- Light and dark design that follows the system setting.
+- Phones and tablets.
+- Home screen widget with whose turn it is, the year, rank, Taler and people.
+- No account and no internet permission. The game collects no data.
 
 ## Screenshots
 
-- [start](https://apps.schimpf.es/der-monarch/screen-1.png)
-- [report](https://apps.schimpf.es/der-monarch/screen-2.png)
-- [feed](https://apps.schimpf.es/der-monarch/screen-3.png)
-- [fields](https://apps.schimpf.es/der-monarch/screen-4.png)
+- [report](https://apps.schimpf.es/der-monarch/screen-1.png)
+- [feed](https://apps.schimpf.es/der-monarch/screen-2.png)
+- [fields](https://apps.schimpf.es/der-monarch/screen-3.png)
+- [taxes](https://apps.schimpf.es/der-monarch/screen-4.png)
 - [trade](https://apps.schimpf.es/der-monarch/screen-5.png)
-- [build](https://apps.schimpf.es/der-monarch/screen-6.png)
-- [ships](https://apps.schimpf.es/der-monarch/screen-7.png)
-- [year_end](https://apps.schimpf.es/der-monarch/screen-8.png)
+- [ships](https://apps.schimpf.es/der-monarch/screen-6.png)
+- [year_end](https://apps.schimpf.es/der-monarch/screen-7.png)
+- [Screenshot 8](https://apps.schimpf.es/der-monarch/screen-8.png)
 
 ## Guides
 

@@ -3,7 +3,7 @@
 > All 10 sea routes in Der Monarch with cost, years, chance of return and loot, plus the expected gain of each voyage.
 
 - Web: https://apps.schimpf.es/der-monarch/der-monarch-sea-routes-chart/
-- App: Der Monarch, https://apps.schimpf.es/der-monarch/index.md
+- App: Monarch: Economic Strategy, https://apps.schimpf.es/der-monarch/index.md
 In Der Monarch, ships are a way to turn Taler into more Taler, grain or settlers. They can also sink. This chart shows all ten sea routes and which ones pay best on average.
 
 ## How ships work

@@ -3,7 +3,7 @@
 > Tabla de todos los rangos de Der Monarch, de Landvogt a Kaiser, con la población, tierras, palacio, catedral y mercados que pide cada uno.
 
 - Web: https://apps.schimpf.es/der-monarch/es/der-monarch-rank-requirements/
-- App: Der Monarch, https://apps.schimpf.es/der-monarch/es/index.md
+- App: Monarch: Estrategia por turnos, https://apps.schimpf.es/der-monarch/es/index.md
 En Der Monarch, un juego de estrategia para Android ambientado entre 1720 y 1760, empiezas como Landvogt (alguacil) y quieres llegar a Kaiser (emperador). Cada rango tiene requisitos fijos. Esta página los recoge todos y muestra cuánto cuestan.
 
 ## La tabla de rangos

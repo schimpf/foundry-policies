@@ -3,7 +3,7 @@
 > Las 10 rutas marítimas de Der Monarch con coste, años, probabilidad de regreso y botín, y la ganancia media de cada viaje.
 
 - Web: https://apps.schimpf.es/der-monarch/es/der-monarch-sea-routes-chart/
-- App: Der Monarch, https://apps.schimpf.es/der-monarch/es/index.md
+- App: Monarch: Estrategia por turnos, https://apps.schimpf.es/der-monarch/es/index.md
 En Der Monarch, los barcos sirven para convertir táleros en más táleros, grano o colonos. También pueden perderse. Esta tabla muestra las diez rutas marítimas y cuáles rinden más de media.
 
 ## Cómo funcionan los barcos
