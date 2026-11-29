@@ -1,10 +1,10 @@
-# Allotment water meter cost: formula and example
+# Allotment water meter cost: formula for treasurers
 
-> How to bill water or electricity in an allotment club from meter readings: formula, base fee, worked example and what to do with odd readings.
+> Allotment accounting for water and electricity: bill each plot from meter readings. Formula, base fee, worked example and checks for odd readings.
 
 - Web: https://apps.schimpf.es/german-allotment-club-ledger/allotment-water-meter-cost-calculation/
 - App: Allotment Club Ledger, https://apps.schimpf.es/german-allotment-club-ledger/index.md
-In many allotment clubs (Kleingartenvereine) each plot has its own water meter, and some have an electricity meter too. The treasurer reads them once a year and bills each plot for what it used. This page gives the formula, a worked example, and rules for readings that look wrong.
+In many German allotment clubs (Kleingartenvereine) each plot has its own water meter, and some have an electricity meter too. The allotment treasurer reads them once a year and bills each plot for what it used. This page gives the formula, a worked example, and rules for readings that look wrong.
 
 ## The formula
 
@@ -20,15 +20,15 @@ In many allotment clubs (Kleingartenvereine) each plot has its own water meter, 
 
 - Start reading, 1 January: 1.204 m³
 - End reading, 31 December: 1.236,5 m³
-- Consumption: 1.236,5 − 1.204 = **32,5 m³**
+- Consumption: 1.236,5 − 1.204 = 32,5 m³
 - Price: 4,20 € per m³
 - Base fee: 12,00 €
 
-Cost: 32,5 × 4,20 € = 136,50 €, plus 12,00 € = **148,50 €**.
+Cost: 32,5 × 4,20 € = 136,50 €, plus 12,00 € = 148,50 €.
 
 German notation uses a dot for thousands and a comma for decimals, so 1.236,5 is one thousand two hundred thirty-six and a half. The prices above are examples only. Use your own club's figures.
 
-## Where the end reading becomes the next start reading
+## Check meter readings before you bill (cash audit ready)
 
 The end reading of one year is the start reading of the next. If the two do not match, something happened between the readings: a typo, a meter swap, or someone read the wrong meter. Check this before you bill.
 
@@ -44,7 +44,7 @@ When a meter is replaced, the new meter starts at or near zero, so a plain subtr
 
 ## When the tenant changes mid-year
 
-Water and electricity are a plot charge, so they follow the same month-based split as rent. The consumption is not read on the handover day, so the club divides the yearly amount by the months each tenant held the plot. Both tenants share the base fee in the same way.
+Water and electricity are a plot charge, so they follow the same month-based split as plot rent. The consumption is not read on the handover day, so the club divides the yearly amount by the months each tenant held the plot. Both tenants share the base fee in the same way.
 
 If your club reads the meter on the handover day instead, bill each tenant for their own consumption. Agree on one rule and write it into your bylaws, so that nobody is surprised.
 
@@ -54,7 +54,7 @@ If your club reads the meter on the handover day instead, bill each tenant for t
 - Tenant A: January to June, 6 months: 148,50 € × 6 ÷ 12 = 74,25 €
 - Tenant B: July to December, 6 months: 148,50 € − 74,25 € = 74,25 €
 
-See [how to calculate allotment garden rent](kleingarten-pacht-berechnen) for how rounding is handled when the shares do not divide evenly.
+See [how to calculate allotment plot rent](../kleingarten-pacht-berechnen/) for how rounding is handled when the shares do not divide evenly. Keep a meter record per plot, so the auditors can check each charge in the cash audit.
 
 ## Checklist for reading day
 
@@ -65,9 +65,9 @@ See [how to calculate allotment garden rent](kleingarten-pacht-berechnen) for ho
 5. Look into every plot with an end reading lower than the start reading.
 6. Bill only after the checks.
 
-## Do it in the app
+## Allotment accounting for meter readings in the app
 
-Allotment Club Ledger has a fast entry screen for meter readings, plot by plot, in order. It stores readings with three decimals, so 1.236,5 is exact. It warns you when an end reading is lower than the start reading, or when a start reading does not match the previous end reading. The warnings do not block saving, because a meter swap is a valid reason.
+Allotment Club Ledger, an allotment club ledger and plot rent tracker, has a fast entry screen for meter readings, plot by plot, in order. It stores readings with three decimals, so 1.236,5 is exact. It warns you when an end reading is lower than the start reading, or when a start reading does not match the previous end reading. The warnings do not block saving, because a meter swap is a valid reason.
 
 You set the price per m³ or per kWh and an optional base fee once per year. The app then adds the water and electricity lines to every plot's charges, splits them by month for tenant changes, and puts them on the yearly invoice PDF.
 

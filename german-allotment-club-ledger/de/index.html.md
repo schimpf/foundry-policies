@@ -1,6 +1,6 @@
-# Kleingarten-Kasse für Vereine
+# Kleingarten Kassenbuch
 
-> Pacht, Beiträge, Zähler und Belege für Kassenwarte im Kleingartenverein
+> Kleingarten Kassenbuch für den Kassenwart im Verein: Pachtabrechnung, Belege
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/german-allotment-club-ledger/de/
@@ -13,92 +13,104 @@
 
 ## Über die App
 
-Die Vereinskasse für den Kleingartenverein, direkt auf dem Handy. Ohne Konto und ohne Tabellen.
+Kleingarten Kassenbuch für den Kassenwart im Kleingartenverein. Die App führt die Kasse auf dem Handy, mit Pacht, Beiträgen, Umlagen, Wasser und Strom nach Zählerstand, Gemeinschaftsstunden und Belegen. Excel und Papier brauchen Sie dafür nicht mehr.
 
-Kleingarten-Kasse ist für den Kassenwart gemacht, der Pacht, Beiträge und Umlagen bisher in Excel oder auf Papier verwaltet. Die App rechnet die Jahresabrechnung, erstellt die Pachtrechnungen und liefert, was die Kassenprüfung braucht.
+Die App rechnet die Pachtabrechnung im Kleingarten für das ganze Jahr, erstellt pro Pächter eine Rechnung als PDF und liefert den Bericht für die Kassenprüfung. Ein Konto brauchen Sie nicht.
 
 ## Funktionen
 
-### Parzellen und mitglieder
+### Parzellenverwaltung und pächterwechsel
 
-- Parzellen mit Größe in m² und Pächterhistorie.
-- Pächterwechsel mitten im Jahr: Alle Kosten werden monatsgenau aufgeteilt.
-- Mitglieder mit und ohne Parzelle, mit Kontaktdaten und Kontostand.
+- Parzellen mit Nummer, Größe in m² und Pächterhistorie mit Start- und Endmonat.
+- Bei einem Pächterwechsel mitten im Jahr werden alle Kosten monatsgenau zwischen bisherigem und folgendem Pächter aufgeteilt. Der Rundungsrest geht an den letzten Pächter.
+- Mitglieder mit oder ohne Parzelle, mit Adresse, E-Mail und Telefonnummer.
 
-### Jahresabrechnung
+### Pacht, wasser und strom abrechnen
 
-- Pachtzins pro m² oder pauschal je Parzelle, Mitgliedsbeitrag und Umlagen.
-- Wasser und Strom nach Zählerstand, auf Wunsch mit Grundgebühr. Schnelle Erfassung Parzelle für Parzelle, mit Warnung bei unplausiblen Ständen.
-- Gemeinschaftsstunden: Pflichtstunden, geleistete Stunden und Ersatzbetrag je Fehlstunde.
-- Pachtrechnung als PDF mit IBAN und Verwendungszweck, per Mail oder Messenger teilen.
+- Pachtzins pro m² (zum Beispiel 0,45 € bei 400 m²) oder pauschal je Parzelle, dazu Mitgliedsbeitrag je Mitglied und Umlage je Parzelle.
+- Bei Wasser und Strom rechnet die App Preis je Einheit mal Zählerdifferenz, auf Wunsch mit Grundgebühr. Die Zählerstände tragen Sie Parzelle für Parzelle ein und bekommen eine Warnung, wenn der Endstand unter dem Anfangsstand liegt.
+- Für Gemeinschaftsstunden legen Sie die Sollstunden fest und tragen die geleisteten Stunden ein. Der Ersatzbetrag je Fehlstunde entsteht automatisch.
 
-### Buchungen und belege
+### Pachtrechnung und offene posten
 
-- Girokonto und Barkasse mit eigenem Stand sowie Umbuchungen zwischen beiden.
-- Einnahmen und Ausgaben mit Kategorie. Zahlungen werden automatisch den offenen Forderungen zugeordnet, Teilzahlungen inklusive.
-- Beleg fotografieren oder als Datei anhängen. Die App weist auf Buchungen ohne Beleg hin.
-- Offene Posten: Wer hat noch nicht oder nur teilweise bezahlt?
+- Eine Pachtrechnung als PDF je Pächter, mit IBAN und Verwendungszweck, über das Android-Teilen-Menü an Mail oder Messenger.
+- Eine Zahlung wird den offenen Forderungen eines Mitglieds zugeordnet. Teilzahlungen sind möglich.
+- Die Liste der offenen Posten zeigt, wer nicht oder nur teilweise bezahlt hat und wie viel noch fehlt.
 
-### Kassenprüfung
+### Kassenbuch und belege
 
-- Bericht als PDF und CSV: Anfangsbestand, Einnahmen und Ausgaben nach Kategorie, Endbestand je Konto und alle Buchungen mit Belegverweis.
-- Geschäftsjahr abschließen, damit sich danach nichts mehr ändert. Bei Korrekturbedarf lässt es sich wieder öffnen.
+- Girokonto und Barkasse mit eigenem Kontostand, dazu Umbuchungen zwischen beiden.
+- Einnahmen und Ausgaben nach Kategorie. Den Beleg hängen Sie als Foto oder PDF an. Buchungen ohne Beleg werden markiert und lassen sich trotzdem speichern.
+- Mit dem Abschluss des Geschäftsjahres sind die Buchungen gesperrt. Für eine Korrektur öffnen Sie das Jahr wieder.
 
-### Datenschutz und sicherheit
+### Kassenprüfung und bericht
 
-- Die App hat keine Internet-Berechtigung. Ihre Daten werden nirgendwohin gesendet.
+- Bericht für die Kassenprüfung als PDF und CSV, mit Anfangsbestand, Einnahmen und Ausgaben nach Kategorie, Endbestand je Konto und allen Buchungen mit Belegverweis.
+- Den Bericht schicken Sie dem Kassenprüfer per Mail oder Messenger. Er braucht die App nicht.
+
+### Ihre daten bleiben auf dem handy
+
+- Die App hat keine Internet-Berechtigung und kein Konto. Es wird nichts an den Entwickler gesendet.
 - Datenbank und Belege sind auf dem Gerät verschlüsselt.
 - App-Sperre mit Fingerabdruck oder Geräte-PIN. Ab Android 13 bleibt die Vorschau der letzten Apps leer.
-- Verschlüsselte Sicherung mit Passwort in eine Datei Ihrer Wahl. Wiederherstellung aus derselben Datei.
-
-### Widget
-
-- Offener Betrag, Zahl der säumigen Mitglieder und Kontostände auf dem Startbildschirm. Beträge lassen sich ausblenden.
+- Die Sicherung ist eine verschlüsselte Datei mit Daten und Belegbildern, durch Ihr Passwort geschützt und am Speicherort Ihrer Wahl.
+- Ein Widget auf dem Startbildschirm zeigt den offenen Betrag, die Zahl der säumigen Mitglieder sowie Bank- und Kassenstand. Beträge lassen sich ausblenden.
 
 ### Parzellengrenze und pro
 
-Helles und dunkles Design folgen der Systemeinstellung. Große Schaltflächen und Unterstützung für TalkBack. Die App gibt es auf Deutsch und Englisch. Rechnungen und Berichte werden immer auf Deutsch erstellt.
+- Vereine mit bis zu 15 Parzellen nutzen alle Funktionen.
+- Mehr als 15 Parzellen erfordern Pro, einen In-App-Kauf über Google Play. Alles andere funktioniert auch ohne Pro.
 
-- Alle Funktionen stehen Vereinen mit bis zu 15 Parzellen zur Verfügung.
-- Mehr als 15 Parzellen erfordern Pro, einen optionalen einmaligen In-App-Kauf über Google Play. Alles andere ist auch ohne Pro enthalten.
+### Anzeige und sprache
+
+- Helles und dunkles Design folgen der Systemeinstellung.
+- Große Schaltflächen und Unterstützung für TalkBack.
+- Die App gibt es auf Deutsch und Englisch. Rechnungen und Berichte erscheinen immer auf Deutsch.
 
 ## Screenshots
 
-- [Overview](https://apps.schimpf.es/german-allotment-club-ledger/screen-1.png)
-- [Plots](https://apps.schimpf.es/german-allotment-club-ledger/screen-2.png)
-- [Members](https://apps.schimpf.es/german-allotment-club-ledger/screen-3.png)
-- [Bookings](https://apps.schimpf.es/german-allotment-club-ledger/screen-4.png)
-- [More](https://apps.schimpf.es/german-allotment-club-ledger/screen-5.png)
+- [Open items](https://apps.schimpf.es/german-allotment-club-ledger/screen-1.png)
+- [Invoices](https://apps.schimpf.es/german-allotment-club-ledger/screen-2.png)
+- [Plots](https://apps.schimpf.es/german-allotment-club-ledger/screen-3.png)
+- [Members](https://apps.schimpf.es/german-allotment-club-ledger/screen-4.png)
+- [Bookings](https://apps.schimpf.es/german-allotment-club-ledger/screen-5.png)
 - [Cash audit](https://apps.schimpf.es/german-allotment-club-ledger/screen-6.png)
+
+## Rechner
+
+- [Stimmt das Kassenbuch mit Bargeld und Kontostand überein?](https://apps.schimpf.es/german-allotment-club-ledger/de/cash-audit-allotment-balance-calculator/index.md): Kassenprüfung Kleingarten: Kassenbuch abgleichen
+- [Welche Posten deckt eine Teilzahlung zuerst?](https://apps.schimpf.es/german-allotment-club-ledger/de/partial-payment-allotment-calculator/index.md): Teilzahlung Pacht Kleingarten: Was die Zahlung deckt
+- [Pacht pro m² oder pauschal je Parzelle abrechnen?](https://apps.schimpf.es/german-allotment-club-ledger/de/plot-rent-per-m2-or-flat-rent-calculator/index.md): Pacht pro m² oder pauschal: Kleingarten Rechner
+- [Was kostet eine Parzelle den Pächter im Jahr?](https://apps.schimpf.es/german-allotment-club-ledger/de/yearly-plot-invoice-calculator/index.md): Pachtrechnung Kleingarten: Jahreskosten je Parzelle
 
 ## Ratgeber
 
-- [Wasserzähler Kleingarten: Kosten berechnen mit Beispiel](https://apps.schimpf.es/german-allotment-club-ledger/de/allotment-water-meter-cost-calculation/index.md): Wasser- und Stromkosten im Kleingartenverein aus dem Zählerstand berechnen: Formel, Grundgebühr, Rechenbeispiel und Umgang mit unplausiblen Ständen.
-- [Gemeinschaftsstunden Ersatzgeld berechnen mit Beispiel](https://apps.schimpf.es/german-allotment-club-ledger/de/gemeinschaftsstunden-ersatzgeld-berechnen/index.md): Ersatzgeld für fehlende Gemeinschaftsstunden im Kleingartenverein berechnen, auch anteilig bei Pächterwechsel im Jahr. Mit Formel und Rechenbeispiel.
-- [Kleingarten Pacht berechnen: pro m² und monatsgenau](https://apps.schimpf.es/german-allotment-club-ledger/de/kleingarten-pacht-berechnen/index.md): Pachtzins im Kleingarten pro m² berechnen und bei Pächterwechsel im Jahr monatsgenau aufteilen. Mit Rechenbeispiel für Kassenwarte.
+- [Kleingarten Wasser abrechnen: Kosten nach Zählerstand](https://apps.schimpf.es/german-allotment-club-ledger/de/allotment-water-meter-cost-calculation/index.md): Wasser und Strom im Kleingarten nach Zählerstand abrechnen: Formel, Grundgebühr, Rechenbeispiel und Prüfung auffälliger Zählerstände für den Kassenwart.
+- [Gemeinschaftsstunden Ersatzgeld berechnen im Kleingarten](https://apps.schimpf.es/german-allotment-club-ledger/de/gemeinschaftsstunden-ersatzgeld-berechnen/index.md): Ersatzgeld für fehlende Gemeinschaftsstunden im Kleingartenverein berechnen, auch bei Pächterwechsel mitten im Jahr. Mit Rechenbeispiel für den Kassenwart.
+- [Kleingarten Pacht berechnen: Pachtzins pro m² und Wechsel](https://apps.schimpf.es/german-allotment-club-ledger/de/kleingarten-pacht-berechnen/index.md): Pachtabrechnung im Kleingarten: Pachtzins pro m² berechnen und bei Pächterwechsel nach Monaten teilen. Anleitung für den Kassenwart mit Beispiel.
 
 ## Häufige Fragen
 
-### Was macht die App?
+### Was kann das Kleingarten Kassenbuch?
 
-Sie ist ein Kassenbuch für den Kassenwart eines Kleingartenvereins. Sie rechnet Pacht, Beiträge, Umlagen, Wasser, Strom und Ersatzgeld für Gemeinschaftsstunden, erstellt pro Pächter eine Rechnung als PDF und exportiert den Bericht für die Kassenprüfung als PDF und CSV.
+Es ist das Kassenbuch für den Kassenwart eines Kleingartenvereins. Die App rechnet Pacht, Beiträge, Umlagen, Wasser und Strom nach Zählerstand und Gemeinschaftsstunden ab, erstellt je Pächter eine Pachtrechnung als PDF und liefert den Bericht für die Kassenprüfung als PDF und CSV.
 
-### Was macht die App nicht?
+### Was kann die App nicht?
 
-Sie synchronisiert nicht zwischen Geräten, verschickt keine Mahnungen, erstellt keine SEPA-Lastschriftdateien und verbindet sich nicht mit der Bank. Sie verwaltet einen Verein pro Installation, Mitglieder und Kassenprüfer nutzen sie nicht.
+Es gibt keine Synchronisierung, kein Cloud-Konto und keine Bankanbindung. Die App verschickt keine Mahnungen, erstellt keine SEPA-Lastschriftdateien und verwaltet nur einen Verein.
 
-### Wo werden meine Daten gespeichert?
+### Wo bleiben meine Daten?
 
-Nur auf Ihrem Gerät. Die App hat keine Internet-Berechtigung, Datenbank und Belege sind verschlüsselt. Eine Sicherung mit Passwort können Sie in eine Datei Ihrer Wahl speichern.
+Nur auf Ihrem Handy. Die App hat keine Internet-Berechtigung und kein Konto, Datenbank und Belege sind auf dem Gerät verschlüsselt. Die Sicherung ist eine verschlüsselte Datei, durch Ihr Passwort geschützt und am Speicherort Ihrer Wahl.
 
-### Kostet etwas Geld?
+### Muss ich etwas bezahlen?
 
-Nein. Alle Funktionen stehen bis zu 15 Parzellen zur Verfügung. Ein Verein mit mehr Parzellen braucht den optionalen einmaligen Pro-Kauf über Google Play. Es gibt keine Werbung und kein Abo.
+Vereine mit bis zu 15 Parzellen nutzen alle Funktionen kostenlos. Mehr als 15 Parzellen erfordern Pro, einen einmaligen In-App-Kauf über Google Play. Es gibt keine Werbung und kein Abo.
 
-### Welche Android-Versionen werden unterstützt?
+### Ab welcher Android-Version läuft die App?
 
-Android 11 und neuer. Ab Android 13 bleibt die Vorschau der letzten Apps leer.
+Ab Android 11. Ab Android 13 bleibt die Vorschau der letzten Apps leer.
 
-### In welcher Sprache sind App und Rechnungen?
+### Brauchen Mitglieder und Kassenprüfer die App?
 
-Die App gibt es auf Deutsch und Englisch. Rechnungen und Berichte werden immer auf Deutsch erstellt.
+Nein. Die Pachtrechnungen als PDF und den Bericht für die Kassenprüfung schicken Sie über das Android-Teilen-Menü per Mail oder Messenger.

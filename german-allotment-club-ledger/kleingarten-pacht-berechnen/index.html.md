@@ -1,10 +1,10 @@
-# Kleingarten Pacht berechnen: per m² and by month
+# Kleingarten Pacht berechnen: plot rent per m²
 
-> How to calculate allotment garden rent (Pachtzins) per m², and how to split it by month when a tenant changes mid-year. With a worked example.
+> Calculate Kleingarten plot rent (Pachtzins) per m² and split it by month when a tenant changes mid-year. Allotment treasurer guide with example.
 
 - Web: https://apps.schimpf.es/german-allotment-club-ledger/kleingarten-pacht-berechnen/
 - App: Allotment Club Ledger, https://apps.schimpf.es/german-allotment-club-ledger/index.md
-If you are the treasurer (Kassenwart) of a German allotment club (Kleingartenverein), you bill rent (Pachtzins) for every plot each year. This page shows the formula, a worked example, and how to split the rent when a plot changes tenant during the year.
+If you are the allotment treasurer (Kassenwart) of a German allotment club (Kleingartenverein), you bill plot rent (Pachtzins) for every plot each year. This page shows the formula, a worked example, and how to split the rent when a plot changes tenant during the year.
 
 An interactive calculator is on the web page: https://apps.schimpf.es/german-allotment-club-ledger/kleingarten-pacht-berechnen/
 
@@ -24,7 +24,7 @@ Both are common. Check your lease and your club bylaws (Satzung) to see which on
 
 - Plot size: 350 m²
 - Rate: 0,32 € per m²
-- Rent: 350 × 0,32 € = **112,00 €**
+- Rent: 350 × 0,32 € = 112,00 €
 
 Rates can have more than two decimals. A rate of 0,3412 € per m² is normal, because the club works it out from its own costs. Keep all four decimals in the calculation and round only at the end, to whole cents.
 
@@ -34,7 +34,7 @@ The Bundeskleingartengesetz (BKleingG, of 28 February 1983) is the federal law f
 
 The law gives the upper limit only. The actual rate per m² is your club's decision, normally taken by the general meeting.
 
-## Splitting rent when the tenant changes
+## Splitting plot rent when the tenant changes
 
 When a plot changes hands in the middle of the year, the old and the new tenant each pay for the months they held the plot. Use whole months:
 
@@ -49,7 +49,7 @@ The same split works for every other plot-based charge: levies (Umlagen), flat u
 
 - Plot size: 340 m²
 - Rate: 0,3412 € per m²
-- Yearly rent: 340 × 0,3412 € = 116,008 €, which rounds to **116,01 €**
+- Yearly rent: 340 × 0,3412 € = 116,008 €, which rounds to 116,01 €
 - Tenant A held the plot from January to May: 5 months
 - Tenant B holds it from June to December: 7 months
 
@@ -63,8 +63,8 @@ If you rounded B's share on its own, 116,008 € × 7 ÷ 12 = 67,671 €, you wo
 
 ## What is not split by month
 
-- **Membership dues** belong to a member, not to a plot. They are charged per member and year in full.
-- **Water and electricity** are based on meter readings. The consumption between two readings is what counts. See the page on [allotment water meter cost](allotment-water-meter-cost-calculation).
+- Membership dues belong to a member. They are charged per member and year in full.
+- Water and electricity are based on meter readings. The consumption between two readings is what counts. See the page on [allotment water meter cost](../allotment-water-meter-cost-calculation/). Fees for missed community work hours are a separate charge, see [Gemeinschaftsstunden Ersatzgeld](../gemeinschaftsstunden-ersatzgeld-berechnen/).
 
 ## Common mistakes
 
@@ -72,8 +72,8 @@ If you rounded B's share on its own, 116,008 € × 7 ÷ 12 = 67,671 €, you wo
 - Splitting by days instead of months. Most clubs bill by whole months. Fix the rule in your bylaws so that both tenants know it.
 - Charging the same month to both tenants, or to neither. The month of the handover must belong to exactly one of them.
 
-## Do it in the app
+## Plot rent tracker for your allotment club
 
-Allotment Club Ledger does this for you. You enter plot sizes, the tenant history with start and end month, and the rate per m² or the flat amount for the year. The app splits every plot charge by month, rounds once, and gives the cent difference to the last tenant. Then it creates one invoice PDF per tenant, with your IBAN, which you share by mail or messenger.
+Allotment Club Ledger, an allotment club ledger with a plot rent tracker, does this for you. You enter plot sizes, the tenant history with start and end month, and the rate per m² or the flat amount for the year. The app splits every plot charge by month, rounds once, and gives the cent difference to the last tenant. Then it creates one invoice PDF per tenant, with your IBAN, which you share by mail or messenger.
 
 The app works offline and has no internet permission. All features work for clubs with up to 15 plots. A one-time Pro purchase lifts that limit for bigger clubs.

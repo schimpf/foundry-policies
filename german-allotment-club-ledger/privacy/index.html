@@ -23,7 +23,7 @@
 <p>App: Allotment Club Ledger (package <code>es.schimpf.germanallotmentclubledger</code>)<br>
 Developer: Gerrit Schimpf<br>
 Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
-Effective: 18 November 2026</p>
+Effective: 29 November 2026</p>
 
 <h2>In short</h2>
 <ul>
@@ -41,12 +41,12 @@ Effective: 18 November 2026</p>
   <li>Plots, tenancies, meter readings, work hours, charges, invoices.</li>
   <li>Accounts, bookings and payments.</li>
   <li>Receipts: photos and PDF files you attach to bookings.</li>
-  <li>App settings (selected year, app lock, widget privacy, whether Pro is unlocked).</li>
+  <li>App settings: selected year, app lock, widget privacy, last backup time, whether Pro is unlocked, and counters for the rating request (number of saved bookings, the days they were saved, the date of the last request).</li>
 </ul>
 <p>The database and the receipts are encrypted on the device. The key is kept in the Android Keystore. Android cloud backup and device-to-device transfer are switched off for this app, so no unencrypted copy leaves the device on its own.</p>
 
 <h2>Network use</h2>
-<p>The app does not request the INTERNET permission and does not contain analytics or advertising code. The only online step is the optional Pro purchase, which is handled entirely by the Google Play Store app on your device (see "Google Play Billing" below).</p>
+<p>The app does not request the INTERNET permission and does not contain analytics, advertising or crash-reporting code. The app itself opens no connection to the developer or to any server. Three features involve Google Play or your browser, and each one is described below: the optional Pro purchase, the rating request and the "More apps" link.</p>
 
 <h2>Permissions and system features</h2>
 <ul>
@@ -54,7 +54,7 @@ Effective: 18 November 2026</p>
   <li><strong>Camera</strong>: the app has no camera permission. To photograph a receipt it opens your camera app, which hands the photo back. Photos are re-encoded and location data (EXIF) is dropped.</li>
   <li><strong>Files</strong>: you choose files (receipts, logo, backup) with the Android file picker. The app only gets access to the file you pick.</li>
   <li><strong>Fingerprint / device PIN</strong>: if you switch on the app lock, Android shows its own unlock dialog. The app only learns whether it succeeded. It never sees or stores your biometric data or PIN.</li>
-  <li><strong>Home screen widget</strong>: shows open amount, number of unpaid members and balances. Anyone who can see your home screen can see it. You can hide the amounts in Settings.</li>
+  <li><strong>Home screen widget</strong>: shows the open amount, the number of unpaid members and the bank and cash balances. Anyone who can see your home screen can see it. You can hide the amounts in Settings.</li>
   <li><strong>Screenshots</strong>: screenshots are allowed. On Android 13 and newer the app hides its content in the recent-apps preview.</li>
 </ul>
 
@@ -67,11 +67,17 @@ Effective: 18 November 2026</p>
 <h2>Google Play Billing</h2>
 <p>The Pro unlock is a one-time in-app purchase processed by Google Play. Google handles payment data under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. The app only asks the Play Store app whether the purchase exists and keeps that yes/no result on the device. The developer receives no personal data from the purchase through the app.</p>
 
+<h2>Rating request (Google Play In-App Review)</h2>
+<p>After you have saved bookings on several days, the app may ask the Play Store to show its rating dialog, at most once every 60 days. The dialog is shown and handled by Google Play, under Google's Privacy Policy. The app does not see your rating or your Google account. The counters that decide when to ask stay on your device.</p>
+
+<h2>"More apps" link</h2>
+<p>Settings has a "More apps" entry. When you tap it, your browser opens the developer's website (apps.schimpf.es). The link carries the tags <code>utm_source=german-allotment-club-ledger</code>, <code>utm_medium=app</code> and <code>utm_campaign=more_apps</code>, which only tell the website which app the visit came from. The app sends no club data with it. Your browser and the website then handle the visit like any other page you open, and the web server may log standard technical data such as your IP address.</p>
+
 <h2>Members' data and your responsibility</h2>
 <p>The app stores personal data about club members (names, addresses, contact details, payments). You, as treasurer or club, decide what to enter and are responsible for handling it lawfully (for example under the GDPR). The developer has no access to this data and acts neither as controller nor as processor for it.</p>
 
 <h2>Deleting your data</h2>
-<p>Uninstalling the app deletes all its data on the device. You can also delete single records inside the app. Backup files and shared exports that you created are outside the app; delete them yourself.</p>
+<p>Uninstalling the app deletes all its data on the device. You can also delete single records inside the app. Backup files and shared exports that you created are outside the app; delete them yourself. The developer holds no data about you, so there is nothing to delete on the developer's side.</p>
 
 <h2>Children</h2>
 <p>The app is a bookkeeping tool for club treasurers and is not directed at children.</p>
@@ -88,7 +94,7 @@ Effective: 18 November 2026</p>
 <p>App: Kleingarten-Kasse / Allotment Club Ledger (Paket <code>es.schimpf.germanallotmentclubledger</code>)<br>
 Entwickler: Gerrit Schimpf<br>
 Kontakt: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
-Gültig ab: 18. November 2026</p>
+Gültig ab: 29. November 2026</p>
 
 <h2>Kurz gesagt</h2>
 <ul>
@@ -106,12 +112,12 @@ Gültig ab: 18. November 2026</p>
   <li>Parzellen, Pachtverhältnisse, Zählerstände, Arbeitsstunden, Forderungen, Rechnungen.</li>
   <li>Konten, Buchungen und Zahlungen.</li>
   <li>Belege: Fotos und PDF-Dateien, die Sie an Buchungen anhängen.</li>
-  <li>App-Einstellungen (gewähltes Jahr, App-Sperre, Widget-Datenschutz, ob Pro freigeschaltet ist).</li>
+  <li>App-Einstellungen: gewähltes Jahr, App-Sperre, Widget-Datenschutz, Zeitpunkt der letzten Sicherung, ob Pro freigeschaltet ist, und Zähler für die Bewertungsanfrage (Zahl der gespeicherten Buchungen, die Tage, an denen sie gespeichert wurden, Datum der letzten Anfrage).</li>
 </ul>
 <p>Datenbank und Belege sind auf dem Gerät verschlüsselt. Der Schlüssel liegt im Android Keystore. Die Android-Cloud-Sicherung und die Geräteübertragung sind für diese App abgeschaltet, sodass keine unverschlüsselte Kopie das Gerät von selbst verlässt.</p>
 
 <h2>Netzwerknutzung</h2>
-<p>Die App fordert die INTERNET-Berechtigung nicht an und enthält keinen Analyse- oder Werbecode. Der einzige Online-Schritt ist der optionale Pro-Kauf, den allein die Google-Play-Store-App auf Ihrem Gerät abwickelt (siehe „Google Play Billing“).</p>
+<p>Die App fordert die INTERNET-Berechtigung nicht an und enthält keinen Code für Analyse, Werbung oder Absturzberichte. Die App selbst baut keine Verbindung zum Entwickler oder zu einem Server auf. Drei Funktionen betreffen Google Play oder Ihren Browser und werden unten beschrieben: der optionale Pro-Kauf, die Bewertungsanfrage und der Link „Weitere Apps“.</p>
 
 <h2>Berechtigungen und Systemfunktionen</h2>
 <ul>
@@ -119,7 +125,7 @@ Gültig ab: 18. November 2026</p>
   <li><strong>Kamera</strong>: Die App hat keine Kamera-Berechtigung. Für ein Belegfoto öffnet sie Ihre Kamera-App, die das Foto zurückgibt. Fotos werden neu kodiert, Standortdaten (EXIF) entfallen.</li>
   <li><strong>Dateien</strong>: Sie wählen Dateien (Belege, Logo, Sicherung) mit der Android-Dateiauswahl. Die App erhält nur Zugriff auf die gewählte Datei.</li>
   <li><strong>Fingerabdruck / Geräte-PIN</strong>: Bei eingeschalteter App-Sperre zeigt Android seinen eigenen Entsperrdialog. Die App erfährt nur, ob er erfolgreich war. Biometrische Daten oder PIN sieht und speichert sie nie.</li>
-  <li><strong>Widget</strong>: zeigt offenen Betrag, Zahl säumiger Mitglieder und Kontostände auf dem Startbildschirm. Jeder, der Ihren Startbildschirm sieht, sieht sie. In den Einstellungen können Sie die Beträge ausblenden.</li>
+  <li><strong>Widget</strong>: zeigt offenen Betrag, Zahl säumiger Mitglieder sowie Bank- und Kassenstand auf dem Startbildschirm. Jeder, der Ihren Startbildschirm sieht, sieht sie. In den Einstellungen können Sie die Beträge ausblenden.</li>
   <li><strong>Screenshots</strong>: Screenshots sind erlaubt. Ab Android 13 blendet die App ihren Inhalt in der Vorschau der letzten Apps aus.</li>
 </ul>
 
@@ -132,11 +138,17 @@ Gültig ab: 18. November 2026</p>
 <h2>Google Play Billing</h2>
 <p>Die Pro-Freischaltung ist ein einmaliger In-App-Kauf über Google Play. Google verarbeitet die Zahlungsdaten nach <a href="https://policies.google.com/privacy?hl=de">Googles Datenschutzerklärung</a>. Die App fragt die Play-Store-App nur, ob der Kauf besteht, und speichert dieses Ja/Nein auf dem Gerät. Der Entwickler erhält über die App keine personenbezogenen Daten aus dem Kauf.</p>
 
+<h2>Bewertungsanfrage (Google Play In-App-Bewertung)</h2>
+<p>Nachdem Sie an mehreren Tagen Buchungen gespeichert haben, bittet die App den Play Store unter Umständen, seinen Bewertungsdialog zu zeigen, höchstens alle 60 Tage. Den Dialog zeigt und verarbeitet Google Play nach Googles Datenschutzerklärung. Die App sieht weder Ihre Bewertung noch Ihr Google-Konto. Die Zähler, die über den Zeitpunkt der Anfrage entscheiden, bleiben auf Ihrem Gerät.</p>
+
+<h2>Link „Weitere Apps“</h2>
+<p>In den Einstellungen gibt es den Eintrag „Weitere Apps“. Tippen Sie darauf, öffnet Ihr Browser die Website des Entwicklers (apps.schimpf.es). Der Link enthält die Markierungen <code>utm_source=german-allotment-club-ledger</code>, <code>utm_medium=app</code> und <code>utm_campaign=more_apps</code>, die der Website nur mitteilen, aus welcher App der Besuch kommt. Die App sendet dabei keine Vereinsdaten. Ihr Browser und die Website behandeln den Besuch wie jede andere Seite, die Sie öffnen, und der Webserver kann übliche technische Daten wie Ihre IP-Adresse protokollieren.</p>
+
 <h2>Mitgliederdaten und Ihre Verantwortung</h2>
 <p>Die App speichert personenbezogene Daten von Vereinsmitgliedern (Namen, Adressen, Kontaktdaten, Zahlungen). Sie als Kassenwart bzw. Verein entscheiden, was eingegeben wird, und sind für den rechtmäßigen Umgang damit verantwortlich (z. B. nach DSGVO). Der Entwickler hat keinen Zugriff auf diese Daten und ist dafür weder Verantwortlicher noch Auftragsverarbeiter.</p>
 
 <h2>Löschen Ihrer Daten</h2>
-<p>Das Deinstallieren der App löscht alle ihre Daten auf dem Gerät. Einzelne Einträge können Sie in der App löschen. Von Ihnen erstellte Sicherungsdateien und geteilte Exporte liegen außerhalb der App; löschen Sie diese selbst.</p>
+<p>Das Deinstallieren der App löscht alle ihre Daten auf dem Gerät. Einzelne Einträge können Sie in der App löschen. Von Ihnen erstellte Sicherungsdateien und geteilte Exporte liegen außerhalb der App; löschen Sie diese selbst. Der Entwickler speichert keine Daten über Sie, daher gibt es auf seiner Seite nichts zu löschen.</p>
 
 <h2>Kinder</h2>
 <p>Die App ist ein Buchhaltungswerkzeug für Kassenwarte und richtet sich nicht an Kinder.</p>
