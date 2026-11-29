@@ -1,101 +1,101 @@
 # Minijob Arbeitgeberkosten 2026: Tabelle und Rechner
 
-> Minijob Arbeitgeberkosten bei 603 Euro: Rentenversicherung, Krankenversicherung, Pauschsteuer, U1, U2 und Umlagen, gewerblich und Haushaltsscheck.
+> Minijob Arbeitgeberkosten bei 603 Euro: Rente, Krankenversicherung, Pauschsteuer, U1, U2 und Umlagen für Firmen und Haushaltsscheck, mit Beispielen.
 
 - Web: https://apps.schimpf.es/offline-german-minijob-calculator/de/minijob-employer-cost-table/
-- App: Schimpf: Minijob Rechner 2026, https://apps.schimpf.es/offline-german-minijob-calculator/de/index.md
-Neben dem Lohn zahlt der Arbeitgeber für jeden Minijob pauschale Abgaben. Diese Seite ist ein Minijob Arbeitgeber Rechner in Tabellenform. Sie listet jeden Satz auf, erklärt, wie die Summe entsteht, und rechnet ein Beispiel mit 603 Euro (Minijob 603 Euro), der Monatsgrenze 2026.
+- App: Minijob Rechner 2026: Grenze, https://apps.schimpf.es/offline-german-minijob-calculator/de/index.md
+Zum Lohn zahlt der Arbeitgeber bei jedem Minijob pauschale Abgaben. Diese Seite ist ein Minijob Arbeitgeber Rechner in Tabellenform. Sie listet jeden Satz auf, erklärt, wie sich die Gesamtkosten zusammensetzen, und rechnet ein Beispiel mit 603 Euro (Minijob 603 Euro), der Monatsgrenze für 2026.
 
 ## Minijob Arbeitgeberkosten: Tabelle der Sätze
 
 Alle Sätze sind ein Prozentsatz vom Bruttolohn.
 
-| Zeile | Gewerblicher Arbeitgeber | Privathaushalt (Haushaltsscheck) |
+| Position | Gewerblicher Arbeitgeber | Privathaushalt (Haushaltsscheck) |
 |---|---|---|
 | Rentenversicherung | 15,00 % | 5,00 % |
 | Krankenversicherung | 13,00 % | 5,00 % |
 | Pauschsteuer | 2,00 % | 2,00 % |
-| U1 (Umlage für Krankheit) | 0,80 % | 0,80 % |
-| U2 (Umlage für Mutterschaft) | 0,22 % | 0,22 % |
+| U1 (Umlage Krankheit) | 0,80 % | 0,80 % |
+| U2 (Umlage Mutterschaft) | 0,22 % | 0,22 % |
 | Insolvenzgeldumlage | 0,15 % | keine |
-| Unfallversicherung | Legt die Berufsgenossenschaft fest, du trägst deinen Satz ein | 1,60 % |
+| Unfallversicherung | Bestimmt die Berufsgenossenschaft, eigenen Satz eintragen | 1,60 % |
 
-- Die App nutzt für 2026 und 2027 dieselben Sätze.
-- Die Werte für 2027 sind vorläufig, bis sie offiziell bestätigt sind.
-- Die Sätze für U1 und U2 legt die Minijob-Zentrale fest. Sie können je nach Krankenkasse und gewähltem Erstattungssatz abweichen. Hier stehen die Standardsätze, die die App verwendet.
+- Die App verwendet für 2026 und 2027 dieselben Sätze.
+- Die Werte für 2027 sind vorläufig, bis sie amtlich bestätigt sind.
+- Die Sätze für U1 und U2 legt die Minijob-Zentrale fest. Sie können je nach Kasse und gewähltem Erstattungssatz abweichen. Hier stehen die Standardsätze der App.
 - Quelle: Minijob-Zentrale, Beiträge und Umlagen für Arbeitgeber (minijob-zentrale.de). Prüfe die aktuellen Sätze, bevor du zahlst.
 
-## Minijob Arbeitgeber Rechner: so entsteht die Summe
+## Minijob Arbeitgeber Rechner: So entstehen die Gesamtkosten
 
 1. Nimm den Bruttolohn für den Monat.
-2. Multipliziere den Lohn für jede Zeile mit dem Satz und runde auf den Cent (kaufmännisch).
-3. Addiere alle gerundeten Zeilen zu den Abgaben.
+2. Multipliziere den Lohn für jede Position mit dem Satz und runde auf den Cent (kaufmännisch).
+3. Addiere alle gerundeten Positionen zu den Abgaben.
 4. Gesamtkosten = Lohn + Abgaben.
 
-Jede Zeile wird einzeln gerundet, die Summe ist die Summe der gerundeten Zeilen.
+Jede Position wird einzeln gerundet, die Gesamtkosten sind die Summe der gerundeten Positionen.
 
 ## Minijob 603 Euro: Arbeitgeberkosten, gewerblich
 
-Der Lohn beträgt 603,00 Euro. Für die Unfallversicherung nehmen wir als Beispiel einen Satz von 1,50 % an. Deinen eigenen Satz nennt deine Berufsgenossenschaft.
+Der Lohn beträgt 603,00 €. Für die Unfallversicherung nehmen wir als Beispiel 1,50 % an. Deinen eigenen Satz nennt deine Berufsgenossenschaft.
 
-| Zeile | Rechnung | Betrag |
+| Position | Rechnung | Betrag |
 |---|---|---|
-| Rentenversicherung | 603,00 × 15,00 % | 90,45 Euro |
-| Krankenversicherung | 603,00 × 13,00 % | 78,39 Euro |
-| Pauschsteuer | 603,00 × 2,00 % | 12,06 Euro |
-| U1 | 603,00 × 0,80 % = 4,824 | 4,82 Euro |
-| U2 | 603,00 × 0,22 % = 1,3266 | 1,33 Euro |
-| Insolvenzgeldumlage | 603,00 × 0,15 % = 0,9045 | 0,90 Euro |
-| Unfallversicherung (Beispiel) | 603,00 × 1,50 % = 9,045 | 9,05 Euro |
-| **Abgaben** | | **197,00 Euro** |
-| **Gesamtkosten** | 603,00 + 197,00 | **800,00 Euro** |
+| Rente | 603,00 × 15,00 % | 90,45 € |
+| Krankenversicherung | 603,00 × 13,00 % | 78,39 € |
+| Pauschsteuer | 603,00 × 2,00 % | 12,06 € |
+| U1 | 603,00 × 0,80 % = 4,824 | 4,82 € |
+| U2 | 603,00 × 0,22 % = 1,3266 | 1,33 € |
+| Insolvenzgeldumlage | 603,00 × 0,15 % = 0,9045 | 0,90 € |
+| Unfallversicherung (Beispiel) | 603,00 × 1,50 % = 9,045 | 9,05 € |
+| **Abgaben** | | **197,00 €** |
+| **Gesamtkosten** | 603,00 + 197,00 | **800,00 €** |
 
-- Ohne Unfallversicherung betragen die Abgaben 187,95 Euro und die Gesamtkosten 790,95 Euro.
-- Mit dem Beispielsatz für die Unfallversicherung sind das etwa 32,7 % Aufschlag auf den Lohn.
+- Ohne Unfallversicherung betragen die Abgaben 187,95 € und die Gesamtkosten 790,95 €.
+- Mit dem Beispielsatz für die Unfallversicherung sind das rund 32,7 % Aufschlag auf den Lohn.
 
 ## Minijob 603 Euro: Arbeitgeberkosten, Privathaushalt
 
-Der Lohn beträgt 603,00 Euro. Der Satz der Unfallversicherung im Haushalt ist fest und liegt bei 1,60 %.
+Der Lohn beträgt 603,00 €. Der Satz für die Unfallversicherung liegt im Haushalt fest bei 1,60 %.
 
-| Zeile | Rechnung | Betrag |
+| Position | Rechnung | Betrag |
 |---|---|---|
-| Rentenversicherung | 603,00 × 5,00 % | 30,15 Euro |
-| Krankenversicherung | 603,00 × 5,00 % | 30,15 Euro |
-| Pauschsteuer | 603,00 × 2,00 % | 12,06 Euro |
-| U1 | 603,00 × 0,80 % | 4,82 Euro |
-| U2 | 603,00 × 0,22 % | 1,33 Euro |
-| Insolvenzgeldumlage | keine | 0,00 Euro |
-| Unfallversicherung | 603,00 × 1,60 % = 9,648 | 9,65 Euro |
-| **Abgaben** | | **88,16 Euro** |
-| **Gesamtkosten** | 603,00 + 88,16 | **691,16 Euro** |
+| Rente | 603,00 × 5,00 % | 30,15 € |
+| Krankenversicherung | 603,00 × 5,00 % | 30,15 € |
+| Pauschsteuer | 603,00 × 2,00 % | 12,06 € |
+| U1 | 603,00 × 0,80 % | 4,82 € |
+| U2 | 603,00 × 0,22 % | 1,33 € |
+| Insolvenzgeldumlage | keine | 0,00 € |
+| Unfallversicherung | 603,00 × 1,60 % = 9,648 | 9,65 € |
+| **Abgaben** | | **88,16 €** |
+| **Gesamtkosten** | 603,00 + 88,16 | **691,16 €** |
 
 ## Kosten im Vergleich
 
-Gesamtkosten bei 603,00 Euro Lohn (gewerblich mit dem Beispielsatz von 1,50 %):
+Gesamtkosten bei 603,00 € Lohn (gewerblich mit dem Beispielsatz von 1,50 %):
 
-- Gewerblich: 800,00 Euro
-- Haushalt: 691,16 Euro
-- Nur Lohn: 603,00 Euro
-- Im Haushalt sind die Gesamtkosten 108,84 Euro niedriger, vor allem weil Renten- und Krankenversicherung je 5 % statt 15 % und 13 % betragen.
+- Gewerblich: 800,00 €
+- Haushalt: 691,16 €
+- Nur Lohn: 603,00 €
+- Im Haushalt sind die Gesamtkosten 108,84 € niedriger, vor allem weil Rente und Krankenversicherung je 5 % statt 15 % und 13 % betragen.
 
-## Das zahlt der Minijobber
+## Was der Minijobber zahlt
 
-- Der Minijobber zahlt einen Rentenbeitrag, wenn er sich nicht befreien lässt: 3,6 % bei einem gewerblichen Arbeitgeber, 13,6 % im Privathaushalt.
-- Bei einem Monatslohn unter 175 Euro wird der Rentenbeitrag von einer Mindestbemessungsgrundlage von 175 Euro berechnet.
+- Der Minijobber zahlt einen Rentenanteil, wenn er sich nicht befreien lässt: 3,6 % bei einem gewerblichen Arbeitgeber, 13,6 % im Privathaushalt.
+- Bei einem Lohn unter 175 € im Monat wird der Rentenanteil von einer Mindestbasis von 175 € berechnet.
 
 ## Minijob Grenze 2026 und weitere Grenzen
 
-- Der Lohn selbst muss unter der Monatsgrenze bleiben: 603 Euro in 2026, 633 Euro in 2027 (vorläufig). Wie viele Stunden darin Platz haben, steht unter [Minijob maximale Stunden](../minijob-max-hours-per-month/).
-- Der Stundenlohn darf den Mindestlohn nicht unterschreiten: 13,90 Euro in 2026 und 14,60 Euro in 2027.
-- Die Abgaben kommen zum Lohn dazu und zählen nicht zur Grenze.
+- Der Lohn muss unter der Monatsgrenze bleiben: 603 € in 2026, 633 € in 2027 (vorläufig). Wie viele Stunden dazu passen, steht unter [Maximale Stunden im Minijob](../minijob-max-hours-per-month/).
+- Der Stundenlohn darf den Mindestlohn nicht unterschreiten: 13,90 € in 2026 und 14,60 € in 2027.
+- Die Abgaben kommen zum Lohn dazu und zählen nicht auf die Grenze.
 
-## Minijob Rechner für Arbeitgeber in der App
+## Minijob Arbeitgeber Rechner und Stundenliste in der App
 
-Der Offline German Minijob Calculator für Android hat einen Reiter für Arbeitgeber und eine Stundenliste für den Minijob:
+Der Offline German Minijob Calculator für Android hat einen Arbeitgeber-Tab und eine Minijob Stundenliste:
 
 - Wechsle zwischen gewerblichem Arbeitgeber und Privathaushalt.
-- Sieh jede Zeile einzeln: Rentenversicherung, Krankenversicherung, Pauschsteuer, U1, U2, Insolvenzgeldumlage und Unfallversicherung.
-- Trage den Satz der Unfallversicherung bei einem gewerblichen Arbeitgeber selbst ein.
+- Sieh jede Position einzeln: Rente, Krankenversicherung, Pauschsteuer, U1, U2, Insolvenzgeldumlage und Unfallversicherung.
+- Trage den Satz der Unfallversicherung bei gewerblichen Arbeitgebern selbst ein.
 - Lass dir die monatlichen Gesamtkosten des Minijobs anzeigen.
 
 Die App funktioniert offline und braucht kein Konto. Die Ergebnisse sind Schätzungen und keine Steuer- oder Rechtsberatung.

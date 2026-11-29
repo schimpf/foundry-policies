@@ -1,6 +1,6 @@
-# Schimpf: Minijob Rechner 2026
+# Minijob Rechner 2026: Grenze
 
-> Minijob Rechner 2026: Minijob Grenze, Stunden und Arbeitgeberkosten im Blick
+> Minijob Rechner 2026 mit Minijob Grenze und Minijob Arbeitgeberkosten
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-german-minijob-calculator/de/
@@ -13,23 +13,23 @@
 
 ## Über die App
 
-Der Minijob Rechner für Deutschland zeigt dir, wie viel du im Minijob verdienen darfst, wie viele Stunden das sind und was netto bei dir ankommt. Du gibst deinen Stundenlohn ein, den Rest rechnet die App. Auch Minijob Kosten für Arbeitgeber lassen sich damit ausrechnen.
+Der Minijob Rechner zeigt dir, wie viel du im Minijob in Deutschland verdienen darfst, wie viele Stunden das sind und was nach dem Rentenanteil bei dir ankommt. Du gibst deinen Stundenlohn ein, den Rest rechnet die App.
 
-Die Minijob Grenze 2026 liegt bei 603 Euro im Monat und 7.236 Euro im Jahr. Für 2027 sind die vorläufigen Werte enthalten (633 Euro im Monat). Die App wählt die Regeln nach dem Datum der Schicht, deshalb rechnet der Minijob Rechner 2027 mit den neuen Werten.
+Die Minijob Grenze 2026 liegt bei 603 Euro im Monat und 7.236 Euro im Jahr. Für 2027 sind die vorläufigen Werte enthalten (633 Euro im Monat). Die App wählt die Regeln nach dem Datum jeder Schicht, der Minijob Rechner 2027 passt sich also automatisch an.
 
-Rechner für Minijobber - Stundenlohn eingeben, dazu Stunden oder Verdienst pro Monat. Die App berechnet den anderen Wert. - Maximale Stunden im Minijob bei deinem Lohn, zum Beispiel 43 Std. 4 Min. bei 14,00 Euro pro Stunde. - Rentenbeitrag (3,6 % gewerblich, 13,6 % im Privathaushalt) und Netto, dazu ein Schalter, der zeigt, was sich bei einer Befreiung von der Rentenversicherung ändert. - Warnung, wenn dein Lohn unter dem Mindestlohn liegt (2026: 13,90 Euro pro Stunde).
+Minijob Rechner für Beschäftigte - Stundenlohn eingeben, dazu Stunden oder Verdienst pro Monat. Die App berechnet den anderen Wert. - Maximale Stunden im Minijob bei deinem Lohn, zum Beispiel 43 Std. 4 Min. bei 14,00 Euro pro Stunde. - Rentenanteil (3,6 % gewerblich, 13,6 % im Privathaushalt) und Netto, dazu ein Schalter für die Befreiung von der Rentenversicherung. - Warnung, wenn dein Lohn unter dem Mindestlohn des Regeljahres liegt (2026: 13,90 Euro pro Stunde).
 
-Arbeitgeberkosten - Der Minijob Arbeitgeber Rechner gilt für gewerbliche Arbeitgeber und für den Privathaushalt (Haushaltsscheck). - Jede Abgabe in einer eigenen Zeile: Rentenversicherung, Krankenversicherung, Pauschsteuer, U1, U2, Insolvenzgeldumlage und Unfallversicherung. - Die Minijob Arbeitgeberkosten pro Monat insgesamt, zum Beispiel bei 560 Euro Lohn. - Den Satz der Unfallversicherung trägst du bei gewerblichen Arbeitgebern selbst ein (laut Bescheid der Berufsgenossenschaft). Im Haushaltsscheck gilt fest 1,6 %.
+Minijob Arbeitgeberkosten - Der Minijob Arbeitgeber Rechner gilt für gewerbliche Arbeitgeber und für Privathaushalte (Haushaltsscheck). - Jede Abgabe in einer eigenen Zeile: Rentenversicherung, Krankenversicherung, Pauschsteuer, U1, U2, Insolvenzgeldumlage und Unfallversicherung. - Gesamtkosten pro Monat, zum Beispiel bei 560 Euro Lohn. - Den Satz der Unfallversicherung trägst du als gewerblicher Arbeitgeber laut Bescheid der Berufsgenossenschaft selbst ein. Beim Haushaltsscheck gilt fest 1,6 %.
 
-Stundenliste - Minijob Stunden Rechner mit Schichten aus Datum, Beginn, Ende und Pause. Nachtschichten zählen zum Starttag. - Restbetrag und Reststunden im laufenden Monat, bei jeder neuen Schicht aktualisiert. - Warnung, bevor eine Schicht die Monatsgrenze oder die Minijob Jahresgrenze überschreitet. - Lohnänderungen gelten ab ihrem Startdatum für die passenden Schichten.
+Minijob Stunden Rechner und Stundenliste - Schichten mit Datum, Beginn, Ende und Pause erfassen. Nachtschichten zählen zum Starttag. - Restbetrag und Reststunden im laufenden Monat, bei jeder neuen Schicht aktualisiert. - Warnung, bevor eine Schicht die Monatsgrenze oder die Minijob Jahresgrenze überschreitet. - Eine Lohnänderung gilt ab ihrem Startdatum für die passenden Schichten.
 
-Jahresübersicht - Deine Jahressumme gegen die Jahresgrenze von 7.236 Euro, Monat für Monat. - Bis zu 2 gelegentliche Überschreitungen pro Jahr markieren, jeweils bis zur Höhe einer Monatsgrenze. - Hinweise bei mehreren Minijobs und beim Übergang in den Midijob-Bereich. Die App erfasst nur einen Job.
+Jahresübersicht - Deine Jahressumme gegen die Jahresgrenze von 7.236 Euro, Monat für Monat. - Bis zu 2 gelegentliche Überschreitungen pro Jahr markieren, jeweils bis zur Höhe einer Monatsgrenze. - Hinweise bei mehreren Minijobs und bei Verdienst im Midijob-Bereich. Die App erfasst einen Job.
 
 Widget - Restbetrag für Monat und Jahr auf dem Startbildschirm. Ein Tipp öffnet die Stundenliste.
 
-Datenschutz - Die App hat keine Internetberechtigung, kein Konto und kein Tracking. Deine Daten bleiben auf dem Gerät. - Keine Google-Cloud-Sicherung. Aufs neue Handy kommen die Daten nur per Übertragung von Gerät zu Gerät. - Deutsch und Englisch, helles und dunkles Design, für Smartphone und Tablet, mit Screenreader-Unterstützung.
+Deine Daten - Kein Konto und keine Internetberechtigung. Schichten und Löhne bleiben auf deinem Handy. - Keine Google-Cloud-Sicherung. Auf ein neues Handy kommen die Daten nur per Übertragung von Gerät zu Gerät. - Deutsch und Englisch, helles und dunkles Design, Layouts für Smartphone und Tablet, Unterstützung für Screenreader.
 
-Hinweis: Alle Ergebnisse sind Schätzungen und keine Steuer- oder Rechtsberatung. Die Regeln werden mit App-Updates aktualisiert, die Werte für 2027 sind vorläufig.
+Alle Ergebnisse sind Schätzungen und keine Steuer- oder Rechtsberatung. Die Regeln werden mit App-Updates aktualisiert, die Werte für 2027 sind vorläufig.
 
 ## Screenshots
 
@@ -41,31 +41,27 @@ Hinweis: Alle Ergebnisse sind Schätzungen und keine Steuer- oder Rechtsberatung
 
 ## Ratgeber
 
-- [Minijob Arbeitgeberkosten 2026: Tabelle und Rechner](https://apps.schimpf.es/offline-german-minijob-calculator/de/minijob-employer-cost-table/index.md): Minijob Arbeitgeberkosten bei 603 Euro: Rentenversicherung, Krankenversicherung, Pauschsteuer, U1, U2 und Umlagen, gewerblich und Haushaltsscheck.
-- [Minijob maximale Stunden pro Monat 2026 und 2027](https://apps.schimpf.es/offline-german-minijob-calculator/de/minijob-max-hours-per-month/index.md): Minijob Stunden Rechner: maximale Stunden pro Monat bei deinem Lohn, Formel, Beispiel und Tabelle für die Minijob Grenze 603 Euro (2026) und 2027.
+- [Minijob Arbeitgeberkosten 2026: Tabelle und Rechner](https://apps.schimpf.es/offline-german-minijob-calculator/de/minijob-employer-cost-table/index.md): Minijob Arbeitgeberkosten bei 603 Euro: Rente, Krankenversicherung, Pauschsteuer, U1, U2 und Umlagen für Firmen und Haushaltsscheck, mit Beispielen.
+- [Minijob Stunden Rechner: Maximale Stunden 2026 und 2027](https://apps.schimpf.es/offline-german-minijob-calculator/de/minijob-max-hours-per-month/index.md): Minijob Stunden Rechner: maximale Stunden pro Monat bei deinem Stundenlohn, mit Formel, Beispiel und Tabelle für die Minijob Grenze 2026 (603 Euro).
 
 ## Häufige Fragen
 
-### Was berechnet der Minijob Rechner?
+### Was macht der Minijob Rechner?
 
-Er zeigt deine Minijob Grenze, die maximalen Stunden bei deinem Stundenlohn, den Rentenbeitrag und dein Netto. Dazu listet er die Arbeitgeberkosten Zeile für Zeile auf, für gewerbliche Arbeitgeber und den Privathaushalt (Haushaltsscheck).
+Er zeigt die Minijob Grenze für 2026 und 2027, die maximalen Stunden bei deinem Stundenlohn, den Rentenanteil und dein Netto. Dazu gibt es eine Tabelle der Arbeitgeberkosten, eine Minijob Stundenliste und eine Jahresübersicht gegen die Jahresgrenze.
 
-### Kann ich meine Schichten erfassen und die Jahresgrenze im Blick behalten?
+### Was macht er nicht?
 
-Ja. Du erfasst jede Schicht mit Datum, Beginn, Ende und Pause, und die App zeigt, was in diesem Monat und diesem Jahr noch übrig ist. Sie warnt, bevor eine Schicht oder die Jahressumme die Grenze überschreitet.
+Er erfasst nur einen Job und warnt bei mehreren Minijobs und im Midijob-Bereich, ohne sie zu berechnen. Er erstellt keine Lohnabrechnung, meldet nichts an und ist keine Steuer- oder Rechtsberatung, und die Werte für 2027 sind vorläufig.
 
-### Welche Jahre und Regeln nutzt die App?
+### Wo bleiben meine Daten?
 
-Sie enthält die Regeln für 2026 und 2027 und wählt sie nach dem Datum der Schicht. Die Werte für 2027 sind vorläufig, und die Regeln ändern sich nur mit App-Updates.
+Schichten und Löhne bleiben auf deinem Handy. Die App hat kein Konto und keine Internetberechtigung und ist nicht in der Google-Cloud-Sicherung, ein neues Handy bekommt die Daten also nur per Übertragung von Gerät zu Gerät.
 
-### Braucht die App Internet, und wo liegen meine Daten?
+### Muss ich etwas kaufen?
 
-Nein. Die App hat keine Internetberechtigung und kein Konto, und deine Daten bleiben auf dem Handy. Es gibt keine Google-Cloud-Sicherung, deshalb kommen die Daten nur per Übertragung von Gerät zu Gerät aufs neue Handy.
+Nein. Rechner, Arbeitgeberkosten, Stundenliste, Jahresübersicht und Widget funktionieren ohne Kauf, ohne Werbung und ohne Konto.
 
-### Was kann die App nicht?
+### Auf welchen Android-Versionen läuft die App?
 
-Sie erfasst nur einen Job und warnt bei mehreren Minijobs und im Midijob-Bereich, ohne sie zu berechnen. Sie erstellt keine Lohnabrechnungen oder Meldungen, und die Ergebnisse sind Schätzungen und keine Steuer- oder Rechtsberatung.
-
-### Kostet etwas extra, und welche Android-Versionen laufen?
-
-In der App braucht nichts einen Kauf, und sie hat keine Werbung. Sie läuft ab Android 10 auf Smartphone und Tablet, auf Deutsch und Englisch.
+Auf Android 10 (API 29) oder neuer, auf Smartphones und Tablets.

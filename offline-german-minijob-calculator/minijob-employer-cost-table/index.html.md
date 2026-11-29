@@ -1,9 +1,9 @@
-# Minijob Employer Cost Table and Calculator 2026
+# Minijob Employer Cost 2026: Table and Calculator
 
 > Minijob employer cost on 603 euro: pension, health, tax, U1, U2 and levies for commercial and household employers, with worked examples.
 
 - Web: https://apps.schimpf.es/offline-german-minijob-calculator/minijob-employer-cost-table/
-- App: Schimpf: Minijob Calculator, https://apps.schimpf.es/offline-german-minijob-calculator/index.md
+- App: Minijob Calculator: Hours Log, https://apps.schimpf.es/offline-german-minijob-calculator/index.md
 Besides the wage, an employer pays flat-rate contributions on every Minijob. This page is a Minijob employer calculator in table form. It lists each rate, explains how the total is built and gives a worked example with 603 EUR (Minijob 603 euro), the 2026 monthly limit.
 
 ## Minijob employer cost: rates table
@@ -89,7 +89,7 @@ Total cost on 603.00 EUR of pay (commercial uses the 1.50% example):
 - The hourly wage must not fall below the minimum wage: 13.90 EUR in 2026 and 14.60 EUR in 2027.
 - Contributions are on top of the pay and do not count toward the limit.
 
-## Minijob calculator for employers in the app
+## Minijob employer calculator and hours log in the app
 
 The Offline German Minijob Calculator for Android has an employer tab and a Minijob hours log:
 
@@ -98,4 +98,4 @@ The Offline German Minijob Calculator for Android has an employer tab and a Mini
 - Enter your accident insurance rate by hand for a commercial employer.
 - Get the total monthly cost of the Minijob.
 
-It works offline and needs no account. Results are estimates, not tax or legal advice.
+It works offline and needs no account. Results are estimates and no tax or legal advice.
