@@ -15,19 +15,55 @@
 
 Dieser PDF Leser Scanner liest, scannt und unterschreibt PDFs direkt auf dem Handy. Die App hat keine Internetberechtigung, kein Konto und keine Analyse-Tools. Ein Dokument verlässt dein Handy nur, wenn du es selbst teilst oder exportierst.
 
-PDFs lesen - PDF über die Dateiauswahl oder „Öffnen mit“ öffnen. Zugriff auf alle Dateien braucht die App nicht. - In voller Breite scrollen, auf Handy und Tablet, und an der zuletzt gelesenen Seite weitermachen. - Das Inhaltsverzeichnis nutzen, wenn das PDF eines hat. - Text in PDFs mit Textebene durchsuchen. - Nachtseiten kehren die Seitenfarben zum Lesen im Dunkeln um. - Passwortgeschützte PDFs ab Android 15 öffnen. - Die Liste der zuletzt geöffneten Dateien jederzeit löschen.
+Verfügbar auf Deutsch, Englisch und Spanisch. Scannen und der Pro-Kauf brauchen die Google Play-Dienste. PDFs lesen geht auch ohne sie.
 
-Dokumente scannen und als PDF speichern Mit Scan startet der Dokumentenscanner von Google ML Kit. Er erkennt die Seitenränder und schneidet zu. Dokumente scannen geht ohne Limit und ohne Wasserzeichen, und jedes gescannte PDF landet in deiner Bibliothek. - Jeden Scan als PDF in einer privaten Bibliothek auf dem Handy speichern. - Scans durchsuchen, sortieren und umbenennen, mit Vorschaubild der ersten Seite. - Seiten eines gespeicherten Scans hinzufügen oder löschen. - In einen beliebigen Ordner exportieren oder das PDF teilen.
+## Funktionen
 
-Pro - PDF durchsuchbar machen. Die Texterkennung (lateinisches Alphabet) läuft nach jedem Scan auf dem Handy, auch bei PDFs, die nur aus Bildern bestehen. - PDF Text markieren mit normalen PDF-Markierungen, die auch andere Reader anzeigen. - PDF unterschreiben mit einer Unterschrift, die du einmal zeichnest und dann auf der Seite platzierst und in der Größe anpasst. - Änderungen landen als Kopie in deiner Bibliothek. Die Originaldatei bleibt unverändert. Pro kaufst du in Google Play. Lesen, Scannen, Exportieren und Teilen gehen auch ohne Pro.
+### Pdfs lesen
 
-Privater PDF Leser Scanner ohne Cloud Die Bibliothek ist vom Android-Backup ausgeschlossen. Deine Unterschrift ist mit einem Schlüssel verschlüsselt, der das Handy nie verlässt. Nichts wird hochgeladen.
+- PDF über die Dateiauswahl oder „Öffnen mit“ öffnen. Zugriff auf alle Dateien braucht die App nicht.
+- In voller Breite scrollen, auf Handy und Tablet, und an der zuletzt gelesenen Seite weitermachen.
+- Das Inhaltsverzeichnis nutzen, wenn das PDF eines hat.
+- Text in PDFs mit Textebene durchsuchen.
+- Nachtseiten kehren die Seitenfarben zum Lesen im Dunkeln um.
+- Passwortgeschützte PDFs ab Android 15 öffnen.
+- Die Liste der zuletzt geöffneten Dateien jederzeit löschen.
 
-Widget für den Startbildschirm Zeigt deine letzten drei Scans oder geöffneten PDFs und hat einen Scan-Button.
+### Dokumente scannen und als pdf speichern
 
-Verfügbar auf Deutsch, Englisch und Spanisch.
+- Mit Scan startet der Dokumentenscanner von Google ML Kit. Er erkennt die Seitenränder und schneidet zu.
+- Dokumente scannen geht ohne Limit und ohne Wasserzeichen.
+- Jeden Scan als PDF in einer privaten Bibliothek auf dem Handy speichern.
+- Scans durchsuchen, sortieren und umbenennen, mit Vorschaubild der ersten Seite.
+- Seiten eines gespeicherten Scans hinzufügen oder löschen.
+- In einen beliebigen Ordner exportieren oder das PDF teilen.
 
-Scannen und der Pro-Kauf brauchen die Google Play-Dienste. PDFs lesen geht auch ohne sie.
+### Pdf durchsuchbar machen (PRO)
+
+- Die Texterkennung (lateinisches Alphabet) läuft nach jedem Scan auf dem Handy.
+- Sie funktioniert auch bei PDFs, die nur aus Bildern bestehen.
+
+### Pdf markieren und unterschreiben (PRO)
+
+- PDF Text markieren mit normalen PDF-Markierungen, die auch andere Reader anzeigen.
+- PDF unterschreiben mit einer Unterschrift, die du einmal zeichnest und dann auf der Seite platzierst und in der Größe anpasst.
+- Änderungen landen als Kopie in deiner Bibliothek. Die Originaldatei bleibt unverändert.
+
+### Pro kaufen
+
+- Pro kaufst du in Google Play.
+- Lesen, Scannen, Exportieren und Teilen gehen auch ohne Pro.
+
+### Privater pdf leser scanner ohne cloud
+
+- Die Bibliothek ist vom Android-Backup ausgeschlossen.
+- Deine Unterschrift ist mit einem Schlüssel verschlüsselt, der das Handy nie verlässt.
+- Nichts wird hochgeladen.
+
+### Widget für den startbildschirm
+
+- Zeigt deine letzten drei Scans oder geöffneten PDFs.
+- Hat einen Scan-Button.
 
 ## Screenshots
 

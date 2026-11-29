@@ -15,19 +15,56 @@
 
 This PDF reader scanner app keeps your files on your phone. It has no internet permission, no account and no analytics, so a document leaves the phone only when you share or export it yourself.
 
-Read PDFs - Open a PDF from the file picker or with "Open with". The app needs no access to all your files. - Scroll at full width on phones and tablets and pick up at the last page you read. - Use the table of contents when the PDF has one. - Search text in PDFs that have a text layer. - Turn on night pages to invert page colors for reading in the dark. - Open password-protected PDFs on Android 15 and newer. - Clear the recent files list whenever you want.
+Available in English, German and Spanish. Scanning and the Pro purchase need Google Play services. Reading PDFs works without them.
 
-Scan documents to PDF Tap Scan and the Google ML Kit document scanner finds the page edges and crops them. As a document scanner to PDF it has no scan limit and adds no watermark. - Save each scan as a PDF in a private library on your phone. - Search, sort and rename scans, with a thumbnail of the first page. - Add or delete pages in a saved scan. - Export to any folder or share the PDF.
+## Features
 
-Pro - Searchable PDF. Text recognition (Latin alphabet) runs on your phone after each scan and also works on PDFs that only contain images. - Highlight text with standard PDF highlights that other readers show too. - Sign PDF files with a signature you draw once, then place and resize on the page. You can scan and sign PDF documents in the same app. - Edits are saved as a copy in your library. The original file stays untouched. You buy Pro in Google Play. Reading, scanning, export and sharing work without it.
+### Read pdfs
 
-A private PDF reader and private document scanner The library is excluded from Android backup. Your signature is encrypted with a key that never leaves the phone. Nothing is uploaded.
+- Open a PDF from the file picker or with "Open with". The app needs no access to all your files.
+- Scroll at full width on phones and tablets and pick up at the last page you read.
+- Use the table of contents when the PDF has one.
+- Search text in PDFs that have a text layer.
+- Turn on night pages to invert page colors for reading in the dark.
+- Open password-protected PDFs on Android 15 and newer.
+- Clear the recent files list whenever you want.
 
-Home screen widget Shows your last three scans or opened PDFs and has a Scan button.
+### Scan documents to pdf
 
-Available in English, German and Spanish.
+- Tap Scan and the Google ML Kit document scanner finds the page edges and crops them.
+- As a document scanner to PDF it has no scan limit and adds no watermark.
+- Save each scan as a PDF in a private library on your phone.
+- Search, sort and rename scans, with a thumbnail of the first page.
+- Add or delete pages in a saved scan.
+- Export to any folder or share the PDF.
 
-Scanning and the Pro purchase need Google Play services. Reading PDFs works without them.
+### Searchable pdf (PRO)
+
+- Text recognition (Latin alphabet) runs on your phone after each scan.
+- It also works on PDFs that only contain images.
+
+### Highlight and sign pdf (PRO)
+
+- Highlight text with standard PDF highlights that other readers show too.
+- Sign PDF files with a signature you draw once, then place and resize on the page.
+- You can scan and sign PDF documents in the same app.
+- Edits are saved as a copy in your library. The original file stays untouched.
+
+### Buying pro
+
+- You buy Pro in Google Play.
+- Reading, scanning, export and sharing work without it.
+
+### Private pdf reader and document scanner
+
+- The library is excluded from Android backup.
+- Your signature is encrypted with a key that never leaves the phone.
+- Nothing is uploaded.
+
+### Home screen widget
+
+- Shows your last three scans or opened PDFs.
+- Has a Scan button.
 
 ## Screenshots
 

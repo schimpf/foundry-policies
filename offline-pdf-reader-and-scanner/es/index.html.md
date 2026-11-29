@@ -15,19 +15,56 @@
 
 Este lector PDF privado guarda tus archivos en el móvil. No tiene permiso de internet, ni cuenta, ni analíticas, así que un documento sale del teléfono solo si lo compartes o lo exportas tú.
 
-Leer PDF - Abre un PDF desde el selector de archivos o con "Abrir con". La app no necesita acceso a todos tus archivos. - Desplázate a todo el ancho en móviles y tablets y continúa en la última página que leíste. - Usa el índice cuando el PDF lo incluye. - Busca texto en PDF que tienen capa de texto. - Activa las páginas nocturnas para invertir los colores y leer a oscuras. - Abre PDF con contraseña en Android 15 y posterior. - Borra la lista de archivos recientes cuando quieras.
+Disponible en español, inglés y alemán. Escanear y la compra de Pro requieren los servicios de Google Play. Leer PDF funciona sin ellos.
 
-Escanear documentos a PDF Pulsa Escanear y el escáner de documentos de Google ML Kit detecta los bordes de la página y la recorta. Para escanear documentos no hay límite de escaneos ni marca de agua. - Guarda cada escaneo como PDF en una biblioteca privada del móvil. - Busca, ordena y renombra los escaneos, con miniatura de la primera página. - Añade o elimina páginas de un escaneo guardado. - Exporta a cualquier carpeta o comparte el PDF.
+## Funciones
 
-Pro - PDF con texto buscable. El reconocimiento de texto (alfabeto latino) se ejecuta en tu móvil tras cada escaneo y también funciona con PDF que solo contienen imágenes. - Resaltar texto PDF con resaltados estándar que otros lectores también muestran. - Firmar PDF con una firma que dibujas una vez y luego colocas y ajustas de tamaño en la página. - Los cambios se guardan como copia en tu biblioteca. El archivo original no se toca. Pro se compra en Google Play. Leer, escanear, exportar y compartir funcionan sin Pro.
+### Leer pdf
 
-Un lector y escáner PDF privado La biblioteca queda fuera de las copias de seguridad de Android. Tu firma se cifra con una clave que nunca sale del móvil. No se sube nada. Buscar texto en PDF, resaltar y firmar ocurre siempre en el propio móvil.
+- Abre un PDF desde el selector de archivos o con "Abrir con". La app no necesita acceso a todos tus archivos.
+- Desplázate a todo el ancho en móviles y tablets y continúa en la última página que leíste.
+- Usa el índice cuando el PDF lo incluye.
+- Busca texto en PDF que tienen capa de texto.
+- Activa las páginas nocturnas para invertir los colores y leer a oscuras.
+- Abre PDF con contraseña en Android 15 y posterior.
+- Borra la lista de archivos recientes cuando quieras.
 
-Widget para la pantalla de inicio Muestra tus tres últimos escaneos o PDF abiertos y tiene un botón para escanear.
+### Escanear documentos a pdf
 
-Disponible en español, inglés y alemán.
+- Pulsa Escanear y el escáner de documentos de Google ML Kit detecta los bordes de la página y la recorta.
+- Para escanear documentos no hay límite de escaneos ni marca de agua.
+- Guarda cada escaneo como PDF en una biblioteca privada del móvil.
+- Busca, ordena y renombra los escaneos, con miniatura de la primera página.
+- Añade o elimina páginas de un escaneo guardado.
+- Exporta a cualquier carpeta o comparte el PDF.
 
-Escanear y la compra de Pro requieren los servicios de Google Play. Leer PDF funciona sin ellos.
+### Pdf con texto buscable (PRO)
+
+- El reconocimiento de texto (alfabeto latino) se ejecuta en tu móvil tras cada escaneo.
+- También funciona con PDF que solo contienen imágenes.
+
+### Resaltar y firmar pdf (PRO)
+
+- Resaltar texto PDF con resaltados estándar que otros lectores también muestran.
+- Firmar PDF con una firma que dibujas una vez y luego colocas y ajustas de tamaño en la página.
+- Los cambios se guardan como copia en tu biblioteca. El archivo original no se toca.
+
+### Comprar pro
+
+- Pro se compra en Google Play.
+- Leer, escanear, exportar y compartir funcionan sin Pro.
+
+### Un lector y escáner pdf privado
+
+- La biblioteca queda fuera de las copias de seguridad de Android.
+- Tu firma se cifra con una clave que nunca sale del móvil.
+- No se sube nada.
+- Buscar texto en PDF, resaltar y firmar ocurre siempre en el propio móvil.
+
+### Widget para la pantalla de inicio
+
+- Muestra tus tres últimos escaneos o PDF abiertos.
+- Tiene un botón para escanear.
 
 ## Capturas
 
