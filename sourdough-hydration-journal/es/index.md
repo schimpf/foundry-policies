@@ -1,6 +1,6 @@
-# Diario de Masa Madre
+# Hidratación masa madre
 
-> Porcentajes del panadero, registro de masa madre y diario de horneado.
+> Hidratación masa madre, porcentajes del panadero y registro de alimentación
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/sourdough-hydration-journal/es/
@@ -13,109 +13,110 @@
 
 ## Acerca de la app
 
-Diario de Masa Madre es una herramienta de cocina para panaderos caseros. Incluye una calculadora de porcentajes del panadero, un registro de alimentación de la masa madre y un diario para cada hornada.
+Diario Masa Madre es una calculadora de hidratación, un diario de masa madre y un registro de alimentación de masa madre en una sola app. Introduces las harinas, el agua, la masa madre y la sal, y ves la hidratación de toda la masa, incluida la harina y el agua que lleva tu masa madre.
 
-Muchas calculadoras olvidan la harina y el agua que hay dentro de la masa madre. Esta las cuenta.
+Anotas cada alimentación con un toque, recibes un recordatorio cuando toca alimentar la masa madre y guardas notas y una puntuación de cada horneado. Todos los datos se quedan en tu móvil. La app está disponible en inglés y alemán.
 
 ## Funciones
 
-### Hidratación real y escalado
+### Calculadora de hidratación
 
-- Introduce tus harinas, el agua, la masa madre, la sal y los extras.
-- El desglose muestra masa total, harina total, agua total, hidratación real e hidratación de fórmula una junto a la otra, además de los porcentajes del panadero de cada ingrediente.
-- Si marcas un extra, como la leche, como "cuenta como agua", los números se ajustan.
-- Escala una receta a un peso objetivo de masa o de harina.
-- Puedes cambiar entre gramos y onzas cuando quieras.
+- Añade varias harinas (de fuerza, integral, centeno) más agua, masa madre, sal y extras como semillas.
+- La hidratación real cuenta la harina y el agua de tu masa madre. La hidratación de la fórmula aparece al lado.
+- Marca un extra como la leche o el yogur para que cuente como agua y los números se ajustan solos.
+- 400 g de harina de fuerza, 100 g de integral, 350 g de agua y 100 g de masa madre al 100 % dan una hidratación real del 72,7 %.
+
+### Porcentajes del panadero
+
+- Cada ingrediente muestra su porcentaje del panadero sobre la harina de la fórmula.
+- Escala una receta a un peso de masa o a un peso de harina y comprueba el factor antes de aplicarlo.
+- Cambia entre gramos y onzas.
+- Guarda tus mezclas como recetas. Sin Pro la app guarda 3 recetas.
+
+### Masa madre y recordatorios
+
+- Cada masa madre tiene un nombre, una hidratación y una proporción habitual. Sin Pro la app guarda 1 masa madre.
+- La pantalla de inicio muestra hace cuánto alimentaste cada masa madre y cuándo toca la próxima vez.
+- Programa un recordatorio para alimentar la masa madre cada 4 a 48 horas.
+- Un widget muestra la próxima alimentación y el temporizador de horneado en marcha.
 
 ### Registro de alimentación
 
-- Registra una alimentación con un toque. La app recuerda tu proporción habitual y el peso de la masa madre.
-- Puedes elegir 1:1:1, 1:2:2 o 1:5:5, o definir tu propia proporción.
-- Añade una nota y la hora a la que tu masa madre llegó a su punto máximo.
-- Recibe una notificación cuando toque alimentar, con el intervalo que elijas para cada masa madre.
+- Anota una alimentación con un toque. La app rellena tu proporción habitual y el último peso de masa madre.
+- Elige 1:1:1, 1:2:2 o 1:5:5, o define una proporción propia. Añade una nota y la hora en que la masa madre llegó a su punto máximo.
+- El registro de alimentación de masa madre se agrupa por día y muestra proporción, pesos y tiempo hasta el punto máximo.
 
-### Diario de horneado
+### Diario de horneado para cada pan
 
-- Empieza una hornada a partir de una receta. La app guarda una copia de la receta tal como se hizo, así que los cambios posteriores no alteran tu historial.
-- Anota los tiempos de fermentación en bloque, de fermentación final y de horneado.
-- Valora el pan de 1 a 5 y escribe notas.
+- Empieza un horneado desde una receta. El diario guarda una copia de esa receta, así que los cambios posteriores no alteran los horneados anteriores.
+- Marca el inicio y el final de la fermentación en bloque, el final del reposo y la hora de hornear.
+- Puntúa el pan de 1 a 5 y escribe notas.
+- Puedes registrar todos los horneados que quieras.
 
-### Temporizador y widget
+### Temporizador y modo cocina
 
-- Un temporizador a pantalla completa para autólisis, fermentación en bloque, fermentación final y horneado.
-- Sigue funcionando cuando sales de la app y tras reiniciar el teléfono. Los botones son grandes para manos con harina.
-- El widget de la pantalla de inicio muestra cuándo toca la próxima alimentación y cuándo termina el temporizador en marcha.
-- Un toque en el widget abre el registro rápido.
+- Un temporizador a pantalla completa con las etiquetas Autólisis, Bloque, Reposo final y Hornear.
+- Botones grandes suman o restan 5 minutos. Una notificación avisa del final, aunque hayas salido de la app.
+- El modo cocina agranda el texto y mantiene la pantalla encendida en la calculadora y el temporizador.
+- Funciona en móvil y tableta, en claro y oscuro.
 
-### Pensada para la cocina
+### Privacidad y copia de seguridad
 
-- El modo cocina usa un texto más grande y mantiene la pantalla encendida en la calculadora y en el temporizador.
-- Los temas claro y oscuro siguen el ajuste de tu teléfono.
-- Funciona en móviles y tabletas, con dos paneles en pantallas grandes.
-- Incluye etiquetas para lectores de pantalla.
-- La app está disponible en inglés y alemán.
+- Sin cuenta y sin seguimiento. La app no tiene permiso de internet.
+- Restaura una copia JSON cuando quieras. Tras tu confirmación, la restauración reemplaza todos los datos de la app.
+- La copia en la nube de Android está desactivada para tus datos, así que tú decides adónde van tus copias.
 
-### Tus datos
+### Funciones pro
 
-- No hay cuenta ni seguimiento.
-- La app no solicita el permiso de internet y tus datos se quedan en tu dispositivo.
-- La copia de seguridad en la nube de Android está desactivada, así que tú decides dónde guardar tus copias.
-- Puedes restaurar una copia JSON en cualquier momento.
-
-### Pro
-
-- Algunas funciones requieren Pro, una compra única dentro de la app.
-- Más de una masa madre y más de tres recetas guardadas.
-- Una foto por hornada.
-- Gráficos de intervalos de alimentación, tiempos de subida y valoración frente a hidratación.
-- Exportación de una copia completa en JSON y de registros en CSV.
-
-### Sin pro
-
-- La calculadora.
-- Una masa madre con todo su registro de alimentación.
-- Tres recetas y hornadas sin límite.
-- El temporizador, los recordatorios y el widget.
-- La restauración desde una copia.
+- Pro se compra dentro de la app. Añade masas madre y recetas sin límite.
+- Una foto por horneado, guardada en privado en tu móvil.
+- Gráficos de intervalos de alimentación, tiempos de subida y puntuación frente a hidratación.
+- Exporta una copia completa en JSON y registros en CSV.
 
 ## Capturas
 
-- [Screenshot 1](https://apps.schimpf.es/sourdough-hydration-journal/screen-1.png)
-- [Screenshot 2](https://apps.schimpf.es/sourdough-hydration-journal/screen-2.png)
-- [Screenshot 3](https://apps.schimpf.es/sourdough-hydration-journal/screen-3.png)
-- [Screenshot 4](https://apps.schimpf.es/sourdough-hydration-journal/screen-4.png)
-- [Screenshot 5](https://apps.schimpf.es/sourdough-hydration-journal/screen-5.png)
-- [Screenshot 6](https://apps.schimpf.es/sourdough-hydration-journal/screen-6.png)
-- [Screenshot 7](https://apps.schimpf.es/sourdough-hydration-journal/screen-7.png)
+- [Calculator](https://apps.schimpf.es/sourdough-hydration-journal/screen-1.png)
+- [Scale a recipe](https://apps.schimpf.es/sourdough-hydration-journal/screen-2.png)
+- [Saved recipes](https://apps.schimpf.es/sourdough-hydration-journal/screen-3.png)
+- [Starter feeding log](https://apps.schimpf.es/sourdough-hydration-journal/screen-4.png)
+- [Bake timer](https://apps.schimpf.es/sourdough-hydration-journal/screen-5.png)
+- [Bake journal](https://apps.schimpf.es/sourdough-hydration-journal/screen-6.png)
+- [Home overview](https://apps.schimpf.es/sourdough-hydration-journal/screen-7.png)
+
+## Calculadoras
+
+- [¿Cómo cambio la hidratación de mi masa madre sin cambiar la masa?](https://apps.schimpf.es/sourdough-hydration-journal/es/convert-sourdough-starter-hydration-calculator/index.md): Cambiar la hidratación de la masa madre sin cambiar la masa
+- [¿Qué hidratación tiene mi masa madre después de alimentarla?](https://apps.schimpf.es/sourdough-hydration-journal/es/starter-hydration-after-feeding-calculator/index.md): Hidratación de masa madre tras alimentarla: calculadora
+- [¿Cuánta agua necesito para mi hidratación objetivo?](https://apps.schimpf.es/sourdough-hydration-journal/es/water-for-target-sourdough-hydration-calculator/index.md): Calculadora de hidratación: agua para tu objetivo
 
 ## Guías
 
-- [Cómo escalar una receta de masa madre con porcentajes](https://apps.schimpf.es/sourdough-hydration-journal/es/scale-sourdough-recipe-bakers-percentage/index.md): Escala una receta de masa madre a un peso objetivo de masa o de harina. Un factor, un ejemplo con cuentas y por qué la hidratación no cambia.
-- [Tabla para alimentar masa madre (1:1:1, 1:2:2, 1:5:5)](https://apps.schimpf.es/sourdough-hydration-journal/es/sourdough-feeding-ratio-chart/index.md): Tabla de pesos de masa madre, harina y agua para alimentar en 1:1:1, 1:2:2 y 1:5:5, con ejemplos de cálculo y la fórmula de la hidratación.
-- [Calculadora de hidratación real de masa madre](https://apps.schimpf.es/sourdough-hydration-journal/es/true-hydration-calculator/index.md): Calcula la hidratación de tu masa madre contando la harina y el agua de la propia masa madre. Fórmula, ejemplo con cuentas y una calculadora.
+- [Porcentajes del panadero: escalar una receta de masa madre](https://apps.schimpf.es/sourdough-hydration-journal/es/scale-sourdough-recipe-bakers-percentage/index.md): Escala una receta de masa madre a un peso de masa o de harina con porcentajes del panadero. Un factor, ejemplos y la hidratación no cambia.
+- [Alimentar masa madre: tabla de 1:1:1, 1:2:2 y 1:5:5](https://apps.schimpf.es/sourdough-hydration-journal/es/sourdough-feeding-ratio-chart/index.md): Registro de alimentación de masa madre: tabla de pesos para 1:1:1, 1:2:2 y 1:5:5, con ejemplos y la fórmula de hidratación.
+- [Calculadora de hidratación real de masa madre](https://apps.schimpf.es/sourdough-hydration-journal/es/true-hydration-calculator/index.md): Calculadora de hidratación de masa madre con hidratación real, contando la harina y el agua de tu masa madre. Fórmula, ejemplo y calculadora.
 
 ## Preguntas frecuentes
 
 ### ¿Qué hace la app?
 
-Calcula los porcentajes del panadero y la hidratación real (con la harina y el agua de la masa madre incluidas) y escala una receta a un peso objetivo de masa o de harina. Además tiene un registro de alimentación con recordatorios, un diario de horneado con valoración de 1 a 5, un temporizador de cocina y un widget.
+Es una calculadora de hidratación, un diario de masa madre y un registro de alimentación de masa madre en una sola app. Introduces harinas, agua, masa madre y sal, anotas cada alimentación con un toque y guardas notas y una puntuación de 1 a 5 de cada horneado.
 
-### ¿Dónde se guardan mis datos?
+### ¿La calculadora de hidratación cuenta la harina y el agua de mi masa madre?
 
-Solo en tu teléfono. La app no tiene cuenta, anuncios, seguimiento ni permiso de internet. La copia de seguridad en la nube de Android está desactivada para los datos de la app, así que tú decides dónde guardar tus copias.
+Sí. La hidratación real cuenta la harina y el agua de la masa madre, y la hidratación de fórmula aparece al lado. 400 g de harina de fuerza, 100 g de integral, 350 g de agua y 100 g de masa madre al 100 % dan una hidratación real del 72,7 %.
 
-### ¿Qué funciones requieren una compra?
+### ¿Necesito una cuenta y dónde se guardan mis datos?
 
-Pro es una compra única dentro de la app, sin suscripción. Añade más de una masa madre, más de tres recetas guardadas, una foto por hornada, gráficos y la exportación en JSON y CSV. La calculadora, una masa madre con su registro completo, hornadas sin límite, el temporizador, los recordatorios, el widget y la restauración de una copia son gratis.
+No necesitas cuenta. La app no tiene permiso de internet, así que todos los datos se quedan en tu móvil y no hay seguimiento.
 
-### ¿Qué versiones de Android son compatibles?
+### ¿Qué es gratis y qué necesita Pro?
 
-Android 8.0 (API 26) y posteriores, en móviles y tabletas. La app está disponible en inglés y alemán.
+Es gratis la calculadora, 1 masa madre, el registro de alimentación, 3 recetas guardadas, horneados sin límite, el temporizador y la restauración de una copia. Pro es una compra única dentro de la app y añade masas madre y recetas sin límite, una foto por horneado, gráficos y exportación en JSON y CSV.
 
-### ¿Puedo hacer una copia de mis datos y pasarlos a un móvil nuevo?
+### ¿Puedo hacer una copia de seguridad o pasar mis datos a un móvil nuevo?
 
-Sí. Con Pro puedes exportar una copia completa en JSON y registros en CSV con el selector de archivos del sistema. Restaurar una copia JSON es gratis. Las fotos de las hornadas no van dentro del archivo JSON.
+Restaurar una copia JSON es gratis. Exportar una copia completa en JSON y los registros en CSV necesita Pro. La copia en la nube de Android está desactivada para los datos de la app, así que tú decides adónde van tus copias.
 
-### ¿Qué no hace la app?
+### ¿Qué versiones de Android e idiomas admite la app?
 
-No sincroniza datos entre dispositivos, no comparte recetas y no calcula costes. Puedes añadir una foto a cada hornada. El temporizador y los recordatorios funcionan en el propio teléfono.
+Funciona en Android 8.0 o superior, en móviles y tabletas. La app está disponible en inglés y alemán.

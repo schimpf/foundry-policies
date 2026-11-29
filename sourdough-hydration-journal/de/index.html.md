@@ -1,6 +1,6 @@
-# Sauerteig Hydrations-Journal
+# Sauerteig Rechner & Journal
 
-> Backprozente, Anstellgut-Protokoll und Backjournal für Sauerteig daheim.
+> Sauerteig Rechner mit echter Hydration, Anstellgut Tagebuch und Backtagebuch
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/sourdough-hydration-journal/de/
@@ -13,109 +13,110 @@
 
 ## Über die App
 
-Das Sauerteig Hydrations-Journal ist ein Küchenhelfer für Hobbybäcker. Es bietet einen Backprozente-Rechner, ein Fütterungsprotokoll für dein Anstellgut und ein Journal für jedes Brot.
+Sauerteig-Journal ist ein Sauerteig Rechner, ein Anstellgut Tagebuch und ein Backtagebuch in einer App. Du gibst Mehle, Wasser, Anstellgut und Salz ein und siehst die Hydration des ganzen Teigs, inklusive Mehl und Wasser im Anstellgut.
 
-Viele Rechner übersehen das Mehl und das Wasser im Anstellgut. Dieser zählt beides mit.
+Jede Fütterung trägst du mit einem Tipp ein. Eine Erinnerung meldet sich, wenn dein Anstellgut dran ist, und zu jedem Brot speicherst du Notizen und eine Bewertung. Alle Daten bleiben auf deinem Handy.
 
 ## Funktionen
 
-### Echte hydration und skalieren
+### Sauerteig rechner mit echter hydration
 
-- Gib Mehle, Wasser, Anstellgut, Salz und Zutaten ein.
-- Die Übersicht zeigt Teigmenge, Gesamtmehl, Gesamtwasser, echte Hydration und Formel-Hydration nebeneinander, dazu die Backprozente jeder Zutat.
-- Markierst du eine Zutat wie Milch als „zählt als Wasser“, passen sich die Werte an.
-- Skaliere ein Rezept auf ein Zielgewicht für den Teig oder für das Mehl.
-- Zwischen Gramm und Unzen kannst du jederzeit wechseln.
+- Mehrere Mehle (Weizenmehl, Vollkorn, Roggen) plus Wasser, Anstellgut, Salz und Zutaten wie Saaten.
+- Die echte Hydration zählt Mehl und Wasser im Anstellgut mit. Die Rezept-Hydration steht direkt daneben.
+- Eine Zutat wie Milch oder Joghurt lässt sich als Wasser mitzählen, dann passen sich alle Werte an.
+- 400 g Weizenmehl, 100 g Vollkorn, 350 g Wasser und 100 g Anstellgut mit 100 % Hydration ergeben 72,7 % echte Hydration.
 
-### Fütterungsprotokoll
+### Bäckerprozente rechner
 
-- Trage eine Fütterung mit einem Tipp ein. Die App merkt sich dein übliches Verhältnis und das Gewicht des Anstellguts.
-- Zur Wahl stehen 1:1:1, 1:2:2 und 1:5:5, oder du legst ein eigenes Verhältnis fest.
-- Ergänze eine Notiz und den Zeitpunkt, an dem das Anstellgut seinen Höhepunkt erreicht hat.
-- Eine Erinnerung meldet, wenn gefüttert werden muss, im Abstand, den du für jedes Anstellgut wählst.
+- Jede Zutat zeigt ihre Bäckerprozente, bezogen auf die Mehlmenge im Rezept.
+- Skaliere ein Rezept auf ein Teiggewicht oder ein Mehlgewicht und prüfe den Faktor, bevor du ihn übernimmst.
+- Wechsle zwischen Gramm und Unzen.
+- Speichere Ansätze als Rezepte. Ohne Pro behält die App 3 Rezepte.
 
-### Backjournal
+### Anstellgut verwalten
 
-- Starte einen Backvorgang aus einem Rezept. Die App speichert eine Kopie des Rezepts, sodass spätere Änderungen deinen Verlauf nicht verändern.
-- Halte die Zeiten für Stockgare, Stückgare und Backen fest.
-- Bewerte das Brot von 1 bis 5 und schreibe Notizen.
+- Jedes Anstellgut hat einen Namen, eine Hydration und ein Standardverhältnis. Ohne Pro behält die App 1 Anstellgut.
+- Der Startbildschirm zeigt, wie lange die letzte Fütterung her ist und wann die nächste ansteht.
+- Ein Widget zeigt die nächste Fütterung und den laufenden Backtimer.
 
-### Küchentimer und widget
+### Anstellgut füttern und erinnern
 
-- Ein Vollbild-Timer für Autolyse, Stockgare, Stückgare und Backen.
-- Er läuft weiter, wenn du die App verlässt, und auch nach einem Neustart. Die Tasten sind groß genug für mehlige Hände.
-- Das Widget für den Startbildschirm zeigt, wann die nächste Fütterung ansteht und wann der laufende Timer endet.
-- Ein Tipp auf das Widget öffnet das Schnellprotokoll.
+- Trag eine Fütterung mit einem Tipp ein. Die App füllt dein übliches Verhältnis und das letzte Anstellgut-Gewicht vor.
+- Wähle 1:1:1, 1:2:2 oder 1:5:5 oder stelle ein eigenes Verhältnis ein. Dazu eine Notiz und die Zeit, zu der das Anstellgut seinen Höhepunkt erreicht hat.
+- Stelle für jedes Anstellgut eine Erinnerung ein, alle 4 bis 48 Stunden.
+- Das Protokoll ist nach Tagen gegliedert und zeigt Verhältnis, Gewichte und Zeit bis zum Höhepunkt.
 
-### Für die küche gemacht
+### Backtagebuch für jedes brot
 
-- Der Küchenmodus nutzt größere Schrift und hält im Rechner und im Timer den Bildschirm an.
-- Helles und dunkles Design folgen deinem Telefon.
-- Smartphones und Tablets werden unterstützt, auf großen Displays mit zwei Spalten.
-- Beschriftungen für Screenreader sind enthalten.
-- Die App gibt es auf Deutsch und Englisch.
+- Starte ein Backen aus einem Rezept. Das Backtagebuch speichert eine Kopie des Rezepts, spätere Änderungen verändern alte Einträge nicht.
+- Trag Beginn der Stockgare, Ende der Stockgare, Ende der Stückgare und Backzeit ein.
+- Bewerte das Brot mit 1 bis 5 Sternen und schreib Notizen.
+- Du kannst beliebig viele Backvorgänge eintragen.
 
-### Deine daten
+### Küchen-timer und küchenmodus
 
-- Es gibt kein Konto und kein Tracking.
-- Die App fordert keine Internetberechtigung an, deine Daten bleiben auf deinem Gerät.
-- Das Android-Cloud-Backup ist ausgeschaltet, du entscheidest also selbst, wohin Sicherungen gehen.
-- Eine JSON-Sicherung kannst du jederzeit wiederherstellen.
+- Ein Vollbild-Timer mit den Bezeichnungen Autolyse, Stockgare, Stückgare und Backen.
+- Große Tasten fügen 5 Minuten hinzu oder ziehen sie ab. Eine Benachrichtigung meldet das Ende, auch wenn du die App verlassen hast.
+- Der Küchenmodus macht die Schrift größer und hält den Bildschirm im Rechner und im Timer an.
+- Läuft auf Handy und Tablet, hell und dunkel. Die App gibt es auf Deutsch und Englisch.
 
-### Pro
+### Datenschutz und backup
 
-- Einige Funktionen brauchen Pro, einen einmaligen In-App-Kauf.
-- Mehr als ein Anstellgut und mehr als drei gespeicherte Rezepte.
-- Ein Foto pro Backvorgang.
-- Diagramme für Fütterungsabstände, Aufgehzeiten und Bewertung im Verhältnis zur Hydration.
-- Export einer vollständigen JSON-Sicherung und von CSV-Protokollen.
+- Kein Konto und kein Tracking. Die App hat keine Internetberechtigung.
+- Ein JSON-Backup stellst du jederzeit wieder her. Nach deiner Bestätigung ersetzt die Wiederherstellung alle Daten in der App.
+- Das Android-Cloud-Backup ist für deine Daten aus, du bestimmst also, wohin deine Sicherungen gehen.
 
-### Ohne pro
+### Pro-funktionen
 
-- Der Rechner.
-- Ein Anstellgut mit vollständigem Fütterungsprotokoll.
-- Drei Rezepte und beliebig viele Backvorgänge.
-- Der Timer, Erinnerungen und das Widget.
-- Die Wiederherstellung aus einer Sicherung.
+- Pro kaufst du in der App. Es bringt unbegrenzt viele Anstellgut-Einträge und Rezepte.
+- Ein Foto pro Backen, privat auf deinem Handy gespeichert.
+- Diagramme für Fütterungsabstände, Aufgehzeiten und Bewertung im Vergleich zur Hydration.
+- Export als vollständiges JSON-Backup und als CSV-Protokoll.
 
 ## Screenshots
 
-- [Screenshot 1](https://apps.schimpf.es/sourdough-hydration-journal/screen-1.png)
-- [Screenshot 2](https://apps.schimpf.es/sourdough-hydration-journal/screen-2.png)
-- [Screenshot 3](https://apps.schimpf.es/sourdough-hydration-journal/screen-3.png)
-- [Screenshot 4](https://apps.schimpf.es/sourdough-hydration-journal/screen-4.png)
-- [Screenshot 5](https://apps.schimpf.es/sourdough-hydration-journal/screen-5.png)
-- [Screenshot 6](https://apps.schimpf.es/sourdough-hydration-journal/screen-6.png)
-- [Screenshot 7](https://apps.schimpf.es/sourdough-hydration-journal/screen-7.png)
+- [Calculator](https://apps.schimpf.es/sourdough-hydration-journal/screen-1.png)
+- [Scale a recipe](https://apps.schimpf.es/sourdough-hydration-journal/screen-2.png)
+- [Saved recipes](https://apps.schimpf.es/sourdough-hydration-journal/screen-3.png)
+- [Starter feeding log](https://apps.schimpf.es/sourdough-hydration-journal/screen-4.png)
+- [Bake timer](https://apps.schimpf.es/sourdough-hydration-journal/screen-5.png)
+- [Bake journal](https://apps.schimpf.es/sourdough-hydration-journal/screen-6.png)
+- [Home overview](https://apps.schimpf.es/sourdough-hydration-journal/screen-7.png)
+
+## Rechner
+
+- [Wie ändere ich die Hydration meines Anstellguts, ohne den Teig zu verändern?](https://apps.schimpf.es/sourdough-hydration-journal/de/convert-sourdough-starter-hydration-calculator/index.md): Sauerteig Rechner: Anstellgut Hydration umrechnen
+- [Welche Hydration hat mein Anstellgut nach dem Füttern?](https://apps.schimpf.es/sourdough-hydration-journal/de/starter-hydration-after-feeding-calculator/index.md): Anstellgut Rechner: Hydration nach dem Füttern
+- [Wie viel Wasser brauche ich für meine Ziel-Hydration?](https://apps.schimpf.es/sourdough-hydration-journal/de/water-for-target-sourdough-hydration-calculator/index.md): Sauerteig Hydration Rechner: Wasser für Ziel-Hydration
 
 ## Ratgeber
 
-- [Sauerteigrezept umrechnen mit Backprozenten](https://apps.schimpf.es/sourdough-hydration-journal/de/scale-sourdough-recipe-bakers-percentage/index.md): Sauerteigrezept auf ein Teig- oder Mehlgewicht umrechnen. Ein Faktor, ein Rechenbeispiel und der Grund, warum die Hydration gleich bleibt.
-- [Anstellgut füttern Tabelle (1:1:1, 1:2:2, 1:5:5)](https://apps.schimpf.es/sourdough-hydration-journal/de/sourdough-feeding-ratio-chart/index.md): Tabelle mit Gewichten für Anstellgut, Mehl und Wasser bei 1:1:1, 1:2:2 und 1:5:5, dazu Rechenbeispiele und die Formel für die Hydration.
-- [Sauerteig Hydration berechnen mit Anstellgut](https://apps.schimpf.es/sourdough-hydration-journal/de/true-hydration-calculator/index.md): Berechne die Hydration deines Sauerteigs inklusive Mehl und Wasser im Anstellgut. Formel, Rechenbeispiel und ein kleiner Rechner.
+- [Bäckerprozente Rechner: Sauerteig Rezept umrechnen](https://apps.schimpf.es/sourdough-hydration-journal/de/scale-sourdough-recipe-bakers-percentage/index.md): Mit Bäckerprozenten rechnest du ein Sauerteig-Rezept auf ein Teig- oder Mehlgewicht um. Ein Faktor, zwei Beispiele, gleiche Hydration.
+- [Anstellgut füttern: Tabelle für 1:1:1, 1:2:2, 1:5:5](https://apps.schimpf.es/sourdough-hydration-journal/de/sourdough-feeding-ratio-chart/index.md): Anstellgut füttern mit Tabelle: Gewichte von Anstellgut, Mehl und Wasser für 1:1:1, 1:2:2 und 1:5:5, mit Rechenbeispielen und Hydration-Formel.
+- [Sauerteig Hydration Rechner mit echter Hydration](https://apps.schimpf.es/sourdough-hydration-journal/de/true-hydration-calculator/index.md): Sauerteig Hydration Rechner für die echte Hydration inklusive Mehl und Wasser im Anstellgut. Formel, Rechenbeispiel und ein kleiner Rechner.
 
 ## Häufige Fragen
 
-### Was kann die App?
+### Was macht die App?
 
-Sie berechnet Backprozente und die echte Hydration (Mehl und Wasser im Anstellgut eingerechnet) und rechnet ein Rezept auf ein Zielgewicht für Teig oder Mehl um. Dazu gibt es ein Fütterungsprotokoll mit Erinnerungen, ein Backjournal mit Bewertung von 1 bis 5, einen Küchentimer und ein Widget.
+Sie ist ein Sauerteig Rechner, ein Anstellgut Tagebuch und ein Backtagebuch in einer App. Du gibst Mehle, Wasser, Anstellgut und Salz ein, trägst jede Fütterung mit einem Tipp ein und speicherst zu jedem Brot Notizen und eine Bewertung von 1 bis 5.
 
-### Wo werden meine Daten gespeichert?
+### Zählt der Hydration Rechner Mehl und Wasser im Anstellgut mit?
 
-Nur auf deinem Telefon. Die App hat kein Konto, keine Werbung, kein Tracking und keine Internetberechtigung. Das Android-Cloud-Backup ist für die App-Daten ausgeschaltet, du entscheidest also selbst, wohin Sicherungen gehen.
+Ja. Die echte Hydration zählt Mehl und Wasser im Anstellgut mit, die Formel-Hydration steht direkt daneben. 400 g Weizenmehl, 100 g Vollkorn, 350 g Wasser und 100 g Anstellgut mit 100 % ergeben 72,7 % echte Hydration.
 
-### Welche Funktionen kosten etwas?
+### Brauche ich ein Konto, und wo liegen meine Daten?
 
-Pro ist ein einmaliger In-App-Kauf ohne Abo. Es bringt mehr als ein Anstellgut, mehr als drei gespeicherte Rezepte, ein Foto pro Backvorgang, Diagramme und den Export als JSON und CSV. Rechner, ein Anstellgut mit vollständigem Fütterungsprotokoll, beliebig viele Backvorgänge, Timer, Erinnerungen, Widget und die Wiederherstellung einer Sicherung sind kostenlos.
+Du brauchst kein Konto. Die App hat keine Internetberechtigung, alle Daten bleiben auf deinem Handy, und es gibt kein Tracking.
 
-### Welche Android-Versionen werden unterstützt?
+### Was ist kostenlos und was braucht Pro?
 
-Android 8.0 (API 26) und neuer, auf Smartphones und Tablets. Die App gibt es auf Deutsch und Englisch.
+Kostenlos sind der Rechner, 1 Anstellgut, das Fütterungsprotokoll, 3 gespeicherte Rezepte, beliebig viele Backvorgänge, der Timer und die Wiederherstellung eines Backups. Pro ist ein einmaliger Kauf in der App und bringt unbegrenzt viele Anstellgut-Einträge und Rezepte, ein Foto pro Backen, Diagramme sowie JSON- und CSV-Export.
 
-### Kann ich meine Daten sichern und auf ein neues Telefon übertragen?
+### Kann ich meine Daten sichern oder auf ein neues Handy mitnehmen?
 
-Ja. Mit Pro exportierst du eine vollständige JSON-Sicherung und CSV-Protokolle über die Dateiauswahl des Systems. Eine JSON-Sicherung wiederherzustellen ist kostenlos. Fotos der Backvorgänge sind nicht in der JSON-Datei enthalten.
+Ein JSON-Backup stellst du kostenlos wieder her. Für den Export eines vollständigen JSON-Backups und der CSV-Protokolle brauchst du Pro. Das Android-Cloud-Backup ist für die Daten der App aus, du bestimmst also, wohin deine Sicherungen gehen.
 
-### Was kann die App nicht?
+### Welche Android-Versionen und Sprachen unterstützt die App?
 
-Sie gleicht keine Daten zwischen Geräten ab, teilt keine Rezepte und rechnet keine Kosten aus. Pro Backvorgang kannst du ein Foto anhängen. Timer und Erinnerungen laufen auf dem Telefon selbst.
+Sie läuft ab Android 8.0 auf Handys und Tablets. Die App gibt es auf Deutsch und Englisch.

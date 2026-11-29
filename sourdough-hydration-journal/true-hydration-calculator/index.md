@@ -1,9 +1,9 @@
-# Sourdough True Hydration Calculator With Starter
+# Sourdough Hydration Calculator With True Hydration
 
-> Work out sourdough hydration including the flour and water inside your starter. Formula, worked example and a small calculator.
+> Sourdough hydration calculator for true hydration, including the flour and water in your starter. Formula, worked example and a small calculator.
 
 - Web: https://apps.schimpf.es/sourdough-hydration-journal/true-hydration-calculator/
-- App: Sourdough Hydration Journal, https://apps.schimpf.es/sourdough-hydration-journal/index.md
+- App: Sourdough Journal: Hydration, https://apps.schimpf.es/sourdough-hydration-journal/index.md
 Most sourdough recipes give one hydration number. That number usually ignores the flour and water in the starter. If you want to know how wet your dough really is, you need the true hydration. This page shows the formula, a worked example and a calculator you can use right here.
 
 ## Formula hydration vs. true hydration
@@ -15,7 +15,7 @@ Both are expressed as a percentage of flour weight. That is the idea behind bake
 
 The two numbers differ because a starter is flour and water that have already been mixed and fed. A 100 g starter at 100 % hydration holds 50 g of flour and 50 g of water. Those 100 g go into the dough as well.
 
-## The steps
+## How to calculate sourdough hydration, step by step
 
 1. Find the flour in the starter: starter flour = starter weight / (1 + starter hydration / 100).
 2. Find the water in the starter: starter water = starter weight - starter flour.
@@ -47,7 +47,7 @@ True hydration.
 
 Total dough weight is 500 + 350 + 100 + 10 = 960 g. The salt is part of neither the flour nor the water, so it only adds to dough weight.
 
-### Baker's percentages for the same loaf
+### Baker's percentages for the same loaf (baker's percentage calculator)
 
 Baker's percentages use the recipe flour (500 g) as the base:
 
@@ -74,7 +74,7 @@ The recipe list looks identical, and formula hydration is still 70.0 %. The doug
 
 Milk, buttermilk and similar liquids are mostly water. If you want them in the total, add them to the water side. In the calculator below, use the milk field. The weight is added to total water and to total dough weight. Eggs, oil and honey are different, so leave them out of that field unless you want to treat them as water yourself.
 
-## Calculator
+## Sourdough hydration calculator
 
 An interactive calculator is on the web page: https://apps.schimpf.es/sourdough-hydration-journal/true-hydration-calculator/
 
@@ -94,6 +94,6 @@ Then both numbers match. Set the starter weight to 0.
 
 No. Salt is a percentage of flour like the other ingredients, but it is neither flour nor water.
 
-## Do the math in the kitchen
+## Sourdough starter tracker and journal with a hydration calculator
 
-Sourdough Hydration Journal is an Android app that does this calculation as you type. You enter your flours, water, starter, salt and extras. The breakdown shows total dough, total flour, total water, true hydration and formula hydration side by side, with baker's percentages for each ingredient. You can mark an extra such as milk as "counts as water", switch between grams and ounces, and save the setup as a recipe. The app works offline.
+Sourdough Hydration Journal is an Android app that is a sourdough hydration calculator, starter tracker and sourdough journal in one. It does this calculation as you type. You enter your flours, water, starter, salt and extras. The breakdown shows total dough, total flour, total water, true hydration and formula hydration side by side, with baker's percentages for each ingredient. You can mark an extra such as milk as "counts as water", switch between grams and ounces, and save the setup as a recipe. The app works offline.

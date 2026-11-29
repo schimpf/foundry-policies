@@ -1,6 +1,6 @@
-# Sourdough Hydration Journal
+# Sourdough Journal: Hydration
 
-> Baker's percentages, starter feeding log and bake journal for home sourdough.
+> Sourdough hydration calculator, sourdough starter tracker, sourdough journal
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/sourdough-hydration-journal/
@@ -13,109 +13,110 @@
 
 ## About
 
-Sourdough Hydration Journal is a kitchen tool for home bakers. It has a baker's percentage calculator, a starter feeding log and a journal for every bake.
+Sourdough Journal is a sourdough hydration calculator, a sourdough starter tracker and a sourdough journal in one app. Enter your flours, water, starter and salt, and see the hydration of the whole dough, including the flour and water inside your starter.
 
-Many calculators ignore the flour and water inside the starter. This one counts them.
+Log every feeding with one tap, get a reminder when your starter is due, and keep notes and a rating for each bake. Everything stays on your phone.
 
 ## Features
 
-### True hydration and scaling
+### Sourdough hydration calculator
 
-- Enter your flours, water, starter, salt and extras.
-- The breakdown shows total dough, total flour, total water, true hydration and formula hydration side by side, plus baker's percentages for each ingredient.
-- Mark an extra such as milk as "counts as water" and the numbers follow.
-- Scale a recipe to a target dough weight or a target flour weight.
-- Switch between grams and ounces at any time.
+- Add several flours (bread flour, whole wheat, rye) plus water, starter, salt and extras such as seeds.
+- True hydration counts the flour and water inside your starter. Formula hydration is shown next to it.
+- Mark an extra like milk or yogurt as "counts as water" and the numbers follow.
+- 400 g bread flour, 100 g whole wheat, 350 g water and 100 g starter at 100 % give 72.7 % true hydration.
 
-### Starter feeding log
+### Baker's percentage calculator
 
-- Log a feeding with one tap. The app remembers your usual ratio and starter weight.
-- Presets are 1:1:1, 1:2:2 and 1:5:5, or you can set your own ratio.
-- Add a note and the time your starter peaked.
-- Get a feeding reminder notification at the interval you choose for each starter.
+- Every ingredient shows its baker's percentage against the formula flour.
+- Scale a recipe to a target dough weight or a target flour weight and check the factor before you apply it.
+- Switch between grams and ounces.
+- Save setups as recipes. Without Pro the app keeps 3 recipes.
 
-### Bake journal
+### Sourdough starter tracker
 
-- Start a bake from a recipe. The app keeps a copy of the recipe as baked, so later edits do not change your history.
-- Mark bulk, proof and bake times.
+- Give each starter a name, a hydration and a default ratio. Without Pro the app keeps 1 starter.
+- The home screen shows how long ago each starter was fed and when the next feeding is due.
+- A home-screen widget shows the next feeding and the running bake timer.
+
+### Starter feeding log and reminders
+
+- Log a feeding with one tap. The app fills in your usual ratio and the last starter weight.
+- Choose 1:1:1, 1:2:2 or 1:5:5, or set a custom ratio. Add a note and the time the starter peaked.
+- Set a sourdough feeding reminder for each starter, every 4 to 48 hours.
+- The log is grouped by day and shows ratio, weights and rise time to peak.
+
+### Sourdough journal for every bake
+
+- Start a bake from a recipe. The journal keeps a copy of that recipe, so later edits never change old bakes.
+- Mark bulk start, bulk end, proof end and baking time.
 - Rate the loaf from 1 to 5 and write notes.
+- Log as many bakes as you like.
 
-### Kitchen timer and widget
+### Kitchen timer and kitchen mode
 
-- A full-screen timer for autolyse, bulk, final proof and bake.
-- It keeps running when you leave the app and after a restart. Buttons are large for floury hands.
-- The home-screen widget shows when the next feeding is due and when the running timer ends.
-- One tap on the widget opens the quick log.
+- A full-screen timer with the labels Autolyse, Bulk, Final proof and Bake.
+- Large buttons add or remove 5 minutes. A notification rings when the timer ends, even if you left the app.
+- Kitchen mode makes text bigger and keeps the screen on in the calculator and timer.
+- Works on phones and tablets, in light and dark. The app is available in English and German.
 
-### Made for the kitchen
+### Backup and privacy
 
-- Kitchen mode uses bigger text and keeps the screen on in the calculator and timer.
-- Light and dark themes follow your phone.
-- Phones and tablets are supported, with a two-pane layout on large screens.
-- Screen reader labels are included.
-- The app is available in English and German.
+- No account and no tracking. The app has no internet permission.
+- Restore a JSON backup at any time. Restoring replaces all data in the app after you confirm.
+- Android cloud backup is off for your data, so you choose where your backups go.
 
-### Your data
+### Pro features
 
-- There is no account and no tracking.
-- The app does not request the internet permission, and your data stays on your device.
-- Android cloud backup is turned off, so you decide where backups go.
-- You can restore a JSON backup at any time.
-
-### Pro
-
-- Some features need Pro, a one-time in-app purchase.
-- More than one starter and more than three saved recipes.
-- One photo per bake.
-- Charts for feeding intervals, rise times and rating against hydration.
-- Export of a full JSON backup and CSV logs.
-
-### Without pro
-
-- The calculator.
-- One starter with its full feeding log.
-- Three recipes and any number of bakes.
-- The timer, reminders and the widget.
-- Restore from backup.
+- Pro is bought inside the app. It adds unlimited starters and unlimited recipes.
+- One photo per bake, stored privately on your phone.
+- Charts for feeding intervals, rise times and bake rating against hydration.
+- Export a full JSON backup and CSV logs.
 
 ## Screenshots
 
-- [Screenshot 1](https://apps.schimpf.es/sourdough-hydration-journal/screen-1.png)
-- [Screenshot 2](https://apps.schimpf.es/sourdough-hydration-journal/screen-2.png)
-- [Screenshot 3](https://apps.schimpf.es/sourdough-hydration-journal/screen-3.png)
-- [Screenshot 4](https://apps.schimpf.es/sourdough-hydration-journal/screen-4.png)
-- [Screenshot 5](https://apps.schimpf.es/sourdough-hydration-journal/screen-5.png)
-- [Screenshot 6](https://apps.schimpf.es/sourdough-hydration-journal/screen-6.png)
-- [Screenshot 7](https://apps.schimpf.es/sourdough-hydration-journal/screen-7.png)
+- [Calculator](https://apps.schimpf.es/sourdough-hydration-journal/screen-1.png)
+- [Scale a recipe](https://apps.schimpf.es/sourdough-hydration-journal/screen-2.png)
+- [Saved recipes](https://apps.schimpf.es/sourdough-hydration-journal/screen-3.png)
+- [Starter feeding log](https://apps.schimpf.es/sourdough-hydration-journal/screen-4.png)
+- [Bake timer](https://apps.schimpf.es/sourdough-hydration-journal/screen-5.png)
+- [Bake journal](https://apps.schimpf.es/sourdough-hydration-journal/screen-6.png)
+- [Home overview](https://apps.schimpf.es/sourdough-hydration-journal/screen-7.png)
+
+## Calculators
+
+- [How do I change my starter's hydration without changing the dough?](https://apps.schimpf.es/sourdough-hydration-journal/convert-sourdough-starter-hydration-calculator/index.md): Swap Sourdough Starter Hydration Without Changing Dough
+- [What is my starter's hydration after I feed it?](https://apps.schimpf.es/sourdough-hydration-journal/starter-hydration-after-feeding-calculator/index.md): Sourdough Starter Hydration Calculator After Feeding
+- [How much water do I need for my target hydration?](https://apps.schimpf.es/sourdough-hydration-journal/water-for-target-sourdough-hydration-calculator/index.md): Sourdough Hydration Calculator: Water for Target %
 
 ## Guides
 
-- [How to Scale a Sourdough Recipe With Baker's Percentages](https://apps.schimpf.es/sourdough-hydration-journal/scale-sourdough-recipe-bakers-percentage/index.md): Scale a sourdough recipe to a target dough or flour weight. One factor, a worked example, and why hydration stays the same.
-- [Sourdough Starter Feeding Ratio Chart (1:1:1, 1:2:2, 1:5:5)](https://apps.schimpf.es/sourdough-hydration-journal/sourdough-feeding-ratio-chart/index.md): Chart of starter, flour and water weights for 1:1:1, 1:2:2 and 1:5:5 feedings, with a worked example and the hydration formula.
-- [Sourdough True Hydration Calculator With Starter](https://apps.schimpf.es/sourdough-hydration-journal/true-hydration-calculator/index.md): Work out sourdough hydration including the flour and water inside your starter. Formula, worked example and a small calculator.
+- [Baker's Percentage Calculator: Scale a Sourdough Recipe](https://apps.schimpf.es/sourdough-hydration-journal/scale-sourdough-recipe-bakers-percentage/index.md): Use baker's percentages to scale a sourdough recipe to a target dough or flour weight. One factor, worked examples, and hydration stays the same.
+- [Sourdough Starter Feeding Chart: 1:1:1, 1:2:2, 1:5:5](https://apps.schimpf.es/sourdough-hydration-journal/sourdough-feeding-ratio-chart/index.md): Starter feeding log chart of starter, flour and water weights for 1:1:1, 1:2:2 and 1:5:5 feedings, with worked examples and the hydration formula.
+- [Sourdough Hydration Calculator With True Hydration](https://apps.schimpf.es/sourdough-hydration-journal/true-hydration-calculator/index.md): Sourdough hydration calculator for true hydration, including the flour and water in your starter. Formula, worked example and a small calculator.
 
 ## Questions and answers
 
 ### What does the app do?
 
-It calculates baker's percentages and true hydration (starter flour and water included), and scales a recipe to a target dough or flour weight. It also has a starter feeding log with reminders, a bake journal with a 1 to 5 rating, a kitchen timer and a home-screen widget.
+It is a sourdough hydration calculator, a sourdough starter tracker and a sourdough journal. You enter flours, water, starter and salt, log each feeding with one tap, and keep notes and a 1 to 5 rating for every bake.
 
-### Where is my data stored?
+### Does the hydration calculator count the flour and water in my starter?
 
-Only on your phone. The app has no account, no ads, no tracking and no internet permission. Android cloud backup is turned off for the app data, so you decide where backups go.
+Yes. True hydration counts the flour and water inside the starter, and formula hydration is shown next to it. 400 g bread flour, 100 g whole wheat, 350 g water and 100 g starter at 100 % give 72.7 % true hydration.
 
-### Which features need a purchase?
+### Do I need an account, and where is my data stored?
 
-Pro is a one-time in-app purchase with no subscription. It adds more than one starter, more than three saved recipes, one photo per bake, charts and export of JSON and CSV files. The calculator, one starter with its full feeding log, any number of bakes, the timer, reminders, the widget and restoring a backup are free.
+No account is needed. The app has no internet permission, so everything stays on your phone and nothing is tracked.
 
-### Which Android versions are supported?
+### What is free and what needs Pro?
 
-Android 8.0 (API 26) and newer, on phones and tablets. The app is available in English and German.
+Free covers the calculator, 1 starter, the feeding log, 3 saved recipes, unlimited bakes, the timer and restoring a backup. Pro is a one-time purchase inside the app that adds unlimited starters and recipes, one photo per bake, charts and JSON and CSV export.
 
-### Can I back up my data and move it to a new phone?
+### Can I back up my data or move it to a new phone?
 
-Yes. Pro can export a full JSON backup and CSV logs through the system file picker. Restoring a JSON backup is free. Bake photos are not part of the JSON file.
+Restoring a JSON backup is free. Exporting a full JSON backup and CSV logs needs Pro. Android cloud backup is off for the app's data, so you choose where your backups go.
 
-### What does the app not do?
+### Which Android versions and languages does it support?
 
-It does not sync between devices, share recipes or calculate costs. You can attach one photo to each bake. The timer and reminders run on the phone itself.
+It runs on Android 8.0 and newer, on phones and tablets. The app is available in English and German.

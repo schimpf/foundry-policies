@@ -1,9 +1,9 @@
-# Sourdough Starter Feeding Ratio Chart (1:1:1, 1:2:2, 1:5:5)
+# Sourdough Starter Feeding Chart: 1:1:1, 1:2:2, 1:5:5
 
-> Chart of starter, flour and water weights for 1:1:1, 1:2:2 and 1:5:5 feedings, with a worked example and the hydration formula.
+> Starter feeding log chart of starter, flour and water weights for 1:1:1, 1:2:2 and 1:5:5 feedings, with worked examples and the hydration formula.
 
 - Web: https://apps.schimpf.es/sourdough-hydration-journal/sourdough-feeding-ratio-chart/
-- App: Sourdough Hydration Journal, https://apps.schimpf.es/sourdough-hydration-journal/index.md
+- App: Sourdough Journal: Hydration, https://apps.schimpf.es/sourdough-hydration-journal/index.md
 A feeding ratio tells you how much flour and water to add for each part of starter. It is written starter : flour : water. This page has a chart of the three common ratios, the formula behind it and a worked example for a stiffer or wetter feed.
 
 ## How to read a ratio
@@ -78,6 +78,6 @@ The ratio sets how much fresh flour each bit of starter gets, so it changes how 
 
 Exact timing depends on your flour, your kitchen temperature and your starter. Log your own peak times to see what a ratio does in your kitchen.
 
-## Keep track of your feedings
+## Sourdough feeding tracker and feeding reminder
 
-Sourdough Hydration Journal is an Android app with a feeding log built around these ratios. One tap logs a feeding. The presets are 1:1:1, 1:2:2 and 1:5:5, and you can set your own ratio. You can add a note and the time your starter peaked. The app remembers your usual ratio and starter weight, and can send a reminder at the interval you choose for each starter. It works offline and needs no account.
+Sourdough Hydration Journal is an Android app: a sourdough starter tracker, sourdough journal and hydration calculator with a starter feeding log built around these ratios. One tap logs a feeding. The presets are 1:1:1, 1:2:2 and 1:5:5, and you can set your own ratio. You can add a note and the time your starter peaked. The app remembers your usual ratio and starter weight, and can send a sourdough feeding reminder at the interval you choose for each starter. It works offline and needs no account.
