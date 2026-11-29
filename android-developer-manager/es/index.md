@@ -17,23 +17,59 @@ Estadísticas Play Console de todas tus apps en una sola pantalla. Inicia sesió
 
 Developer Manager es un panel para desarrolladores Android que trabajan solos y tienen apps de pago o productos integrados en Google Play. Es un panel de ingresos de Google Play y de ventas de apps Android. La app solo lee informes y no cambia nada en tu cuenta.
 
-Resumen de la cartera - Ingresos netos de hoy, instalaciones de hoy e ingresos netos de los últimos 30 días, comparados con la media de 7 días. - Todas las apps en una lista, ordenada por ingresos o por instalaciones. - Tasa de fallos y tasa de ANR junto a cada app, con una marca cuando un valor supera el límite.
+## Funciones
 
-Detalle de cada app - Instalaciones de 7, 30 o 90 días, comparadas con el periodo anterior. - Ventas, reembolsos e ingresos netos en gráficos y en una lista diaria. - Tasa de fallos y de ANR de Play Vitals, medidas contra los límites de Play.
+### Resumen de la cartera
 
-Ingresos de mis apps en tu moneda Cada venta se convierte, después de impuestos y de la comisión de Google, al tipo de cambio de referencia del Banco Central Europeo del día de la venta. La moneda parte de la configuración de tu móvil y puedes cambiarla. Los ingresos de Google Play que ves son netos, después de la comisión.
+- Ingresos netos de hoy, instalaciones de hoy e ingresos netos de los últimos 30 días, comparados con la media de 7 días.
+- Todas las apps en una lista, ordenada por ingresos o por instalaciones.
+- Tasa de fallos y tasa de ANR junto a cada app, con una marca cuando un valor supera el límite.
 
-Alertas sin spam - Alertas de ventas: recibes un aviso cuando las instalaciones o los ingresos superan la media de 7 días en el porcentaje que elijas (de 10 a 500 por ciento). El tiempo de espera entre avisos va de 1 a 72 horas. - Alertas de fallos y tasa de ANR: pones tus propios límites. Por defecto se usan los límites de Play, 1,09 por ciento para fallos y 0,47 por ciento para ANR. - Resumen: una notificación cada hora o cada día, a la hora que elijas. Las alertas de ventas y las alertas de fallos de una sincronización llegan agrupadas en un solo aviso.
+### Detalle de cada app
 
-Widget de ingresos Ingresos netos e instalaciones de hoy, en tamaños 2x2 y 4x2. Cualquiera que vea tu pantalla de inicio puede ver los importes del widget. Las notificaciones ocultan los importes en la pantalla de bloqueo.
+- Instalaciones de 7, 30 o 90 días, comparadas con el periodo anterior.
+- Ventas, reembolsos e ingresos netos en gráficos y en una lista diaria.
+- Tasa de fallos y de ANR de Play Vitals, medidas contra los límites de Play.
 
-Datos y privacidad - Los informes, los ajustes y los tokens de sesión se quedan en tu dispositivo. La base de datos y los tokens van cifrados. - Sin analíticas, sin cuenta con el desarrollador y sin servidor. - Los últimos dos años se guardan por día y los datos más antiguos como totales mensuales. - En Ajustes, "Cerrar sesión y borrar datos locales" revoca el acceso de Google y borra todo del dispositivo.
+### Ingresos de mis apps en tu moneda
 
-Configuración Inicia sesión con la cuenta de Google que puede descargar informes masivos en Play Console. La app encuentra tu bucket de informes, importa el historial y sincroniza cada hora. Google actualiza los informes más o menos una vez al día, así que las cifras de hoy pueden estar incompletas hasta el siguiente informe. El widget y el resumen muestran tus estadísticas de desarrollador e ingresos sin abrir la app.
+- Cada venta se convierte, después de impuestos y de la comisión de Google, al tipo de cambio de referencia del Banco Central Europeo del día de la venta.
+- La moneda parte de la configuración de tu móvil y puedes cambiarla.
+- Los ingresos de Google Play que ves son netos, después de la comisión.
 
-Compra Developer Manager es una app de pago. Todas las funciones requieren la compra. Las instalaciones desde Google Play pasan la comprobación de licencia. No hay modo de demostración.
+### Alertas sin spam
 
-Funciona en móviles y tablets, en tema claro y oscuro, con etiquetas para lectores de pantalla y zonas táctiles grandes.
+- Alertas de ventas: recibes un aviso cuando las instalaciones o los ingresos superan la media de 7 días en el porcentaje que elijas (de 10 a 500 por ciento). El tiempo de espera entre avisos va de 1 a 72 horas.
+- En las alertas de fallos y tasa de ANR pones tus propios límites. Por defecto se usan los límites de Play, 1,09 por ciento para fallos y 0,47 por ciento para ANR.
+- El resumen es una notificación cada hora o cada día, a la hora que elijas.
+- Las alertas de ventas y las alertas de fallos de una sincronización llegan agrupadas en un solo aviso.
+
+### Widget de ingresos
+
+- Ingresos netos e instalaciones de hoy, en tamaños 2x2 y 4x2.
+- El widget y el resumen muestran tus estadísticas de desarrollador e ingresos sin abrir la app.
+- Cualquiera que vea tu pantalla de inicio puede ver los importes del widget.
+- Las notificaciones ocultan los importes en la pantalla de bloqueo.
+
+### Datos y privacidad
+
+- Los informes, los ajustes y los tokens de sesión se quedan en tu dispositivo. La base de datos y los tokens van cifrados.
+- Sin analíticas, sin cuenta con el desarrollador y sin servidor.
+- Los últimos dos años se guardan por día y los datos más antiguos como totales mensuales.
+- En Ajustes, "Cerrar sesión y borrar datos locales" revoca el acceso de Google y borra todo del dispositivo.
+
+### Configuración
+
+- Inicia sesión con la cuenta de Google que puede descargar informes masivos en Play Console.
+- La app encuentra tu bucket de informes, importa el historial y sincroniza cada hora.
+- Google actualiza los informes más o menos una vez al día, así que las cifras de hoy pueden estar incompletas hasta el siguiente informe.
+
+### Compra y dispositivos
+
+- Developer Manager es una app de pago. Todas las funciones requieren la compra.
+- Las instalaciones desde Google Play pasan la comprobación de licencia. No hay modo de demostración.
+- Funciona en móviles y tablets, en tema claro y oscuro.
+- Etiquetas para lectores de pantalla y zonas táctiles grandes.
 
 ## Capturas
 

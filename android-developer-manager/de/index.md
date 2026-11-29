@@ -17,23 +17,59 @@ Play Console Statistiken für alle deine Apps auf einem Bildschirm. Melde dich m
 
 Developer Manager ist eine Entwickler-Übersicht für Einzelentwickler mit bezahlten Apps oder In-App-Produkten bei Google Play. Die App liest nur Berichte und ändert nichts an deinem Konto.
 
-Portfolio-Übersicht - Nettoumsatz heute, Installationen heute und Nettoumsatz der letzten 30 Tage, im Vergleich zum 7-Tage-Schnitt. - Alle Apps in einer Liste, sortiert nach Umsatz oder Installationen. - Absturzrate und ANR-Rate neben jeder App, mit Markierung, wenn ein Wert über dem Grenzwert liegt.
+## Funktionen
 
-App-Detail - Installationen der letzten 7, 30 oder 90 Tage, im Vergleich zum vorherigen Zeitraum. - Verkäufe, Erstattungen und Nettoumsatz als Diagramm und als Tagesliste. - Absturzrate und ANR-Rate aus Play Vitals, verglichen mit den Grenzwerten von Play.
+### Portfolio-übersicht
 
-Nettoumsatz in deiner Währung Jeder Verkauf wird nach Abzug von Steuern und Googles Servicegebühr mit dem Referenzkurs der Europäischen Zentralbank vom Verkaufstag umgerechnet. Die Währung folgt zunächst deinem Gerät und lässt sich ändern. Der Nettoumsatz ist das, was nach der Gebühr übrig bleibt.
+- Nettoumsatz heute, Installationen heute und Nettoumsatz der letzten 30 Tage, im Vergleich zum 7-Tage-Schnitt.
+- Alle Apps in einer Liste, sortiert nach Umsatz oder Installationen.
+- Absturzrate und ANR-Rate neben jeder App, mit Markierung, wenn ein Wert über dem Grenzwert liegt.
 
-Benachrichtigungen ohne Spam - Verkaufsalarm: Du bekommst eine Meldung, wenn Installationen oder Umsatz um einen von dir gewählten Prozentwert (10 bis 500 Prozent) über dem 7-Tage-Schnitt liegen. Die Sperrzeit stellst du auf 1 bis 72 Stunden. - Alarm bei Absturzrate und ANR-Rate: Du legst die Grenzen selbst fest. Standard sind die Play-Grenzwerte, 1,09 Prozent bei Abstürzen und 0,47 Prozent bei ANRs. - Zusammenfassung: eine Benachrichtigung pro Stunde oder pro Tag, zu einer Uhrzeit deiner Wahl. Der Verkaufsalarm und die Umsatz-Benachrichtigung eines Abgleichs kommen gebündelt in einer Meldung.
+### App-detail
 
-Widget für den Startbildschirm Nettoumsatz und Installationen von heute, in den Größen 2x2 und 4x2. Jeder, der deinen Startbildschirm sieht, kann die Beträge im Widget lesen. Auf dem Sperrbildschirm blenden Benachrichtigungen Beträge aus.
+- Installationen der letzten 7, 30 oder 90 Tage, im Vergleich zum vorherigen Zeitraum.
+- Verkäufe, Erstattungen und Nettoumsatz als Diagramm und als Tagesliste.
+- Absturzrate und ANR-Rate aus Play Vitals, verglichen mit den Grenzwerten von Play.
 
-Daten und Datenschutz - Berichte, Einstellungen und Anmelde-Tokens bleiben auf deinem Gerät. Datenbank und Tokens sind verschlüsselt. - Keine Analyse, kein Konto beim Entwickler, kein Server. - Die letzten zwei Jahre liegen pro Tag vor, ältere Daten als Monatssummen. - In den Einstellungen widerruft "Abmelden und lokale Daten löschen" den Google-Zugriff und entfernt alles vom Gerät.
+### Nettoumsatz in deiner währung
 
-Einrichtung Melde dich mit dem Google-Konto an, das in der Play Console Sammelberichte herunterladen darf. Die App findet den Berichte-Bucket, importiert den Verlauf und gleicht danach stündlich ab. Google aktualisiert die Berichte etwa einmal am Tag, deshalb können die Zahlen von heute bis zum nächsten Bericht unvollständig sein. Widget und Zusammenfassung zeigen Entwickler-Statistiken und die Play-Console-Übersicht, ohne dass du die App öffnest.
+- Jeder Verkauf wird nach Abzug von Steuern und Googles Servicegebühr mit dem Referenzkurs der Europäischen Zentralbank vom Verkaufstag umgerechnet.
+- Die Währung folgt zunächst deinem Gerät und lässt sich ändern.
+- Der Nettoumsatz ist das, was nach der Gebühr übrig bleibt.
 
-Kauf Developer Manager ist eine kostenpflichtige App. Alle Funktionen setzen den Kauf voraus. Installationen aus Google Play bestehen die Lizenzprüfung. Einen Demo-Modus gibt es nicht.
+### Benachrichtigungen ohne spam
 
-Läuft auf Smartphone und Tablet, im hellen und dunklen Design, mit Beschriftungen für Screenreader und großen Tippflächen.
+- Verkaufsalarm: Du bekommst eine Meldung, wenn Installationen oder Umsatz um einen von dir gewählten Prozentwert (10 bis 500 Prozent) über dem 7-Tage-Schnitt liegen. Die Sperrzeit stellst du auf 1 bis 72 Stunden.
+- Beim Alarm für Absturzrate und ANR-Rate legst du die Grenzen selbst fest. Standard sind die Play-Grenzwerte, 1,09 Prozent bei Abstürzen und 0,47 Prozent bei ANRs.
+- Die Zusammenfassung ist eine Benachrichtigung pro Stunde oder pro Tag, zu einer Uhrzeit deiner Wahl.
+- Der Verkaufsalarm und die Umsatz-Benachrichtigung eines Abgleichs kommen gebündelt in einer Meldung.
+
+### Widget für den startbildschirm
+
+- Nettoumsatz und Installationen von heute, in den Größen 2x2 und 4x2.
+- Widget und Zusammenfassung zeigen Entwickler-Statistiken und die Play-Console-Übersicht, ohne dass du die App öffnest.
+- Jeder, der deinen Startbildschirm sieht, kann die Beträge im Widget lesen.
+- Auf dem Sperrbildschirm blenden Benachrichtigungen Beträge aus.
+
+### Daten und datenschutz
+
+- Berichte, Einstellungen und Anmelde-Tokens bleiben auf deinem Gerät. Datenbank und Tokens sind verschlüsselt.
+- Keine Analyse, kein Konto beim Entwickler, kein Server.
+- Die letzten zwei Jahre liegen pro Tag vor, ältere Daten als Monatssummen.
+- In den Einstellungen widerruft "Abmelden und lokale Daten löschen" den Google-Zugriff und entfernt alles vom Gerät.
+
+### Einrichtung
+
+- Melde dich mit dem Google-Konto an, das in der Play Console Sammelberichte herunterladen darf.
+- Die App findet den Berichte-Bucket, importiert den Verlauf und gleicht danach stündlich ab.
+- Google aktualisiert die Berichte etwa einmal am Tag, deshalb können die Zahlen von heute bis zum nächsten Bericht unvollständig sein.
+
+### Kauf und geräte
+
+- Developer Manager ist eine kostenpflichtige App. Alle Funktionen setzen den Kauf voraus.
+- Installationen aus Google Play bestehen die Lizenzprüfung. Einen Demo-Modus gibt es nicht.
+- Läuft auf Smartphone und Tablet, im hellen und dunklen Design.
+- Beschriftungen für Screenreader und große Tippflächen.
 
 ## Screenshots
 
