@@ -1,6 +1,6 @@
-# TDS-Abschnitt-Rechner Indien
+# TDS Calc: TDS Rechner Indien
 
-> TDS nach Abschnitt berechnen, mit Nummern beider Gesetze und Fristen.
+> TDS Rechner Indien: TDS Abschnitt und Income-tax Act 2025 mit Sätzen, Fristen
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/india-offline-tds-section-calc/de/
@@ -13,48 +13,54 @@
 
 ## Über die App
 
-Berechnen Sie TDS auf Nicht-Gehaltszahlungen in Sekunden. Zahlungsart wählen, Betrag eingeben und sofort TDS, Satz, Nettozahlung und Abschnitt sehen, nach beiden Nummerierungssystemen.
+TDS Calc ist ein TDS Rechner für Nicht-Gehaltszahlungen in Indien. Zahlungsart wählen, Betrag eingeben und TDS, Satz, Nettozahlung und Abschnitt sehen.
 
-TDS Section Calc deckt das Geschäftsjahr 2025-26 (Income-tax Act 1961) und 2026-27 (Income-tax Act 2025) ab. Jedes Ergebnis zeigt die alten und neuen Abschnittsnummern nebeneinander, sodass Sie ohne Umrechnungstabelle auf das neue Gesetz umsteigen können.
-
-Die App hat keinen Internetzugriff. Sätze, Schwellenwerte und Abschnittsnummern sind in der App enthalten und ändern sich nur mit App-Updates.
+Die App deckt das Geschäftsjahr 2025-26 nach dem Income-tax Act 1961 und 2026-27 nach dem Income-tax Act 2025 ab. Sätze, Schwellenwerte und Abschnittsnummern sind in der App enthalten und ändern sich nur mit App-Updates. Der TDS Rechner braucht keinen Internetzugriff.
 
 ## Funktionen
 
-### In der kostenlosen app enthalten
+### Tds rechner indien
 
-PRO-FUNKTIONEN (einmaliger Kauf über Google Play, kein Abo)
+- Zahlungsarten: Auftragnehmer, Miete, Honorare für freie und technische Dienste, Provisionen, Zinsen, Warenkauf und Immobilien
+- Jedes Ergebnis zeigt die Abschnittsnummern alt und neu nebeneinander, zum Beispiel 194A und Section 393
+- Schwellenwerte werden pro Zahlung, pro Monat (Miete) und pro Geschäftsjahr geprüft
+- Ohne PAN gilt automatisch der höhere Satz
 
-- TDS-Rechner für Nicht-Gehaltszahlungen: Auftragnehmer, Miete, Honorare für freie und technische Dienste, Provisionen, Zinsen, Warenkauf, Immobilien und mehr
-- Alte und neue Abschnittsnummern bei jedem Ergebnis und in der Satztabelle
-- Auswahl des Geschäftsjahres: 2025-26 (Gesetz 1961) und 2026-27 (Gesetz 2025)
-- Schwellenwertprüfung pro Zahlung, pro Monat (Miete) und pro Geschäftsjahr, mit Hinweis bei Gesamtgrenzen
-- PAN angegeben oder nicht: Der höhere Satz ohne PAN wird automatisch angewendet
-- Person/HUF und Sonstige, wo die Sätze abweichen
-- Durchsuchbare Satztabelle mit Sätzen, Schwellenwerten und Hinweisen je Abschnitt
-- Fristenkalender: monatliche Abführungstermine (7., für März der 30. April) und vierteljährliche TDS-Meldetermine
-- Startbildschirm-Widget mit der nächsten TDS-Frist und den verbleibenden Tagen
-- Stand der Sätze und App-Version bei jedem Ergebnis
-- Helles und dunkles Design nach Systemeinstellung, Layouts für Smartphone und Tablet, Beschriftungen für Screenreader
+### Tds abschnitt und sätze
+
+- Die TDS Sätze Tabelle lässt sich nach Abschnitt (194J, Section 393) oder nach einem Wort wie Miete durchsuchen
+- Pro Abschnitt sehen Sie Satz, Schwellenwert und Hinweise
+- Sätze für Personen/HUF und für andere Zahlungsempfänger stehen getrennt da, wo sie abweichen
+
+### Income-tax act 2025 und 1961
+
+- Wechsel zwischen 2025-26 (Income-tax Act 1961) und 2026-27 (Income-tax Act 2025)
+- Die Zuordnung der Abschnitte vom alten zum neuen Gesetz ist eingebaut, ohne Umrechnungstabelle
+
+### Tds fristen kalender
+
+- Die TDS Fälligkeit jedes Monats: Abführung am 7. (für März am 30. April)
+- Vierteljährliche Meldetermine für das Geschäftsjahr
+- Startbildschirm-Widget mit der nächsten Frist und den verbleibenden Tagen
+
+### Pro
+
 - Gespeicherte Zahlungsempfänger mit PAN, Typ und Standardabschnitt, verschlüsselt auf Ihrem Telefon
-- Bescheinigungen für reduzierten oder keinen Abzug mit Satz, Gültigkeit und Limit. Der Rechner nutzt den Bescheinigungssatz, solange sie gültig ist und das Limit reicht
-- Berechnungsverlauf je Empfänger und Schwellenprüfung über das ganze Geschäftsjahr
-- Export als PDF oder Excel (.xlsx) über das Teilen-Menü. Die PAN wird standardmäßig maskiert
-- Fristerinnerungen 1 bis 7 Tage vorher
-- Rechner für Zinsen und Verspätungsgebühren: verspäteter Abzug, verspätete Abführung und verspätete Abgabe
-- Passwortgeschützte Sicherung und Wiederherstellung über die Dateiauswahl
-- App-Sperre mit Fingerabdruck, Gesicht oder Bildschirmsperre
+- Bescheinigungen für reduzierten oder keinen Abzug: Der TDS Rechner nutzt den Bescheinigungssatz, solange sie gültig ist und das Limit reicht
+- Berechnungsverlauf, Export als PDF oder Excel (PAN standardmäßig maskiert) und Fristerinnerungen 1 bis 7 Tage vorher
+- Rechner für Zinsen und Verspätungsgebühren bei verspätetem Abzug, verspäteter Abführung und verspäteter Abgabe
+- Passwortgeschützte Sicherung und optionale App-Sperre
 
 ### Ihre daten
 
-Für kleine Unternehmen, Steuerberater und CAs sowie Freiberufler, die TDS auf Zahlungen an Auftragnehmer, Vermieter, Fachleute und Agenten einbehalten.
+- Kein Konto und kein Tracking
+- Die App hat keine Internetberechtigung, Ihre Daten bleiben auf dem Telefon
+- Erinnerungen und Widget zeigen nur Termine, nie Namen oder PAN
 
-Hinweis: Die Ergebnisse sind Schätzungen und keine Steuerberatung. Prüfen Sie Gesetz, Vorschriften und Bekanntmachungen, bevor Sie einbehalten, abführen oder melden. Gehalts-TDS (s.192), TCS, Zahlungen an Nichtansässige und die Abgabe von Meldungen sind nicht enthalten.
+### Grenzen der app
 
-- Kein Konto und kein Tracking. Die App hat keine Internetberechtigung
-- Empfängerdaten sind auf Ihrem Telefon verschlüsselt, der Schlüssel liegt im Android Keystore
-- Von der Cloud-Sicherung ausgeschlossen. Ihre Daten verlassen das Telefon nur beim Export oder bei der Sicherung
-- Erinnerungen und Widget zeigen nur Fristen, nie Namen oder PAN
+- Die Ergebnisse sind Schätzungen und keine Steuerberatung. Prüfen Sie Gesetz, Vorschriften und Bekanntmachungen, bevor Sie einbehalten, abführen oder melden
+- Gehalts-TDS (s.192), TCS, Zahlungen an Nichtansässige und die Abgabe von Meldungen sind nicht enthalten
 
 ## Screenshots
 
@@ -65,34 +71,36 @@ Hinweis: Die Ergebnisse sind Schätzungen und keine Steuerberatung. Prüfen Sie 
 - [Rate chart search](https://apps.schimpf.es/india-offline-tds-section-calc/screen-5.png)
 - [Due dates](https://apps.schimpf.es/india-offline-tds-section-calc/screen-6.png)
 
+## Rechner
+
+- [Wie viel mehr TDS fällt an, wenn der Empfänger keine PAN hat?](https://apps.schimpf.es/india-offline-tds-section-calc/de/higher-tds-rate-without-pan-calculator/index.md): TDS ohne PAN: Rechner für den höheren Satz
+- [Wie lautet die neue Abschnittsnummer für meinen TDS Abschnitt?](https://apps.schimpf.es/india-offline-tds-section-calc/de/section-393-tds-old-and-new-section-numbers/index.md): Section 393 TDS: Abschnittsnummern alt und neu
+- [Wie viel TDS behalte ich bei dieser Zahlung ein?](https://apps.schimpf.es/india-offline-tds-section-calc/de/tds-section-calculator-non-salary/index.md): TDS Rechner Indien: Abschnitt für Nicht-Gehalts-TDS
+
 ## Ratgeber
 
-- [TDS-Fristen und Verzugszinsen berechnen (Indien)](https://apps.schimpf.es/india-offline-tds-section-calc/de/tds-due-dates-and-late-interest/index.md): TDS-Abführungstermine, 26Q-Meldefristen sowie Zinsen bei verspätetem Abzug oder verspäteter Zahlung und die Gebühr für späte Abgabe, mit Beispiel.
-- [TDS auf Auftragnehmer 194C: Rechner und Beispiel](https://apps.schimpf.es/india-offline-tds-section-calc/de/tds-on-contractor-payment-194c-calculator/index.md): TDS nach Section 194C berechnen: Satz für Personen und Firmen, die Grenzen ₹30.000 und 1 Lakh (₹100.000) und ein Rechenbeispiel.
-- [TDS-Satztabelle 2025-26 mit neuen Abschnittsnummern](https://apps.schimpf.es/india-offline-tds-section-calc/de/tds-rate-chart-fy-2025-26/index.md): TDS-Sätze, Schwellenwerte und Sätze ohne PAN für das Geschäftsjahr 2025-26 auf Nicht-Gehaltszahlungen, mit den passenden Nummern im Income-tax Act 2025.
+- [TDS Fristen Kalender und Verzugszinsen](https://apps.schimpf.es/india-offline-tds-section-calc/de/tds-due-dates-and-late-interest/index.md): TDS Fristen Kalender für Nicht-Gehalts-TDS: Abführung, Meldetermine 26Q, Verzugszinsen und Verspätungsgebühr mit Rechenbeispiel.
+- [TDS Rechner für Auftragnehmer: Section 194C und 393](https://apps.schimpf.es/india-offline-tds-section-calc/de/tds-on-contractor-payment-194c-calculator/index.md): TDS Rechner für Section 194C (Section 393 im Gesetz 2025): Sätze, die Grenzen 30.000 ₹ und 100.000 ₹, Satz ohne PAN und Beispiele.
+- [TDS Sätze Tabelle GJ 2025-26: Abschnitte alt und neu](https://apps.schimpf.es/india-offline-tds-section-calc/de/tds-rate-chart-fy-2025-26/index.md): TDS Sätze Tabelle 2025-26 für Nicht-Gehaltszahlungen mit Schwellenwerten, höheren Sätzen ohne PAN und Section 393 im Income-tax Act 2025.
 
 ## Häufige Fragen
 
-### Was berechnet die App?
+### Was macht der TDS Rechner?
 
-Sie berechnet TDS auf Nicht-Gehaltszahlungen nach Zahlungsart für das Geschäftsjahr 2025-26 (Income-tax Act 1961) und 2026-27 (Income-tax Act 2025). Jedes Ergebnis zeigt TDS, Satz, Nettozahlung sowie die alte und die neue Abschnittsnummer. Gehalts-TDS (s.192), TCS, Zahlungen an Nichtansässige und die Abgabe von Meldungen sind nicht enthalten.
+Sie wählen die Zahlungsart, geben den Betrag ein und sehen TDS, Satz, Nettozahlung und Abschnitt. Er deckt Nicht-Gehalts-TDS für die Geschäftsjahre 2025-26 (Income-tax Act 1961) und 2026-27 (Income-tax Act 2025) ab und zeigt die Abschnittsnummern alt und neu nebeneinander.
 
-### Braucht die App eine Internetverbindung?
+### Braucht die App Internet und wo liegen meine Daten?
 
-Nein. Die App hat keine Internetberechtigung. Sätze, Schwellenwerte und Abschnittsnummern sind in der App enthalten und ändern sich nur mit App-Updates.
+Die App arbeitet ohne Internet. Sätze, Schwellenwerte und Abschnittsnummern sind in der App enthalten und ändern sich nur mit App-Updates. Es gibt kein Konto und kein Tracking, Ihre Daten bleiben auf dem Telefon.
 
-### Wo werden meine Daten gespeichert?
+### Was ist kostenlos und was braucht einen Kauf?
 
-Nur auf Ihrem Telefon. Es gibt kein Konto und kein Tracking. Gespeicherte Empfänger sind mit einem Schlüssel im Android Keystore verschlüsselt, und die App ist von der Cloud-Sicherung ausgeschlossen. Daten verlassen das Telefon nur, wenn Sie eine Tabelle exportieren oder eine Sicherungsdatei erstellen.
+Rechner, Sätze-Tabelle, Fristenkalender und Startbildschirm-Widget sind kostenlos und ohne Werbung. Gespeicherte Empfänger, Bescheinigungen, Verlauf, Export als PDF und Excel, Erinnerungen, der Rechner für Zinsen und Verspätungsgebühren, Sicherung und App-Sperre brauchen den einmaligen Pro-Kauf.
 
-### Was ist kostenlos und was erfordert einen Kauf?
+### Auf welchen Android-Versionen läuft die App?
 
-Rechner, Satztabelle, Fristenkalender und Startbildschirm-Widget sind kostenlos und ohne Werbung. Pro ist ein einmaliger Kauf über Google Play, kein Abo. Es enthält gespeicherte Empfänger, Bescheinigungen, Verlauf, Export als PDF und Excel, Erinnerungen, den Rechner für Zinsen und Verspätungsgebühren, Sicherung und App-Sperre.
+Ab Android 8.0 (API 26), auf Telefonen und Tablets.
 
-### Welche Android-Versionen werden unterstützt?
+### Was deckt die App nicht ab?
 
-Android 8.0 oder neuer. Das Layout passt sich an Smartphone und Tablet an und folgt dem hellen oder dunklen Design des Systems.
-
-### Sind die Ergebnisse Steuerberatung?
-
-Nein. Die Ergebnisse sind Schätzungen. Prüfen Sie Gesetz, Vorschriften und Bekanntmachungen, bevor Sie einbehalten, abführen oder melden.
+Nicht enthalten sind Gehalts-TDS (s.192), TCS, Zahlungen an Nichtansässige und die Abgabe von Meldungen. Die Ergebnisse sind Schätzungen und keine Steuerberatung, prüfen Sie also Gesetz und Bekanntmachungen, bevor Sie einbehalten, abführen oder melden.

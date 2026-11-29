@@ -1,6 +1,6 @@
-# TDS Section Calc India
+# TDS Section Calculator
 
-> Calculate TDS by section with 1961 and 2025 Act numbers and due dates.
+> TDS section calculator and TDS calculator app for non salary TDS payments
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/india-offline-tds-section-calc/
@@ -13,48 +13,55 @@
 
 ## About
 
-Work out non-salary TDS in seconds. Pick the payment type, enter the amount and see the TDS, the rate, the net payable and the section, under both numbering systems.
+TDS Calc is a TDS section calculator for non salary payments in India. Pick the payment type, enter the amount and see the TDS, the rate, the net payable and the section.
 
-TDS Section Calc covers FY 2025-26 (Income-tax Act 1961) and FY 2026-27 (Income-tax Act 2025). Every result shows the old and new section numbers side by side, so you can move to the new Act without a lookup table.
-
-The app has no internet access. Rates, thresholds and section numbers are bundled with the app and change only with app updates.
+It covers FY 2025-26 under the Income-tax Act 1961 and FY 2026-27 under the Income-tax Act 2025. Rates, thresholds and section numbers are bundled in the app and change only with app updates. This TDS calculator app needs no internet access.
 
 ## Features
 
-### Included in the free app
+### Tds section calculator
 
-PRO FEATURES (one-time purchase through Google Play, not a subscription)
+- Payment types include contractors, rent, professional and technical fees, commission, interest, purchase of goods and property
+- Every result shows the old and new section numbers side by side, for example 194A and section 393
+- Thresholds are checked per payment, per month for rent and per financial year
+- Without a PAN, the app applies the higher TDS without PAN rate
 
-- TDS calculator for non-salary payments: contractors, rent, professional and technical fees, commission, interest, purchase of goods, property and more
-- Old and new section numbers on every result and in the rate chart
-- Financial year selector: 2025-26 (1961 Act) and 2026-27 (2025 Act)
-- Threshold checks per payment, per month (rent) and per financial year, with a note where an aggregate limit applies
-- PAN given or not given: the higher no-PAN rate is applied automatically
-- Individual/HUF and Others, where the rates differ
-- Searchable rate chart with rates, thresholds and notes for each section
-- Due-date calendar: monthly deposit dates (7th, and 30 April for March) and quarterly TDS return dates
+### Tds rate chart
+
+- Search the TDS rate chart by section number (194J, s.393) or by a word such as rent
+- Each row shows the rate, the threshold and notes
+- Rates for individual or HUF payees and for other payees are shown where they differ
+
+### Income tax act 2025 sections
+
+- Switch between FY 2025-26 and FY 2026-27
+- The Income Tax Act 2025 section mapping to the 1961 Act is built in
+- Old and new section numbers appear on every result, so you need no lookup table
+
+### Tds due date
+
+- Calendar of monthly deposit dates (the 7th, and 30 April for March)
+- Quarterly return dates for the financial year
 - Home screen widget with the next TDS due date and the days left
-- "Rates as of" date and app version shown with every result
-- Light and dark theme that follow your system setting, phone and tablet layouts, screen-reader labels
+
+### Pro
+
 - Saved payees with PAN, payee type and default section, encrypted on your phone
-- Lower or nil deduction certificates with rate, validity and limit. The calculator uses the certificate rate while it is valid and within its limit
-- Calculation history per payee, and aggregate threshold checks across the financial year
-- Export a working sheet as PDF or Excel (.xlsx) through the share sheet. PAN is masked by default
-- Due-date reminders 1 to 7 days ahead
-- Interest and late-fee calculator: late deduction, late deposit and late filing fee
-- Password-encrypted backup and restore through the file picker
-- App lock with fingerprint, face or screen lock
+- Lower or nil deduction certificates: the calculator uses the certificate rate while it is valid and within its limit
+- Calculation history, PDF or Excel export (PAN masked by default) and due date reminders 1 to 7 days ahead
+- Interest and late-fee calculator for late deduction, late deposit and late filing
+- Password-encrypted backup and an optional app lock
 
 ### Your data
 
-Made for small businesses, accountants and CAs, and freelancers who deduct TDS on payments to contractors, landlords, professionals and agents.
+- No account and no tracking
+- The app has no internet permission, so your data stays on your phone
+- Reminders and the widget show dates only, never names or PAN
 
-Please note: results are estimates and not tax advice. Check the Act, rules and notifications before you deduct, deposit or file. Salary TDS (s.192), TCS, non-resident payments and return filing are not covered.
+### What the app does not cover
 
-- No account and no tracking. The app has no internet permission
-- Payee data is encrypted on your phone with a key held in the Android Keystore
-- The app is excluded from cloud backup. Your data leaves the phone only when you export or back it up
-- Reminders and the widget show due dates only, never names or PAN
+- Results are estimates and not tax advice. Check the Act, rules and notifications before you deduct, deposit or file
+- Salary TDS (s.192), TCS, payments to non-residents and return filing are not included
 
 ## Screenshots
 
@@ -65,34 +72,36 @@ Please note: results are estimates and not tax advice. Check the Act, rules and 
 - [Rate chart search](https://apps.schimpf.es/india-offline-tds-section-calc/screen-5.png)
 - [Due dates](https://apps.schimpf.es/india-offline-tds-section-calc/screen-6.png)
 
+## Calculators
+
+- [How much more TDS applies if the payee has no PAN?](https://apps.schimpf.es/india-offline-tds-section-calc/higher-tds-rate-without-pan-calculator/index.md): TDS Without PAN: Higher Rate Calculator
+- [What is the new section number for my TDS section?](https://apps.schimpf.es/india-offline-tds-section-calc/section-393-tds-old-and-new-section-numbers/index.md): Section 393 TDS: Old and New Section Numbers
+- [How much TDS do I deduct on this payment?](https://apps.schimpf.es/india-offline-tds-section-calc/tds-section-calculator-non-salary/index.md): TDS Section Calculator for Non Salary TDS
+
 ## Guides
 
-- [TDS Due Dates and Late Interest Calculation](https://apps.schimpf.es/india-offline-tds-section-calc/tds-due-dates-and-late-interest/index.md): Monthly TDS deposit dates, 26Q return dates, and how to work out interest for late deduction or deposit and the late filing fee.
-- [TDS on Contractor Payment 194C: Calculator and Example](https://apps.schimpf.es/india-offline-tds-section-calc/tds-on-contractor-payment-194c-calculator/index.md): Work out TDS under section 194C: rate for individuals and companies, the Rs 30,000 and Rs 1,00,000 limits, and a worked example.
-- [TDS Rate Chart FY 2025-26 with New Section Numbers](https://apps.schimpf.es/india-offline-tds-section-calc/tds-rate-chart-fy-2025-26/index.md): Non-salary TDS rates, thresholds and no-PAN rates for FY 2025-26, with each section's matching number in the Income-tax Act 2025.
+- [TDS Due Date Chart and Late Interest Calculator](https://apps.schimpf.es/india-offline-tds-section-calc/tds-due-dates-and-late-interest/index.md): TDS due date chart for non salary TDS: monthly deposit dates, 26Q return dates, late interest and late filing fee, with a worked example.
+- [TDS Calculator for Contractors: Section 194C and 393](https://apps.schimpf.es/india-offline-tds-section-calc/tds-on-contractor-payment-194c-calculator/index.md): TDS deduction calculator for section 194C (section 393 TDS in the 2025 Act): rates, the ₹30,000 and ₹1,00,000 limits, no-PAN rate, examples.
+- [TDS Rate Chart FY 2025-26: Old and New Sections](https://apps.schimpf.es/india-offline-tds-section-calc/tds-rate-chart-fy-2025-26/index.md): Non salary TDS rate chart for FY 2025-26 with thresholds, higher no-PAN rates and the Income-tax Act 2025 section 393 mapping for each section.
 
 ## Questions and answers
 
-### What does the app calculate?
+### What does the TDS section calculator do?
 
-It calculates non-salary TDS by payment type for FY 2025-26 (Income-tax Act 1961) and FY 2026-27 (Income-tax Act 2025). Each result shows the TDS, the rate, the net payable and the old and new section numbers. Salary TDS (s.192), TCS, non-resident payments and return filing are not covered.
+You pick the payment type, enter the amount and see the TDS, the rate, the net payable and the section. It covers non salary TDS for FY 2025-26 (Income-tax Act 1961) and FY 2026-27 (Income-tax Act 2025) and shows the old and new section numbers side by side.
 
-### Does it need an internet connection?
+### Does it need internet, and where is my data stored?
 
-No. The app has no internet permission. Rates, thresholds and section numbers are bundled with the app and change only with app updates.
-
-### Where is my data stored?
-
-On your phone only. There is no account and no tracking. Saved payees are encrypted with a key in the Android Keystore, and the app is excluded from cloud backup. Data leaves the phone only when you export a sheet or create a backup file.
+The app works without internet. Rates, thresholds and section numbers are bundled and change only with app updates. There is no account and no tracking, and your data stays on your phone.
 
 ### What is free and what needs a purchase?
 
-The calculator, rate chart, due-date calendar and home screen widget are free, without ads. Pro is a one-time purchase through Google Play, not a subscription. It adds saved payees, certificates, history, PDF and Excel export, reminders, the interest and late-fee calculator, backup and app lock.
+The calculator, rate chart, due date calendar and home screen widget are free and have no ads. Saved payees, certificates, history, PDF and Excel export, reminders, the interest and late-fee calculator, backup and app lock need the one-time Pro purchase.
 
-### Which Android versions are supported?
+### Which Android versions does it run on?
 
-Android 8.0 or newer. The layout adapts to phones and tablets, and follows the system light or dark theme.
+Android 8.0 (API 26) and newer, on phones and tablets.
 
-### Are the results tax advice?
+### What does the app not cover?
 
-No. The results are estimates. Check the Act, rules and notifications before you deduct, deposit or file.
+It does not cover salary TDS (s.192), TCS, payments to non-residents or return filing. Results are estimates and not tax advice, so check the Act and notifications before you deduct, deposit or file.

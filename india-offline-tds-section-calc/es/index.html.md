@@ -1,6 +1,6 @@
 # Calculadora TDS India
 
-> Calcula el TDS por sección, con la numeración de ambas leyes y vencimientos.
+> Calculadora TDS India: secciones TDS y vencimientos TDS con la ley de 2025
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/india-offline-tds-section-calc/es/
@@ -13,48 +13,54 @@
 
 ## Acerca de la app
 
-Calcula el TDS de pagos no salariales en segundos. Elige el tipo de pago, introduce el importe y verás el TDS, el tipo, el neto a pagar y la sección, con los dos sistemas de numeración.
+TDS Calc es una calculadora TDS para pagos no salariales en India. Elige el tipo de pago, introduce el importe y verás el TDS, la tasa, el neto a pagar y la sección.
 
-TDS Section Calc cubre el ejercicio 2025-26 (Income-tax Act 1961) y 2026-27 (Income-tax Act 2025). Cada resultado muestra juntos los números de sección antiguo y nuevo, para pasar a la nueva ley sin tablas de equivalencias.
-
-La app no tiene acceso a internet. Los tipos, umbrales y números de sección vienen incluidos y solo cambian con las actualizaciones de la app.
+Cubre el ejercicio 2025-26 con la Income-tax Act 1961 y el 2026-27 con la Income-tax Act 2025. Las tasas, los umbrales y los números de sección vienen incluidos en la app y solo cambian con las actualizaciones. La calculadora TDS no necesita acceso a internet.
 
 ## Funciones
 
-### Incluido en la app gratuita
+### Calculadora tds india
 
-FUNCIONES PRO (compra única en Google Play, sin suscripción)
+- Tipos de pago: contratistas, alquileres, honorarios profesionales y técnicos, comisiones, intereses, compra de bienes e inmuebles
+- Cada resultado muestra juntos los números de sección antiguos y nuevos, por ejemplo 194A y sección 393
+- Los umbrales se comprueban por pago, por mes (alquiler) y por ejercicio
+- Sin PAN, la app aplica automáticamente la tasa más alta
 
-- Calculadora de TDS para pagos no salariales: contratistas, alquileres, honorarios profesionales y técnicos, comisiones, intereses, compra de bienes, inmuebles y más
-- Números de sección antiguo y nuevo en cada resultado y en la tabla de tipos
-- Selector de ejercicio: 2025-26 (ley de 1961) y 2026-27 (ley de 2025)
-- Control de umbrales por pago, por mes (alquiler) y por ejercicio, con una nota cuando hay un límite acumulado
-- PAN indicado o no: se aplica automáticamente el tipo más alto sin PAN
-- Persona física/HUF y Otros, donde los tipos son distintos
-- Tabla de tipos con búsqueda, con tipos, umbrales y notas de cada sección
-- Calendario de vencimientos: ingresos mensuales (día 7, y 30 de abril para marzo) y declaraciones trimestrales de TDS
-- Widget en la pantalla de inicio con el próximo vencimiento de TDS y los días que faltan
-- Fecha de los tipos y versión de la app en cada resultado
-- Tema claro y oscuro según el sistema, diseños para móvil y tableta, etiquetas para lectores de pantalla
+### Secciones tds y tasas tds
+
+- La tabla de tasas TDS se busca por sección (sección 194C, sección 194J, sección 194I) o por una palabra como alquiler
+- Cada fila muestra la tasa, el umbral y notas
+- Las tasas para personas físicas o HUF y para otros beneficiarios aparecen por separado donde difieren
+
+### Tds india en dos leyes
+
+- Cambia entre el ejercicio 2025-26 (ley de 1961) y 2026-27 (ley de 2025)
+- La equivalencia entre los números de sección antiguos y nuevos está incluida, sin tablas aparte
+
+### Vencimientos tds
+
+- Calendario de ingresos mensuales (día 7, y 30 de abril para marzo)
+- Fechas trimestrales de declaración del ejercicio
+- Widget en la pantalla de inicio con el próximo vencimiento y los días que faltan
+
+### Funciones pro
+
 - Beneficiarios guardados con PAN, tipo y sección por defecto, cifrados en tu teléfono
-- Certificados de retención reducida o nula con tipo, vigencia y límite. La calculadora usa el tipo del certificado mientras sea válido y esté dentro del límite
-- Historial de cálculos por beneficiario y control de umbrales acumulados en el ejercicio
-- Exportación de la hoja de trabajo a PDF o Excel (.xlsx) desde el menú de compartir. El PAN se oculta por defecto
-- Recordatorios de vencimientos de 1 a 7 días antes
-- Calculadora de intereses y recargos: retención tardía, ingreso tardío y presentación tardía
-- Copia de seguridad y restauración protegidas con contraseña mediante el selector de archivos
-- Bloqueo de la app con huella, rostro o bloqueo de pantalla
+- Certificados de retención en origen reducida o nula: la calculadora usa la tasa del certificado mientras sea válido y esté dentro del límite
+- Historial de cálculos, exportación a PDF o Excel (PAN oculto por defecto) y recordatorios de 1 a 7 días antes
+- Calculadora de intereses y recargos por retención, ingreso o presentación tardíos
+- Copia de seguridad con contraseña y bloqueo opcional de la app
 
 ### Tus datos
 
-Pensada para pequeñas empresas, contables y CA, y autónomos que retienen TDS en pagos a contratistas, arrendadores, profesionales y agentes.
-
-Aviso: los resultados son estimaciones y no constituyen asesoramiento fiscal. Consulta la ley, el reglamento y las notificaciones antes de retener, ingresar o presentar. No se cubren el TDS de nóminas (s.192), el TCS, los pagos a no residentes ni la presentación de declaraciones.
-
-- Sin cuenta y sin seguimiento. La app no tiene permiso de internet
-- Los datos de beneficiarios se cifran en tu teléfono con una clave guardada en el Android Keystore
-- Excluida de la copia de seguridad en la nube. Tus datos solo salen del teléfono si los exportas o haces una copia
+- Sin cuenta y sin seguimiento
+- La app no tiene permiso de internet, así que tus datos se quedan en el teléfono
 - Los recordatorios y el widget muestran solo fechas, nunca nombres ni PAN
+
+### Límites de la app
+
+- Los resultados son estimaciones y no constituyen asesoramiento fiscal. Consulta la ley, el reglamento y las notificaciones antes de retener, ingresar o presentar
+- No se incluyen el TDS de nóminas (s.192), el TCS, los pagos a no residentes ni la presentación de declaraciones
 
 ## Capturas
 
@@ -65,34 +71,36 @@ Aviso: los resultados son estimaciones y no constituyen asesoramiento fiscal. Co
 - [Rate chart search](https://apps.schimpf.es/india-offline-tds-section-calc/screen-5.png)
 - [Due dates](https://apps.schimpf.es/india-offline-tds-section-calc/screen-6.png)
 
+## Calculadoras
+
+- [¿Cuánto más TDS se aplica si el perceptor no tiene PAN?](https://apps.schimpf.es/india-offline-tds-section-calc/es/higher-tds-rate-without-pan-calculator/index.md): TDS sin PAN: calculadora de la tasa más alta
+- [¿Cuál es el número nuevo de mi sección TDS?](https://apps.schimpf.es/india-offline-tds-section-calc/es/section-393-tds-old-and-new-section-numbers/index.md): Sección 393 TDS: números de sección antiguos y nuevos
+- [¿Cuánto TDS debo retener en este pago?](https://apps.schimpf.es/india-offline-tds-section-calc/es/tds-section-calculator-non-salary/index.md): Calculadora TDS India: sección TDS no salarial
+
 ## Guías
 
-- [Fechas de TDS e intereses por retraso: cálculo y ejemplo](https://apps.schimpf.es/india-offline-tds-section-calc/es/tds-due-dates-and-late-interest/index.md): Fechas de ingreso mensual del TDS, vencimientos del 26Q y cómo calcular los intereses por retraso y el recargo por presentar tarde.
-- [TDS a contratistas, sección 194C: calculadora y ejemplo](https://apps.schimpf.es/india-offline-tds-section-calc/es/tds-on-contractor-payment-194c-calculator/index.md): Calcula la retención TDS de la sección 194C: tipo para personas y empresas, los límites de ₹30.000 y 1 lakh (₹100.000) y un ejemplo resuelto.
-- [Tabla de tipos de TDS 2025-26 con la nueva numeración](https://apps.schimpf.es/india-offline-tds-section-calc/es/tds-rate-chart-fy-2025-26/index.md): Tipos de TDS, umbrales y tipos sin PAN del ejercicio 2025-26 para pagos no salariales, con el número equivalente en el Income-tax Act 2025.
+- [Vencimientos TDS e intereses de demora](https://apps.schimpf.es/india-offline-tds-section-calc/es/tds-due-dates-and-late-interest/index.md): Vencimientos TDS no salarial: ingreso mensual, fechas del formulario 26Q, intereses de demora y recargo por presentación tardía, con ejemplo.
+- [Calculadora TDS para contratistas: sección 194C y 393](https://apps.schimpf.es/india-offline-tds-section-calc/es/tds-on-contractor-payment-194c-calculator/index.md): Calculadora TDS de la sección 194C (sección 393 en la ley de 2025): tasas, límites de 30.000 ₹ y 100.000 ₹, tasa sin PAN y ejemplos.
+- [Tabla de tasas TDS ejercicio 2025-26: secciones](https://apps.schimpf.es/india-offline-tds-section-calc/es/tds-rate-chart-fy-2025-26/index.md): Tabla de tasas TDS no salarial 2025-26 con umbrales, tasas sin PAN y la equivalencia con la sección 393 de la ley de 2025 para cada sección.
 
 ## Preguntas frecuentes
 
-### ¿Qué calcula la app?
+### ¿Qué hace la calculadora TDS?
 
-Calcula el TDS de pagos no salariales por tipo de pago para el ejercicio 2025-26 (Income-tax Act 1961) y 2026-27 (Income-tax Act 2025). Cada resultado muestra el TDS, el tipo, el neto a pagar y los números de sección antiguo y nuevo. No cubre el TDS de nóminas (s.192), el TCS, los pagos a no residentes ni la presentación de declaraciones.
+Eliges el tipo de pago, introduces el importe y ves el TDS, la tasa, el neto a pagar y la sección. Cubre el TDS no salarial del ejercicio 2025-26 (Income-tax Act 1961) y del 2026-27 (Income-tax Act 2025) y muestra juntos los números de sección antiguos y nuevos.
 
-### ¿Necesita conexión a internet?
+### ¿Necesita internet y dónde se guardan mis datos?
 
-No. La app no tiene permiso de internet. Los tipos, umbrales y números de sección vienen incluidos y solo cambian con las actualizaciones de la app.
-
-### ¿Dónde se guardan mis datos?
-
-Solo en tu teléfono. No hay cuenta ni seguimiento. Los beneficiarios guardados se cifran con una clave del Android Keystore, y la app está excluida de la copia de seguridad en la nube. Los datos solo salen del teléfono si exportas una hoja o creas un archivo de copia.
+La app funciona sin internet. Las tasas, los umbrales y los números de sección vienen incluidos y solo cambian con las actualizaciones. No hay cuenta ni seguimiento, y tus datos se quedan en el teléfono.
 
 ### ¿Qué es gratis y qué requiere una compra?
 
-La calculadora, la tabla de tipos, el calendario de vencimientos y el widget de la pantalla de inicio son gratis y sin anuncios. Pro es una compra única en Google Play, sin suscripción. Añade beneficiarios guardados, certificados, historial, exportación a PDF y Excel, recordatorios, la calculadora de intereses y recargos, copia de seguridad y bloqueo de la app.
+La calculadora, la tabla de tasas, el calendario de vencimientos y el widget de la pantalla de inicio son gratis y sin anuncios. Los beneficiarios guardados, los certificados, el historial, la exportación a PDF y Excel, los recordatorios, la calculadora de intereses y recargos, la copia de seguridad y el bloqueo de la app requieren la compra única Pro.
 
-### ¿Qué versiones de Android son compatibles?
+### ¿En qué versiones de Android funciona?
 
-Android 8.0 o posterior. El diseño se adapta a móviles y tabletas y sigue el tema claro u oscuro del sistema.
+Desde Android 8.0 (API 26), en teléfonos y tabletas.
 
-### ¿Los resultados son asesoramiento fiscal?
+### ¿Qué no cubre la app?
 
-No. Los resultados son estimaciones. Consulta la ley, el reglamento y las notificaciones antes de retener, ingresar o presentar.
+No incluye el TDS de nóminas (s.192), el TCS, los pagos a no residentes ni la presentación de declaraciones. Los resultados son estimaciones y no constituyen asesoramiento fiscal, así que consulta la ley y las notificaciones antes de retener, ingresar o presentar.

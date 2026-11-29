@@ -1,12 +1,12 @@
-# TDS Due Dates and Late Interest Calculation
+# TDS Due Date Chart and Late Interest Calculator
 
-> Monthly TDS deposit dates, 26Q return dates, and how to work out interest for late deduction or deposit and the late filing fee.
+> TDS due date chart for non salary TDS: monthly deposit dates, 26Q return dates, late interest and late filing fee, with a worked example.
 
 - Web: https://apps.schimpf.es/india-offline-tds-section-calc/tds-due-dates-and-late-interest/
-- App: TDS Section Calc India, https://apps.schimpf.es/india-offline-tds-section-calc/index.md
-This page lists the TDS due dates for non-salary payments in FY 2025-26 and FY 2026-27. It then shows how late interest and the late filing fee are worked out, with an example.
+- App: TDS Section Calculator, https://apps.schimpf.es/india-offline-tds-section-calc/index.md
+This page is a TDS due date chart for non salary TDS in FY 2025-26 and FY 2026-27. It then shows how late interest and the late filing fee are worked out, with an example.
 
-## TDS deposit due dates
+## TDS due date for monthly deposit
 
 Deposit TDS to the government by the 7th of the month after the month of deduction. TDS deducted in March has a later date: 30 April.
 
@@ -40,7 +40,7 @@ Non-salary TDS is reported in Form 26Q, one return per quarter.
 
 The dates are the same in both FY 2025-26 and FY 2026-27.
 
-## Interest for late TDS
+## TDS late interest calculation
 
 Two kinds of interest apply under section 201(1A) of the Income-tax Act, 1961:
 
@@ -77,11 +77,11 @@ Now suppose you also deducted late. The tax was deductible on 10 October but you
 
 Total for all three: 300 + 2,000 + 200 = ₹2,500.
 
-If the fee were above the TDS amount, the TDS amount would be used instead. For TDS of ₹1,000 and 10 days late, the fee would be ₹1,000, not ₹2,000.
+If the fee were above the TDS amount, the TDS amount would be used instead. For TDS of ₹1,000 and 10 days late, the fee would be ₹1,000 (10 × ₹200 = ₹2,000 is cut to the TDS amount).
 
-## Use it in the app
+## TDS calculator app with due dates
 
-India Offline TDS Section Calc has a Due dates screen with the monthly and quarterly dates for each financial year, and a home screen widget that shows the next date and the days left. The Pro version adds an interest and late-fee calculator that uses the rules above, and reminders 1 to 7 days before a due date. It works offline.
+India Offline TDS Section Calc is a TDS calculator app. It has a Due dates screen with the monthly and quarterly dates for each financial year, and a home screen widget that shows the next date and the days left. The Pro version adds an interest and late-fee calculator that uses the rules above, and reminders 1 to 7 days before a due date. It works offline.
 
 ## Sources
 

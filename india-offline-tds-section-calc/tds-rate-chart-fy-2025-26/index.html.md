@@ -1,14 +1,14 @@
-# TDS Rate Chart FY 2025-26 with New Section Numbers
+# TDS Rate Chart FY 2025-26: Old and New Sections
 
-> Non-salary TDS rates, thresholds and no-PAN rates for FY 2025-26, with each section's matching number in the Income-tax Act 2025.
+> Non salary TDS rate chart for FY 2025-26 with thresholds, higher no-PAN rates and the Income-tax Act 2025 section 393 mapping for each section.
 
 - Web: https://apps.schimpf.es/india-offline-tds-section-calc/tds-rate-chart-fy-2025-26/
-- App: TDS Section Calc India, https://apps.schimpf.es/india-offline-tds-section-calc/index.md
-This chart lists the non-salary TDS rates for a resident payee in FY 2025-26 (1 April 2025 to 31 March 2026). Each row shows the Income-tax Act 1961 section and the matching entry in section 393(1) of the Income-tax Act 2025.
+- App: TDS Section Calculator, https://apps.schimpf.es/india-offline-tds-section-calc/index.md
+This TDS rate chart lists the non salary TDS rates for a resident payee in FY 2025-26 (1 April 2025 to 31 March 2026). It is also an Income-tax Act 2025 section mapping: each row shows the old section (Income-tax Act 1961) and the new entry in section 393(1) of the Income-tax Act 2025. Section 393 TDS replaces the old section numbers.
 
 Salary TDS (s.192), TCS and payments to non-residents are not in this chart.
 
-## TDS rate chart, FY 2025-26
+## Non salary TDS rate chart and section 393 mapping, FY 2025-26
 
 Rates are for a resident payee with a PAN. "Ind/HUF" means an individual or Hindu Undivided Family. "Others" means a company, firm or any other payee. Where only one rate is shown, it is the same for both.
 
@@ -48,7 +48,7 @@ Rates are for a resident payee with a PAN. "Ind/HUF" means an individual or Hind
 
 The rate is a percentage of the taxable amount. The app rounds the result half-up to the whole rupee. For example, 2% of ₹45,000 is ₹900.
 
-### No-PAN rate
+### TDS without PAN: the higher rate
 
 If the payee gives no PAN, a higher rate applies. For most sections it is 20%. For purchase of goods (194Q) and e-commerce (194-O) it is 5%. Winnings under 194B and 194BB are already at 30%, so the rate does not change.
 
@@ -66,7 +66,7 @@ Some limits apply when the amount is "at least" the limit, others only when it i
 
 Sections 194Q and 194N tax only the part above the limit. If you have paid a seller ₹48 lakh and now pay ₹10 lakh more, only ₹8 lakh is taxable under 194Q. At 0.1% that is ₹800.
 
-## Which Act's numbers to use
+## Income Tax Act 2025 sections: old and new section numbers
 
 The Income-tax Act 2025 replaces the Income-tax Act 1961 for tax years starting on or after 1 April 2026. For FY 2025-26 payments, the 1961 Act section numbers are the ones in force. The 2025 Act numbers in the chart help you move your records and templates to the new numbering.
 
@@ -79,9 +79,9 @@ A chart cannot hold every condition. A few examples:
 - 194Q applies only if the buyer's turnover in the previous year was above ₹10 crore.
 - Senior citizen interest at ₹1,00,000 applies to interest from a bank or post office.
 
-## Do the sum in the app
+## TDS section calculator app
 
-India Offline TDS Section Calc has this chart as a searchable list on the Rates screen, with notes for each section. Pick the payment type on the Calculator screen, enter the amount, and it shows the TDS, the net payable and both section numbers. It works offline. The rates inside the app are dated, and the date shows with every result.
+India Offline TDS Section Calc is a TDS calculator app. It has this chart as a searchable list on the Rates screen, with notes for each section. Pick the payment type on the Calculator screen, enter the amount, and it shows the TDS, the net payable and both section numbers. It works offline. The rates inside the app are dated, and the date shows with every result.
 
 ## Sources
 

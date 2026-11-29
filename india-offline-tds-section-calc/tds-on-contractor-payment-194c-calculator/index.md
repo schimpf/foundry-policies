@@ -1,12 +1,12 @@
-# TDS on Contractor Payment 194C: Calculator and Example
+# TDS Calculator for Contractors: Section 194C and 393
 
-> Work out TDS under section 194C: rate for individuals and companies, the Rs 30,000 and Rs 1,00,000 limits, and a worked example.
+> TDS deduction calculator for section 194C (section 393 TDS in the 2025 Act): rates, the ₹30,000 and ₹1,00,000 limits, no-PAN rate, examples.
 
 - Web: https://apps.schimpf.es/india-offline-tds-section-calc/tds-on-contractor-payment-194c-calculator/
-- App: TDS Section Calc India, https://apps.schimpf.es/india-offline-tds-section-calc/index.md
-Section 194C of the Income-tax Act, 1961 covers payments to a contractor or sub-contractor for carrying out work. In the Income-tax Act 2025 the same rule sits at section 393(1), serial 6. This page shows the rate, the limits that decide whether you deduct, and a worked example.
+- App: TDS Section Calculator, https://apps.schimpf.es/india-offline-tds-section-calc/index.md
+Section 194C of the Income-tax Act, 1961 covers payments to a contractor or sub-contractor for carrying out work. In the Income-tax Act 2025 the same rule sits at section 393(1), serial 6 (section 393 TDS). This page works as a TDS calculator for non salary TDS on contractors. It shows the rate, the limits that decide whether you deduct, and a worked example.
 
-## The 194C rate
+## The 194C rate, and TDS without PAN at the higher rate
 
 | Payee | With PAN | Without PAN |
 |---|---|---|
@@ -69,7 +69,7 @@ You pay an individual ₹45,000 and they give no PAN.
 - TDS: 45,000 × 20% = ₹9,000
 - Net payable: ₹36,000
 
-## Calculator
+## TDS deduction calculator
 
 An interactive calculator is on the web page: https://apps.schimpf.es/india-offline-tds-section-calc/tds-on-contractor-payment-194c-calculator/
 
@@ -77,9 +77,9 @@ An interactive calculator is on the web page: https://apps.schimpf.es/india-offl
 
 Deposit TDS by the 7th of the following month. For TDS deducted in March, the date is 30 April. Report non-salary TDS in Form 26Q each quarter. The due dates are 31 July, 31 October, 31 January and 31 May.
 
-## Use it in the app
+## TDS section calculator app
 
-India Offline TDS Section Calc runs this calculation without an internet connection. Pick contractor as the payment type, choose the payee type, set PAN on or off, and enter the amount. The result shows the rate, the TDS, the net payable and both section numbers (194C and s.393). The Pro version can save a payee's lower-deduction certificate and add up earlier payments for the yearly limit.
+India Offline TDS Section Calc is a TDS section calculator (TDS section calc). It runs this calculation without an internet connection. Pick contractor as the payment type, choose the payee type, set PAN on or off, and enter the amount. The result shows the rate, the TDS, the net payable and both section numbers (194C and s.393). The Pro version can save a payee's lower-deduction certificate and add up earlier payments for the yearly limit.
 
 ## Sources
 
