@@ -1,6 +1,6 @@
-# Hipoteca: Hypothekenrechner
+# Hypothekenrechner Spanien
 
-> Spanische Hypothek planen, vergleichen, verfolgen: Kosten, Steuern, Euríbor.
+> Hypothekenrechner Spanien mit Euribor-Rechner und Kaufnebenkosten für Käufer
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/morgage-calc/de/
@@ -13,86 +13,62 @@
 
 ## Über die App
 
-Hipoteca hilft dir, eine Hypothek für eine Immobilie in Spanien zu planen und im Blick zu behalten. Du startest mit einer einfachen Frage, siehst die echten Zahlen und verfolgst den Kredit, den du schon abbezahlst.
+Hipoteca ist ein Hypothekenrechner für Spanien. Er richtet sich an alle, die eine Immobilie in Spanien kaufen möchten oder dort schon einen Kredit abzahlen. Du gibst deine Zahlen ein und siehst die Monatsrate, das Geld für den ersten Tag und die Wirkung eines steigenden Euribor auf deine Rate.
 
-## Funktionen
+Kaufpreis berechnen Gib Nettoeinkommen pro Monat, sonstige Schulden, Ersparnisse, Region und Wohnsitz ein. Der Hypothekenrechner für Spanien zeigt den höchsten Kaufpreis, den Kredit und die Rate bei 2,60 % über 30 Jahre. Außerdem siehst du, ob deine Ersparnisse oder dein Einkommen die Grenze setzen (35 % Schuldenquote).
 
-### Wie viel kann ich mir leisten?
+Festzins oder variabel Ein Festzinsangebot (2,60 %), ein variables Angebot (Euribor + 0,60) und ein gemischtes Angebot (5 Jahre 2,20 %, danach Euribor + 0,70) stehen nebeneinander. - Rate heute und im 6. Jahr - Rate im schlechtesten Fall - Mittlere Gesamtzinsen aus 300 simulierten Euribor-Verläufen - Der Euribor-Wert, ab dem variabel nicht mehr günstiger ist als fest
 
-Gib dein monatliches Nettoeinkommen, sonstige Schulden, Ersparnisse, Region und Wohnsitz ein. Die App zeigt den höchsten erreichbaren Kaufpreis, den Kredit und die Monatsrate und sagt dir, ob deine Ersparnisse oder dein Einkommen die Grenze setzen.
+Euribor-Rechner für deinen Immobilienkredit in Spanien Prüfe, wie ein variabler oder gemischter Immobilienkredit in Spanien reagiert, wenn der Euribor steigt. - Optimistisches, mittleres und schlechtestes Euribor-Szenario, erreicht in 24 Monaten - 1.000 zufällige Euribor-Verläufe mit Fächerdiagramm - Der Anteil der Verläufe, in denen du mehr zahlst als heute - Der Euribor 12M wird nicht heruntergeladen. Die App enthält einen aktuellen Wert, den du in den Einstellungen ändern kannst.
 
-### Fest, variabel oder gemischt?
+Kaufnebenkosten Spanien Speichere ein Angebot mit Preis, Ersparnissen, Region, Neubau oder Bestand, Laufzeit, Zinsart, Alter und Wohnsitz. Das Ergebnis zeigt Monatsrate, TIN und TAE, Tilgung gegenüber Zinsen und das Geld, das du heute brauchst. - Anzahlung - ITP je Region, auch Sätze für junge Käufer, oder IVA plus AJD beim Neubau - Notar, Grundbuch, Gestoría und Gutachten - Niedrigere Beleihungsgrenze für Nicht-Residenten - Ein Hinweis bei Regionen, deren Steuerdaten noch nicht aus zwei Quellen bestätigt sind - Eine Prüfung, ob sich die Zusatzprodukte der Bank (Gehaltseingang, Hausrat- und Lebensversicherung) lohnen
 
-Ein festes, ein variables und ein gemischtes Angebot nebeneinander: Rate heute, Rate im 6. Jahr, Rate im schlechtesten Fall, mittlere Gesamtzinsen und der Euríbor-Wert, ab dem variabel nicht mehr günstiger ist als fest.
+Sondertilgung Gib eine einmalige oder jährliche Sondertilgung ab einem Jahr deiner Wahl ein. Die App vergleicht kürzere Laufzeit und niedrigere Rate, jeweils nach der gesetzlichen Gebühr (Obergrenzen nach Ley 5/2019).
 
-### Was ein kredit wirklich kostet
+Laufende Hypothek verfolgen Gib Unterschrift, Betrag, Laufzeit und Zins ein. Du siehst die Restschuld heute, den bezahlten Anteil, das Enddatum, die noch fälligen Zinsen und den Sprung der Rate, wenn ein gemischter Kredit variabel wird. Mit dem Saldo deiner Bank wird die Zahl genau. Ein Widget zeigt Restschuld, Rate und Enddatum auf dem Startbildschirm.
 
-Speichere deine eigenen Angebote mit Preis, Ersparnissen, Region, Neubau oder Bestand, Laufzeit, Zinsart, Alter und Wohnsitz. Das Ergebnis zeigt Monatsrate, TIN und TAE, Tilgung gegenüber Zinsen und das Geld, das du am ersten Tag brauchst: Anzahlung, ITP oder IVA plus AJD, Notar, Grundbuch, Gestoría und Gutachten. Außerdem prüft die App, ob sich die Zusatzprodukte der Bank (Gehaltseingang, Wohngebäudeversicherung, Lebensversicherung) für dich lohnen.
+Tilgungsplan und Export Jahrestabelle und Restschuld-Diagramm. Teile den Plan als PDF oder als CSV mit Semikolon und Dezimalkomma für spanische Tabellenprogramme.
 
-### Kaufnebenkosten nach region
-
-Die Steuerregeln aller spanischen Regionen sind eingebaut, auch die Sätze für junge Käufer. Regionen, deren Daten noch nicht aus zwei Quellen bestätigt sind, werden deutlich markiert.
-
-### Was, wenn der euríbor steigt?
-
-Rechne mit bestem, mittlerem und schlechtestem Euríbor-Szenario oder mit 1.000 zufälligen Verläufen samt Fächerdiagramm, Ratenspannen und dem Anteil der Verläufe, in denen du mehr zahlst als heute.
-
-### Sondertilgung
-
-Probiere eine einmalige oder jährliche Sondertilgung aus und vergleiche kürzere Laufzeit mit niedrigerer Rate, nach Abzug der gesetzlichen Vorfälligkeitsgebühr.
-
-### Deine laufende hypothek
-
-Gib ein, wann du unterschrieben hast, Betrag, Laufzeit und Zins. Du siehst, was du heute noch schuldest, wie viel schon bezahlt ist, wann der Kredit endet, was noch zu zahlen ist und wie stark die Rate springt, wenn ein gemischter Kredit variabel wird. Mit dem Saldo deiner Bank wird es genau. Ein Widget zeigt Restschuld, Rate und Enddatum auf dem Startbildschirm.
-
-### Tilgungsplan und export
-
-Jahrestabelle und Restschuld-Diagramm. Teile den Plan als PDF oder als CSV, die sich in spanischen Tabellenprogrammen richtig öffnet.
-
-### Privat
-
-Kein Konto, keine Anmeldung. Deine Hypothekendaten bleiben auf deinem Handy. Auf einigen Seiten erscheint ein kleines Werbebanner; ein einmaliger Kauf entfernt es.
-
-Gut zu wissen
-
-- Nur für Spanien, in Euro.
-- Der Euríbor wird nicht heruntergeladen. Die App enthält einen aktuellen Wert, den du in den Einstellungen ändern kannst.
-- Auf Deutsch, Spanisch und Englisch.
-- Die Ergebnisse sind Schätzungen und ersetzen kein Angebot und keine Beratung deiner Bank.
+Gut zu wissen - Nur Spanien, in Euro. - Auf Deutsch, Spanisch und Englisch. - Kein Konto und keine Anmeldung. Deine Daten bleiben auf deinem Handy. - Die App zeigt ein Werbebanner auf den Seiten Ergebnis und Vergleich. Ein In-App-Kauf in den Einstellungen entfernt es. - Die Ergebnisse sind Schätzungen und ersetzen kein Angebot und keine Beratung deiner Bank.
 
 ## Screenshots
 
-- [Create mortgage](https://apps.schimpf.es/morgage-calc/screen-1.png)
-- [Saved mortgages](https://apps.schimpf.es/morgage-calc/screen-2.png)
-- [Result](https://apps.schimpf.es/morgage-calc/screen-3.png)
-- [Schedule](https://apps.schimpf.es/morgage-calc/screen-4.png)
-- [Simulate](https://apps.schimpf.es/morgage-calc/screen-5.png)
-- [Compare](https://apps.schimpf.es/morgage-calc/screen-6.png)
-- [Afford](https://apps.schimpf.es/morgage-calc/screen-7.png)
+- [Afford](https://apps.schimpf.es/morgage-calc/screen-1.png)
+- [Compare](https://apps.schimpf.es/morgage-calc/screen-2.png)
+- [Simulate Euribor](https://apps.schimpf.es/morgage-calc/screen-3.png)
+- [Result - cost of a mixed-rate offer](https://apps.schimpf.es/morgage-calc/screen-4.png)
+- [Track a running mortgage](https://apps.schimpf.es/morgage-calc/screen-5.png)
+- [Saved mortgages](https://apps.schimpf.es/morgage-calc/screen-6.png)
+- [Schedule](https://apps.schimpf.es/morgage-calc/screen-7.png)
+- [Prepay](https://apps.schimpf.es/morgage-calc/screen-8.png)
 
 ## Ratgeber
 
-- [Hypothek Monatsrate berechnen: Formel mit Beispiel](https://apps.schimpf.es/morgage-calc/de/mortgage-monthly-payment-formula/index.md): So berechnest du die Monatsrate einer Hypothek mit festem Zins: Formel, Beispiel mit 200.000 Euro bei 2,60 % über 30 Jahre und ein Rechner zum Testen.
-- [Vorfälligkeitsentschädigung Spanien: gesetzliche Grenzen](https://apps.schimpf.es/morgage-calc/de/spain-mortgage-early-repayment-fee/index.md): Höchstgebühr bei vorzeitiger Rückzahlung einer spanischen Hypothek nach Ley 5/2019, nach Zinsart und Jahr, mit Rechenbeispiel und Vergleich.
+- [Hypothekenrechner Spanien: Formel für die Monatsrate](https://apps.schimpf.es/morgage-calc/de/mortgage-monthly-payment-formula/index.md): Hypothekenrechner Spanien: Formel der Monatsrate mit Beispiel für 200.000 Euro, 2,60 % und 30 Jahre. Festzins oder variabel, Euribor-Rechner.
+- [Hypothek Spanien: Gebühr bei vorzeitiger Rückzahlung](https://apps.schimpf.es/morgage-calc/de/spain-mortgage-early-repayment-fee/index.md): Immobilienkredit Spanien vorzeitig zurückzahlen: Obergrenzen der Gebühr nach Ley 5/2019, Festzins oder variabel (Euribor), mit Rechenbeispiel.
 
 ## Häufige Fragen
 
-### Was macht die App?
+### Was kann der Hypothekenrechner für Spanien?
 
-Sie berechnet, wie viel Immobilie du dir leisten kannst, vergleicht feste, variable und gemischte Hypotheken, zeigt alle Kosten mit den regionalen Kaufsteuern und simuliert Euríbor-Anstiege und Sondertilgungen. Außerdem verfolgt sie eine Hypothek, die du schon abzahlst, auch per Widget auf dem Startbildschirm.
+Er zeigt Monatsrate, TIN und TAE, das Geld für den ersten Tag und den höchsten Kaufpreis, den du dir leisten kannst. Er vergleicht feste, variable und gemischte Hypotheken, testet steigenden Euribor und Sondertilgungen und verfolgt eine Hypothek, die du schon bezahlst.
 
-### Was macht sie nicht?
+### Lädt die App den aktuellen Euribor herunter oder gibt sie Beratung?
 
-Sie funktioniert nur für Spanien und in Euro. Sie lädt den Euríbor nicht herunter (sie enthält einen Wert, den du in den Einstellungen ändern kannst) und nimmt keinen Kontakt zu Banken auf. Die Ergebnisse sind Schätzungen und ersetzen kein Angebot und keine Beratung deiner Bank.
+Nein. Die App enthält einen aktuellen Euribor-12M-Wert, den du in den Einstellungen ändern kannst. Die Ergebnisse sind Schätzungen und ersetzen kein Angebot und keine Beratung deiner Bank.
 
-### Wo bleiben meine Daten?
+### Wo werden meine Hypothekendaten gespeichert?
 
-Deine Hypotheken bleiben auf deinem Handy. Es gibt kein Konto und keine Anmeldung. Die App nutzt das Netz nur für Werbung und den In-App-Kauf.
+Nur auf deinem Handy. Es gibt kein Konto und keinen Server, und die Datensicherung ist ausgeschaltet. Das Netz nutzt die App nur für Werbung, den Kauf über Google Play und den Bewertungsdialog von Play.
 
-### Kostet etwas Geld?
+### Muss ich für die App bezahlen?
 
-Alle Funktionen sind kostenlos. Auf den Seiten Ergebnis und Vergleich erscheint ein kleines Werbebanner, ein einmaliger In-App-Kauf entfernt es.
+Alle Rechenfunktionen sind kostenlos. Der einzige Kauf ist ein einmaliges "Werbung entfernen" in den Einstellungen, das die Banner auf den Seiten Ergebnis und Vergleich ausblendet. Google Play stellt es auf einem neuen Gerät wieder her.
 
-### Welche Android-Versionen werden unterstützt?
+### Funktioniert die App auch für andere Länder als Spanien?
 
-Android 9 und neuer. Die Sprachauswahl in der App (Deutsch, Spanisch, Englisch) braucht Android 13 oder neuer.
+Nein. Sie deckt nur Spanien ab, in Euro, mit Kaufnebenkosten für jede spanische Region. Nicht-Residenten bekommen eine niedrigere Beleihungsgrenze, und Regionen mit noch nicht aus zwei Quellen bestätigten Steuerdaten tragen einen Hinweis.
+
+### Welche Android-Versionen und Sprachen unterstützt die App?
+
+Die App gibt es auf Deutsch, Spanisch und Englisch. Die Sprachauswahl in der App braucht Android 13 oder neuer. Ältere Versionen folgen der Sprache des Handys.

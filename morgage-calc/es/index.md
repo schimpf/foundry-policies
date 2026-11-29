@@ -1,6 +1,6 @@
-# Hipoteca: simulador y cálculo
+# Hipoteca Euríbor: Simulador
 
-> Calcula, compara y sigue tu hipoteca en España: gastos, impuestos y Euríbor.
+> Hipoteca euríbor: simula cuota, fija o variable y gastos de compra vivienda
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/morgage-calc/es/
@@ -13,86 +13,62 @@
 
 ## Acerca de la app
 
-Hipoteca te ayuda a decidir y seguir la hipoteca de tu vivienda en España. Empieza con una pregunta sencilla, mira los números reales y controla el préstamo que ya estás pagando.
+Hipoteca es un simulador de hipoteca con euríbor para España. Sirve a quien quiere comprar una vivienda y a quien ya paga una hipoteca. Introduce tus datos y mira la cuota mensual, el dinero que necesitas el primer día y qué pasa con tu cuota si sube el euríbor.
 
-## Funciones
+Calcula cuánta hipoteca te dan Introduce tus ingresos netos al mes, otras deudas, ahorros, comunidad autónoma y residencia. La app muestra el precio máximo, el préstamo y la cuota al 2,60 % a 30 años. También indica si te limitan los ahorros o los ingresos (35 % de endeudamiento).
 
-### ¿Cuánto puedo comprar?
+Hipoteca fija o variable Una oferta fija (2,60 %), una variable (euríbor + 0,60) y una mixta (2,20 % los primeros 5 años, después euríbor + 0,70) lado a lado. - Cuota hoy y en el año 6 - Cuota en el peor caso - Intereses totales medianos con 300 trayectorias simuladas del euríbor - El nivel de euríbor a partir del cual la variable deja de salir mejor que la fija
 
-Introduce tus ingresos netos al mes, otras deudas, ahorros, comunidad autónoma y residencia. La app te muestra el precio máximo, el préstamo y la cuota, y te dice si lo que te limita son los ahorros o los ingresos.
+Escenarios euríbor Comprueba cómo reacciona una hipoteca variable o mixta si sube el euríbor. - Euríbor optimista, base y pesimista, alcanzado en 24 meses - 1.000 futuros aleatorios del euríbor con gráfico de abanico - El porcentaje de futuros en los que pagas más que hoy - El euríbor a 12 meses no se descarga. La app trae un valor reciente que puedes cambiar en Ajustes.
 
-### ¿Fija, variable o mixta?
+Gastos de compra vivienda Guarda una oferta con precio, ahorros, comunidad, obra nueva o segunda mano, plazo, tipo de interés, edad y residencia. El resultado muestra la cuota, el TIN y la TAE, capital frente a intereses y el dinero que necesitas hoy. - Entrada - ITP por comunidad, con tipos para jóvenes, o IVA más AJD en obra nueva - Notaría, registro, gestoría y tasación - Un límite de financiación más bajo para no residentes - Un aviso en las comunidades cuyos datos fiscales aún no se han confirmado con dos fuentes - Una comprobación de si las vinculaciones de la hipoteca (nómina, seguro de hogar, seguro de vida) te compensan
 
-Una oferta fija, una variable y una mixta, lado a lado: cuota hoy, cuota en el año 6, cuota en el peor caso, intereses totales medianos y el nivel de Euríbor a partir del cual la variable deja de salir mejor que la fija.
+Amortización anticipada Indica una amortización única o anual desde el año que elijas. La app compara reducir plazo con reducir cuota, descontando la comisión legal (límites de la Ley 5/2019).
 
-### Lo que cuesta de verdad
+Seguimiento de tu hipoteca Indica cuándo firmaste, el importe, el plazo y el tipo. Verás cuánto debes hoy, el porcentaje pagado, la fecha final, los intereses que faltan y el salto de cuota cuando una hipoteca mixta pasa a variable. Escribe el saldo de tu banco para que la cifra sea exacta. Un widget muestra en la pantalla de inicio lo que debes, la cuota y la fecha final.
 
-Guarda tus propias ofertas con precio, ahorros, comunidad, obra nueva o segunda mano, plazo, tipo de interés, edad y residencia. El resultado muestra la cuota, el TIN y la TAE, capital frente a intereses y el dinero que necesitas el primer día: entrada, ITP o IVA más AJD, notaría, registro, gestoría y tasación. También comprueba si los productos vinculados que pide el banco (nómina, seguro de hogar, seguro de vida) te compensan.
+Cuadro de amortización y exportación Tabla anual y gráfico del capital pendiente. Comparte el cuadro en PDF o en CSV con punto y coma y coma decimal para hojas de cálculo en español.
 
-### Impuestos por comunidad
-
-Incluye las reglas fiscales de cada comunidad autónoma, también los tipos para jóvenes. Las comunidades cuyos datos aún no se han confirmado con dos fuentes aparecen marcadas.
-
-### ¿Y si sube el euríbor?
-
-Prueba escenarios mejor, base y peor, o 1.000 futuros aleatorios con gráfico de abanico, rangos de cuota y el porcentaje de futuros en los que pagarías más que hoy.
-
-### Amortizar antes
-
-Prueba una amortización anticipada única o anual y compara reducir plazo con reducir cuota, descontando la comisión legal.
-
-### Sigue tu hipoteca
-
-Indica cuándo firmaste, el importe, el plazo y el tipo. Verás cuánto debes hoy, cuánto has pagado, cuándo terminas, lo que te queda por pagar y el salto de cuota cuando una mixta pasa a variable. Introduce el saldo de tu banco para que sea exacto. Un widget muestra en la pantalla de inicio lo que debes, la cuota y la fecha final.
-
-### Cuadro de amortización y exportación
-
-Tabla anual y gráfico del capital pendiente. Comparte el cuadro en PDF o en CSV que se abre bien en hojas de cálculo en español.
-
-### Privada
-
-Sin cuenta y sin registro. Tus datos de la hipoteca se quedan en tu móvil. En algunas pantallas aparece un pequeño banner de publicidad; un pago único lo quita.
-
-Conviene saber
-
-- Solo para España, en euros.
-- El Euríbor no se descarga. La app trae un valor reciente que puedes cambiar en Ajustes.
-- Disponible en español, inglés y alemán.
-- Los resultados son estimaciones y no sustituyen una oferta ni el asesoramiento de tu banco.
+Conviene saber - Solo España, en euros. - Disponible en español, inglés y alemán. - Sin cuenta y sin registro. Tus datos se quedan en tu móvil. - La app muestra un banner de publicidad en las pantallas Resultado y Comparar. Una compra dentro de la app, en Ajustes, lo quita. - Los resultados son estimaciones y no sustituyen una oferta ni el asesoramiento de tu banco.
 
 ## Capturas
 
-- [Create mortgage](https://apps.schimpf.es/morgage-calc/screen-1.png)
-- [Saved mortgages](https://apps.schimpf.es/morgage-calc/screen-2.png)
-- [Result](https://apps.schimpf.es/morgage-calc/screen-3.png)
-- [Schedule](https://apps.schimpf.es/morgage-calc/screen-4.png)
-- [Simulate](https://apps.schimpf.es/morgage-calc/screen-5.png)
-- [Compare](https://apps.schimpf.es/morgage-calc/screen-6.png)
-- [Afford](https://apps.schimpf.es/morgage-calc/screen-7.png)
+- [Afford](https://apps.schimpf.es/morgage-calc/screen-1.png)
+- [Compare](https://apps.schimpf.es/morgage-calc/screen-2.png)
+- [Simulate Euribor](https://apps.schimpf.es/morgage-calc/screen-3.png)
+- [Result - cost of a mixed-rate offer](https://apps.schimpf.es/morgage-calc/screen-4.png)
+- [Track a running mortgage](https://apps.schimpf.es/morgage-calc/screen-5.png)
+- [Saved mortgages](https://apps.schimpf.es/morgage-calc/screen-6.png)
+- [Schedule](https://apps.schimpf.es/morgage-calc/screen-7.png)
+- [Prepay](https://apps.schimpf.es/morgage-calc/screen-8.png)
 
 ## Guías
 
-- [Fórmula de la cuota de una hipoteca, con ejemplo](https://apps.schimpf.es/morgage-calc/es/mortgage-monthly-payment-formula/index.md): Cómo se calcula la cuota mensual de una hipoteca a tipo fijo: fórmula, ejemplo con 200.000 euros al 2,60 % a 30 años y una calculadora para probar.
-- [Comisión por amortización anticipada de hipoteca: límites](https://apps.schimpf.es/morgage-calc/es/spain-mortgage-early-repayment-fee/index.md): Comisión máxima por amortización anticipada de una hipoteca en España según la Ley 5/2019, por tipo de interés y año, con ejemplo y comparación.
+- [Fórmula de la cuota de la hipoteca: euríbor y ejemplo](https://apps.schimpf.es/morgage-calc/es/mortgage-monthly-payment-formula/index.md): Fórmula de la cuota mensual de una hipoteca con ejemplo de 200.000 euros al 2,60 % a 30 años. Hipoteca fija o variable y efecto del euríbor.
+- [Comisión por amortización anticipada de hipoteca](https://apps.schimpf.es/morgage-calc/es/spain-mortgage-early-repayment-fee/index.md): Amortización anticipada de hipoteca: comisión máxima de la Ley 5/2019 en hipoteca fija o variable (euríbor), con un ejemplo resuelto.
 
 ## Preguntas frecuentes
 
-### ¿Qué hace la app?
+### ¿Qué hace el simulador de hipoteca con euríbor?
 
-Calcula cuánta vivienda puedes permitirte, compara hipotecas fijas, variables y mixtas, muestra el coste completo con los impuestos de compra por comunidad y simula subidas del Euríbor y amortizaciones anticipadas. También sigue una hipoteca que ya pagas, con un widget en la pantalla de inicio.
+Muestra la cuota mensual, el TIN y la TAE, el dinero que necesitas el primer día y el precio máximo que puedes pagar. Compara hipotecas fijas, variables y mixtas, prueba subidas del euríbor y amortizaciones anticipadas y sigue una hipoteca que ya pagas.
 
-### ¿Qué no hace?
+### ¿Descarga el euríbor actual o da asesoramiento?
 
-Solo funciona para España y en euros. No descarga el Euríbor (trae un valor que puedes cambiar en Ajustes) y no contacta con bancos. Los resultados son estimaciones y no sustituyen una oferta ni el asesoramiento de tu banco.
+No. La app trae un valor reciente del euríbor a 12 meses que puedes cambiar en Ajustes. Los resultados son estimaciones y no sustituyen una oferta ni el asesoramiento de tu banco.
 
-### ¿Dónde se guardan mis datos?
+### ¿Dónde se guardan los datos de mi hipoteca?
 
-Tus hipotecas se quedan en tu móvil. No hay cuenta ni registro. La app usa la red solo para la publicidad y la compra dentro de la app.
+Solo en tu móvil. No hay cuenta ni servidor, y la copia de seguridad está desactivada. La app usa la red únicamente para la publicidad, la compra en Google Play y el cuadro de valoración de Play.
 
-### ¿Hay algo de pago?
+### ¿Tengo que pagar para usarla?
 
-Todas las funciones son gratuitas. En las pantallas Resultado y Comparar aparece un pequeño banner de publicidad, y una compra única dentro de la app lo quita.
+Todas las funciones de cálculo son gratis. La única compra es un pago único de "Quitar anuncios" en Ajustes, que oculta los banners de las pantallas Resultado y Comparar. Google Play lo restaura en un móvil nuevo.
 
-### ¿Qué versiones de Android admite?
+### ¿Sirve para otros países además de España?
 
-Android 9 o posterior. El selector de idioma dentro de la app (español, inglés, alemán) necesita Android 13 o posterior.
+No. Solo cubre España, en euros, con los gastos de compra de cada comunidad autónoma. Los no residentes tienen un límite de financiación más bajo, y las comunidades con datos fiscales sin confirmar con dos fuentes llevan un aviso.
+
+### ¿Qué versiones de Android e idiomas admite?
+
+La app está en español, inglés y alemán. El selector de idioma dentro de la app necesita Android 13 o superior. Las versiones anteriores siguen el idioma del móvil.
