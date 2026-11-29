@@ -1,95 +1,117 @@
-# Dyslexia Reader: Book Reader
+# Dyslexia Reader: Reading Ruler
 
-> Read books with dyslexia-friendly fonts, a line ruler and read aloud.
+> Dyslexia reader with dyslexia friendly font and reading ruler for your own books
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/dyslexia-reader-android/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.dyslexiareaderandroid&hl=en
 - Privacy policy: https://apps.schimpf.es/dyslexia-reader-android/privacy/
-- Books &Amp; Reference
+- Education
 - Contact: apps@schimpf.es
 - DE: https://apps.schimpf.es/dyslexia-reader-android/de/index.md
 - ES: https://apps.schimpf.es/dyslexia-reader-android/es/index.md
 
 ## About
 
-Dyslexia Reader is a book reader made for people with dyslexia. Import your own books, then set up the text so it is comfortable for your eyes.
+Dyslexia Reader is a dyslexia reader for your own books. Import an EPUB, TXT or PDF file, choose a dyslexia font, and let a reading ruler dim every line except the one you are on.
+
+Your books stay on your phone. The app needs no account and has no internet permission.
 
 ## Features
 
-### Reading tools
+### Dyslexia font and spacing
 
-- Line focus ruler: dims the lines around the one you are reading, so you keep your place.
-- Dyslexia-friendly fonts: Lexend, OpenDyslexic and Atkinson Hyperlegible.
-- Letter, word and line spacing sliders, plus text size.
-- Reading presets for background colour, text colour, font and spacing.
-- Read aloud with the voice installed on your device. The current sentence is highlighted and you can change the speed. Reading can continue with the screen off.
-- Light and dark mode follow your system setting.
+- Lexend is included without a purchase. OpenDyslexic and Atkinson Hyperlegible are part of the Pro upgrade.
+- Sliders for letter spacing, word spacing and line spacing
+- Text size and reading colors adjust while the book stays on screen
+- Light and dark mode follow your system setting
 
-### Your books
+### Reading ruler
 
-- Import TXT, EPUB and PDF files from your device.
-- Share plain text from another app to add it to your library.
-- PDF files are turned into text, so your font and spacing apply. Images and page layout are not kept. Scanned PDFs without text are not supported.
-- A short sample book is included, so you can try every feature before adding your own books.
-- Your library shows progress and time left for each book. A home-screen widget shows your reading progress and takes you back to your place.
+- The line focus ruler dims the lines above and below the line you read
+- Drag the ruler or tap the text to move it
+- Ruler height, dim level and tint (yellow, blue or rose) are part of Pro
+- The basic reading ruler works without a purchase
 
-### Made to be accessible
+### Books and text
 
-- Large touch targets and labels for screen readers.
-- Works on phones and tablets.
+- Import EPUB and TXT files from your phone
+- PDF import needs Pro. The app reads the text only, so scanned PDFs without text do not work.
+- Share plain text from any app straight into your library
+- Add the sample book from the empty Library to try every feature
+- Search, sort and filter your library. The app saves your place in every book.
 
-### Privacy
+### Text to speech reader
 
-- No account is needed.
-- Your books and settings stay on your device. The app has no internet permission, no ads and no analytics.
-- You can delete a single book or all app data at any time in Settings.
-- An option in Settings blocks screenshots.
+- Needs Pro
+- The text to speech reader uses the voice installed on your phone and prefers offline voices
+- The current sentence is highlighted while it is read
+- Skip to the next or previous sentence and change the reading speed
+- Reading continues with the screen off
 
-### Free and paid features
+### Reading presets
 
-Free: TXT and EPUB import, shared text, the Lexend font, the basic line focus ruler, spacing sliders and the widget. Unlock with one purchase through Google Play: all fonts, read aloud with sentence highlight, reading presets, a customisable ruler (height, dimming and tint) and PDF import. The purchase is made once, needs no account, and can be restored with the same Google account.
+- Needs Pro
+- Save background color, contrast, font and spacing as a preset
+- Cream for light mode and Night for dark mode are built in
+- Switch presets in one tap from the Appearance panel
 
-Fonts are licensed under the SIL Open Font License. Licence details are in Settings.
+### Private and accessible
 
-Questions or feedback: apps@schimpf.es
+- No account, no analytics, no internet permission
+- Backup and device transfer are turned off, so books never leave the phone
+- Delete one book, or all data from Settings
+- Screen reader labels, large touch targets and a tablet layout
+- A home screen widget shows your reading progress and can hide the book title
+
+### Pro upgrade
+
+- Purchased through Google Play
+- Adds PDF import, OpenDyslexic, Atkinson Hyperlegible, the text to speech reader, presets and ruler options
+- Restore the purchase from the Upgrade screen on a different phone with the same Google account
 
 ## Screenshots
 
-- [Empty library](https://apps.schimpf.es/dyslexia-reader-android/screen-1.png)
-- [Reader with sample book](https://apps.schimpf.es/dyslexia-reader-android/screen-2.png)
-- [Reader appearance panel](https://apps.schimpf.es/dyslexia-reader-android/screen-3.png)
-- [Library with book](https://apps.schimpf.es/dyslexia-reader-android/screen-4.png)
-- [Settings](https://apps.schimpf.es/dyslexia-reader-android/screen-5.png)
+- [Reader with focus ruler](https://apps.schimpf.es/dyslexia-reader-android/screen-1.png)
+- [Appearance panel](https://apps.schimpf.es/dyslexia-reader-android/screen-2.png)
+- [Library with progress](https://apps.schimpf.es/dyslexia-reader-android/screen-3.png)
+- [Upgrade screen](https://apps.schimpf.es/dyslexia-reader-android/screen-4.png)
+- [Settings privacy](https://apps.schimpf.es/dyslexia-reader-android/screen-5.png)
+
+## Calculators
+
+- [How much longer does a text get with dyslexia friendly spacing?](https://apps.schimpf.es/dyslexia-reader-android/dyslexia-font-size-spacing-calculator/index.md): Dyslexia Friendly Font Size and Text Spacing Calculator
+- [How many lines should my reading ruler cover?](https://apps.schimpf.es/dyslexia-reader-android/reading-ruler-height-calculator/index.md): Reading Ruler Height Calculator for Line Focus Reading
+- [Is listening to text to speech faster than reading it myself?](https://apps.schimpf.es/dyslexia-reader-android/text-to-speech-reading-time-calculator/index.md): Text to Speech Reader Time Calculator: Listen or Read?
 
 ## Guides
 
-- [Dyslexia-Friendly Fonts Compared and How to Set Them Up](https://apps.schimpf.es/dyslexia-reader-android/dyslexia-friendly-fonts-compared/index.md): Lexend, OpenDyslexic and Atkinson Hyperlegible compared, with research notes and starting values for font size and letter, word and line spacing.
-- [How to Read a PDF in a Dyslexia-Friendly Font on Android](https://apps.schimpf.es/dyslexia-reader-android/read-pdf-with-dyslexia-font/index.md): PDFs lock the font and layout. Here is how to turn a text PDF into reflowable text on Android and what limits apply.
-- [Reading Time Calculator: How Long to Read a Book](https://apps.schimpf.es/dyslexia-reader-android/reading-time-calculator/index.md): Work out how long a book takes to read from its word or character count. Formula, worked examples and a small calculator.
+- [Dyslexia Friendly Font Compared: OpenDyslexic, Atkinson](https://apps.schimpf.es/dyslexia-reader-android/dyslexia-friendly-fonts-compared/index.md): Dyslexia friendly font comparison of Lexend, OpenDyslexic and Atkinson Hyperlegible, with research notes and text spacing starting values.
+- [Dyslexia Reader for PDF: Use a Dyslexia Font on Android](https://apps.schimpf.es/dyslexia-reader-android/read-pdf-with-dyslexia-font/index.md): Turn a text PDF into reflowable text with a dyslexia friendly font and reading ruler on Android. Steps, limits and fixes for failed imports.
+- [Reading Time Calculator for Books and Dyslexia Readers](https://apps.schimpf.es/dyslexia-reader-android/reading-time-calculator/index.md): Work out how long a book takes to read from its word or character count. Formula, worked examples and a small reading time calculator.
 
 ## Questions and answers
 
 ### What does Dyslexia Reader do?
 
-It reads TXT, EPUB and PDF files and plain text shared from other apps. You choose a dyslexia-friendly font (Lexend, OpenDyslexic or Atkinson Hyperlegible), set letter, word and line spacing, use a line focus ruler, and listen with read aloud that highlights the current sentence.
+It reads your own EPUB, TXT and PDF files with Lexend, OpenDyslexic or Atkinson Hyperlegible, sliders for letter, word and line spacing, and a reading ruler that dims the lines around the one you read. It can also read the text aloud and highlight the current sentence.
 
 ### What does it not do?
 
-It does not do OCR, so scanned PDFs without text are not supported. PDFs are turned into plain text, so images and page layout are not kept. It does not highlight single words while reading aloud.
+It does not sell or download books, and it cannot read scanned PDFs without text because it has no OCR. It highlights the current sentence while reading aloud and has no word-by-word highlight.
 
 ### Where are my books and settings stored?
 
-Only on your device. The app has no internet permission, no account, no ads and no analytics, and backup is switched off. You can delete one book or all app data in Settings.
+Only on your phone. The app needs no account, has no analytics and no internet permission, and backup and device transfer are turned off. You can delete one book or all data in Settings.
 
-### What is free and what needs the purchase?
+### What is free and what needs the Pro upgrade?
 
-TXT and EPUB import, shared text, the Lexend font, the basic ruler, spacing sliders and the widget are free. The other fonts, read aloud, reading presets, the adjustable ruler and PDF import need one purchase through Google Play. It needs no account and can be restored with the same Google account.
+TXT and EPUB import, the Lexend font, the spacing sliders and the basic ruler work without a purchase. PDF import, OpenDyslexic, Atkinson Hyperlegible, read aloud, reading presets and the ruler options (height, dim, tint) need Pro, a one-time purchase through Google Play.
 
-### Which Android versions are supported?
+### Does read aloud work offline?
 
-Android 10 or newer. It runs on phones and tablets.
+Yes. It uses the voice installed on your phone and prefers offline voices. It keeps going with the screen off, and you can change the speed from 0.5x to 2.0x.
 
-### Can I try it before buying?
+### Which Android versions does it run on?
 
-Yes. A short sample book is included, and you can add it from the empty Library. It lets you try the features before you add your own books.
+Android 10 (API 29) and newer, on phones and tablets.

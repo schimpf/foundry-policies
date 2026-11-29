@@ -1,10 +1,10 @@
-# How to Read a PDF in a Dyslexia-Friendly Font on Android
+# Dyslexia Reader for PDF: Use a Dyslexia Font on Android
 
-> PDFs lock the font and layout. Here is how to turn a text PDF into reflowable text on Android and what limits apply.
+> Turn a text PDF into reflowable text with a dyslexia friendly font and reading ruler on Android. Steps, limits and fixes for failed imports.
 
 - Web: https://apps.schimpf.es/dyslexia-reader-android/read-pdf-with-dyslexia-font/
-- App: Dyslexia Reader: Book Reader, https://apps.schimpf.es/dyslexia-reader-android/index.md
-A PDF fixes the font, the size and the spacing on the page. You cannot make the letters wider or change the font. To change them, pull the text out of the PDF and show it as a normal book. This page explains how that works and where it fails.
+- App: Dyslexia Reader: Reading Ruler, https://apps.schimpf.es/dyslexia-reader-android/index.md
+A PDF fixes the font, the size and the spacing on the page. You cannot make the letters wider or change the font. To change them, pull the text out of the PDF and show it in a dyslexia reader as a normal book. This page explains how that works and where it fails.
 
 ## Why PDFs are hard to read
 
@@ -24,7 +24,7 @@ Reflowing means the text is rewrapped to your screen with your own font and spac
 
 Scanned PDFs need OCR (text recognition) first. Dyslexia Reader Android does not do OCR, so scanned PDFs without text are not supported.
 
-## Steps in Dyslexia Reader Android
+## Steps to read a PDF with a dyslexia font in Dyslexia Reader
 
 1. Open the app and go to the Library.
 2. Choose to import a book and pick your PDF from the device.
@@ -57,8 +57,8 @@ The app refuses files outside these limits and tells you why.
 
 - Use PDFs exported from a word processor or a website. These keep clean text.
 - Two-column papers can mix columns. If the order looks wrong, look for an EPUB or text version of the same document.
-- Headers and footers on every page may repeat in the text. Skim past them or read with the ruler on.
-- For long documents, use read aloud with sentence highlight to follow along. It uses the voice installed on your device and works offline.
+- Headers and footers on every page may repeat in the text. Skim past them or read with the line focus ruler on.
+- For long documents, use the text to speech reader with sentence highlight to follow along. It uses the voice installed on your device and works offline.
 
 ## If the import fails
 
@@ -79,10 +79,8 @@ Open the first pages and look at three things. Are paragraphs in the right order
 
 ## About the app
 
-Dyslexia Reader Android is an offline reader for dyslexic readers, with dyslexia-friendly fonts, a line focus ruler, spacing sliders and read aloud.
+Dyslexia Reader Android is an offline dyslexia friendly reader with Lexend, OpenDyslexic and Atkinson Hyperlegible fonts, a reading ruler, spacing sliders and a text to speech reader.
 
 - No account is needed.
 - Books and settings stay on your device. The app has no internet permission.
 - You can delete one book or all app data in Settings.
-
-Search for Dyslexia Reader: Book Reader on Google Play.

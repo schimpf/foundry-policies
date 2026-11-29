@@ -1,12 +1,12 @@
-# Dyslexia-Friendly Fonts Compared and How to Set Them Up
+# Dyslexia Friendly Font Compared: OpenDyslexic, Atkinson
 
-> Lexend, OpenDyslexic and Atkinson Hyperlegible compared, with research notes and starting values for font size and letter, word and line spacing.
+> Dyslexia friendly font comparison of Lexend, OpenDyslexic and Atkinson Hyperlegible, with research notes and text spacing starting values.
 
 - Web: https://apps.schimpf.es/dyslexia-reader-android/dyslexia-friendly-fonts-compared/
-- App: Dyslexia Reader: Book Reader, https://apps.schimpf.es/dyslexia-reader-android/index.md
-There is no single best font for every person with dyslexia. Comfort comes from a mix of letter shapes, size and spacing. This page compares three widely used fonts and gives starting values you can adjust.
+- App: Dyslexia Reader: Reading Ruler, https://apps.schimpf.es/dyslexia-reader-android/index.md
+No single dyslexia font suits every reader. Comfort comes from a mix of letter shapes, size and spacing. This page compares three widely used fonts and gives text spacing values you can adjust in a dyslexia reader.
 
-## The three fonts
+## The three dyslexia fonts: Lexend, OpenDyslexic, Atkinson Hyperlegible
 
 | Font | Made by | Main idea |
 |---|---|---|
@@ -24,9 +24,9 @@ All three are released under the SIL Open Font License.
 
 Spacing has the stronger evidence, and font choice is personal. Try each font on a page you know well and keep the one that feels easiest.
 
-## Settings that matter besides the font
+## Text spacing settings that matter besides the font
 
-Dyslexia Reader Android has sliders for each of these. Defaults and limits come from the app.
+Dyslexia Reader Android is a text spacing reader with sliders for each of these. Defaults and limits come from the app.
 
 | Setting | Default | Range |
 |---|---|---|
@@ -44,7 +44,7 @@ Dyslexia Reader Android has sliders for each of these. Defaults and limits come 
 5. Set line height to 1.8 or 2.0.
 6. Read a page. Change one value at a time until it feels calm.
 
-These numbers are a suggestion, not a medical rule. Your own comfort decides.
+These numbers are a suggestion. Adjust them to what feels comfortable for you.
 
 ## How to choose between them
 
@@ -60,19 +60,17 @@ A font that suits you today may not suit a different text or a different day. Th
 
 Some readers find black text on a white page glaring. Soft backgrounds can help, though the evidence is mixed, so test it yourself. In the app, reading presets store background color, text color, font and spacing together, so you can switch between a day setup and a night setup in one tap. Light and dark mode follow your system setting.
 
-## Keep your place
+## Reading ruler: keep your place with a line focus ruler
 
-Even with a good font, it is easy to jump a line. A line focus ruler dims the lines around the one you are reading.
+Even with a good font, it is easy to jump a line. A reading ruler (also called a line focus ruler) dims the lines around the one you are reading.
 
 - The basic ruler covers two lines and dims the rest by 50%.
 - The adjustable ruler can be 1 to 5 lines tall, dim from 0 to 90%, and add a yellow, blue or rose tint.
 
-## Which fonts are in the app
+## Dyslexia fonts in Dyslexia Reader
 
 Dyslexia Reader Android bundles Lexend, OpenDyslexic and Atkinson Hyperlegible. Lexend is available without the one-time purchase. The other two fonts, the adjustable ruler and reading presets need it. Spacing sliders work with every font.
 
 - Import TXT, EPUB or PDF files from your device.
 - Your books and settings stay on your device, and no account is needed.
 - A short sample book lets you test every font before you add your own.
-
-Search for Dyslexia Reader: Book Reader on Google Play.

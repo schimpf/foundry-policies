@@ -9,44 +9,55 @@
   h1 { font-size: 1.7rem; }
   h2 { font-size: 1.2rem; margin-top: 2rem; }
   a { color: #2f5d8c; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #ece8e0; background: #1a1a1a; }
+    a { color: #8fb8e6; }
+  }
 </style>
 <meta name="robots" content="noindex"><link rel="canonical" href="https://apps.schimpf.es/dyslexia-reader-android/privacy/"></head>
 <body>
 <h1>Privacy Policy – Dyslexia Reader</h1>
-<p>Effective: 2026-11-14</p>
+<p>Effective: 2026-11-29</p>
 <p>App: Dyslexia Reader (package es.schimpf.dyslexiareaderandroid)<br>
 Developer: Gerrit Schimpf<br>
 Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>
 
 <h2>Short version</h2>
-<p>The developer does not collect, receive or share any data from this app. Your books and settings stay on your device.</p>
+<p>The developer does not collect, receive or share any data from this app. Your books and settings stay on your device. The app has no internet permission, no account, no analytics, no ads and no crash reporting.</p>
 
 <h2>What the app stores on your device</h2>
 <ul>
-  <li>Books you add (the extracted text, title, author and a cover colour). The original file is not kept.</li>
+  <li>Books you add: the extracted text, chapters, title, author and a cover color. The original file is not kept.</li>
   <li>Your reading position in each book.</li>
-  <li>Your settings: font, spacing, reading presets, ruler options, reading speed, library sort and filter.</li>
-  <li>Whether the paid upgrade is unlocked on this device.</li>
+  <li>Your settings: font, text size, spacing, reading presets, ruler options, reading speed, library sort and filter, and the "Hide in recent apps" and widget title options.</li>
+  <li>Whether the paid upgrade is unlocked on this device, and when Google Play last confirmed it.</li>
+  <li>A small counter for the Google Play rating request: how many reading sessions you finished, on which days, and when the request was last shown. It holds no book titles or text.</li>
 </ul>
-<p>This data lives in the app's private storage. It is not sent anywhere. Backup and device transfer are turned off for the app, so Android does not copy this data to the cloud or to a new phone.</p>
+<p>All of this lives in the app's private storage. Backup and device transfer are turned off for the app, so Android does not copy it to the cloud or to a new phone.</p>
 
 <h2>Network use</h2>
-<p>The app does not have internet permission. It cannot send data over the network. It has no accounts, no analytics, no advertising and no crash reporting.</p>
+<p>The app does not declare the internet permission and cannot send data over the network itself. It has no server and no developer account system.</p>
 
-<h2>Google Play purchase</h2>
-<p>Some features need a one-time purchase. The purchase is handled by the Google Play Store app on your device. Google processes payment and purchase data under its own privacy policy. The developer does not see your payment details. This app only asks Google Play whether the purchase exists, and keeps the result on your device.</p>
+<h2>Google Play services used</h2>
+<ul>
+  <li>Google Play Billing: the one-time purchase is handled by the Google Play Store app on your device. Google processes payment and purchase data under its own privacy policy. The developer does not see your payment details. The app asks Google Play whether the purchase exists and keeps the result on your device.</li>
+  <li>Google Play In-App Review: after you have finished several reading sessions on different days, the app can ask Play to show a rating dialog. Play shows the dialog and handles your answer. The app receives no information about whether you rated.</li>
+</ul>
 
 <h2>Files and shared text</h2>
-<p>You choose files with the Android file picker, or share plain text to the app. The app reads only what you pick or share. It requests no storage permission. Links, scripts and images in files are removed.</p>
+<p>You choose files with the Android file picker, or share plain text to the app. The app reads only what you pick or share. It requests no storage permission. Links, scripts and images in files are removed, and the text is copied into the app.</p>
 
 <h2>Read aloud</h2>
-<p>Read aloud uses the text-to-speech engine installed on your device. The app prefers voices that work without a network. The engine is provided by your device or by another app, and its own privacy policy applies. The app shows a notification while it reads aloud so reading can continue with the screen off.</p>
+<p>Read aloud uses the text-to-speech engine installed on your device. The app prefers voices that work without a network. That engine is provided by your device or by another app, and its own privacy policy applies. While the app reads aloud it shows a notification, so reading can continue with the screen off.</p>
 
 <h2>Widget</h2>
-<p>The optional home-screen widget shows your reading progress. It can show the book title or only the percentage. You can hide the title in Settings.</p>
+<p>The optional home-screen widget shows your current book's reading progress. It can show the book title or only the percentage. You can hide the title in Settings.</p>
 
-<h2>Screenshots</h2>
-<p>Settings has an option to block screenshots and hide the app in the recent apps list.</p>
+<h2>Recent apps</h2>
+<p>Settings has an option, off by default, to blank the app preview in the recent apps list (Android 13 and newer). The app never blocks screenshots.</p>
+
+<h2>More apps link</h2>
+<p>Settings > About has a "More apps" row. If you tap it, your browser opens the developer's page at apps.schimpf.es. The browser, not the app, makes that request, and the link carries the tags utm_source, utm_medium and utm_campaign so the developer can see that a visit came from this app. The app does not send anything else.</p>
 
 <h2>Children</h2>
 <p>The app collects no personal data from anyone, including children.</p>
@@ -54,7 +65,7 @@ Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>
 <h2>Deleting your data</h2>
 <ul>
   <li>Delete a single book from the Library.</li>
-  <li>Use "Delete all data" in Settings to remove all books, positions, presets and settings.</li>
+  <li>Use "Delete all data" in Settings to remove all books, positions, presets and settings. The rating-request counter stays so the 60-day limit still holds.</li>
   <li>Uninstalling the app removes everything it stored.</li>
 </ul>
 <p>Your purchase stays with your Google account.</p>

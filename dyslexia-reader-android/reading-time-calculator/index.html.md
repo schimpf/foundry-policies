@@ -1,10 +1,10 @@
-# Reading Time Calculator: How Long to Read a Book
+# Reading Time Calculator for Books and Dyslexia Readers
 
-> Work out how long a book takes to read from its word or character count. Formula, worked examples and a small calculator.
+> Work out how long a book takes to read from its word or character count. Formula, worked examples and a small reading time calculator.
 
 - Web: https://apps.schimpf.es/dyslexia-reader-android/reading-time-calculator/
-- App: Dyslexia Reader: Book Reader, https://apps.schimpf.es/dyslexia-reader-android/index.md
-You can get a good estimate of reading time with one division. This page shows the formula, three worked examples and a calculator you can use right here.
+- App: Dyslexia Reader: Reading Ruler, https://apps.schimpf.es/dyslexia-reader-android/index.md
+You can get a good estimate of reading time with one division. This page shows the formula, three worked examples and a calculator you can use right here. Dyslexia Reader shows the same number for every book.
 
 ## The quick answer
 
@@ -92,12 +92,10 @@ To use your own pace, divide the words by your words per minute instead of 200.
 
 Example: a 60,000-word book at 120 words a minute is 60,000 / 120 = 500 minutes, or 8 hours 20 minutes.
 
-## Where the app does this for you
+## Reading time in the Dyslexia Reader app
 
 Dyslexia Reader Android works out this number for every book in your library. It uses the same 1,200 characters a minute rule and the same rounding. You see the progress and the time left on each book and in the reader. A home-screen widget shows the same for the book you are reading and takes you back to your place.
 
 - Import TXT, EPUB or PDF files from your device.
 - Everything stays on your device. The app has no internet permission.
 - A short sample book is included so you can see the numbers before you add your own.
-
-Search for Dyslexia Reader: Book Reader on Google Play.

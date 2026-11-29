@@ -1,95 +1,117 @@
-# Dyslexia Reader: Bücher lesen
+# Legasthenie Reader: Lesehilfe
 
-> Bücher lesen mit legasthenie-freundlichen Schriften, Lesezeile und Vorlesefunkti
+> Legasthenie Reader: Legasthenie Schrift, Lesezeile hervorheben, leichter lesen
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/dyslexia-reader-android/de/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.dyslexiareaderandroid&hl=de
 - Datenschutz: https://apps.schimpf.es/dyslexia-reader-android/privacy/
-- Books &Amp; Reference
+- Education
 - Kontakt: apps@schimpf.es
 - EN: https://apps.schimpf.es/dyslexia-reader-android/index.md
 - ES: https://apps.schimpf.es/dyslexia-reader-android/es/index.md
 
 ## Über die App
 
-Dyslexia Reader ist ein Leseprogramm für Menschen mit Legasthenie. Importiere deine eigenen Bücher und stelle den Text so ein, dass er für deine Augen angenehm ist.
+Legasthenie Reader ist ein Reader für deine eigenen Bücher. Du importierst eine EPUB-, TXT- oder PDF-Datei, wählst eine Legasthenie Schrift wie Lexend oder OpenDyslexic und lässt die Lesezeile hervorheben, damit du beim Lesen nicht verrutschst.
+
+Die App speichert alles auf deinem Handy. Sie braucht kein Konto und hat keine Internetberechtigung.
 
 ## Funktionen
 
-### Lesehilfen
+### Legasthenie schrift und abstände
 
-- Lesezeile: blendet die Zeilen um die aktuelle Zeile ab, damit du nicht den Faden verlierst.
-- Legasthenie-freundliche Schriften: Lexend, OpenDyslexic und Atkinson Hyperlegible.
-- Regler für Buchstaben-, Wort- und Zeilenabstand sowie die Textgröße.
-- Lese-Profile für Hintergrundfarbe, Textfarbe, Schrift und Abstände.
-- Vorlesen mit der Stimme, die auf deinem Gerät installiert ist. Der aktuelle Satz wird hervorgehoben, die Geschwindigkeit ist einstellbar. Das Vorlesen läuft auch bei ausgeschaltetem Bildschirm weiter.
-- Heller und dunkler Modus folgen der Systemeinstellung.
+- Lexend ist ohne Kauf dabei. OpenDyslexic und Atkinson Hyperlegible gehören zum Pro-Upgrade.
+- Regler für Buchstabenabstand, Wortabstand und Zeilenabstand
+- Schriftgröße und Farben ändern sich direkt im geöffneten Buch
+- Hell und Dunkel folgen der Einstellung deines Handys
 
-### Deine bücher
+### Lesezeile hervorheben
 
-- Importiere TXT-, EPUB- und PDF-Dateien von deinem Gerät.
-- Teile reinen Text aus einer anderen App, um ihn deiner Bibliothek hinzuzufügen.
-- PDF-Dateien werden in Text umgewandelt, damit deine Schrift und deine Abstände gelten. Bilder und Seitenlayout bleiben nicht erhalten. Gescannte PDFs ohne Text werden nicht unterstützt.
-- Ein kurzes Beispielbuch ist enthalten, damit du alle Funktionen ausprobieren kannst, bevor du eigene Bücher hinzufügst.
-- Die Bibliothek zeigt Fortschritt und verbleibende Lesezeit jedes Buchs. Ein Widget für den Startbildschirm zeigt deinen Lesefortschritt und bringt dich zurück zu deiner Stelle.
+- Der Zeilenfokus blendet die Zeilen über und unter deiner aktuellen Zeile ab
+- Zieh das Lineal oder tipp auf den Text, um es zu verschieben
+- Höhe, Abdunklung und Farbton (Gelb, Blau oder Rose) gehören zu Pro
+- Das einfache Lineal funktioniert ohne Kauf
 
-### Barrierearm
+### Legasthenie bücher lesen
 
-- Große Bedienflächen und Beschriftungen für Screenreader.
-- Für Smartphones und Tablets.
+- Importiere EPUB- und TXT-Dateien von deinem Handy
+- PDF-Import braucht Pro. Die App liest nur den Text, gescannte PDFs ohne Text gehen nicht.
+- Teile Text aus jeder App direkt in deine Bibliothek
+- Das Beispielbuch in der leeren Bibliothek zeigt dir alle Funktionen
+- Suchen, sortieren und filtern in der Bibliothek. Deine Leseposition bleibt in jedem Buch gespeichert.
 
-### Datenschutz
+### Vorlesen mit satzmarkierung
 
-- Kein Konto nötig.
-- Deine Bücher und Einstellungen bleiben auf deinem Gerät. Die App hat keine Internetberechtigung, keine Werbung und keine Analyse.
-- In den Einstellungen kannst du einzelne Bücher oder alle App-Daten jederzeit löschen.
-- Eine Option in den Einstellungen blockiert Screenshots.
+- Braucht Pro
+- Die App liest mit der Stimme, die auf deinem Handy installiert ist, und bevorzugt Offline-Stimmen
+- Der aktuelle Satz ist beim Vorlesen markiert
+- Springe zum nächsten oder vorherigen Satz und ändere die Geschwindigkeit
+- Das Vorlesen läuft bei ausgeschaltetem Bildschirm weiter
 
-### Kostenlose und bezahlte funktionen
+### Leseprofile
 
-Kostenlos: Import von TXT und EPUB, geteilter Text, die Schrift Lexend, die einfache Lesezeile, Abstandsregler und das Widget. Mit einem Kauf über Google Play freischaltbar: alle Schriften, Vorlesen mit Satzhervorhebung, Lese-Profile, eine anpassbare Lesezeile (Höhe, Abdunklung und Farbton) und PDF-Import. Der Kauf erfolgt einmalig, braucht kein Konto und lässt sich mit demselben Google-Konto wiederherstellen.
+- Braucht Pro
+- Speichere Hintergrundfarbe, Kontrast, Schrift und Abstände als Profil
+- Cream für hell und Night für dunkel sind schon angelegt
+- Wechsle das Profil mit einem Tipp im Fenster Appearance
 
-Die Schriften stehen unter der SIL Open Font License. Die Lizenzdetails findest du in den Einstellungen.
+### Privat und barrierefrei
 
-Fragen oder Feedback: apps@schimpf.es
+- Kein Konto, keine Analyse, keine Internetberechtigung
+- Backup und Geräteübertragung sind ausgeschaltet, deine Bücher verlassen das Handy nicht
+- Lösche ein einzelnes Buch oder in den Einstellungen alle Daten
+- Beschriftungen für Screenreader, große Tippflächen und ein Layout für Tablets
+- Ein Widget auf dem Startbildschirm zeigt deinen Lesefortschritt und kann den Buchtitel ausblenden
+
+### Pro-upgrade
+
+- Kauf über Google Play
+- Enthält PDF-Import, OpenDyslexic, Atkinson Hyperlegible, Vorlesen, Leseprofile und die Lineal-Optionen
+- Auf einem anderen Handy stellst du den Kauf mit demselben Google-Konto im Upgrade-Bildschirm wieder her
 
 ## Screenshots
 
-- [Empty library](https://apps.schimpf.es/dyslexia-reader-android/screen-1.png)
-- [Reader with sample book](https://apps.schimpf.es/dyslexia-reader-android/screen-2.png)
-- [Reader appearance panel](https://apps.schimpf.es/dyslexia-reader-android/screen-3.png)
-- [Library with book](https://apps.schimpf.es/dyslexia-reader-android/screen-4.png)
-- [Settings](https://apps.schimpf.es/dyslexia-reader-android/screen-5.png)
+- [Reader with focus ruler](https://apps.schimpf.es/dyslexia-reader-android/screen-1.png)
+- [Appearance panel](https://apps.schimpf.es/dyslexia-reader-android/screen-2.png)
+- [Library with progress](https://apps.schimpf.es/dyslexia-reader-android/screen-3.png)
+- [Upgrade screen](https://apps.schimpf.es/dyslexia-reader-android/screen-4.png)
+- [Settings privacy](https://apps.schimpf.es/dyslexia-reader-android/screen-5.png)
+
+## Rechner
+
+- [Wie viel länger wird ein Text mit größerem Abstand für Legasthenie?](https://apps.schimpf.es/dyslexia-reader-android/de/dyslexia-font-size-spacing-calculator/index.md): Legasthenie Schrift: Schriftgröße und Abstand berechnen
+- [Wie viele Zeilen sollte mein Lineal zum Lesen abdecken?](https://apps.schimpf.es/dyslexia-reader-android/de/reading-ruler-height-calculator/index.md): Lesezeile hervorheben: Höhe des Lineals berechnen
+- [Geht Zuhören beim Vorlesen schneller als selbst zu lesen?](https://apps.schimpf.es/dyslexia-reader-android/de/text-to-speech-reading-time-calculator/index.md): Vorlesen-Rechner: Zuhören oder selbst lesen?
 
 ## Ratgeber
 
-- [Legasthenie-Schriften im Vergleich: Lexend & Co. einstellen](https://apps.schimpf.es/dyslexia-reader-android/de/dyslexia-friendly-fonts-compared/index.md): Lexend, OpenDyslexic und Atkinson Hyperlegible im Vergleich, mit Studien und Startwerten für Schriftgröße sowie Buchstaben-, Wort- und Zeilenabstand.
-- [PDF mit Legasthenie-Schrift lesen auf Android](https://apps.schimpf.es/dyslexia-reader-android/de/read-pdf-with-dyslexia-font/index.md): PDFs legen Schrift und Layout fest. So machst du ein PDF mit Text auf Android zu anpassbarem Fließtext, und diese Grenzen gelten.
-- [Lesezeit-Rechner: So lange braucht ein Buch](https://apps.schimpf.es/dyslexia-reader-android/de/reading-time-calculator/index.md): Berechne die Lesezeit eines Buchs aus Wort- oder Zeichenzahl. Mit Formel, drei Rechenbeispielen und einem kleinen Rechner zum Ausprobieren.
+- [Legasthenie Schriftart im Vergleich: OpenDyslexic, Lexend](https://apps.schimpf.es/dyslexia-reader-android/de/dyslexia-friendly-fonts-compared/index.md): Legasthenie Schrift im Vergleich: Lexend, OpenDyslexic und Atkinson Hyperlegible, mit Studienlage und Startwerten für Abstände.
+- [PDF mit Legasthenie Schrift lesen auf Android](https://apps.schimpf.es/dyslexia-reader-android/de/read-pdf-with-dyslexia-font/index.md): Text-PDF in Fließtext mit Legasthenie Schrift und Lesezeile verwandeln. Schritte, Grenzen und Hilfe, wenn der Import scheitert.
+- [Lesezeit berechnen: Bücher und Legasthenie Reader](https://apps.schimpf.es/dyslexia-reader-android/de/reading-time-calculator/index.md): Berechne, wie lange du für ein Buch brauchst, aus Wort- oder Zeichenzahl. Formel, Rechenbeispiele und ein kleiner Lesezeit-Rechner.
 
 ## Häufige Fragen
 
-### Was kann Dyslexia Reader?
+### Was kann der Legasthenie Reader?
 
-Die App liest TXT-, EPUB- und PDF-Dateien sowie reinen Text, den du aus anderen Apps teilst. Du wählst eine legasthenie-freundliche Schrift (Lexend, OpenDyslexic oder Atkinson Hyperlegible), stellst Buchstaben-, Wort- und Zeilenabstand ein, nutzt eine Lesezeile und lässt dir den Text vorlesen, wobei der aktuelle Satz hervorgehoben wird.
+Er liest deine eigenen EPUB-, TXT- und PDF-Dateien mit Lexend, OpenDyslexic oder Atkinson Hyperlegible, hat Regler für Buchstaben-, Wort- und Zeilenabstand und eine Lesezeile, die die Zeilen um die gelesene Zeile abdunkelt. Er kann den Text auch vorlesen und den aktuellen Satz markieren.
 
-### Was kann die App nicht?
+### Was kann er nicht?
 
-Sie macht kein OCR, daher werden gescannte PDFs ohne Text nicht unterstützt. PDFs werden in reinen Text umgewandelt, Bilder und Seitenlayout bleiben nicht erhalten. Beim Vorlesen werden keine einzelnen Wörter hervorgehoben.
+Er verkauft oder lädt keine Bücher, und gescannte PDFs ohne Text kann er nicht lesen, weil er keine OCR hat. Beim Vorlesen markiert er den aktuellen Satz und hat keine Markierung Wort für Wort.
 
-### Wo liegen meine Bücher und Einstellungen?
+### Wo werden meine Bücher und Einstellungen gespeichert?
 
-Nur auf deinem Gerät. Die App hat keine Internetberechtigung, kein Konto, keine Werbung und keine Analyse, und die Datensicherung ist abgeschaltet. In den Einstellungen kannst du ein Buch oder alle App-Daten löschen.
+Nur auf deinem Handy. Die App braucht kein Konto, hat keine Analyse und keine Internetberechtigung, und Backup und Geräteübertragung sind ausgeschaltet. In den Einstellungen löschst du ein Buch oder alle Daten.
 
-### Was ist kostenlos und was braucht den Kauf?
+### Was ist kostenlos und was braucht das Pro-Upgrade?
 
-Kostenlos sind der Import von TXT und EPUB, geteilter Text, die Schrift Lexend, die einfache Lesezeile, die Abstandsregler und das Widget. Die anderen Schriften, das Vorlesen, die Lese-Profile, die anpassbare Lesezeile und der PDF-Import brauchen einen einmaligen Kauf über Google Play. Er braucht kein Konto und lässt sich mit demselben Google-Konto wiederherstellen.
+TXT- und EPUB-Import, die Schrift Lexend, die Abstandsregler und das einfache Lineal funktionieren ohne Kauf. PDF-Import, OpenDyslexic, Atkinson Hyperlegible, Vorlesen, Leseprofile und die Lineal-Optionen (Höhe, Abdunklung, Farbton) brauchen Pro, einen einmaligen Kauf über Google Play.
 
-### Welche Android-Versionen werden unterstützt?
+### Funktioniert das Vorlesen offline?
 
-Android 10 oder neuer. Die App läuft auf Smartphones und Tablets.
+Ja. Es nutzt die Stimme, die auf deinem Handy installiert ist, und bevorzugt Offline-Stimmen. Es läuft bei ausgeschaltetem Bildschirm weiter, und die Geschwindigkeit reicht von 0,5x bis 2,0x.
 
-### Kann ich die App vor dem Kauf testen?
+### Ab welcher Android-Version läuft die App?
 
-Ja. Ein kurzes Beispielbuch ist enthalten, du kannst es aus der leeren Bibliothek hinzufügen. Damit probierst du die Funktionen aus, bevor du eigene Bücher hinzufügst.
+Ab Android 10 (API 29), auf Handys und Tablets.

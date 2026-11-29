@@ -1,95 +1,117 @@
-# Dyslexia Reader: Leer libros
+# Dyslexia Reader: Dislexia
 
-> Lee libros con fuentes para dislexia, una regla de lectura y lectura en voz alta
+> Lector para dislexia con regla de lectura y leer libros en voz alta
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/dyslexia-reader-android/es/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.dyslexiareaderandroid&hl=es
 - Privacidad: https://apps.schimpf.es/dyslexia-reader-android/privacy/
-- Books &Amp; Reference
+- Education
 - Contacto: apps@schimpf.es
 - EN: https://apps.schimpf.es/dyslexia-reader-android/index.md
 - DE: https://apps.schimpf.es/dyslexia-reader-android/de/index.md
 
 ## Acerca de la app
 
-Dyslexia Reader es un lector de libros pensado para personas con dislexia. Importa tus propios libros y ajusta el texto para que resulte cómodo a la vista.
+Dyslexia Reader es un lector para dislexia pensado para tus propios libros. Importas un archivo EPUB, TXT o PDF, eliges una fuente para dislexia y la regla de lectura oscurece todas las líneas menos la que estás leyendo.
+
+Tus libros se quedan en tu móvil. La app no pide cuenta y no tiene permiso de internet.
 
 ## Funciones
 
-### Herramientas de lectura
+### Fuente para dislexia y espaciado
 
-- Regla de enfoque de línea: oscurece las líneas alrededor de la que lees para que no pierdas el sitio.
-- Fuentes pensadas para la dislexia: Lexend, OpenDyslexic y Atkinson Hyperlegible.
-- Controles de espaciado entre letras, palabras y líneas, y tamaño del texto.
-- Ajustes de lectura predefinidos para el color de fondo, el color del texto, la fuente y el espaciado.
-- Lectura en voz alta con la voz instalada en tu dispositivo. Se resalta la frase actual y puedes cambiar la velocidad. La lectura continúa con la pantalla apagada.
-- El modo claro y el oscuro siguen la configuración del sistema.
+- Lexend viene incluida sin compra. OpenDyslexic y Atkinson Hyperlegible forman parte de la versión Pro.
+- Controles para el espaciado entre letras, entre palabras y entre líneas
+- El tamaño del texto y los colores cambian con el libro abierto
+- El modo claro y el oscuro siguen el ajuste de tu sistema
 
-### Tus libros
+### Regla de lectura
 
-- Importa archivos TXT, EPUB y PDF desde tu dispositivo.
-- Comparte texto sin formato desde otra aplicación para añadirlo a tu biblioteca.
-- Los PDF se convierten en texto, así que se aplican tu fuente y tu espaciado. No se conservan las imágenes ni el diseño de página. No se admiten PDF escaneados sin texto.
-- Incluye un libro de muestra corto para que pruebes todas las funciones antes de añadir los tuyos.
-- La biblioteca muestra el progreso y el tiempo restante de cada libro. Un widget para la pantalla de inicio muestra tu progreso y te lleva de vuelta a donde lo dejaste.
+- La regla de lectura oscurece las líneas de arriba y de abajo de la que lees
+- Arrastra la regla o toca el texto para moverla
+- La altura, el nivel de oscuridad y el tono (amarillo, azul o rosa) son parte de Pro
+- La regla básica funciona sin compra
 
-### Accesible
+### Lector de libros para dislexia
 
-- Botones grandes y etiquetas para lectores de pantalla.
-- Para teléfonos y tabletas.
+- Importa archivos EPUB y TXT desde tu móvil
+- Importar PDF requiere Pro. La app lee solo el texto, así que los PDF escaneados sin texto no funcionan.
+- Comparte texto desde cualquier app directo a tu biblioteca
+- El libro de ejemplo de la biblioteca vacía te deja probar todas las funciones
+- Busca, ordena y filtra tu biblioteca. La app guarda tu posición en cada libro.
 
-### Privacidad
+### Leer libros en voz alta
 
-- No hace falta ninguna cuenta.
-- Tus libros y ajustes se quedan en tu dispositivo. La aplicación no tiene permiso de internet, ni anuncios, ni analíticas.
-- En Ajustes puedes borrar un libro o todos los datos de la aplicación cuando quieras.
-- Una opción en Ajustes bloquea las capturas de pantalla.
+- Requiere Pro
+- La app usa la voz instalada en tu móvil y prefiere las voces sin conexión
+- La frase que suena queda resaltada
+- Salta a la frase siguiente o anterior y cambia la velocidad
+- La lectura en voz alta sigue con la pantalla apagada
 
-### Funciones gratuitas y de pago
+### Perfiles de lectura
 
-Gratuitas: importación de TXT y EPUB, texto compartido, la fuente Lexend, la regla de línea básica, los controles de espaciado y el widget. Se desbloquean con una compra a través de Google Play: todas las fuentes, lectura en voz alta con frase resaltada, ajustes de lectura predefinidos, una regla personalizable (altura, atenuación y tono) e importación de PDF. La compra se hace una sola vez, no requiere cuenta y se puede restaurar con la misma cuenta de Google.
+- Requiere Pro
+- Guarda color de fondo, contraste, fuente y espaciado como perfil
+- Cream para el modo claro y Night para el oscuro ya vienen creados
+- Cambia de perfil con un toque en el panel Appearance
 
-Las fuentes tienen licencia SIL Open Font License. Los detalles de las licencias están en Ajustes.
+### Privado y accesible
 
-Preguntas o comentarios: apps@schimpf.es
+- Sin cuenta, sin analítica y sin permiso de internet
+- La copia de seguridad y la transferencia de dispositivo están desactivadas, así que tus libros no salen del móvil
+- Borra un libro o todos los datos desde Ajustes
+- Etiquetas para lectores de pantalla, botones grandes y diseño para tablets
+- Un widget en la pantalla de inicio muestra tu progreso y puede ocultar el título del libro
+
+### Versión pro
+
+- Compra en Google Play
+- Incluye importar PDF, OpenDyslexic, Atkinson Hyperlegible, leer en voz alta, perfiles de lectura y las opciones de la regla
+- En otro móvil, restauras la compra con la misma cuenta de Google desde la pantalla Upgrade
 
 ## Capturas
 
-- [Empty library](https://apps.schimpf.es/dyslexia-reader-android/screen-1.png)
-- [Reader with sample book](https://apps.schimpf.es/dyslexia-reader-android/screen-2.png)
-- [Reader appearance panel](https://apps.schimpf.es/dyslexia-reader-android/screen-3.png)
-- [Library with book](https://apps.schimpf.es/dyslexia-reader-android/screen-4.png)
-- [Settings](https://apps.schimpf.es/dyslexia-reader-android/screen-5.png)
+- [Reader with focus ruler](https://apps.schimpf.es/dyslexia-reader-android/screen-1.png)
+- [Appearance panel](https://apps.schimpf.es/dyslexia-reader-android/screen-2.png)
+- [Library with progress](https://apps.schimpf.es/dyslexia-reader-android/screen-3.png)
+- [Upgrade screen](https://apps.schimpf.es/dyslexia-reader-android/screen-4.png)
+- [Settings privacy](https://apps.schimpf.es/dyslexia-reader-android/screen-5.png)
+
+## Calculadoras
+
+- [¿Cuánto más largo resulta un texto con espaciado para dislexia?](https://apps.schimpf.es/dyslexia-reader-android/es/dyslexia-font-size-spacing-calculator/index.md): Fuente para dislexia: calculadora de tamaño y espaciado
+- [¿Cuántas líneas debería cubrir mi regla de lectura?](https://apps.schimpf.es/dyslexia-reader-android/es/reading-ruler-height-calculator/index.md): Regla de lectura: calcula su altura según tu texto
+- [¿Escuchar el texto en voz alta es más rápido que leerlo yo mismo?](https://apps.schimpf.es/dyslexia-reader-android/es/text-to-speech-reading-time-calculator/index.md): Leer en voz alta o leer tú: calculadora de tiempo
 
 ## Guías
 
-- [Fuentes para dislexia comparadas y cómo ajustarlas](https://apps.schimpf.es/dyslexia-reader-android/es/dyslexia-friendly-fonts-compared/index.md): Lexend, OpenDyslexic y Atkinson Hyperlegible comparadas, con estudios y valores de partida para tamaño de letra y espaciado de letras, palabras y líneas.
-- [Leer un PDF con fuente para dislexia en Android](https://apps.schimpf.es/dyslexia-reader-android/es/read-pdf-with-dyslexia-font/index.md): Un PDF fija la fuente y el diseño. Así conviertes un PDF con texto en texto adaptable en Android, y estos son los límites que se aplican.
-- [Calculadora de tiempo de lectura de un libro](https://apps.schimpf.es/dyslexia-reader-android/es/reading-time-calculator/index.md): Calcula cuánto tarda en leerse un libro a partir de sus palabras o caracteres. Fórmula, ejemplos resueltos y una calculadora para probar.
+- [Fuente para dislexia: OpenDyslexic, Lexend y Atkinson](https://apps.schimpf.es/dyslexia-reader-android/es/dyslexia-friendly-fonts-compared/index.md): Compara fuentes para dislexia: Lexend, OpenDyslexic y Atkinson Hyperlegible. Qué dice la investigación y valores de espaciado para empezar.
+- [Leer PDF con fuente para dislexia en Android](https://apps.schimpf.es/dyslexia-reader-android/es/read-pdf-with-dyslexia-font/index.md): Convierte un PDF con texto en texto adaptable con fuente para dislexia y regla de lectura. Pasos, límites y qué hacer si falla la importación.
+- [Calculadora de tiempo de lectura para libros y dislexia](https://apps.schimpf.es/dyslexia-reader-android/es/reading-time-calculator/index.md): Calcula cuánto tarda un libro en leerse a partir de sus palabras o caracteres. Fórmula, ejemplos resueltos y una calculadora de tiempo de lectura.
 
 ## Preguntas frecuentes
 
 ### ¿Qué hace Dyslexia Reader?
 
-Lee archivos TXT, EPUB y PDF, y texto sin formato compartido desde otras aplicaciones. Eliges una fuente pensada para la dislexia (Lexend, OpenDyslexic o Atkinson Hyperlegible), ajustas el espaciado entre letras, palabras y líneas, usas una regla de enfoque de línea y escuchas la lectura en voz alta, que resalta la frase actual.
+Lee tus propios archivos EPUB, TXT y PDF con Lexend, OpenDyslexic o Atkinson Hyperlegible, tiene controles para el espaciado entre letras, palabras y líneas, y una regla de lectura que oscurece las líneas que rodean la que lees. También puede leer el texto en voz alta y resaltar la frase que suena.
 
 ### ¿Qué no hace?
 
-No hace OCR, así que no admite PDF escaneados sin texto. Los PDF se convierten en texto sin formato, por lo que no se conservan las imágenes ni el diseño de página. En la lectura en voz alta no se resaltan palabras sueltas.
+No vende ni descarga libros, y no puede leer PDF escaneados sin texto porque no tiene OCR. Al leer en voz alta resalta la frase que suena y no tiene resaltado palabra por palabra.
 
 ### ¿Dónde se guardan mis libros y ajustes?
 
-Solo en tu dispositivo. La aplicación no tiene permiso de internet, cuenta, anuncios ni analíticas, y la copia de seguridad está desactivada. En Ajustes puedes borrar un libro o todos los datos de la aplicación.
+Solo en tu móvil. La app no pide cuenta, no tiene analítica ni permiso de internet, y la copia de seguridad y la transferencia de dispositivo están desactivadas. En Ajustes puedes borrar un libro o todos los datos.
 
-### ¿Qué es gratis y qué necesita la compra?
+### ¿Qué es gratis y qué necesita la versión Pro?
 
-Son gratuitos la importación de TXT y EPUB, el texto compartido, la fuente Lexend, la regla básica, los controles de espaciado y el widget. Las demás fuentes, la lectura en voz alta, los ajustes de lectura predefinidos, la regla ajustable y la importación de PDF necesitan una compra única en Google Play. No requiere cuenta y se puede restaurar con la misma cuenta de Google.
+Importar TXT y EPUB, la fuente Lexend, los controles de espaciado y la regla básica funcionan sin compra. Importar PDF, OpenDyslexic, Atkinson Hyperlegible, leer en voz alta, los perfiles de lectura y las opciones de la regla (altura, oscuridad, tono) requieren Pro, una compra única en Google Play.
 
-### ¿Qué versiones de Android son compatibles?
+### ¿Leer en voz alta funciona sin conexión?
 
-Android 10 o posterior. Funciona en teléfonos y tabletas.
+Sí. Usa la voz instalada en tu móvil y prefiere las voces sin conexión. Sigue con la pantalla apagada, y la velocidad va de 0,5x a 2,0x.
 
-### ¿Puedo probarla antes de comprar?
+### ¿En qué versiones de Android funciona?
 
-Sí. Incluye un libro de muestra corto que puedes añadir desde la biblioteca vacía. Te permite probar las funciones antes de añadir tus propios libros.
+En Android 10 (API 29) y posteriores, en móviles y tablets.
