@@ -1,34 +1,34 @@
-# Calculadora de días para la jubilación: fórmula y ejemplo
+# Cuenta atrás de la jubilación: días que faltan
 
-> Calcula los días, semanas y meses que faltan para tu jubilación, o el día de jubilación en que estás, con la fórmula y un ejemplo resuelto.
+> Calcula los días que faltan para tu jubilación o los días desde que te jubilaste, con la fórmula, un ejemplo y un consejo del planificador.
 
 - Web: https://apps.schimpf.es/retirement-purpose-planner/es/days-until-retirement-calculator/
 - App: Purpose Planner: Jubilación, https://apps.schimpf.es/retirement-purpose-planner/es/index.md
-La cuenta atrás hasta la jubilación es sencilla cuando se sabe qué se cuenta exactamente. Esta página da la fórmula, un ejemplo resuelto, una pequeña calculadora y ideas para usar el número.
+Una cuenta atrás de la jubilación es sencilla cuando sabes qué se cuenta exactamente. Esta página da la fórmula de los días que faltan para la jubilación y de los días desde la jubilación, un ejemplo resuelto, una calculadora pequeña y qué hacer con el número una vez que lo tienes.
 
-## Calcula
+## Calculadora de cuenta atrás de la jubilación
 
 An interactive calculator is on the web page: https://apps.schimpf.es/retirement-purpose-planner/es/days-until-retirement-calculator/
 
-## La fórmula
+## La fórmula de los días para la jubilación y los días desde la jubilación
 
 Los dos resultados salen del número de días naturales entre dos fechas.
 
 - Antes de jubilarte: días que faltan = fecha de jubilación − hoy.
 - Después de jubilarte: día de jubilación = hoy − fecha de jubilación + 1.
 
-Con el "+ 1", tu primer día de jubilación es el día 1. Antes de jubilarte, la propia fecha de jubilación muestra 0 días que faltan, que es el "Retirement day" (día de la jubilación).
+El "+ 1" hace que tu primer día de jubilación sea el día 1. Antes de la jubilación, la propia fecha de jubilación muestra 0 días, que es el "día de jubilación".
 
 | Situación | Resultado |
 |---|---|
-| La fecha de jubilación es futura | N días para la jubilación |
-| La fecha de jubilación es hoy | Día de la jubilación |
-| La fecha de jubilación ya pasó y sigues contando hacia atrás | La fecha ha pasado |
+| La fecha de jubilación está en el futuro | N días para la jubilación |
+| La fecha de jubilación es hoy | ¡Hoy es tu día de jubilación! |
+| La fecha de jubilación ya pasó y sigues en cuenta atrás | Tu fecha de jubilación ya ha pasado |
 | Ya estás jubilado | Día N de jubilación |
 
 ## Ejemplo resuelto: cuenta atrás
 
-Supón que hoy es el 1 de marzo de 2027 y tu fecha de jubilación es el 30 de junio de 2027.
+Hoy es 1 de marzo de 2027 y tu fecha de jubilación es el 30 de junio de 2027.
 
 1. Días que quedan de marzo después de hoy: 30 (hasta el 31 de marzo).
 2. Abril: 30 días.
@@ -38,9 +38,9 @@ Supón que hoy es el 1 de marzo de 2027 y tu fecha de jubilación es el 30 de ju
 
 Para comprobarlo: 121 días son 17 semanas y 2 días (17 × 7 = 119, más 2).
 
-## Ejemplo resuelto: cuenta hacia delante
+## Ejemplo resuelto: días desde la jubilación
 
-Supón que te jubilaste el 1 de enero de 2027 y hoy es el 15 de febrero de 2027.
+Te jubilaste el 1 de enero de 2027 y hoy es 15 de febrero de 2027.
 
 1. Días del 1 de enero al 15 de febrero: 31 (enero) + 14 = 45.
 2. Suma 1: día 46 de jubilación.
@@ -54,25 +54,25 @@ Los días son exactos, y las semanas y los meses se imaginan mejor.
 - Semanas: divide los días entre 7. 121 días son unas 17,3 semanas.
 - Meses: divide los días entre 30,4 aproximadamente. 121 días son unos 4 meses.
 
-Los meses tienen distinta duración, así que usa los días cuando necesites un número exacto.
+Los meses tienen distinta duración, así que usa días cuando necesites una cifra exacta.
 
-## ¿La cuenta incluye los fines de semana?
+## ¿Cuenta los fines de semana?
 
-Sí. Cuenta todos los días naturales. Si quieres solo los días laborables, cuenta los días de lunes a viernes del periodo y resta los festivos y las vacaciones que vayas a coger. Los festivos dependen de tu comunidad autónoma y de tu localidad, así que consulta el calendario laboral de tu empresa.
+Sí. Cuenta todos los días naturales. Si solo quieres días laborables, cuenta los días de lunes a viernes del periodo y resta los festivos y las vacaciones que vayas a coger. Los festivos dependen de tu comunidad autónoma y de tu municipio, así que mira el calendario laboral de tu empresa.
 
-## Usa la cuenta atrás para planificar
+## Usar la cuenta atrás para planificar la jubilación
 
-Un número solo puede generar presión. Ayuda más si señala algo que hacer. Aquí tienes ideas para cada etapa:
+Un número solo puede generar presión, y ayuda más cuando señala algo que hacer. Estas ideas cubren cada etapa, desde el último año hasta los primeros 90 días de jubilación:
 
 ### Más de un año antes
 
-- Piensa en cómo quieres que sean tus semanas. Prueba a escribir una semana de ejemplo.
-- Elige uno o dos intereses a los que quieras dedicar más tiempo.
+- Piensa cómo quieres que sean tus semanas. Prueba a redactar una semana de ejemplo.
+- Nombra uno o dos intereses para los que quieres tener más tiempo.
 
 ### Entre seis y doce meses antes
 
-- Prueba actividades en fin de semana o en días de vacaciones para ver si te gustan.
-- Habla con tu pareja o tu familia sobre cuánto tiempo queréis pasar juntos y por separado.
+- Prueba actividades en fines de semana o días de vacaciones para ver si te gustan.
+- Habla con tu pareja o tu familia sobre el tiempo que queréis pasar juntos y por separado.
 
 ### Las últimas semanas
 
@@ -81,28 +81,28 @@ Un número solo puede generar presión. Ayuda más si señala algo que hacer. Aq
 
 ### Después de la fecha
 
-- Crea un ritmo semanal con unos pocos puntos fijos y repasa una vez por semana qué te funcionó.
+- Crea una rutina para jubilados con algunos puntos fijos y revisa una vez a la semana qué funcionó. La [plantilla de agenda semanal para jubilados](../retirement-weekly-schedule-template/) muestra una semana de ejemplo.
 
-## Cómo lo hace la app
+## Planificador de jubilación con cuenta atrás
 
-Purpose Planner en Android usa estas mismas reglas. Al configurarla eliges "pre-retirement" (aún trabajas) o "retired" (jubilado) e introduces tu fecha de jubilación. Puedes cambiar ambas cosas después en Ajustes. La app está en inglés, por eso sus textos aparecen en inglés.
+Purpose Planner es un planificador de jubilación para Android. Usa estas mismas reglas. Al empezar eliges "pre-retirement" (aún trabajo) o "retired" (ya jubilado) e indicas tu fecha de jubilación. Puedes cambiar las dos cosas más tarde en los ajustes.
 
-- Si aún trabajas, ves "N days to retirement" en la pantalla de inicio de la app. Si la fecha es hoy, muestra "Retirement day!". Si la fecha ya pasó, te propone cambiar tu estado a jubilado.
-- Si ya estás jubilado, ves "Day N of retirement".
-- Un widget para la pantalla de inicio del móvil muestra el plan de hoy y la misma cuenta atrás o el mismo contador de días.
+- Quien aún trabaja ve "N days to retirement" en la pantalla de inicio. Si la fecha es hoy, muestra "Retirement day!". Si ya pasó, la app sugiere cambiar tu estado a "retired".
+- Quien ya está jubilado ve "Day N of retirement".
+- Un widget en la pantalla de inicio muestra el plan de hoy y la misma cuenta atrás o el mismo número de día.
 
-La app también tiene un plan semanal con bloques de tiempo, proyectos con hitos, un registro de voluntariado y un balance semanal con una puntuación opcional de 1 a 5. Funciona sin conexión, no necesita cuenta y guarda tus datos en tu dispositivo. Funciona en Android 8.0 o superior y está en inglés. La encuentras en Google Play como "Purpose Planner: Retirement".
+La app también tiene una agenda semanal con bloques de tiempo, proyectos con hitos, un registro de voluntariado y una revisión semanal con una puntuación opcional de 1 a 5. Funciona sin conexión, no pide cuenta y guarda tus datos en el dispositivo. Funciona desde Android 8.0 y la interfaz está por ahora en inglés. La encuentras en Google Play como "Purpose Planner: Retirement".
 
 ## Preguntas frecuentes
 
-### ¿Se incluye la fecha de jubilación en la cuenta atrás?
+### ¿La fecha de jubilación cuenta en la cuenta atrás?
 
-La propia fecha no cuenta como un día que falta. En esa fecha el contador marca 0 y la app muestra "Retirement day!".
+La propia fecha no cuenta como un día que falta. Ese día el contador marca 0 y la app muestra "Retirement day!".
 
-### ¿Por qué un jubilado ve el "día 1" el primer día?
+### ¿Por qué un jubilado ve "día 1" el primer día?
 
-El primer día que estás jubilado es el primer día. Contar desde 1 coincide con cómo se dice "mi primer día".
+Tu primer día de jubilación es el día 1, igual que hablas de "mi primer día" en un trabajo nuevo.
 
-### ¿Qué pasa con los años bisiestos?
+### ¿Y los años bisiestos?
 
-El cálculo usa fechas del calendario, así que el 29 de febrero se cuenta si cae dentro del periodo.
+El cálculo usa fechas del calendario, así que el 29 de febrero cuenta cuando cae dentro del periodo.

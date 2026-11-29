@@ -1,55 +1,55 @@
-# Wochenplan für den Ruhestand: Vorlage mit Beispiel
+# Wochenplan Ruhestand: Vorlage für Rentner mit Beispiel
 
-> Beispiel-Wochenplan für die ersten Monate im Ruhestand, mit Stunden je Kategorie und Tipps, wie du ihn an deine eigene Woche anpasst.
+> Wochenplan für den Ruhestand mit Beispielwoche für die ersten 90 Tage: Stunden je Kategorie und Tipps für mehr Struktur im Ruhestand.
 
 - Web: https://apps.schimpf.es/retirement-purpose-planner/de/retirement-weekly-schedule-template/
 - App: Purpose Planner: Ruhestand, https://apps.schimpf.es/retirement-purpose-planner/de/index.md
-Nach ein paar Wochen kann sich der Ruhestand ziemlich unstrukturiert anfühlen. Früher hat die Arbeit der Woche ihre Form gegeben, jetzt tut das nichts mehr. Ein einfacher Wochenplan bringt etwas Rhythmus zurück, ohne deine Tage in einen Stundenplan zu verwandeln.
+Nach ein paar Wochen kann sich der Ruhestand ungeordnet anfühlen. Früher gab die Arbeit der Woche ihre Form, jetzt tut das nichts mehr. Ein Wochenplaner für den Ruhestand bringt etwas Rhythmus zurück, ohne die Tage in einen Stundenplan zu pressen.
 
-Diese Seite zeigt eine vollständige Beispielwoche für die ersten Monate im Ruhestand, wie du die Stunden je Kategorie addierst und wie du den Plan zu deinem eigenen machst.
+Diese Seite zeigt einen vollständigen Wochenplan für die ersten Monate als Rentner, rechnet die Stunden je Kategorie zusammen und erklärt, wie Sie daraus Ihre eigene Tagesstruktur machen.
 
-## Was ein Wochenplan für den Ruhestand braucht
+## Was ein Wochenplan im Ruhestand braucht
 
-Ein brauchbarer Plan ist kurz und wiederholt sich. Wähle Blöcke, die du durchhalten kannst. Sechs Kategorien decken die meisten Wochen ab:
+Ein brauchbarer Plan ist kurz und wiederholt sich. Planen Sie Blöcke, die Sie durchhalten können. Sechs Kategorien decken die meisten Wochen ab:
 
-- Routine: die Ankerpunkte des Tages, zum Beispiel Kaffee, den Tag planen, Hausarbeit.
+- Routine: die Fixpunkte des Tages, etwa Kaffee, den Tag planen, Haushalt.
 - Bewegung: Spazierengehen, Dehnen, Schwimmen, ein Kurs.
 - Soziales: Zeit mit Freunden und Familie.
-- Projekt: ein Hobby, etwas, das du lernst, ein Projekt rund ums Haus.
-- Ehrenamt: feste Zeit für ein Anliegen oder eine Organisation.
+- Projekt: ein Hobby, etwas, das Sie lernen, ein Projekt rund ums Haus.
+- Ehrenamt: feste Zeit für eine gute Sache oder einen Verein.
 - Ruhe: ein Mittagsschlaf, Lesen, stille Zeit. Ruhe gehört zum Plan.
 
-Jeder Block hat einen Titel, eine Kategorie, die Tage, an denen er stattfindet, und eine Start- und Endzeit.
+Jeder Block hat einen Titel, eine Kategorie, die Wochentage und eine Start- und Endzeit.
 
-## Beispielwoche: die ersten 90 Tage
+## Beispielwoche: die ersten 90 Tage als Rentner
 
-Das ist die Vorlage „First 90 days of retirement" (Die ersten 90 Tage im Ruhestand) aus der App Purpose Planner. Sie ist ein sanfter Rhythmus mit täglicher Bewegung, Zeit mit anderen Menschen, einem Projekt und Raum zum Ausruhen. In der App stehen Blocknamen und Kategorien auf Englisch (zum Beispiel „Morning walk", Kategorie „Exercise").
+Das ist die Vorlage „First 90 days of retirement“ aus der App Purpose Planner. Sie ist ein ruhiger Rhythmus mit täglicher Bewegung, Zeit mit anderen, einem Projekt und Raum zum Ausruhen.
 
 | Block | Kategorie | Tage | Uhrzeit |
 |---|---|---|---|
 | Morgenspaziergang | Bewegung | Mo, Mi, Fr | 07:30–08:15 |
-| Kaffee und Zeitung | Routine | Täglich | 09:00–09:30 |
+| Kaffee und Zeitung | Routine | Jeden Tag | 09:00–09:30 |
 | Den Tag planen | Routine | Mo–Fr | 09:30–09:45 |
 | Projektzeit | Projekt | Di, Do | 10:00–11:30 |
-| Ehrenamt zum Reinschnuppern | Ehrenamt | Mi | 10:00–12:00 |
-| Mittagessen mit einem Freund oder einer Freundin | Soziales | Fr | 12:30–14:00 |
-| Nachmittagsruhe | Ruhe | Mo–Fr | 15:00–15:30 |
+| Ehrenamt zum Probieren | Ehrenamt | Mi | 10:00–12:00 |
+| Mittagessen mit einem Freund | Soziales | Fr | 12:30–14:00 |
+| Mittagsruhe | Ruhe | Mo–Fr | 15:00–15:30 |
 | Dehnen | Bewegung | Di, Do, Sa | 17:00–17:30 |
 | Familie anrufen | Soziales | So | 16:00–17:00 |
 
-Die Vorlage schlägt außerdem zwei Startprojekte vor: „Write my purpose statement" (Mein Leitbild schreiben) und „Find a volunteering role" (Ein Ehrenamt finden), jeweils mit vier kleinen Meilensteinen.
+Die Vorlage schlägt außerdem zwei Startprojekte vor: „Meinen Leitgedanken aufschreiben“ und „Ein Ehrenamt finden“, jeweils mit vier kleinen Zwischenzielen.
 
-## So addierst du die Stunden
+## So rechnen Sie die Stunden zusammen
 
-Multipliziere für jeden Block seine Länge in Minuten mit der Zahl der Tage pro Woche. Addiere dann die Blöcke einer Kategorie.
+Multiplizieren Sie für jeden Block die Länge in Minuten mit der Zahl der Tage pro Woche. Dann addieren Sie die Blöcke derselben Kategorie.
 
 1. Morgenspaziergang: 45 Minuten × 3 Tage = 135 Minuten.
 2. Dehnen: 30 Minuten × 3 Tage = 90 Minuten.
 3. Summe Bewegung: 135 + 90 = 225 Minuten.
 
-Dieselbe Rechnung für jede Kategorie der Beispielwoche:
+Dieselbe Rechnung für alle Kategorien der Beispielwoche:
 
-| Kategorie | Minuten pro Woche | Stunden (auf Viertel gerundet) |
+| Kategorie | Minuten pro Woche | Stunden (auf Viertelstunden gerundet) |
 |---|---|---|
 | Routine | 285 | 4,75 |
 | Bewegung | 225 | 3,75 |
@@ -59,37 +59,37 @@ Dieselbe Rechnung für jede Kategorie der Beispielwoche:
 | Ehrenamt | 120 | 2 |
 | **Gesamt** | **1.110** | **18,5** |
 
-Das Beispiel füllt also etwa 18,5 Stunden einer Woche. Den Rest lässt es mit Absicht frei. Es ist leicht, die ersten Wochen zu voll zu planen und sich dann als gescheitert zu fühlen. Fang locker an und ergänze später Blöcke.
+Die Beispielwoche füllt also etwa 18,5 Stunden. Der größte Teil der Woche bleibt bewusst frei. Man plant die ersten Wochen leicht zu voll und hat dann das Gefühl, versagt zu haben. Fangen Sie locker an und fügen Sie später Blöcke hinzu.
 
 ## Den Bewegungsblock mit einer Empfehlung vergleichen
 
-Die Weltgesundheitsorganisation empfiehlt in ihren *Leitlinien zu körperlicher Aktivität und sitzendem Verhalten* (WHO, 2020), dass Erwachsene ab 65 Jahren pro Woche mindestens 150 bis 300 Minuten aerobe Aktivität mit mäßiger Intensität machen, oder das Äquivalent bei hoher Intensität. Für ältere Erwachsene empfiehlt sie außerdem muskelkräftigende Aktivitäten an zwei oder mehr Tagen und Gleichgewichtsübungen an drei oder mehr Tagen.
+Die Weltgesundheitsorganisation empfiehlt in ihren *Leitlinien zu körperlicher Aktivität und sitzendem Verhalten* (2020) Erwachsenen ab 65 Jahren mindestens 150 bis 300 Minuten aerobe Aktivität mit mittlerer Intensität pro Woche oder die entsprechende Menge bei hoher Intensität. Für ältere Erwachsene empfiehlt sie außerdem Muskelkräftigung an zwei oder mehr Tagen und Gleichgewichtstraining an drei oder mehr Tagen.
 
-Die 225 Minuten im Beispiel sind geplante Zeit und sagen nichts über die Intensität. Ob ein Spaziergang als mäßig zählt, hängt von deinem Tempo und deiner Gesundheit ab. Frag deine Hausärztin oder deinen Hausarzt, was für dich passt.
+Die 225 Minuten der Beispielwoche sind geplante Zeit und sagen nichts über die Intensität. Ob ein Spaziergang als mittlere Intensität gilt, hängt von Tempo und Gesundheit ab. Fragen Sie Ihre Ärztin oder Ihren Arzt, was für Sie passt.
 
-## Mach den Plan zu deinem eigenen
+## So wird es Ihre eigene Tagesstruktur
 
-1. Fang bei dem an, was du schon tust. Schreibe deine aktuelle Woche auf. Trage diese Blöcke zuerst ein.
-2. Behalte ein paar feste Ankerpunkte. Eine feste Aufstehzeit, ein täglicher Spaziergang und eine wöchentliche Verabredung geben der Woche ein Rückgrat.
-3. Nimm ein Projekt dazu. Eines reicht. Teile es in Meilensteine, die du in einer Sitzung schaffen kannst.
-4. Probiere das Ehrenamt aus, bevor du dich bindest. Das Beispiel hat dafür einen Schnuppertermin von zwei Stunden.
-5. Schütze die Ruhe. Das Beispiel hat an Werktagen einen Ruheblock von 30 Minuten.
-6. Schau jede Woche zurück. Frage dich einmal pro Woche, welche Blöcke du eingehalten hast, welche nicht und warum. Ändere die Blöcke, die nicht gepasst haben.
+1. Beginnen Sie bei dem, was Sie schon tun. Schreiben Sie Ihre aktuelle Woche auf und tragen Sie diese Blöcke zuerst ein.
+2. Behalten Sie einige feste Anker. Eine feste Aufstehzeit, ein täglicher Spaziergang und eine Verabredung pro Woche geben der Woche ein Rückgrat.
+3. Fügen Sie ein Projekt hinzu. Eines reicht. Teilen Sie es in Zwischenziele, die Sie in einer Sitzung schaffen.
+4. Probieren Sie ein Ehrenamt aus, bevor Sie sich festlegen. Die Beispielwoche hat dafür einen Probeblock von zwei Stunden.
+5. Schützen Sie die Ruhe. Die Beispielwoche hat an Wochentagen einen Ruheblock von 30 Minuten.
+6. Schauen Sie wöchentlich zurück. Fragen Sie einmal pro Woche, welche Blöcke Sie eingehalten und welche Sie ausgelassen haben und warum. Ändern Sie die Blöcke, die nicht funktioniert haben.
 
-## Ein wöchentlicher Rückblick
+## Ein Wochenrückblick für Ihren Sinn im Ruhestand
 
-Ein Plan hilft nur, wenn du auf ihn zurückschaust. Vergleiche am Ende jeder Woche die geplante Zeit mit dem, was du wirklich getan hast, nach Kategorie. Gib der Woche dann 1 bis 5 Punkte dafür, wie sinnvoll sie sich angefühlt hat, und schreibe eine Zeile dazu, warum. Nach ein paar Wochen siehst du, welche Blöcke dir Energie geben.
+Ein Plan hilft nur, wenn Sie auf ihn zurückschauen. Vergleichen Sie am Ende jeder Woche die geplante Zeit mit dem, was Sie tatsächlich getan haben, nach Kategorie. Geben Sie der Woche dann eine Bewertung von 1 bis 5 dafür, wie sinnvoll sie sich anfühlte, und schreiben Sie eine Zeile dazu. Nach einigen Wochen sehen Sie, welche Blöcke Ihnen Energie geben.
 
-## Die App nutzen
+## Ruhestandsplaner-App für Ihren Wochenplan
 
-Purpose Planner macht aus diesem Beispiel auf Android deinen eigenen Plan. Wende die Startvorlage „First 90 days of retirement" an und bearbeite dann jeden Block. Danach macht die App Folgendes:
+Purpose Planner ist ein Ruhestandsplaner für Android. Wenden Sie die Vorlage „First 90 days of retirement“ an und ändern Sie dann jeden Block, bis der Plan zu Ihnen passt. Wenn Sie auch die Tage seit dem Rentenbeginn zählen wollen, lesen Sie die Seite [Countdown Ruhestand und Tage seit dem Rentenbeginn](../days-until-retirement-calculator/). Die App:
 
-- Sie zeigt die Blöcke von heute, damit du sie abhaken kannst.
-- Sie addiert im wöchentlichen Rückblick geplante und erledigte Zeit je Kategorie.
-- Sie speichert deine optionalen 1 bis 5 Punkte und deine Notiz, frühere Rückblicke stehen in einer Liste.
-- Sie schickt optionale Erinnerungen, wenn ein Block beginnt, und am Sonntagabend für den Rückblick. Die Benachrichtigungen zeigen nie, was du geplant hast.
+- Zeigt die Blöcke von heute, damit Sie sie abhaken können.
+- Rechnet im Wochenrückblick geplante und erledigte Zeit je Kategorie zusammen.
+- Speichert Ihre optionale Bewertung von 1 bis 5 und Ihre Notiz, frühere Rückblicke stehen in einer Liste.
+- Schickt auf Wunsch Erinnerungen, wenn ein Block beginnt, und am Sonntagabend für den Rückblick. Die Mitteilungen zeigen nie, was Sie geplant haben.
 
-Die App funktioniert offline, braucht kein Konto und speichert alles auf deinem Gerät. Sie läuft ab Android 8.0 und ist auf Englisch. Du findest sie bei Google Play als „Purpose Planner: Retirement".
+Sie funktioniert offline, braucht kein Konto und speichert alles auf Ihrem Gerät. Sie läuft ab Android 8.0, die Oberfläche ist derzeit auf Englisch. Sie finden sie bei Google Play als „Purpose Planner: Retirement“.
 
 ## Quelle
 

@@ -1,94 +1,118 @@
 # Purpose Planner: Ruhestand
 
-> Plane deine Woche im Ruhestand: Routinen, Projekte, Ehrenamt, Rückblick.
+> Ruhestandsplaner: Wochenplaner für den Ruhestand mit Tagesstruktur für Rentner
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/retirement-purpose-planner/de/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.retirementpurposeplanner&hl=de
 - Datenschutz: https://apps.schimpf.es/retirement-purpose-planner/privacy/
-- Lifestyle
+- Productivity
 - Kontakt: apps@schimpf.es
 - EN: https://apps.schimpf.es/retirement-purpose-planner/index.md
 - ES: https://apps.schimpf.es/retirement-purpose-planner/es/index.md
 
 ## Über die App
 
-Purpose Planner hilft dir, deinem Ruhestand einen Rhythmus zu geben, der zu dir passt. Ob du gerade in Rente gegangen bist oder dich darauf vorbereitest: Du erstellst einen einfachen Wochenplan und behältst im Blick, was dir wichtig ist.
+Purpose Planner ist ein Ruhestandsplaner für die ersten Monate und Jahre nach dem Berufsleben. Sie bauen aus Zeitblöcken einen Wochenplaner für den Ruhestand, halten Projekte und Ehrenamtsstunden an einem Ort fest und schauen jeden Sonntag auf die Woche zurück.
+
+Wer noch arbeitet, trägt das Datum des Rentenbeginns ein und sieht die Tage bis zum Ruhestand. Wer schon im Ruhestand ist, sieht zum Beispiel Tag 214 des Ruhestands. Es gibt kein Konto, und Ihre Pläne bleiben auf dem Handy.
 
 ## Funktionen
 
-### Das kannst du tun
+### Wochenplaner für den ruhestand
 
-Heute: Sieh den Plan des Tages auf einen Blick und hake jeden Block ab. Wer sich auf den Ruhestand vorbereitet, sieht die Tage bis zum Rentenbeginn. Wer schon im Ruhestand ist, sieht, der wievielte Tag es ist.
+- Zeitblöcke mit Titel, Wochentagen sowie Start- und Endzeit anlegen
+- Jeden Block einer von sechs Kategorien zuordnen, von Routine und Soziales bis Bewegung und Ruhe
+- Die Woche als Raster von Montag bis Sonntag ansehen oder einen einzelnen Tag öffnen
+- Für jeden Block eine Erinnerung einschalten. Die Mitteilung zeigt nur "Time for your next activity"
 
-Woche: Erstelle eine Wochenvorlage mit wiederkehrenden Zeitblöcken. Jeder Block hat einen Titel, eine Kategorie (Routine, Soziales, Bewegung, Projekt, Ehrenamt oder Ruhe), Tage und Uhrzeiten. Du siehst die Woche als Raster oder Tag für Tag.
+### Tagesstruktur für rentner
 
-Projekte: Verwalte Hobby-, Lern- und Haus-Projekte mit Meilensteinen und dem Status aktiv, pausiert oder erledigt.
+- Die Blöcke des Tages abhaken und den Fortschritt sehen, zum Beispiel 2 von 6 erledigt
+- Vor dem Ruhestand zeigt die Karte die Tage bis zum Rentenbeginn
+- Im Ruhestand zeigt sie die Tage seit dem Ruhestand, sobald Sie das Datum eingetragen haben
+- Ein Widget für den Startbildschirm zeigt den Tagesplan und den Zähler
 
-Ehrenamt: Trage Organisation, Datum, Stunden und eine optionale Notiz ein. Du siehst die Summe für das Jahr und je Organisation.
+### Die ersten 90 tage als rentner
 
-Wöchentlicher Rückblick: Sieh, wie sich deine Woche auf die Kategorien verteilt hat, vergib optional 1 bis 5 Punkte dafür, wie sinnvoll sich die Woche angefühlt hat, und schreibe eine Notiz. Frühere Rückblicke bleiben in einer Liste.
+- Eine Vorlage mit 9 Zeitblöcken und 2 Projekten, vom Morgenspaziergang bis zum Mittagessen mit Freunden
+- Zum eigenen Plan hinzufügen oder den Wochenplan durch die Vorlage ersetzen
+- Enthalten sind ein Projekt für den eigenen Leitgedanken und eines für die Suche nach einem Ehrenamt
 
-Startvorlage: Beginne mit "Die ersten 90 Tage im Ruhestand", einem sanften Wochenrhythmus mit Beispielblöcken und Projekten. Danach kannst du alles ändern.
+### Ehrenamt stunden erfassen
 
-Erinnerungen: Optionale Benachrichtigungen, wenn ein Zeitblock beginnt, und am Sonntagabend für deinen Rückblick. Jede lässt sich ausschalten. Die Benachrichtigungen zeigen nie, was du geplant hast.
+- Organisation, Datum, Stunden und eine Notiz eintragen
+- Die Stunden gehen in Halbstunden-Schritten, von 15 Minuten bis 24 Stunden
+- Die Jahressumme und die Stunden je Organisation stehen oben auf dem Bildschirm
+- Namen früherer Einträge werden beim Tippen vorgeschlagen
 
-Widget: Ein Widget für den Startbildschirm mit dem Plan für heute und deinem Countdown oder dem Tag deines Ruhestands.
+### Projekte mit zwischenzielen
 
-### Einfach zu lesen
+- Hobby-, Lern- und Hausprojekte mit dem Status aktiv, pausiert oder erledigt führen
+- Jedes Projekt in Zwischenziele teilen und den Fortschritt sehen, zum Beispiel 3 von 5
+- Zwischenziele mit Pfeiltasten nach oben oder unten verschieben
 
-Große Schrift, hoher Kontrast, große Schaltflächen, helles und dunkles Design passend zu deinem Telefon und Unterstützung für Bildschirmleser. Läuft auf Smartphones und Tablets.
+### Wochenrückblick
 
-### Deine daten bleiben bei dir
+- Balken zeigen, wie sich Ihre Woche auf die sechs Kategorien verteilt hat
+- Bewerten Sie von 1 (Low) bis 5 (Great), wie sinnvoll sich die Woche anfühlte, und schreiben Sie eine Notiz
+- Sonntags um 18:00 erinnert die App an den Rückblick
+- Frühere Rückblicke stehen in einer Liste, so sehen Sie, wie sich Ihr Wochenplan verändert
 
-Kein Konto, kein Server, keine Werbung und keine Analyse. Die App hat keine Internetberechtigung. Alles wird auf deinem Gerät gespeichert. Du kannst eine Sicherungsdatei exportieren, auf Wunsch mit Passwort geschützt, und sie später über die Dateiauswahl des Systems wiederherstellen.
+### Ihre daten bleiben auf dem handy
 
-### Pro-freischaltung
+- Dieser Ruhestandsplaner braucht kein Konto, hat keine Analysefunktion und keine Internet-Berechtigung
+- Große Schrift, große Schaltflächen und hoher Kontrast. Hell und Dunkel folgen dem Handy
+- Für Smartphones und Tablets
+- Sicherung als Datei, auf Wunsch mit Passwort geschützt (AES-256), und späteres Wiederherstellen
+- Die Oberfläche der App ist derzeit auf Englisch
 
-Der Planer steht allen offen. Ein einmaliger Pro-Kauf über Google Play bietet zusätzlich:
+### Was pro enthält
 
-Pro ist kein Abo. Hast du es schon gekauft, nutze "Kauf wiederherstellen" in den Einstellungen.
-
-Die App ist auf Englisch. Mindestens Android 8.0.
-
-Fragen oder Feedback: apps@schimpf.es
-
-- PDF-Export von Plan, Rückblicken und Ehrenamt
-- Weitere Widgets: Woche, Projekte und Ehrenamtsstunden
-- Farbdesigns
-- Vier weitere Startvorlagen
+- Pro wird in der App über Google Play gekauft
+- PDF-Export von Wochenplan, Rückblicken und Ehrenamt
+- Die Widgets für Woche, Projekte und Ehrenamt sowie Farbthemen
+- Vier weitere Vorlagen: Active and social, Lifelong learner, Giving back und Slow and steady
+- Alles andere in diesem Wochenplan für Rentner funktioniert ohne Pro
 
 ## Screenshots
 
-- [Screenshot 1](https://apps.schimpf.es/retirement-purpose-planner/screen-1.png)
-- [Screenshot 2](https://apps.schimpf.es/retirement-purpose-planner/screen-2.png)
-- [Screenshot 3](https://apps.schimpf.es/retirement-purpose-planner/screen-3.png)
-- [Screenshot 4](https://apps.schimpf.es/retirement-purpose-planner/screen-4.png)
-- [Screenshot 5](https://apps.schimpf.es/retirement-purpose-planner/screen-5.png)
+- [today](https://apps.schimpf.es/retirement-purpose-planner/screen-1.png)
+- [check-in](https://apps.schimpf.es/retirement-purpose-planner/screen-2.png)
+- [volunteering](https://apps.schimpf.es/retirement-purpose-planner/screen-3.png)
+- [week](https://apps.schimpf.es/retirement-purpose-planner/screen-4.png)
+- [project](https://apps.schimpf.es/retirement-purpose-planner/screen-5.png)
+- [templates](https://apps.schimpf.es/retirement-purpose-planner/screen-6.png)
+
+## Rechner
+
+- [An welchem Datum enden meine ersten 90 Tage als Rentner?](https://apps.schimpf.es/retirement-purpose-planner/de/first-90-days-of-retirement-calculator/index.md): Erste 90 Tage als Rentner: Datum für Tag 30, 60, 90
+- [Wie viele Ehrenamtsstunden werde ich dieses Jahr erfassen?](https://apps.schimpf.es/retirement-purpose-planner/de/volunteer-hours-log-calculator/index.md): Ehrenamt Stunden: Jahressumme berechnen
+- [Wie viele Stunden pro Woche füllt meine Tagesstruktur im Ruhestand?](https://apps.schimpf.es/retirement-purpose-planner/de/weekly-planner-hours-calculator/index.md): Wochenplaner Ruhestand: Stunden pro Kategorie
 
 ## Ratgeber
 
-- [Tage bis zur Rente berechnen: Rechner und Formel](https://apps.schimpf.es/retirement-purpose-planner/de/days-until-retirement-calculator/index.md): Berechne die Tage, Wochen und Monate bis zum Rentenbeginn oder den wievielten Tag im Ruhestand du bist, mit Formel und Rechenbeispiel.
-- [Wochenplan für den Ruhestand: Vorlage mit Beispiel](https://apps.schimpf.es/retirement-purpose-planner/de/retirement-weekly-schedule-template/index.md): Beispiel-Wochenplan für die ersten Monate im Ruhestand, mit Stunden je Kategorie und Tipps, wie du ihn an deine eigene Woche anpasst.
+- [Tage bis zur Rente berechnen: Countdown Ruhestand](https://apps.schimpf.es/retirement-purpose-planner/de/days-until-retirement-calculator/index.md): Tage bis zur Rente und Tage seit dem Rentenbeginn berechnen: Formel, Rechenbeispiel und ein Tipp für den Ruhestandsplaner.
+- [Wochenplan Ruhestand: Vorlage für Rentner mit Beispiel](https://apps.schimpf.es/retirement-purpose-planner/de/retirement-weekly-schedule-template/index.md): Wochenplan für den Ruhestand mit Beispielwoche für die ersten 90 Tage: Stunden je Kategorie und Tipps für mehr Struktur im Ruhestand.
 
 ## Häufige Fragen
 
-### Was kann die App?
+### Was kann die App, und was kann sie nicht?
 
-Sie erstellt einen Wochenplan aus Zeitblöcken mit Kategorie, Tagen und Uhrzeiten. Dazu verwaltet sie Projekte mit Meilensteinen, ein Ehrenamtsprotokoll mit Jahressumme und einen wöchentlichen Rückblick mit optionalen 1 bis 5 Punkten. Wer noch arbeitet, sieht außerdem einen Countdown bis zum Rentenbeginn.
+Sie baut aus Zeitblöcken einen Wochenplan, führt Projekte mit Zwischenzielen, erfasst Ehrenamtsstunden mit Jahressumme und bietet einen Wochenrückblick mit Bewertung von 1 bis 5. Sie zeigt die Tage bis zur Rente oder seit dem Rentenbeginn. Einen Finanz- oder Rentenrechner, Cloud-Sync und Teilen gibt es nicht.
 
-### Was kann die App nicht?
+### Wo werden meine Daten gespeichert?
 
-Sie hat kein Konto, keine Cloud-Synchronisierung, keine Teilen-Funktion, keine Werbung und keine Analyse. Rente oder Finanzen berechnet sie nicht.
+Nur auf Ihrem Handy. Die App hat kein Konto, keine Analyse und keine Internet-Berechtigung. Sie können eine Sicherungsdatei exportieren, auf Wunsch mit Passwort (AES-256), und sie später wiederherstellen.
 
-### Wo bleiben meine Daten?
+### Was muss ich kaufen?
 
-Nur auf deinem Gerät. Die App hat keine Internetberechtigung und die Android-Cloud-Sicherung ist abgeschaltet. Für eine Kopie exportierst du in den Einstellungen eine Sicherungsdatei, auf Wunsch mit Passwort, und stellst sie später über die Dateiauswahl des Systems wieder her.
+Pro ist ein einmaliger Kauf in der App über Google Play. Es enthält PDF-Export, die Widgets für Woche, Projekte und Ehrenamt, Farbthemen und vier weitere Vorlagen. Wochenplaner, Rückblick, Ehrenamtsprotokoll, Countdown und die Vorlage „First 90 days of retirement“ funktionieren ohne Pro.
 
-### Muss ich etwas bezahlen?
+### Welche Android-Versionen werden unterstützt?
 
-Der Planer, die kostenlose Startvorlage, die Erinnerungen und das Widget „Today's plan" sind kostenlos. Ein einmaliger Pro-Kauf über Google Play bietet zusätzlich PDF-Export, weitere Widgets (Woche, Projekte, Ehrenamtsstunden), Farbdesigns und vier weitere Startvorlagen. Pro ist kein Abo.
+Android 8.0 und neuer, auf Smartphones und Tablets. Die Oberfläche ist derzeit auf Englisch, mit großer Schrift, hohem Kontrast und hellem oder dunklem Design passend zu Ihrem Handy.
 
-### Welche Android-Versionen und Sprachen werden unterstützt?
+### Gibt es Erinnerungen, und zeigen sie meine Pläne?
 
-Android 8.0 und neuer, auf Smartphones und Tablets. Die App gibt es nur auf Englisch.
+Sie können für jeden Zeitblock und für den Rückblick am Sonntag um 18:00 eine Erinnerung einschalten. Die Mitteilung lautet nur „Time for your next activity“ und zeigt nie, was Sie geplant haben.

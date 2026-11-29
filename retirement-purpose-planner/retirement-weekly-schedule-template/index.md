@@ -1,12 +1,12 @@
-# Retirement Weekly Schedule Template With Example
+# Retirement Schedule Template: Weekly Planner for Retirees
 
-> A sample weekly schedule for the first months of retirement, with hours per category and how to adapt it to your own week.
+> A retirement schedule and retirement routine example for the first 90 days of retirement, with hours per category and how to adapt it.
 
 - Web: https://apps.schimpf.es/retirement-purpose-planner/retirement-weekly-schedule-template/
 - App: Purpose Planner: Retirement, https://apps.schimpf.es/retirement-purpose-planner/index.md
-After a few weeks, retirement can feel loose. Work used to set the shape of the week, and now nothing does. A simple weekly schedule brings back some rhythm without turning your days into a timetable.
+After a few weeks, retirement can feel loose. Work used to set the shape of the week, and now nothing does. A weekly planner for retirees brings back some rhythm without turning your days into a timetable.
 
-This page gives a full example week for the first months of retirement, shows how to add up the hours per category, and explains how to make it your own.
+This page gives a full retirement schedule for the first months of retirement, shows how to add up the hours per category, and explains how to make this retirement routine your own.
 
 ## What a retirement schedule needs
 
@@ -21,9 +21,9 @@ A useful schedule is short and repeats. Aim for blocks you can keep up. Six cate
 
 Each block has a title, a category, the days it happens and a start and end time.
 
-## Example week: the first 90 days
+## Example week: the first 90 days of retirement
 
-This is the "First 90 days of retirement" template from the Retirement Purpose Planner app. It is a gentle rhythm with daily movement, time with people, one project and room to rest.
+This is the "First 90 days of retirement" template from the Purpose Planner app. It is a gentle rhythm with daily movement, time with people, one project and room to rest.
 
 | Block | Category | Days | Time |
 |---|---|---|---|
@@ -67,7 +67,7 @@ The World Health Organization's *Guidelines on physical activity and sedentary b
 
 The example's 225 minutes is planned time and says nothing about intensity. Whether a walk counts as moderate depends on your pace and health. Ask your doctor what is right for you.
 
-## Make it your own
+## Make it your own retirement routine
 
 1. Start from what you already do. Write down your current week. Put those blocks in first.
 2. Keep a few fixed anchors. A set wake-up time, a daily walk and one weekly social plan give the week a spine.
@@ -76,13 +76,13 @@ The example's 225 minutes is planned time and says nothing about intensity. Whet
 5. Protect rest. The example has a 30-minute rest block on weekdays.
 6. Review weekly. Once a week, ask which blocks you kept, which you skipped and why. Change the blocks that did not work.
 
-## A weekly check-in
+## A weekly check-in for your retirement purpose
 
 A plan only helps if you look back at it. At the end of each week, compare planned time to what you actually did, by category. Then give the week a score from 1 to 5 for how purposeful it felt, and add a line about why. After a few weeks you will see which blocks give you energy.
 
-## Use the app
+## Retirement planner app for your weekly schedule
 
-Retirement Purpose Planner turns this example into your own plan on Android. Apply the "First 90 days of retirement" starter template, then edit any block. It then:
+Purpose Planner is a retirement planner for Android. Apply the "First 90 days of retirement" starter template, then edit any block to make the plan your own. To count the days since retirement too, see the [retirement countdown and days since retirement](../days-until-retirement-calculator/) page. The app:
 
 - Shows today's blocks so you can tick them off.
 - Adds up planned and done time per category in the weekly check-in.

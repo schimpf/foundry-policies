@@ -18,41 +18,50 @@
 <p>App: Purpose Planner (Retirement Purpose Planner), package es.schimpf.retirementpurposeplanner<br>
 Developer: Gerrit Schimpf<br>
 Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
-Effective: 2026-11-13</p>
+Effective: 2026-11-29</p>
 
 <h2>In short</h2>
-<p>The developer collects no data about you. The app has no account, no server, no ads and no analytics. It cannot use the internet. Everything you enter stays on your device.</p>
+<p>The developer collects no data about you. The app has no account, no server, no ads and no analytics. It does not declare the internet permission, so it cannot send data over the network. Everything you enter stays on your device.</p>
 
 <h2>What the app stores</h2>
-<p>On your device only, in the app's private storage: your retirement status and date, weekly time blocks, completed blocks, projects and milestones, volunteering entries (organisation, date, hours, note), weekly check-ins (score, note), and your settings (reminders, colour theme, Pro status). This data is not sent to the developer or to anyone else.</p>
-<p>The database is not additionally encrypted by the app. It is protected by Android's app sandbox and by your device's own storage encryption and screen lock.</p>
+<p>On your device only, in the app's private storage: your retirement status and date, weekly time blocks, completed blocks, projects and milestones, volunteering entries (organization, date, hours, note), weekly check-ins (score, note), and your settings (reminders, color theme, Pro status, and a few counters that decide when the app may ask for a Play Store rating). This data is not sent to the developer or to anyone else.</p>
+<p>The app does not add its own encryption to the database. It is protected by Android's app sandbox and by your device's storage encryption and screen lock.</p>
 
 <h2>Network use</h2>
-<p>The app does not declare the internet permission and contains no analytics, advertising or tracking code. Android cloud backup is turned off for the app.</p>
+<p>The app has no internet permission and contains no analytics, advertising or tracking code. Android cloud backup and device-to-device transfer are turned off for the app. Two things can leave the app, both only when you start them:</p>
+<ul>
+  <li>Settings, About, More apps opens the developer's web page (apps.schimpf.es) in your browser. The address carries a source tag (retirement-purpose-planner) so the developer can see which app the visit came from. Your browser and that website handle the visit, not the app.</li>
+  <li>After you have saved several weekly check-ins, the app may ask for a rating with Google's Play In-App Review. The Play Store app on your device shows and handles that dialog. The app receives no rating text and no account details.</li>
+</ul>
 
 <h2>Permissions</h2>
 <ul>
   <li>Notifications: for time block reminders and the Sunday check-in reminder. You can switch each off in Settings. Reminder text is generic and does not show what you planned.</li>
   <li>Run at startup: so reminders are scheduled again after a restart, time change or app update.</li>
-  <li>Google Play Billing: so the Pro unlock can be bought and checked.</li>
+  <li>Google Play Billing: so the Pro purchase can be made and checked.</li>
 </ul>
 <p>The app does not ask for location, contacts, camera, microphone, storage or any account.</p>
 
 <h2>Purchases</h2>
-<p>Pro is a one-time purchase handled by Google Play. Payment and purchase records are processed by Google under Google's own terms and privacy policy. The app only asks the Play Store app on your device whether Pro is owned, and keeps the result on your device. The developer does not receive your payment details.</p>
+<p>Pro is a one-time purchase handled by Google Play. Google processes payment and purchase records under Google's own terms and privacy policy. The app asks the Play Store app on your device whether Pro is owned and keeps the result on your device so Pro keeps working without a connection. The developer does not receive your payment details.</p>
+<p>Google can also give a reviewer a code that turns Pro on for testing. The app checks that code on the device by comparing a hash. Nothing is sent anywhere.</p>
+
+<h2>Widgets</h2>
+<p>Home screen widgets show your plan, countdown, projects or volunteering hours. They read the same on-device data. Anyone who can see your home screen can see what a widget shows, so place them with that in mind.</p>
 
 <h2>Backups, exports and the crash log</h2>
 <ul>
   <li>Backup: if you export a backup, the app writes a file to a location you choose with the system file picker. You can protect it with a password (AES-256-GCM, key derived with PBKDF2). If you lose the password, nobody can recover the file. Without a password, anyone with the file can read it. Where the file goes afterwards is up to you.</li>
+  <li>Restore: the app reads a backup file you pick and replaces the data in the app after you confirm.</li>
   <li>PDF export (Pro): works the same way and creates a file you choose.</li>
-  <li>Crash log: if the app crashes, it stores the error class and technical stack frames, without error messages or your entries, in private app storage. It stays on the device. You can view, save or delete it in Settings, About.</li>
+  <li>Crash log: if the app crashes, it stores the error class and technical stack frames, without error messages or your entries, in private app storage. It stays on the device. You can view, save or delete it in Settings, About, Crash log.</li>
 </ul>
 
 <h2>Sharing</h2>
 <p>The developer shares no data with third parties because the developer receives none.</p>
 
 <h2>Retention and deletion</h2>
-<p>Data stays on your device until you delete it. You can delete single entries in the app, replace everything by restoring a backup, or remove all app data by clearing the app's storage in Android settings or uninstalling the app. Because the developer holds no copy, there is nothing to request from the developer.</p>
+<p>Data stays on your device until you delete it. You can delete single entries in the app, replace everything by restoring a backup, or remove all app data by clearing the app's storage in Android settings or uninstalling the app. The developer holds no copy, so there is nothing to request from the developer. Backup and PDF files you saved stay where you put them until you delete them.</p>
 
 <h2>Children</h2>
 <p>The app is for adults planning or living retirement and is not directed at children.</p>

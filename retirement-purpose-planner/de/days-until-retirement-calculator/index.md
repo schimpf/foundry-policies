@@ -1,36 +1,36 @@
-# Tage bis zur Rente berechnen: Rechner und Formel
+# Tage bis zur Rente berechnen: Countdown Ruhestand
 
-> Berechne die Tage, Wochen und Monate bis zum Rentenbeginn oder den wievielten Tag im Ruhestand du bist, mit Formel und Rechenbeispiel.
+> Tage bis zur Rente und Tage seit dem Rentenbeginn berechnen: Formel, Rechenbeispiel und ein Tipp für den Ruhestandsplaner.
 
 - Web: https://apps.schimpf.es/retirement-purpose-planner/de/days-until-retirement-calculator/
 - App: Purpose Planner: Ruhestand, https://apps.schimpf.es/retirement-purpose-planner/de/index.md
-Der Countdown zur Rente ist einfach, wenn klar ist, was genau gezählt wird. Diese Seite zeigt die Formel, ein Rechenbeispiel, einen kleinen Rechner und was du mit der Zahl anfangen kannst.
+Ein Countdown bis zur Rente ist einfach, wenn klar ist, was genau gezählt wird. Diese Seite zeigt die Formel für die Tage bis zur Rente und die Tage seit dem Rentenbeginn, ein Rechenbeispiel, einen kleinen Rechner und was Sie mit der Zahl anfangen können.
 
-## Rechner
+## Countdown-Rechner für den Ruhestand
 
 An interactive calculator is on the web page: https://apps.schimpf.es/retirement-purpose-planner/de/days-until-retirement-calculator/
 
-## Die Formel
+## Die Formel für Tage bis zur Rente und Tage seit dem Rentenbeginn
 
-Beide Ergebnisse entstehen aus der Zahl der Kalendertage zwischen zwei Daten.
+Beide Ergebnisse ergeben sich aus der Zahl der Kalendertage zwischen zwei Daten.
 
-- Vor der Rente: verbleibende Tage = Rentenbeginn − heute.
-- Nach Rentenbeginn: Tag im Ruhestand = heute − Rentenbeginn + 1.
+- Vor dem Rentenbeginn: verbleibende Tage = Rentenbeginn − heute.
+- Nach dem Rentenbeginn: Tag im Ruhestand = heute − Rentenbeginn + 1.
 
-Durch das „+ 1" ist dein erster Tag im Ruhestand Tag 1. Vor der Rente zeigt der Rentenbeginn selbst 0 verbleibende Tage, das ist der „Retirement day" (Tag des Rentenbeginns).
+Durch das „+ 1“ ist Ihr erster Tag im Ruhestand Tag 1. Vor dem Rentenbeginn zeigt der Tag des Rentenbeginns selbst 0 verbleibende Tage, das ist der „Rentenbeginn heute“.
 
 | Situation | Ergebnis |
 |---|---|
 | Der Rentenbeginn liegt in der Zukunft | N Tage bis zur Rente |
-| Der Rentenbeginn ist heute | Tag des Rentenbeginns |
-| Der Rentenbeginn ist vorbei, du zählst noch abwärts | Datum ist vorbei |
-| Du bist in Rente | Tag N im Ruhestand |
+| Der Rentenbeginn ist heute | Heute ist Ihr Rentenbeginn! |
+| Der Rentenbeginn ist vorbei, Sie zählen aber noch abwärts | Ihr Rentenbeginn liegt in der Vergangenheit |
+| Sie sind schon in Rente | Tag N im Ruhestand |
 
-## Rechenbeispiel: abwärts zählen
+## Rechenbeispiel: Tage bis zur Rente
 
-Angenommen, heute ist der 1. März 2027 und dein Rentenbeginn ist der 30. Juni 2027.
+Heute ist der 1. März 2027, Ihr Rentenbeginn ist der 30. Juni 2027.
 
-1. Restliche Tage im März nach heute: 30 (bis zum 31. März).
+1. Restliche Tage im März nach heute: 30 (bis 31. März).
 2. April: 30 Tage.
 3. Mai: 31 Tage.
 4. Juni bis zum 30.: 30 Tage.
@@ -38,71 +38,71 @@ Angenommen, heute ist der 1. März 2027 und dein Rentenbeginn ist der 30. Juni 2
 
 Zur Kontrolle: 121 Tage sind 17 Wochen und 2 Tage (17 × 7 = 119, plus 2).
 
-## Rechenbeispiel: aufwärts zählen
+## Rechenbeispiel: Tage seit dem Rentenbeginn
 
-Angenommen, du bist seit dem 1. Januar 2027 in Rente und heute ist der 15. Februar 2027.
+Sie sind am 1. Januar 2027 in Rente gegangen, heute ist der 15. Februar 2027.
 
-1. Tage vom 1. Januar bis zum 15. Februar: 31 (Januar) + 14 = 45.
+1. Tage vom 1. Januar bis 15. Februar: 31 (Januar) + 14 = 45.
 2. Plus 1: Tag 46 im Ruhestand.
 
 Tag 1 war der 1. Januar selbst. Deshalb wird der erste Tag mitgezählt.
 
 ## Tage, Wochen oder Monate?
 
-Tage sind exakt, Wochen und Monate kann man sich leichter vorstellen.
+Tage sind genau, Wochen und Monate lassen sich besser vorstellen.
 
-- Wochen: Teile die Tage durch 7. 121 Tage sind etwa 17,3 Wochen.
-- Monate: Teile die Tage durch etwa 30,4 für einen groben Wert. 121 Tage sind etwa 4 Monate.
+- Wochen: Tage durch 7 teilen. 121 Tage sind etwa 17,3 Wochen.
+- Monate: Tage durch etwa 30,4 teilen, das ergibt einen groben Wert. 121 Tage sind etwa 4 Monate.
 
-Monate sind unterschiedlich lang. Nimm Tage, wenn du eine genaue Zahl brauchst.
+Monate sind unterschiedlich lang. Rechnen Sie mit Tagen, wenn Sie eine genaue Zahl brauchen.
 
-## Zählt der Countdown Wochenenden mit?
+## Zählen Wochenenden mit?
 
-Ja. Er zählt jeden Kalendertag. Wenn du nur Arbeitstage willst, zähle die Tage von Montag bis Freitag im Zeitraum und ziehe die gesetzlichen Feiertage und den Urlaub ab, den du nehmen willst. Die Feiertage unterscheiden sich je nach Bundesland, schau also in den Kalender deines Arbeitgebers.
+Ja. Der Rechner zählt jeden Kalendertag. Wenn Sie nur Arbeitstage wollen, zählen Sie die Tage von Montag bis Freitag im Zeitraum und ziehen die Feiertage und den Urlaub ab, den Sie nehmen wollen. Feiertage hängen vom Bundesland ab, schauen Sie also in den Kalender Ihres Arbeitgebers.
 
-## Den Countdown zum Planen nutzen
+## Den Countdown für die Ruhestandsplanung nutzen
 
-Eine Zahl allein kann Druck machen. Sie hilft mehr, wenn sie auf etwas zeigt, das du tun kannst. Hier sind Ideen für jede Phase:
+Eine Zahl allein kann Druck machen, und sie hilft mehr, wenn sie auf eine Aufgabe zeigt. Diese Ideen decken jede Phase ab, vom letzten Jahr bis zu den ersten 90 Tagen im Ruhestand:
 
 ### Mehr als ein Jahr vorher
 
-- Überlege, wie deine Wochen aussehen sollen. Entwirf eine Beispielwoche.
-- Nenne ein oder zwei Interessen, für die du mehr Zeit haben willst.
+- Überlegen Sie, wie Ihre Wochen aussehen sollen. Entwerfen Sie eine Beispielwoche.
+- Nennen Sie ein oder zwei Interessen, für die Sie mehr Zeit haben wollen.
 
 ### Sechs bis zwölf Monate vorher
 
-- Probiere Aktivitäten am Wochenende oder an Urlaubstagen aus und schau, ob sie dir gefallen.
-- Sprich mit deiner Partnerin, deinem Partner oder deiner Familie darüber, wie viel Zeit ihr zusammen und getrennt verbringen wollt.
+- Probieren Sie Aktivitäten an Wochenenden oder Urlaubstagen aus und prüfen Sie, ob sie Ihnen gefallen.
+- Sprechen Sie mit Ihrer Partnerin, Ihrem Partner oder der Familie darüber, wie viel Zeit Sie zusammen und getrennt verbringen wollen.
 
 ### Die letzten Wochen
 
-- Plane deine erste Woche so, dass sie etwas Struktur hat.
-- Such dir ein Projekt und einen ersten kleinen Meilenstein aus.
+- Planen Sie Ihre erste Woche so, dass sie etwas Struktur hat.
+- Wählen Sie ein Projekt und ein erstes kleines Zwischenziel.
 
-### Nach dem Rentenbeginn
+### Nach dem Stichtag
 
-- Baue einen Wochenrhythmus mit ein paar festen Ankerpunkten auf und schau einmal pro Woche zurück, was funktioniert hat.
+- Bauen Sie sich eine Tagesstruktur als Rentner mit einigen festen Ankern auf und schauen Sie einmal pro Woche zurück, was funktioniert hat. Die [Vorlage für einen Wochenplan im Ruhestand](../retirement-weekly-schedule-template/) zeigt eine Beispielwoche.
 
-## So macht es die App
+## Ruhestandsplaner-App mit Countdown
 
-Purpose Planner auf Android nutzt dieselben Regeln. Bei der Einrichtung wählst du „pre-retirement" (noch berufstätig) oder „retired" (in Rente) und gibst deinen Rentenbeginn ein. Beides kannst du später in den Einstellungen ändern. Die App selbst ist auf Englisch, deshalb stehen die Texte dort auf Englisch.
+Purpose Planner ist ein Ruhestandsplaner für Android. Er nutzt dieselben Regeln. Bei der Einrichtung wählen Sie „pre-retirement“ (noch berufstätig) oder „retired“ (schon in Rente) und tragen Ihren Rentenbeginn ein. Beides lässt sich später in den Einstellungen ändern.
 
-- Wer noch arbeitet, sieht auf dem Startbildschirm der App „N days to retirement". Ist der Rentenbeginn heute, steht dort „Retirement day!". Ist das Datum vorbei, bietet die App an, deinen Status auf „in Rente" zu ändern.
-- Wer in Rente ist, sieht „Day N of retirement".
-- Ein Widget für den Startbildschirm des Telefons zeigt den Plan für heute und denselben Countdown oder Tageszähler.
+- Wer noch arbeitet, sieht auf dem Startbildschirm „N days to retirement“. Ist das Datum heute, steht dort „Retirement day!“. Ist es vorbei, schlägt die App vor, Ihren Status auf „retired“ zu stellen.
+- Wer schon in Rente ist, sieht „Day N of retirement“.
+- Ein Widget für den Startbildschirm zeigt den Tagesplan und denselben Countdown oder die Tageszahl.
 
-Die App hat außerdem einen Wochenplan mit Zeitblöcken, Projekte mit Meilensteinen, ein Ehrenamtsprotokoll und einen wöchentlichen Rückblick mit einer optionalen Punktzahl von 1 bis 5. Sie funktioniert offline, braucht kein Konto und speichert deine Daten auf deinem Gerät. Sie läuft ab Android 8.0 und ist auf Englisch. Du findest sie bei Google Play als „Purpose Planner: Retirement".
+Die App hat außerdem einen Wochenplaner mit Zeitblöcken, Projekte mit Zwischenzielen, ein Ehrenamtsprotokoll und einen Wochenrückblick mit einer optionalen Bewertung von 1 bis 5. Sie funktioniert offline, braucht kein Konto und speichert Ihre Daten auf dem Gerät. Sie läuft ab Android 8.0, die Oberfläche ist derzeit auf Englisch. Sie finden sie bei Google Play als „Purpose Planner: Retirement“.
 
 ## Häufige Fragen
 
-### Wird der Tag des Rentenbeginns mitgezählt?
+### Wird der Tag des Rentenbeginns beim Countdown mitgezählt?
 
-Der Tag selbst zählt nicht als verbleibender Tag. An diesem Datum steht der Zähler auf 0 und die App zeigt „Retirement day!".
+Das Datum selbst zählt nicht als verbleibender Tag. An diesem Tag steht der Zähler auf 0 und die App zeigt „Retirement day!“.
 
-### Warum sehe ich am ersten Tag im Ruhestand „Tag 1"?
+### Warum steht am ersten Tag im Ruhestand „Tag 1“?
 
-Der erste Tag, an dem du in Rente bist, ist der erste Tag. Das Zählen ab 1 passt dazu, wie man „mein erster Tag" sagt.
+Ihr erster Tag im Ruhestand ist Tag 1, so wie Sie in einer neuen Stelle von Ihrem „ersten Tag“ sprechen.
 
-### Was ist mit Schaltjahren?
+### Und Schaltjahre?
 
-Die Berechnung arbeitet mit Kalenderdaten. Der 29. Februar wird also mitgezählt, wenn er im Zeitraum liegt.
+Die Berechnung arbeitet mit Kalenderdaten, deshalb zählt der 29. Februar mit, wenn er im Zeitraum liegt.

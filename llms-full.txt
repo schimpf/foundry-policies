@@ -32,7 +32,7 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Pizza Dough Calculator](https://apps.schimpf.es/pizza-calc/index.md): Pizza dough calculator for yeast, poolish and biga, in exact grams
 - [Plumber Invoice & Quote Maker](https://apps.schimpf.es/offline-plumber-invoice-app/index.md): Plumbing quotes, signatures, invoices and payments for plumbers
 - [Pool Chem: Pool Chemistry Log](https://apps.schimpf.es/offline-pool-chemistry-log/index.md): Pool chemistry log with FC CYA calculator and pool dose calculator for spas too
-- [Purpose Planner: Retirement](https://apps.schimpf.es/retirement-purpose-planner/index.md): Plan your week in retirement: routines, projects, volunteering and check-ins.
+- [Purpose Planner: Retirement](https://apps.schimpf.es/retirement-purpose-planner/index.md): Retirement planner: plan a retirement routine, see your retirement countdown
 - [Sourdough Journal: Hydration](https://apps.schimpf.es/sourdough-hydration-journal/index.md): Sourdough hydration calculator, sourdough starter tracker, sourdough journal
 - [Spain Mortgage Calculator](https://apps.schimpf.es/morgage-calc/index.md): Spain mortgage calculator for Euríbor mortgage payments, costs and taxes
 - [Steak Doneness Chart & Timer](https://apps.schimpf.es/offline-steak-doneness-chart/index.md): Steak doneness chart and meat temperature guide with a steak rest timer
@@ -151,8 +151,11 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [FC CYA Calculator and Chart for Pool Chlorine](https://apps.schimpf.es/offline-pool-chemistry-log/fc-cya-chart/index.md): Pool Chem: Pool Chemistry Log, FC CYA calculator chart: minimum, target, SLAM and mustard chlorine levels for CYA 0 to 100 ppm, with the FC/CYA method and a worked example.
 - [Pool CSI Calculator for Your Pool Chemistry Log](https://apps.schimpf.es/offline-pool-chemistry-log/pool-csi-calculator/index.md): Pool Chem: Pool Chemistry Log, Pool CSI calculator with the full formula and a worked example. Add the result to your pool water test log and see what to change when it is off.
 - [Pool Volume Calculator: Gallons for Pool Dose Math](https://apps.schimpf.es/offline-pool-chemistry-log/pool-volume-calculator/index.md): Pool Chem: Pool Chemistry Log, Pool volume calculator for rectangle, round, oval, kidney and freeform pools in gallons or liters, with formulas. Every pool dose calculator needs it.
-- [Days Until Retirement Calculator and Formula](https://apps.schimpf.es/retirement-purpose-planner/days-until-retirement-calculator/index.md): Purpose Planner: Retirement, Count the days, weeks and months to your retirement date, or the day of retirement you are on, with the formula and a worked example.
-- [Retirement Weekly Schedule Template With Example](https://apps.schimpf.es/retirement-purpose-planner/retirement-weekly-schedule-template/index.md): Purpose Planner: Retirement, A sample weekly schedule for the first months of retirement, with hours per category and how to adapt it to your own week.
+- [Retirement Countdown and Days Since Retirement](https://apps.schimpf.es/retirement-purpose-planner/days-until-retirement-calculator/index.md): Purpose Planner: Retirement, Retirement countdown calculator: days until retirement or days since retirement, with the formula, a worked example and a retirement planner tip.
+- [First 90 Days of Retirement: Day Dates Calculator](https://apps.schimpf.es/retirement-purpose-planner/first-90-days-of-retirement-calculator/index.md): Purpose Planner: Retirement, Find the dates of day 30, 60 and 90 of retirement and see which day of retirement you are on today, from your retirement date.
+- [Retirement Schedule Template: Weekly Planner for Retirees](https://apps.schimpf.es/retirement-purpose-planner/retirement-weekly-schedule-template/index.md): Purpose Planner: Retirement, A retirement schedule and retirement routine example for the first 90 days of retirement, with hours per category and how to adapt it.
+- [Volunteer Hours Log: Yearly Total Calculator](https://apps.schimpf.es/retirement-purpose-planner/volunteer-hours-log-calculator/index.md): Purpose Planner: Retirement, Estimate your yearly volunteer hours from hours per shift and shifts per month, split by organization, before you start a volunteer hours log.
+- [Weekly Planner for Retirees: Hours per Category](https://apps.schimpf.es/retirement-purpose-planner/weekly-planner-hours-calculator/index.md): Purpose Planner: Retirement, Add up the hours your retirement routine fills each week across six categories and see which one takes the biggest share.
 - [Swap Sourdough Starter Hydration Without Changing Dough](https://apps.schimpf.es/sourdough-hydration-journal/convert-sourdough-starter-hydration-calculator/index.md): Sourdough Journal: Hydration, Sourdough hydration calculator for swapping a 100 % starter for a stiff one. Get the new flour and water that keep true hydration the same.
 - [Baker's Percentage Calculator: Scale a Sourdough Recipe](https://apps.schimpf.es/sourdough-hydration-journal/scale-sourdough-recipe-bakers-percentage/index.md): Sourdough Journal: Hydration, Use baker's percentages to scale a sourdough recipe to a target dough or flour weight. One factor, worked examples, and hydration stays the same.
 - [Sourdough Starter Feeding Chart: 1:1:1, 1:2:2, 1:5:5](https://apps.schimpf.es/sourdough-hydration-journal/sourdough-feeding-ratio-chart/index.md): Sourdough Journal: Hydration, Starter feeding log chart of starter, flour and water weights for 1:1:1, 1:2:2 and 1:5:5 feedings, with worked examples and the hydration formula.
@@ -2902,98 +2905,121 @@ English only. The website guides and calculators are also available in German an
 
 # Purpose Planner: Retirement
 
-> Plan your week in retirement: routines, projects, volunteering and check-ins.
+> Retirement planner: plan a retirement routine, see your retirement countdown
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/retirement-purpose-planner/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.retirementpurposeplanner&hl=en
 - Privacy policy: https://apps.schimpf.es/retirement-purpose-planner/privacy/
-- Lifestyle
+- Productivity
 - Contact: apps@schimpf.es
 - DE: https://apps.schimpf.es/retirement-purpose-planner/de/index.md
 - ES: https://apps.schimpf.es/retirement-purpose-planner/es/index.md
 
 ## About
 
-Purpose Planner helps you give your retirement a rhythm that feels like yours. Whether you have just retired or are getting ready to, you build a simple weekly plan and keep track of what matters to you.
+Purpose Planner is a retirement planner for the first months and years after work. Build a retirement routine from weekly time blocks, keep your projects and volunteer hours in one place, and look back each Sunday at how the week went.
+
+Pre-retirees enter their retirement date and get a retirement countdown. Retirees see the day they are on, for example Day 214 of retirement. The app has no account, and your plans stay on your phone.
 
 ## Features
 
-### What you can do
+### Weekly planner for retirees
 
-Today: see the day's plan at a glance and tick off each block as you go. Pre-retirees see the days left until their retirement date. Retirees see which day of retirement it is.
+- Add time blocks with a title, days of the week, and start and end times
+- Sort each block into one of six categories, from Routine and Social to Exercise and Rest
+- See the week as a grid from Monday to Sunday, or open one day at a time
+- Switch on a reminder for any block. The notification only says "Time for your next activity"
 
-Week: build a weekly template of recurring time blocks. Each block has a title, a category (Routine, Social, Exercise, Project, Volunteering or Rest), days and times. View your week as a grid or day by day.
+### Today and retirement countdown
 
-Projects: keep hobby, learning and home projects with milestones and a status of active, paused or done.
+- Tick off today's blocks and watch your progress, for example 2 of 6 done
+- Pre-retirees see the days left until their retirement date
+- Retirees who enter their retirement date see days since retirement
+- A home screen widget shows today's plan and the retirement countdown
 
-Volunteering: log organisation, date, hours and an optional note. See your total hours for the year and per organisation.
+### First 90 days of retirement
 
-Weekly check-in: see how your week was spent across categories, give an optional score from 1 to 5 for how purposeful it felt, and write a note. Past check-ins stay in a list.
+- A starter template with 9 time blocks and 2 projects, from a morning walk to lunch with a friend
+- Add it next to your own blocks, or replace your week with it
+- The template includes a project to write your purpose statement and one to find a volunteering role
 
-Starter template: begin with "First 90 days of retirement", a gentle weekly rhythm with example blocks and projects. You can change everything afterwards.
+### Volunteer hours log
 
-Reminders: optional notifications when a time block starts and on Sunday evening for your check-in. Each can be switched off. Notifications never show what you planned.
+- Log the organization, date, hours and an optional note
+- Hours go in steps of half an hour, from 15 minutes up to 24 hours
+- The volunteer hours log shows your total for each year and the hours per organization
+- Organization names from earlier entries are suggested as you type
 
-Widget: a home screen widget with today's plan and your countdown or day of retirement.
+### Projects with milestones
 
-### Made for easy reading
+- Keep hobby, learning and home projects, each marked active, paused or done
+- Split a project into milestones and see progress, for example 3 of 5 milestones
+- Reorder milestones with move up and move down buttons
 
-Large text, high contrast, large buttons, light and dark themes that follow your phone, and support for screen readers. Works on phones and tablets.
+### Weekly check-in
 
-### Your data stays with you
+- Bars show how your week was spent across the six categories
+- Rate how purposeful the week felt, from 1 (Low) to 5 (Great), and add a note
+- A reminder on Sunday at 18:00 asks for your check-in
+- Past check-ins stay in a list, so you can see how your retirement routine changes
 
-No account, no server, no ads and no analytics. The app has no internet permission. Everything is stored on your device. You can export a backup file, optionally protected with a password, and restore it later through the system file picker.
+### Your data stays on your phone
 
-### Pro unlock
+- This retirement planner has no account, no analytics and no internet permission
+- Large text, big buttons and high contrast. Light and dark follow your phone settings
+- Phones and tablets are supported
+- Export a backup file, protected with a password if you choose (AES-256), and restore it later
 
-The core planner is available to everyone. A one-time Pro purchase through Google Play adds:
+### What needs pro
 
-Pro is not a subscription. If you bought it before, use Restore purchase in Settings.
-
-The app is in English. Minimum Android version: 8.0.
-
-Questions or feedback: apps@schimpf.es
-
-- PDF export of your plan, check-ins and volunteering
-- Extra home screen widgets: week, projects and volunteering hours
-- Colour themes
-- Four more starter templates
+- Pro is a purchase made in the app through Google Play
+- PDF export of your weekly plan, check-ins and volunteering
+- The Week, Projects and Volunteering widgets, and color themes
+- Four more templates: Active and social, Lifelong learner, Giving back and Slow and steady
+- Everything else in this weekly planner for retirees works without Pro
 
 ## Screenshots
 
-- [Screenshot 1](https://apps.schimpf.es/retirement-purpose-planner/screen-1.png)
-- [Screenshot 2](https://apps.schimpf.es/retirement-purpose-planner/screen-2.png)
-- [Screenshot 3](https://apps.schimpf.es/retirement-purpose-planner/screen-3.png)
-- [Screenshot 4](https://apps.schimpf.es/retirement-purpose-planner/screen-4.png)
-- [Screenshot 5](https://apps.schimpf.es/retirement-purpose-planner/screen-5.png)
+- [today](https://apps.schimpf.es/retirement-purpose-planner/screen-1.png)
+- [check-in](https://apps.schimpf.es/retirement-purpose-planner/screen-2.png)
+- [volunteering](https://apps.schimpf.es/retirement-purpose-planner/screen-3.png)
+- [week](https://apps.schimpf.es/retirement-purpose-planner/screen-4.png)
+- [project](https://apps.schimpf.es/retirement-purpose-planner/screen-5.png)
+- [templates](https://apps.schimpf.es/retirement-purpose-planner/screen-6.png)
+
+## Calculators
+
+- [On what date do my first 90 days of retirement end?](https://apps.schimpf.es/retirement-purpose-planner/first-90-days-of-retirement-calculator/index.md): First 90 Days of Retirement: Day Dates Calculator
+- [How many volunteer hours will I log this year?](https://apps.schimpf.es/retirement-purpose-planner/volunteer-hours-log-calculator/index.md): Volunteer Hours Log: Yearly Total Calculator
+- [How many hours a week does my retirement routine fill?](https://apps.schimpf.es/retirement-purpose-planner/weekly-planner-hours-calculator/index.md): Weekly Planner for Retirees: Hours per Category
 
 ## Guides
 
-- [Days Until Retirement Calculator and Formula](https://apps.schimpf.es/retirement-purpose-planner/days-until-retirement-calculator/index.md): Count the days, weeks and months to your retirement date, or the day of retirement you are on, with the formula and a worked example.
-- [Retirement Weekly Schedule Template With Example](https://apps.schimpf.es/retirement-purpose-planner/retirement-weekly-schedule-template/index.md): A sample weekly schedule for the first months of retirement, with hours per category and how to adapt it to your own week.
+- [Retirement Countdown and Days Since Retirement](https://apps.schimpf.es/retirement-purpose-planner/days-until-retirement-calculator/index.md): Retirement countdown calculator: days until retirement or days since retirement, with the formula, a worked example and a retirement planner tip.
+- [Retirement Schedule Template: Weekly Planner for Retirees](https://apps.schimpf.es/retirement-purpose-planner/retirement-weekly-schedule-template/index.md): A retirement schedule and retirement routine example for the first 90 days of retirement, with hours per category and how to adapt it.
 
 ## Questions and answers
 
-### What does the app do?
+### What does the app do, and what does it not do?
 
-It builds a weekly plan from time blocks with a category, days and times. It also keeps projects with milestones, a volunteering log with a yearly total and a weekly check-in with an optional score from 1 to 5. Pre-retirees also get a countdown to their retirement date.
-
-### What does the app not do?
-
-It has no accounts, cloud sync, sharing, ads or analytics. It does not calculate pensions or finances.
+It builds a weekly routine from time blocks, tracks projects with milestones, logs volunteer hours with a yearly total, and runs a weekly check-in with a 1 to 5 score. It shows a retirement countdown or the days since retirement. It has no finance or pension calculator, no cloud sync and no sharing.
 
 ### Where is my data stored?
 
-Only on your device. The app has no internet permission and Android cloud backup is turned off. To keep a copy, export a backup file in Settings, optionally with a password, and restore it later with the system file picker.
+Only on your phone. The app has no account, no analytics and no internet permission. You can export a backup file, with a password if you choose (AES-256), and restore it later.
 
-### Do I need to pay for anything?
+### What do I need to buy?
 
-The planner, the free starter template, reminders and the Today's plan widget are free. A one-time Pro purchase through Google Play adds PDF export, extra widgets (week, projects, volunteering hours), color themes and four more starter templates. Pro is not a subscription.
+Pro is a one-time purchase in the app through Google Play. It adds PDF export, the Week, Projects and Volunteering widgets, color themes and four more templates. The planner, check-in, volunteer log, countdown and the First 90 days of retirement template work without Pro.
 
-### Which Android versions and languages does it support?
+### Which Android versions does it support?
 
-Android 8.0 and later, on phones and tablets. The app is in English only.
+Android 8.0 and later, on phones and tablets. The app is in English for now, with large text, high contrast and light and dark themes that follow your phone.
+
+### Does it send reminders, and do they show my plans?
+
+You can switch on a reminder for any time block and for the Sunday 18:00 check-in. Notifications only say "Time for your next activity", so they never show what you planned.
 
 ---
 

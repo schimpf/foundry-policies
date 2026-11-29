@@ -1,16 +1,16 @@
-# Days Until Retirement Calculator and Formula
+# Retirement Countdown and Days Since Retirement
 
-> Count the days, weeks and months to your retirement date, or the day of retirement you are on, with the formula and a worked example.
+> Retirement countdown calculator: days until retirement or days since retirement, with the formula, a worked example and a retirement planner tip.
 
 - Web: https://apps.schimpf.es/retirement-purpose-planner/days-until-retirement-calculator/
 - App: Purpose Planner: Retirement, https://apps.schimpf.es/retirement-purpose-planner/index.md
-Counting down to retirement is simple once you know exactly what is counted. This page gives the formula, a worked example, a small calculator, and what to do with the number once you have it.
+A retirement countdown is simple once you know exactly what is counted. This page gives the formula for days until retirement and days since retirement, a worked example, a small calculator, and what to do with the number once you have it.
 
-## Calculate it
+## Retirement countdown calculator
 
 An interactive calculator is on the web page: https://apps.schimpf.es/retirement-purpose-planner/days-until-retirement-calculator/
 
-## The formula
+## The formula for days until retirement and days since retirement
 
 Both results come from the number of calendar days between two dates.
 
@@ -22,8 +22,8 @@ The "+ 1" makes your first day of retirement day 1. Before retirement, the retir
 | Situation | Result |
 |---|---|
 | Retirement date is in the future | N days to retirement |
-| Retirement date is today | Retirement day |
-| Retirement date has passed, you are still counting down | Date has passed |
+| Retirement date is today | Retirement day! |
+| Retirement date has passed, you are still counting down | Your retirement date has passed |
 | You are retired | Day N of retirement |
 
 ## Worked example: counting down
@@ -38,7 +38,7 @@ Say today is 1 March 2027 and your retirement date is 30 June 2027.
 
 As a check: 121 days is 17 weeks and 2 days (17 × 7 = 119, plus 2).
 
-## Worked example: counting up
+## Worked example: days since retirement
 
 Say you retired on 1 January 2027 and today is 15 February 2027.
 
@@ -60,9 +60,9 @@ Months have different lengths, so use days when you need an exact number.
 
 Yes. It counts every calendar day. If you want only working days, count the Monday-to-Friday days in the range and subtract any public holidays and leave days you plan to take. Public holidays depend on your country and region, so check your employer's calendar.
 
-## Use the countdown to plan
+## Use the countdown for retirement planning
 
-A number on its own can add pressure. It helps more if it points at something to do. Here are some ideas for each stage:
+A number on its own can add pressure, and it helps more when it points at something to do. These ideas cover each stage, from the last year to the first 90 days of retirement:
 
 ### More than a year out
 
@@ -81,11 +81,11 @@ A number on its own can add pressure. It helps more if it points at something to
 
 ### After the date
 
-- Build a weekly rhythm with a few fixed anchors, and look back once a week at what worked.
+- Build a retirement routine with a few fixed anchors, and look back once a week at what worked. The [retirement weekly schedule template](../retirement-weekly-schedule-template/) shows an example week.
 
-## How the app does it
+## Retirement planner app with a countdown
 
-Retirement Purpose Planner on Android uses these same rules. At setup you choose "pre-retirement" or "retired" and enter your retirement date. You can change both later in Settings.
+Purpose Planner is a retirement planner for Android. It uses these same rules. At setup you choose "pre-retirement" or "retired" and enter your retirement date. You can change both later in Settings.
 
 - Pre-retirement users see "N days to retirement" on the Home screen. If the date is today, it shows "Retirement day!". If the date has passed, it suggests switching your status to retired.
 - Retired users see "Day N of retirement".
@@ -101,7 +101,7 @@ The date itself is not counted as a day left. On that date the count is 0 and th
 
 ### Why does a retired person see "day 1" on the first day?
 
-The first day you are retired is the first day. Counting from 1 matches how people say "my first day".
+Your first day of retirement is day 1, the same way you say "my first day" at a new job.
 
 ### What about leap years?
 
