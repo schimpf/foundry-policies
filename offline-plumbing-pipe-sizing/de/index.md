@@ -1,6 +1,6 @@
-# Rohrdimensionierung IPC & UPC
+# Rohrgröße berechnen
 
-> Wasserrohre nach WSFU oder GPM bemessen: Geschwindigkeit und Druckverlust
+> Rohrgröße berechnen: Hazen-Williams, Druckverlust Rohr nach IPC und UPC
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-plumbing-pipe-sizing/de/
@@ -13,91 +13,89 @@
 
 ## Über die App
 
-Pipe Sizing dimensioniert Trinkwasserleitungen. Geben Sie die Summe der Anschlusswerte (WSFU) oder den Durchfluss in Gallonen pro Minute (GPM) ein, wählen Sie das Material und erhalten Sie die empfohlene Nennweite mit Strömungsgeschwindigkeit und Druckverlust. Die App funktioniert ohne Verbindung, braucht kein Konto und läuft auf Smartphone und Tablet.
+Mit dieser App können Installateure, Auszubildende und Kalkulatoren die Rohrgröße berechnen. Sie geben die Summe der WSFU oder den Durchfluss in GPM ein, wählen den Rohrwerkstoff und lesen die kleinste Größe ab, bei der die Geschwindigkeit unter dem Grenzwert bleibt.
 
-Entwickelt für US-Installateure, Auszubildende, Kalkulatoren und alle, die sich auf die Installateurprüfung vorbereiten. Es gelten US-Einheiten. Die App ist auf Englisch.
+Beispiel: 24 WSFU bei Spülkasten ergeben 21,1 GPM. In Kupfer Typ L mit 8 fps Grenzwert (kalt) läuft 1 Zoll mit 8,20 fps und liegt darüber. 1-1/4 Zoll läuft mit 5,39 fps und 4,96 psi Druckverlust je 100 ft. Bei 60 ft gerader Leitung sind es 2,98 psi.
 
 ## Funktionen
 
-### Das kann die app
+### Von wsfu auf gpm
 
-- Empfiehlt die kleinste Nennweite von 1/2 bis 4 Zoll, die die Geschwindigkeitsgrenze einhält.
-- Zeigt Geschwindigkeit in Fuß pro Sekunde und Druckverlust in psi pro 100 ft für jede Größe in einer kompakten Tabelle.
-- Berechnet den Gesamtdruckverlust einer geraden Leitung, wenn Sie eine Länge eingeben.
-- Unterstützt IPC und UPC, Ausgaben 2024 und 2021, mit den Abschnittsnummern zu jedem Ergebnis.
-- Rechnet WSFU mit der gemeinfreien Hunter-Kurve in GPM um, für Spülkasten oder Druckspüler.
-- Nutzt Hazen-Williams mit C-Werten für die Auslegung und veröffentlichte Innendurchmesser.
-- Setzt Standardgrenzen für die Geschwindigkeit nach Norm oder nach Herstellerangaben, wenn die Norm keine nennt. Herstellerangaben sind klar als nicht normativ gekennzeichnet. Sie können die Grenze ändern und auf den Standard zurücksetzen.
-- Wechselt die Standardgrenze zwischen Kalt- und Warmwasser.
-- Weist darauf hin, wenn die empfohlene Größe unter einem Mindestmaß der Norm liegt, etwa bei einer 3/4-Zoll-Hausanschlussleitung.
-- Zeigt Ihre letzte Berechnung in einem Widget auf dem Startbildschirm.
+Die App rechnet WSFU mit der gemeinfreien Hunter-Kurve in GPM um. Sie wählen Spülkasten oder Druckspüler. Kennen Sie den Durchfluss schon, geben Sie GPM direkt ein.
 
-### Ohne kauf enthalten
+### Rohrdimensionierung nach ipc und upc
 
-- Rechner für einen einzelnen Abschnitt.
-- Kupfer Typ L und PEX.
-- Ihr letztes Ergebnis bleibt gespeichert und erscheint im Widget.
+- IPC und UPC, Ausgaben 2024 und 2021
+- Bei jedem Ergebnis stehen die Abschnittsnummern für Methode, Hunter-Kurve, Geschwindigkeitsgrenze und C-Wert
+- UPC rechnet nach Anhang A (Hunter-Kurve plus Geschwindigkeit)
+- Ein Hinweis, wenn die Größe unter einem Code-Minimum liegt, zum Beispiel 3/4 Zoll Hausanschluss
+- Rohrdurchmesser berechnen von 1/2 bis 4 Zoll
 
-### Pro, einmaliger in-app-kauf
+### Druckverlust rohr
 
-- Gespeicherte Aufträge: Auftrag benennen, Norm, Ausgabe und Spültyp einmal festlegen und dann jeden Abschnitt mit eigenem Material, eigener Temperatur und eigener Geschwindigkeitsgrenze bemessen. Der Druckverlust wird je Abschnitt angezeigt. Eine Summe für den Auftrag gibt es nicht.
-- Fünf weitere Materialien: Kupfer Typ K und M, CPVC (CTS), PEX-AL-PEX und PE-RT.
-- Nach dem Kauf funktioniert Pro ohne Verbindung. Den Kauf können Sie auf dem Freischaltbildschirm wiederherstellen.
+- Hazen-Williams Rechner mit C-Werten von 130 für Kupfer und 150 für Kunststoff, Ergebnis in psi je 100 ft
+- Tabelle aller Größen mit Fließgeschwindigkeit Rohr in fps und Druckverlust. Überschreitungen sind mit Symbol und Text markiert
+- Gesamtverlust in psi, sobald Sie eine Länge eingeben (gerades Rohr, ohne Formstücke)
+- Die Geschwindigkeitsgrenze kommt aus dem Code oder aus Herstellerangaben, die als nicht Code gekennzeichnet sind
+- Kalt oder warm ändert die Standardgrenze, bei Kupfer zum Beispiel 8 fps kalt und 5 fps warm
+- Sie können die Grenze ändern und auf den Standard zurücksetzen
+
+### Werkstoffe
+
+- Enthalten: Kupfer Typ L und PEX (CTS, SDR 9)
+- Mit Pro: Kupfer Typ K und M, CPVC (CTS), PEX-AL-PEX und PE-RT
+- Jeder Werkstoff rechnet mit seinen veröffentlichten Innendurchmessern
+
+### Gespeicherte aufträge (PRO)
+
+Sie benennen einen Auftrag und legen Code, Ausgabe und Spülart einmal fest. Für jede Leitung fügen Sie einen Abschnitt hinzu, mit eigenem Werkstoff, Temperatur, Geschwindigkeitsgrenze und Länge. Der Druckverlust steht je Abschnitt, eine Gesamtsumme gibt es nicht. Pro wird über Google Play gekauft und funktioniert danach ohne Verbindung.
+
+### Widget
+
+Ein Widget auf dem Startbildschirm zeigt die letzte Berechnung: Größe, Werkstoff, GPM, Geschwindigkeit, Druckverlust, Code und Ausgabe. Auftragsnamen zeigt es nie.
 
 ### Datenschutz
 
-- Kein Konto und keine Analyse.
-- Ihr letztes Ergebnis und Ihre gespeicherten Aufträge bleiben auf Ihrem Gerät.
-- Die Cloud-Sicherung ist abgeschaltet.
-- Die App fordert keine Internetberechtigung an. Nur Google Play wickelt den Kauf ab.
+Die App hat kein Konto, keine Analyse und keine Internetberechtigung. Letztes Ergebnis und Aufträge bleiben auf dem Handy und sind vom Cloud-Backup ausgenommen.
 
-### Barrierefreiheit
+### Wichtig zu wissen
 
-- Helles und dunkles Design nach Systemeinstellung.
-- Beschriftungen für Screenreader, Größen in Worten gesprochen und große Bedienflächen.
-
-### Wichtig
-
-Die Werte werden aus gemeinfreien Daten berechnet und können leicht von gedruckten Normtabellen abweichen. Die App ist ein Nachschlagewerkzeug. Sie ersetzt weder die geltende Norm noch die zuständige Behörde. Formstücke, Wasserzähler, Höhenunterschiede, Netzdruck sowie staatliche oder örtliche Änderungen sind nicht enthalten. Mindestgrößen der Norm werden angemerkt, aber nicht erzwungen.
+- Nur US-Einheiten (GPM, psi, Fuß, Zoll). Die App ist auf Englisch
+- Die Werte werden aus gemeinfreien Daten und veröffentlichten Innendurchmessern berechnet. Sie können leicht von gedruckten Code-Tabellen abweichen
+- Formstücke, Wasserzähler, Höhenunterschied, Netzdruck und lokale Änderungen sind nicht enthalten
+- Die App ist ein Nachschlagewerk. Sie ersetzt weder den gültigen Code noch die zuständige Behörde
 
 ## Screenshots
 
-- [Onboarding disclaimer](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-1.png)
-- [Calculator with WSFU load](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-2.png)
-- [Result for 32 WSFU](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-3.png)
-- [GPM input hot water](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-4.png)
-- [Material list](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-5.png)
-- [Unlock Pro](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-6.png)
-- [Settings](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-7.png)
+- [result](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-1.png)
+- [size-table](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-2.png)
+- [calculator](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-3.png)
+- [settings](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-4.png)
 
 ## Ratgeber
 
-- [Kupfer und PEX Rohrgrößen-Tabelle nach Durchfluss (GPM)](https://apps.schimpf.es/offline-plumbing-pipe-sizing/de/copper-and-pex-pipe-size-chart-gpm/index.md): Maximaler Durchfluss in GPM und l/min für Kupfer Typ L und PEX von 1/2 bis 4 Zoll bei 5 und 8 fps, mit Innendurchmessern und Rechenbeispiel.
-- [Hazen-Williams-Formel für den Druckverlust im Rohr](https://apps.schimpf.es/offline-plumbing-pipe-sizing/de/hazen-williams-friction-loss-formula/index.md): Hazen-Williams-Formel für den Druckverlust in Wasserleitungen, mit C-Werten für Kupfer und PEX, Umrechnung in mbar/m und einem Rechenbeispiel.
-- [WSFU in GPM umrechnen, Tabelle nach Hunter-Kurve](https://apps.schimpf.es/offline-plumbing-pipe-sizing/de/wsfu-to-gpm-conversion-chart/index.md): WSFU in GPM und l/min umrechnen mit der Hunter-Kurve. Werte für Spülkasten und Druckspüler, dazu ein Rechenbeispiel.
+- [Rohrgröße berechnen: Kupfer und PEX Tabelle nach GPM](https://apps.schimpf.es/offline-plumbing-pipe-sizing/de/copper-and-pex-pipe-size-chart-gpm/index.md): Rohrdimensionierung Trinkwasser: Tabelle für Kupfer Typ L und PEX, 1/2 bis 4 Zoll, max. GPM bei 5 und 8 fps, Innendurchmesser, Rechenbeispiel.
+- [Druckverlust Rohr berechnen: Hazen-Williams Formel](https://apps.schimpf.es/offline-plumbing-pipe-sizing/de/hazen-williams-friction-loss-formula/index.md): Hazen-Williams Rechner für den Druckverlust im Rohr: Formel in psi je 100 ft, C-Werte für Kupfer und PEX, Rohrgröße berechnen mit Beispiel.
+- [WSFU in GPM umrechnen: Hunter Kurve und Rohrgröße](https://apps.schimpf.es/offline-plumbing-pipe-sizing/de/wsfu-to-gpm-conversion-chart/index.md): WSFU in GPM umrechnen für die Rohrdimensionierung: Tabelle der Hunter Kurve für Spülkasten und Druckspüler, mit Rechenbeispiel von Hand.
 
 ## Häufige Fragen
 
-### Was kann die App?
+### Was berechnet die App?
 
-Sie bemisst Trinkwasserleitungen von 1/2 bis 4 Zoll. Sie geben WSFU oder GPM ein und wählen ein Material. Die App zeigt die empfohlene Größe sowie Geschwindigkeit und Druckverlust (psi pro 100 ft) für jede Größe. Mit einer Abschnittslänge ergänzt sie den Gesamtverlust der geraden Leitung.
-
-### Welche Normen und Ausgaben nutzt sie?
-
-IPC und UPC, jeweils in den Ausgaben 2024 und 2021, beide kostenlos. Jedes Ergebnis nennt die zugehörigen Abschnitte. WSFU rechnet die App mit der gemeinfreien Hunter-Kurve in GPM um, für Anlagen mit Spülkasten oder Druckspüler.
+Sie rechnet WSFU mit der Hunter-Kurve in GPM um (Spülkasten oder Druckspüler) und berechnet die Rohrgröße von 1/2 bis 4 Zoll. Jedes Ergebnis zeigt die kleinste Größe innerhalb der Geschwindigkeitsgrenze, die Fließgeschwindigkeit in fps und den Druckverlust nach Hazen-Williams in psi je 100 ft, mit Abschnittsnummern aus IPC oder UPC.
 
 ### Was kann die App nicht?
 
-Formstücke, Wasserzähler, Höhenunterschiede, Netzdruck, die Bemessung von Abwasser- und Entlüftungsleitungen sowie staatliche oder örtliche Änderungen fehlen. Mindestgrößen der Norm, etwa 3/4 Zoll für einen Hausanschluss, erscheinen als Hinweis und werden nicht erzwungen. Die Werte sind berechnet und können leicht von gedruckten Normtabellen abweichen, daher entscheiden die geltende Norm und Ihre Behörde.
+Formstücke, Wasserzähler, Höhenunterschied, Netzdruck, lokale Änderungen und die Dimensionierung von Abwasser und Entlüftung sind nicht enthalten. Code-Mindestgrößen, zum Beispiel 3/4 Zoll für einen Hausanschluss, erzwingt sie nicht, sie zeigt einen Hinweis.
 
-### Braucht die App Internet, und wo bleiben meine Daten?
+### Braucht die App Internet und wo bleiben meine Daten?
 
-Sie funktioniert ohne Verbindung, braucht kein Konto und enthält keine Analyse. Ihr letztes Ergebnis und Ihre gespeicherten Aufträge bleiben auf Ihrem Gerät, die Cloud-Sicherung ist abgeschaltet. Die App fordert keine Internetberechtigung an, nur Google Play wickelt den Kauf ab.
+Die App hat keine Internetberechtigung, kein Konto und keine Analyse. Letztes Ergebnis und gespeicherte Aufträge bleiben auf Ihrem Handy und sind vom Cloud-Backup ausgenommen.
 
 ### Was ist kostenlos und was braucht einen Kauf?
 
-Der Rechner für einen einzelnen Abschnitt, Kupfer Typ L, PEX und das Widget sind kostenlos. Gespeicherte Aufträge und fünf weitere Materialien (Kupfer Typ K und M, CPVC, PEX-AL-PEX und PE-RT) gehören zum einmaligen Pro-Kauf. Pro funktioniert danach ohne Verbindung, und Sie können den Kauf im Kaufbildschirm der App wiederherstellen.
+Der Rechner für einen Abschnitt, Kupfer Typ L, PEX, IPC und UPC (2024 und 2021) und das Widget sind kostenlos. Der einmalige Pro-Kauf über Google Play bringt gespeicherte Aufträge mit mehreren Abschnitten und fünf weitere Werkstoffe: Kupfer Typ K und M, CPVC (CTS), PEX-AL-PEX und PE-RT.
 
 ### Welche Android-Versionen und Einheiten unterstützt die App?
 
-Android 8.0 (API-Level 26) oder neuer, auf Smartphone und Tablet. Die App ist auf Englisch und rechnet nur in US-Einheiten: GPM, fps, Zoll, Fuß und psi.
+Sie läuft ab Android 8.0 (API 26) auf Handys und Tablets. Die App ist auf Englisch und rechnet nur in US-Einheiten (GPM, psi, Fuß, Zoll).

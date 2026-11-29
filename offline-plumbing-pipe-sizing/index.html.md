@@ -1,6 +1,6 @@
-# Pipe Sizing: IPC & UPC Water
+# WSFU to GPM Pipe Sizing
 
-> Size water supply pipe from WSFU or GPM with velocity and friction loss
+> WSFU to GPM Pipe Sizing: water pipe sizing with velocity and friction loss
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-plumbing-pipe-sizing/
@@ -13,91 +13,89 @@
 
 ## About
 
-Pipe Sizing sizes water supply pipe segments. Enter total water supply fixture units (WSFU) or gallons per minute (GPM), pick a material, and get the recommended size with velocity and friction loss. It works without a connection, has no account and runs on phones and tablets.
+Pipe Sizing is a water pipe sizing app for plumbers, apprentices, exam students and estimators. Enter total WSFU or GPM, pick the pipe material, and read the smallest size that stays within the velocity limit.
 
-Made for US plumbers, apprentices, estimators and people studying for the plumbing exam. Units are US units. The app is in English.
+Example: 24 WSFU on a flush tank system is 21.1 GPM. In copper Type L with an 8 fps cold-water limit, 1 inch runs at 8.20 fps, which is over the limit. 1-1/4 inch runs at 5.39 fps with 4.96 psi per 100 ft. With 60 ft of straight pipe, the loss is 2.98 psi.
 
 ## Features
 
-### What it does
+### Wsfu to gpm
 
-- Recommends the smallest pipe from 1/2 inch to 4 inch that stays within the velocity limit.
-- Shows velocity in feet per second and friction loss in psi per 100 ft for every size, in one compact table.
-- Shows total friction loss for a straight run when you enter a length.
-- Supports IPC and UPC, 2024 and 2021 editions, and shows the section numbers behind each result.
-- Converts WSFU to GPM with the public-domain Hunter curve, for flush tank or flushometer systems.
-- Uses Hazen-Williams with design C values and published inner pipe diameters.
-- Sets default velocity limits from the code, or from manufacturer guidance where the code gives none. Guidance is clearly marked as non-code. You can change the limit and reset it to the default.
-- Switches the default limit between cold and hot water.
-- Adds a note when the recommended size is below a code minimum, such as a 3/4 inch water service.
-- Shows your last calculation in a home-screen widget.
+The app does the WSFU to GPM conversion with the public-domain Hunter curve. Choose flush tank or flushometer. If you already know the flow, enter GPM and skip the conversion. With only a fixture unit total on hand, it works as a WSFU calculator.
 
-### Included without purchase
+### Plumbing pipe sizing for ipc and upc
 
-- Single-segment calculator.
-- Copper Type L and PEX.
-- Your last result is kept and shown in the widget.
+- IPC pipe sizing and UPC pipe sizing, 2024 and 2021 editions
+- Section numbers for the sizing method, Hunter curve, velocity limit and C value on every result
+- UPC follows the Appendix A method (Hunter curve plus velocity)
+- A note when the recommended size is below a code minimum, such as a 3/4 inch water service
+- Water supply pipe sizing from 1/2 inch to 4 inch, by water supply fixture units or by flow
 
-### Pro, a one-time in-app purchase
+### Friction loss calculator
 
-- Saved jobs: name a job, set the code, edition and flush type once, then size every segment with its own material, temperature and velocity limit. Friction loss is shown per segment. There is no job total.
-- Five more materials: copper Type K and M, CPVC (CTS), PEX-AL-PEX and PE-RT.
-- After purchase, Pro works without a connection. You can restore the purchase on the Unlock screen.
+- Hazen-Williams friction loss in psi per 100 ft, with C values of 130 for copper and 150 for plastic
+- A table of every size with velocity in fps and psi per 100 ft. Over-limit rows carry an icon and text
+- Total loss in psi when you enter a length (straight pipe, no fittings)
+- Velocity limits come from the code or from manufacturer guidance, which the app labels as non-code
+- Cold or hot water changes the default limit, for example 8 fps cold and 5 fps hot for copper
+- Change the limit for any calculation and reset it to the default
+
+### Materials
+
+- Included: copper Type L and PEX (CTS, SDR 9). Use it for PEX pipe sizing or as a PEX sizing calculator
+- Pro purchase: copper Type K and M, CPVC (CTS), PEX-AL-PEX and PE-RT
+- Each material uses its published inner diameters
+
+### Saved jobs (PRO PURCHASE)
+
+Name a job and set the code, edition and flush type once. Add one segment for each run of pipe, each with its own material, hot or cold setting, velocity limit and length. Friction loss shows per segment. There is no job total. Pro is bought through Google Play and works without a connection afterward.
+
+### Widget
+
+A home-screen widget shows your last calculation: size, material, GPM, velocity, friction loss, code and edition. It never shows job names.
 
 ### Privacy
 
-- No account and no analytics.
-- Your last result and saved jobs stay on your device.
-- Cloud backup is turned off.
-- The app does not request the internet permission. Only Google Play handles the purchase.
+The app has no account, no analytics and no internet permission. Your last result and your jobs stay on your phone and are left out of cloud backup.
 
-### Accessibility
+### Good to know
 
-- Light and dark theme that follows your system setting.
-- Screen reader labels, sizes spoken in words, and large touch targets.
-
-### Important
-
-Values are computed from public-domain data and may differ slightly from printed code tables. The app is a reference tool. It does not replace the adopted code or the authority having jurisdiction. Fittings, meters, elevation, street pressure and state or local amendments are not included. Code minimum sizes are noted, not enforced.
+- US units only (GPM, psi, feet, inches). The app is in English
+- Values are computed from public-domain data and published pipe inner diameters. They can differ slightly from printed code tables
+- Fittings, meters, elevation, street pressure and local amendments are not included
+- This is a reference tool. It does not replace the adopted code or the authority having jurisdiction
 
 ## Screenshots
 
-- [Onboarding disclaimer](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-1.png)
-- [Calculator with WSFU load](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-2.png)
-- [Result for 32 WSFU](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-3.png)
-- [GPM input hot water](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-4.png)
-- [Material list](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-5.png)
-- [Unlock Pro](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-6.png)
-- [Settings](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-7.png)
+- [result](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-1.png)
+- [size-table](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-2.png)
+- [calculator](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-3.png)
+- [settings](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-4.png)
 
 ## Guides
 
-- [Copper and PEX Pipe Size Chart by GPM and Velocity](https://apps.schimpf.es/offline-plumbing-pipe-sizing/copper-and-pex-pipe-size-chart-gpm/index.md): Maximum GPM for copper Type L and PEX pipe from 1/2 to 4 inch at 5 and 8 fps, with inside diameters and a worked sizing example.
-- [Hazen-Williams Friction Loss Formula With Example](https://apps.schimpf.es/offline-plumbing-pipe-sizing/hazen-williams-friction-loss-formula/index.md): The Hazen-Williams formula in psi per 100 ft for water pipe, C values for copper and PEX, and a worked example with velocity.
-- [WSFU to GPM Conversion Chart (Hunter Curve)](https://apps.schimpf.es/offline-plumbing-pipe-sizing/wsfu-to-gpm-conversion-chart/index.md): Convert water supply fixture units to gallons per minute with the Hunter curve. Flush tank and flushometer values, plus a worked example.
+- [PEX and Copper Water Pipe Sizing Chart by GPM](https://apps.schimpf.es/offline-plumbing-pipe-sizing/copper-and-pex-pipe-size-chart-gpm/index.md): Water pipe sizing chart for PEX and copper Type L, 1/2 to 4 inch: max GPM at 5 and 8 fps, inside diameters and a worked example.
+- [Friction Loss Calculator: Hazen-Williams Formula](https://apps.schimpf.es/offline-plumbing-pipe-sizing/hazen-williams-friction-loss-formula/index.md): Friction loss calculator for water pipe sizing: the Hazen-Williams formula in psi per 100 ft, C values for copper and PEX, and a worked example.
+- [WSFU to GPM Pipe Sizing Chart (Hunter Curve)](https://apps.schimpf.es/offline-plumbing-pipe-sizing/wsfu-to-gpm-conversion-chart/index.md): WSFU to GPM chart for water pipe sizing: flush tank and flushometer values from the Hunter curve, with a worked example by hand.
 
 ## Questions and answers
 
-### What does the app do?
+### What does the app calculate?
 
-It sizes water supply pipe segments from 1/2 inch to 4 inch. You enter WSFU or GPM and pick a material, and it shows the recommended size plus velocity and friction loss (psi per 100 ft) for every size. With a segment length it adds the total loss for the straight run.
-
-### Which codes and editions does it use?
-
-IPC and UPC, in the 2024 and 2021 editions, and both are free. Each result shows the section numbers behind it. WSFU is converted to GPM with the public-domain Hunter curve, for flush tank or flushometer systems.
+It does the WSFU to GPM conversion with the Hunter curve (flush tank or flushometer) and sizes water supply pipe from 1/2 inch to 4 inch. Each result shows the smallest size within the velocity limit, velocity in fps and Hazen-Williams friction loss in psi per 100 ft, with IPC or UPC section numbers.
 
 ### What does it not do?
 
-It leaves out fittings, meters, elevation, street pressure, drain and vent sizing and state or local amendments. Code minimum sizes, such as 3/4 inch for a water service, appear as a note and are not enforced. Values are computed and may differ slightly from printed code tables, so the adopted code and your local authority decide.
+It does not include fittings, meters, elevation, street pressure, local amendments or drain and vent sizing. It does not enforce code minimum sizes, such as 3/4 inch for a water service, and shows a note instead.
 
-### Does it need an internet connection, and where is my data kept?
+### Does it need internet, and where does my data stay?
 
-It works offline, needs no account and has no analytics. Your last result and saved jobs stay on your device, and cloud backup is turned off. The app does not request the internet permission, and only Google Play handles the purchase.
+The app has no internet permission, no account and no analytics. Your last result and saved jobs stay on your phone and are left out of cloud backup.
 
 ### What is free and what needs a purchase?
 
-The single-segment calculator, copper Type L, PEX and the home-screen widget are free. Saved jobs and five more materials (copper Type K and M, CPVC, PEX-AL-PEX and PE-RT) need the one-time Pro purchase. Pro works offline afterward, and you can restore the purchase from the purchase screen in the app.
+The single-segment calculator, copper Type L, PEX, IPC and UPC (2024 and 2021) and the widget are free. The one-time Pro purchase through Google Play adds saved jobs with several segments and five more materials: copper Type K and M, CPVC (CTS), PEX-AL-PEX and PE-RT.
 
 ### Which Android versions and units does it support?
 
-Android 8.0 (API level 26) or newer, on phones and tablets. The app is in English and uses US units only: GPM, fps, inches, feet and psi.
+It runs on Android 8.0 (API 26) and newer, on phones and tablets. The app is in English and uses US units only (GPM, psi, feet, inches).

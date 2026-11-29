@@ -1,6 +1,6 @@
-# Dimensionar tuberías IPC y UPC
+# Dimensionar tuberías agua
 
-> Dimensiona tuberías de agua con WSFU o GPM: velocidad y pérdida de carga
+> Dimensionar tuberías agua: WSFU a GPM, curva de Hunter y pérdida por fricción
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-plumbing-pipe-sizing/es/
@@ -13,91 +13,89 @@
 
 ## Acerca de la app
 
-Pipe Sizing dimensiona tuberías de suministro de agua. Introduce las unidades de aparatos (WSFU) o el caudal en galones por minuto (GPM), elige el material y obtén el tamaño recomendado con su velocidad y su pérdida de carga. Funciona sin conexión, no necesita cuenta y se adapta a móviles y tabletas.
+Fontaneros, aprendices y presupuestadores pueden dimensionar tuberías de agua con esta app. Introduce el total de WSFU o el caudal en GPM, elige el material y lee el diámetro más pequeño que mantiene la velocidad por debajo del límite.
 
-Pensada para fontaneros de EE. UU., aprendices, presupuestadores y quienes preparan el examen de fontanería. Usa unidades de EE. UU. La app está en inglés.
+Ejemplo: 24 WSFU con cisterna equivalen a 21,1 GPM. En cobre tipo L con un límite de 8 fps en agua fría, 1 pulgada circula a 8,20 fps y supera el límite. 1-1/4 pulgada circula a 5,39 fps con 4,96 psi de pérdida por fricción cada 100 ft. Con 60 ft de tubo recto, la pérdida es de 2,98 psi.
 
 ## Funciones
 
-### Qué hace
+### Wsfu a gpm
 
-- Recomienda la tubería más pequeña, de 1/2 a 4 pulgadas, que cumple el límite de velocidad.
-- Muestra la velocidad en pies por segundo y la pérdida de carga en psi por 100 ft de cada tamaño, en una tabla compacta.
-- Calcula la pérdida de carga total de un tramo recto cuando introduces una longitud.
-- Admite IPC y UPC, ediciones 2024 y 2021, con los números de sección de cada resultado.
-- Convierte WSFU a GPM con la curva de Hunter, de dominio público, para sistemas con cisterna o con fluxómetro.
-- Usa Hazen-Williams con valores C de diseño y diámetros interiores publicados.
-- Fija límites de velocidad por defecto según el código o, si el código no los indica, según las recomendaciones del fabricante, marcadas claramente como no normativas. Puedes cambiar el límite y volver al valor por defecto.
-- Cambia el límite por defecto entre agua fría y agua caliente.
-- Avisa cuando el tamaño recomendado es menor que un mínimo del código, como una acometida de 3/4 de pulgada.
-- Muestra tu último cálculo en un widget de la pantalla de inicio.
+La app pasa de WSFU a GPM con la curva de Hunter, de dominio público. Eliges cisterna o fluxómetro. Si ya conoces el caudal, introduce los GPM directamente.
 
-### Incluido sin compra
+### Dimensionar tuberías de agua con ipc y upc
 
-- Calculadora de un solo tramo.
-- Cobre tipo L y PEX.
-- Tu último resultado se guarda y aparece en el widget.
+- IPC y UPC, ediciones 2024 y 2021
+- En cada resultado, los números de sección del método, la curva de Hunter, el límite de velocidad y el valor C
+- El UPC se calcula con el método del Apéndice A (curva de Hunter más velocidad)
+- Un aviso cuando el diámetro queda por debajo de un mínimo del código, como una acometida de 3/4 pulgada
+- Unidades de fixture WSFU y diámetros de 1/2 a 4 pulgadas
 
-### Pro, compra única dentro de la app
+### Pérdida por fricción
 
-- Trabajos guardados: pon nombre a un trabajo, define una vez el código, la edición y el tipo de descarga, y dimensiona cada tramo con su propio material, temperatura y límite de velocidad. La pérdida de carga se muestra por tramo. No hay total del trabajo.
-- Cinco materiales más: cobre tipo K y M, CPVC (CTS), PEX-AL-PEX y PE-RT.
-- Tras la compra, Pro funciona sin conexión. Puedes restaurar la compra en la pantalla de desbloqueo.
+- Calculadora Hazen-Williams con valores C de 130 para cobre y 150 para plástico, en psi por cada 100 ft
+- Una tabla con todos los diámetros, su velocidad en fps y su pérdida. Los que superan el límite llevan icono y texto
+- Pérdida total en psi cuando introduces una longitud (tubo recto, sin accesorios)
+- El límite de velocidad viene del código o de la guía del fabricante, que la app marca como no código
+- Agua fría o caliente cambia el límite por defecto, por ejemplo 8 fps en frío y 5 fps en caliente para cobre
+- Puedes cambiar el límite y volver al valor por defecto
+
+### Materiales
+
+- Incluidos: cobre tipo L y PEX (CTS, SDR 9)
+- Con Pro: cobre tipo K y M, CPVC (CTS), PEX-AL-PEX y PE-RT
+- Cada material usa sus diámetros interiores publicados
+
+### Trabajos guardados (PRO)
+
+Pon nombre a un trabajo y fija el código, la edición y el tipo de descarga una sola vez. Añade un tramo por cada recorrido de tubería, con su material, temperatura, límite de velocidad y longitud. La pérdida por fricción se muestra por tramo. No hay total del trabajo. Pro se compra en Google Play y después funciona sin conexión.
+
+### Widget
+
+Un widget en la pantalla de inicio muestra tu último cálculo: diámetro, material, GPM, velocidad, pérdida, código y edición. Nunca muestra nombres de trabajos.
 
 ### Privacidad
 
-- Sin cuenta y sin analíticas.
-- Tu último resultado y tus trabajos guardados se quedan en tu dispositivo.
-- La copia de seguridad en la nube está desactivada.
-- La app no solicita el permiso de internet. Solo Google Play gestiona la compra.
+La app no tiene cuenta, ni analítica, ni permiso de internet. Tu último resultado y tus trabajos se quedan en el teléfono y no entran en la copia de seguridad en la nube.
 
-### Accesibilidad
+### Conviene saber
 
-- Tema claro y oscuro según el ajuste del sistema.
-- Etiquetas para lectores de pantalla, tamaños leídos con palabras y zonas táctiles grandes.
-
-### Importante
-
-Los valores se calculan con datos de dominio público y pueden diferir ligeramente de las tablas impresas del código. La app es una herramienta de consulta. No sustituye al código vigente ni a la autoridad competente. No incluye accesorios, contadores, desniveles, presión de red ni enmiendas estatales o locales. Los tamaños mínimos del código se indican, pero no se imponen.
+- Solo unidades de EE. UU. (GPM, psi, pies, pulgadas). La app está en inglés
+- Los valores se calculan con datos de dominio público y diámetros interiores publicados. Pueden diferir un poco de las tablas impresas del código
+- No incluye accesorios, contadores, desnivel, presión de red ni enmiendas locales
+- Es una herramienta de consulta. No sustituye al código vigente ni a la autoridad competente
 
 ## Capturas
 
-- [Onboarding disclaimer](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-1.png)
-- [Calculator with WSFU load](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-2.png)
-- [Result for 32 WSFU](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-3.png)
-- [GPM input hot water](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-4.png)
-- [Material list](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-5.png)
-- [Unlock Pro](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-6.png)
-- [Settings](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-7.png)
+- [result](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-1.png)
+- [size-table](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-2.png)
+- [calculator](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-3.png)
+- [settings](https://apps.schimpf.es/offline-plumbing-pipe-sizing/screen-4.png)
 
 ## Guías
 
-- [Tabla de tuberías de cobre y PEX por caudal (GPM)](https://apps.schimpf.es/offline-plumbing-pipe-sizing/es/copper-and-pex-pipe-size-chart-gpm/index.md): Caudal máximo en GPM y l/min de tuberías de cobre tipo L y PEX, de 1/2 a 4 pulgadas, a 5 y 8 fps, con diámetros interiores y un ejemplo resuelto.
-- [Fórmula de Hazen-Williams para la pérdida de carga](https://apps.schimpf.es/offline-plumbing-pipe-sizing/es/hazen-williams-friction-loss-formula/index.md): Fórmula de Hazen-Williams para la pérdida de carga en tuberías de agua, con valores C del cobre y el PEX, conversión a kPa/m y un ejemplo.
-- [Conversión de WSFU a GPM con la curva de Hunter](https://apps.schimpf.es/offline-plumbing-pipe-sizing/es/wsfu-to-gpm-conversion-chart/index.md): Convierte unidades de aparato (WSFU) a GPM y l/min con la curva de Hunter. Valores para cisterna y fluxómetro, con un ejemplo resuelto.
+- [Dimensionar tuberías agua: tabla de cobre y PEX en GPM](https://apps.schimpf.es/offline-plumbing-pipe-sizing/es/copper-and-pex-pipe-size-chart-gpm/index.md): Dimensionar tuberías de agua con cobre tipo L y PEX, de 1/2 a 4 pulgadas: GPM máximo a 5 y 8 fps, diámetros interiores y un ejemplo.
+- [Calculadora Hazen-Williams: pérdida por fricción](https://apps.schimpf.es/offline-plumbing-pipe-sizing/es/hazen-williams-friction-loss-formula/index.md): Calculadora Hazen-Williams para dimensionar tuberías de agua: fórmula en psi por 100 ft, valores C del cobre y el PEX y un ejemplo paso a paso.
+- [WSFU a GPM: curva de Hunter y dimensionar tuberías](https://apps.schimpf.es/offline-plumbing-pipe-sizing/es/wsfu-to-gpm-conversion-chart/index.md): Tabla de WSFU a GPM para dimensionar tuberías de agua: valores de la curva de Hunter con cisterna y fluxómetro, y un ejemplo resuelto a mano.
 
 ## Preguntas frecuentes
 
-### ¿Qué hace la app?
+### ¿Qué calcula la app?
 
-Dimensiona tramos de tubería de suministro de agua de 1/2 a 4 pulgadas. Introduces WSFU o GPM, eliges un material y muestra el tamaño recomendado, con la velocidad y la pérdida de carga (psi por 100 ft) de cada tamaño. Si indicas la longitud de un tramo, añade la pérdida total de la tubería recta.
-
-### ¿Qué códigos y ediciones usa?
-
-IPC y UPC, en las ediciones 2024 y 2021, y los dos son gratuitos. Cada resultado indica los números de sección en los que se apoya. La app convierte WSFU a GPM con la curva de Hunter, de dominio público, para sistemas con cisterna o con fluxómetro.
+Pasa de WSFU a GPM con la curva de Hunter (cisterna o fluxómetro) y calcula el diámetro de tuberías de agua de 1/2 a 4 pulgadas. Cada resultado muestra el diámetro más pequeño dentro del límite de velocidad, la velocidad en fps y la pérdida por fricción de Hazen-Williams en psi por 100 ft, con los números de sección del IPC o del UPC.
 
 ### ¿Qué no hace la app?
 
-No incluye accesorios, contadores, desniveles, presión de red, dimensionado de desagües y ventilación ni enmiendas estatales o locales. Los tamaños mínimos del código, como 3/4 de pulgada para una acometida, se indican en una nota y no se imponen. Los valores son calculados y pueden diferir ligeramente de las tablas impresas, así que decide el código vigente y tu autoridad local.
+No incluye accesorios, contadores, desnivel, presión de red, enmiendas locales ni el dimensionado de desagües y ventilación. No impone los tamaños mínimos del código, como 3/4 de pulgada para una acometida, y muestra un aviso en su lugar.
 
-### ¿Necesita conexión a internet y dónde se guardan mis datos?
+### ¿Necesita internet y dónde se quedan mis datos?
 
-Funciona sin conexión, no necesita cuenta y no tiene analíticas. Tu último resultado y tus trabajos guardados se quedan en tu dispositivo, y la copia de seguridad en la nube está desactivada. La app no solicita el permiso de internet, y solo Google Play gestiona la compra.
+La app no tiene permiso de internet, ni cuenta, ni analítica. Tu último resultado y tus trabajos guardados se quedan en el teléfono y no entran en la copia de seguridad en la nube.
 
 ### ¿Qué es gratis y qué requiere una compra?
 
-La calculadora de un solo tramo, el cobre tipo L, el PEX y el widget son gratuitos. Los trabajos guardados y cinco materiales más (cobre tipo K y M, CPVC, PEX-AL-PEX y PE-RT) requieren la compra única Pro. Después Pro funciona sin conexión, y puedes restaurar la compra desde la pantalla de compra de la app.
+La calculadora de un tramo, el cobre tipo L, el PEX, el IPC y el UPC (2024 y 2021) y el widget son gratis. La compra única de Pro en Google Play añade trabajos guardados con varios tramos y cinco materiales más: cobre tipo K y M, CPVC (CTS), PEX-AL-PEX y PE-RT.
 
 ### ¿Qué versiones de Android y qué unidades admite?
 
-Android 8.0 (nivel de API 26) o posterior, en móviles y tabletas. La app está en inglés y usa solo unidades de EE. UU.: GPM, fps, pulgadas, pies y psi.
+Funciona desde Android 8.0 (API 26) en teléfonos y tabletas. La app está en inglés y usa solo unidades de EE. UU. (GPM, psi, pies, pulgadas).

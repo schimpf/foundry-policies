@@ -1,10 +1,10 @@
-# Copper and PEX Pipe Size Chart by GPM and Velocity
+# PEX and Copper Water Pipe Sizing Chart by GPM
 
-> Maximum GPM for copper Type L and PEX pipe from 1/2 to 4 inch at 5 and 8 fps, with inside diameters and a worked sizing example.
+> Water pipe sizing chart for PEX and copper Type L, 1/2 to 4 inch: max GPM at 5 and 8 fps, inside diameters and a worked example.
 
 - Web: https://apps.schimpf.es/offline-plumbing-pipe-sizing/copper-and-pex-pipe-size-chart-gpm/
-- App: Pipe Sizing: IPC & UPC Water, https://apps.schimpf.es/offline-plumbing-pipe-sizing/index.md
-A 3/4" copper Type L line carries up to 12.07 GPM at 8 fps and 7.54 GPM at 5 fps. The maximum depends on the velocity limit you accept and on the real inside diameter of the pipe. This page gives a chart of maximum flow by pipe size for copper Type L and PEX, shows how the numbers are made, and sizes a line from a given flow.
+- App: WSFU to GPM Pipe Sizing, https://apps.schimpf.es/offline-plumbing-pipe-sizing/index.md
+A 3/4" copper Type L line carries up to 12.07 GPM at 8 fps and 7.54 GPM at 5 fps. The maximum depends on the velocity limit you accept and on the real inside diameter of the pipe. This page is a water supply pipe sizing chart: maximum flow by pipe size for copper Type L and PEX. It shows how the numbers are made and sizes a line from a given flow.
 
 ## Why velocity sets the size
 
@@ -41,7 +41,7 @@ Inside diameters come from ASTM B88 (copper Type L) and ASTM F876 (PEX, SDR 9). 
 | 3" | 2.945 | 169.9 | 106.2 |
 | 4" | 3.905 | 298.6 | 186.6 |
 
-## Maximum GPM, PEX (SDR 9)
+## PEX pipe sizing: maximum GPM, PEX (SDR 9)
 
 PEX is not limited to 5 fps for hot water in the guidance used here, so one column at 8 fps covers both.
 
@@ -61,7 +61,7 @@ Compare the two tables. At the same nominal size PEX carries less, because its w
 
 ## How to use the chart
 
-1. Find your design flow in GPM. If you have fixture units, convert them with the Hunter curve (see the WSFU to GPM page on this site).
+1. Find your design flow in GPM. If you have fixture units, convert them with the Hunter curve (see [WSFU to GPM pipe sizing](../wsfu-to-gpm-conversion-chart/)).
 2. Pick the material and the velocity limit.
 3. Read down the column to the first size whose maximum GPM is at or above your flow.
 
@@ -77,17 +77,17 @@ Check the velocity: 0.4085 × 14.6 / 1.265² = 3.7 fps. The same flow on a cold 
 
 ## Check friction loss too
 
-Velocity is only part of the check, because long runs lose pressure. Hazen-Williams friction loss for the cold example above (14.6 GPM, 1" copper L, C = 130) is about 6.99 psi per 100 ft. Over a 60 ft run that is about 4.2 psi. The Hazen-Williams page on this site shows the full calculation.
+Velocity is only part of the check, because long runs lose pressure. Hazen-Williams friction loss for the cold example above (14.6 GPM, 1" copper L, C = 130) is about 6.99 psi per 100 ft. Over a 60 ft run that is about 4.2 psi. The [Hazen-Williams friction loss formula](../hazen-williams-friction-loss-formula/) page shows the full calculation.
 
-## Limits of this chart
+## Limits of this chart and IPC and UPC pipe sizing
 
 - Values are computed and may differ slightly from printed tables.
 - Code minimum sizes still apply. For example, the IPC 2024 sets a 3/4" minimum for a water service (section 603.1) and the UPC 2024 sets 3/4" for the building supply (section 610.8). A chart result of 1/2" does not override that.
 - Fittings, meters, elevation and street pressure are not part of this chart.
 
-## Use the app instead of the chart
+## PEX sizing calculator in the app
 
-The Offline Plumbing Pipe Sizing app for Android builds this table for your exact flow. Enter GPM or WSFU, choose IPC or UPC and the 2024 or 2021 edition, and pick a material. It marks the smallest size within the velocity limit and lists velocity and psi per 100 ft for every size from 1/2" to 4". You can change the velocity limit and reset it to the default. It works without a connection. Copper L and PEX are available from the first launch. Copper K and M, CPVC, PEX-AL-PEX and PE-RT, plus saved jobs, come with the one-time Pro purchase.
+The Offline Plumbing Pipe Sizing app for Android works as a PEX sizing calculator and builds this table for your exact flow. Enter GPM or WSFU, choose IPC or UPC and the 2024 or 2021 edition, and pick a material. It marks the smallest size within the velocity limit and lists velocity and psi per 100 ft for every size from 1/2" to 4". You can change the velocity limit and reset it to the default. It works without a connection. Copper L and PEX are available from the first launch. Copper K and M, CPVC, PEX-AL-PEX and PE-RT, plus saved jobs, come with the one-time Pro purchase.
 
 ## Sources
 

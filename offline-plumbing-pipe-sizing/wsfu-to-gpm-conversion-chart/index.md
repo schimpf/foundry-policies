@@ -1,10 +1,10 @@
-# WSFU to GPM Conversion Chart (Hunter Curve)
+# WSFU to GPM Pipe Sizing Chart (Hunter Curve)
 
-> Convert water supply fixture units to gallons per minute with the Hunter curve. Flush tank and flushometer values, plus a worked example.
+> WSFU to GPM chart for water pipe sizing: flush tank and flushometer values from the Hunter curve, with a worked example by hand.
 
 - Web: https://apps.schimpf.es/offline-plumbing-pipe-sizing/wsfu-to-gpm-conversion-chart/
-- App: Pipe Sizing: IPC & UPC Water, https://apps.schimpf.es/offline-plumbing-pipe-sizing/index.md
-Water supply fixture units (WSFU) rate how much load a fixture puts on a supply pipe. To size pipe you need flow in gallons per minute (GPM). The Hunter curve links the two. This page shows a conversion chart, explains the two curves, and works one example by hand.
+- App: WSFU to GPM Pipe Sizing, https://apps.schimpf.es/offline-plumbing-pipe-sizing/index.md
+Water supply fixture units (WSFU) rate how much load a fixture puts on a supply pipe. To do water supply pipe sizing by fixture units you need flow in gallons per minute (GPM). The Hunter curve links the two. This page shows a WSFU to GPM chart, explains the two curves, and works one example by hand.
 
 ## What the Hunter curve is
 
@@ -67,22 +67,22 @@ The same 22 WSFU on a flushometer system:
 
 The flushometer system needs nearly 16 GPM more for the same fixture units.
 
-## What to do with the GPM
+## From GPM to water pipe sizing
 
-Flow alone does not give a pipe size. Next you compare velocity for each pipe size against a limit, and look at friction loss. See the Hazen-Williams page on this site for the formulas.
+Flow alone does not give a pipe size. Next you compare velocity for each pipe size against a limit, and look at friction loss. See the [Hazen-Williams friction loss formula](../hazen-williams-friction-loss-formula/) for the formulas and the [copper and PEX pipe size chart](../copper-and-pex-pipe-size-chart-gpm/) for maximum GPM by size.
 
-For example, 20.4 GPM in Type L copper (inside diameter 1.025 in for 1") gives a velocity of 0.4085 × 20.4 / 1.025² = 7.9 fps. That is just inside an 8 fps cold water limit, so 1" works. At 36.2 GPM the same pipe would run at 14.1 fps, and you would need 1-1/2" (6.5 fps).
+For example, 20.4 GPM in Type L copper (inside diameter 1.025 in for 1") gives a velocity of 0.4085 × 20.4 / 1.025² = 7.9 fps. That is inside an 8 fps cold water limit, so 1" works. At 36.2 GPM the same pipe would run at 14.1 fps, and you would need 1-1/2" (6.5 fps).
 
-## Limits of the method
+## Limits of the method and IPC and UPC pipe sizing
 
 - The Hunter curve gives a peak estimate for ordinary fixture mixes. Continuous loads such as irrigation or process water are added separately.
 - Modern low-flow fixtures often draw less than the curve predicts. Codes still use the curve, so follow the adopted code.
 - Your adopted code decides which fixture values and which edition apply. The IPC (2024 edition) covers demand in Appendix E, section E103.3. The UPC (2024 edition) covers it in Appendix A, section A 103.0.
 - Printed code tables can differ slightly from curve values computed this way.
 
-## Convert and size in the app
+## WSFU calculator and pipe sizing in the app
 
-The Offline Plumbing Pipe Sizing app for Android does this conversion for you. Enter the total WSFU, set flush tank or flushometer once, and it converts to GPM with the Hunter curve. It then shows the recommended pipe size, the velocity and the friction loss in psi per 100 ft for every size from 1/2" to 4". It works without a connection and shows the IPC or UPC section for the edition you choose.
+The Offline Plumbing Pipe Sizing app for Android works as a WSFU calculator and does the conversion for you. Enter the total WSFU, set flush tank or flushometer once, and it converts to GPM with the Hunter curve. It then shows the recommended pipe size, the velocity and the friction loss in psi per 100 ft for every size from 1/2" to 4". It works without a connection and shows the IPC or UPC section for the edition you choose.
 
 ## Sources
 

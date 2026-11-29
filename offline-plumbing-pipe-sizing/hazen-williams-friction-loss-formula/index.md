@@ -1,12 +1,12 @@
-# Hazen-Williams Friction Loss Formula With Example
+# Friction Loss Calculator: Hazen-Williams Formula
 
-> The Hazen-Williams formula in psi per 100 ft for water pipe, C values for copper and PEX, and a worked example with velocity.
+> Friction loss calculator for water pipe sizing: the Hazen-Williams formula in psi per 100 ft, C values for copper and PEX, and a worked example.
 
 - Web: https://apps.schimpf.es/offline-plumbing-pipe-sizing/hazen-williams-friction-loss-formula/
-- App: Pipe Sizing: IPC & UPC Water, https://apps.schimpf.es/offline-plumbing-pipe-sizing/index.md
-Hazen-Williams is the standard way to estimate friction loss in water supply pipe. It is simple, it works in US units, and it is accurate enough for sizing cold and hot water lines. This page gives the formula, the C values used for copper and plastic, and a worked example you can follow with a calculator.
+- App: WSFU to GPM Pipe Sizing, https://apps.schimpf.es/offline-plumbing-pipe-sizing/index.md
+Hazen-Williams is the standard way to estimate friction loss in water supply pipe. It is simple, it works in US units, and it is accurate enough for water pipe sizing of cold and hot lines. This page gives the formula, the C values used for copper and plastic, a friction loss calculator, and a worked example you can follow by hand.
 
-## The formula
+## Friction loss formula in psi per 100 ft
 
 For water in a full pipe, friction loss in psi per 100 feet of pipe is:
 
@@ -60,7 +60,7 @@ Because friction depends on d to the power 4.87, a small change in inside diamet
 
 ## Worked example
 
-A branch serves 10 water supply fixture units (WSFU) with flush tank fixtures. Using the Hunter curve, 10 WSFU is 14.6 GPM. The pipe is copper Type L (C = 130) and the cold water velocity limit is 8 fps. The run is 60 ft.
+A branch serves 10 water supply fixture units (WSFU) with flush tank fixtures. Using the Hunter curve ([WSFU to GPM pipe sizing](../wsfu-to-gpm-conversion-chart/)), 10 WSFU is 14.6 GPM. The pipe is copper Type L (C = 130) and the cold water velocity limit is 8 fps. The run is 60 ft.
 
 Step 1, check each size. Compute velocity with 0.4085 × 14.6 / d², which is 5.964 / d²:
 
@@ -81,15 +81,15 @@ Step 3, work out the 1" friction loss by hand.
 
 Step 4, scale to 60 ft. 6.99 × 60 / 100 = 4.19 psi of loss through the straight run.
 
-The same flow in 3/4" copper would lose 25.6 psi per 100 ft and run at nearly 10 fps. That is why the velocity check comes first.
+The same flow in 3/4" copper would lose 25.6 psi per 100 ft and run at nearly 10 fps.
 
-## Try it
+## Friction loss calculator
 
 An interactive calculator is on the web page: https://apps.schimpf.es/offline-plumbing-pipe-sizing/hazen-williams-friction-loss-formula/
 
 The calculator uses the formulas and inside diameters above. Results are computed values and may differ slightly from printed tables.
 
-## What this does not cover
+## What this does not cover (IPC and UPC pipe sizing)
 
 - Fittings and valves. Add their loss separately.
 - Elevation change and street pressure.
@@ -97,9 +97,9 @@ The calculator uses the formulas and inside diameters above. Results are compute
 
 Check the adopted plumbing code and your local authority for sizing rules and minimum sizes. For example, the IPC (2024 edition) addresses water pipe sizing in section 604.3 and Appendix E, and the UPC (2024 edition) in section 610.1 and Appendix A.
 
-## Do it on site
+## Water pipe sizing on site
 
-The Offline Plumbing Pipe Sizing app for Android runs this calculation for every size from 1/2" to 4" at once. Enter WSFU or GPM, pick a material and it shows the recommended size, velocity and psi per 100 ft in one table. With a segment length it adds the total straight-pipe loss. It works without a connection and cites the IPC or UPC section for the edition you pick (2024 or 2021). Copper L and PEX are ready to use from the first launch.
+For maximum GPM by size, see the [copper and PEX pipe sizing chart](../copper-and-pex-pipe-size-chart-gpm/). The Offline Plumbing Pipe Sizing app for Android runs this calculation for every size from 1/2" to 4" at once. Enter WSFU or GPM, pick a material and it shows the recommended size, velocity and psi per 100 ft in one table. With a segment length it adds the total straight-pipe loss. It works without a connection and cites the IPC or UPC section for the edition you pick (2024 or 2021). Copper L and PEX are ready to use from the first launch.
 
 ## Sources
 
