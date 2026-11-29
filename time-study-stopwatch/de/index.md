@@ -13,19 +13,55 @@
 
 ## Über die App
 
-Zeitstudie Stoppuhr macht aus deinem Smartphone ein Zeitaufnahmebrett für die Werkhalle, das Lager oder den Unterricht.
-
-Lege die Arbeitselemente einer Tätigkeit einmal an. Tippe dann auf den großen Rundenknopf, sobald ein Element endet. Die App erfasst jedes Element in jedem Zyklus, misst im Hintergrund weiter und hält den Bildschirm an, solange du arbeitest. Falsch getippt? Mit „Rückgängig“ ist die Zeit wieder da.
+Zeitstudie Stoppuhr macht aus deinem Smartphone ein Zeitaufnahmebrett für die Werkhalle, das Lager oder den Unterricht. Lege die Arbeitselemente einer Tätigkeit einmal an und tippe dann auf den großen Rundenknopf, sobald ein Element endet. Die App erfasst jedes Element in jedem Zyklus, misst im Hintergrund weiter und hält den Bildschirm an, solange du arbeitest. Falsch getippt? Mit „Rückgängig“ ist die Zeit wieder da.
 
 Gemacht für Wirtschaftsingenieure, Lean- und Six-Sigma-Praktiker, Studierende des Wirtschaftsingenieurwesens und Schichtleiter.
 
-In der App enthalten: - Bis zu 3 Studien mit geordneten Arbeitselementen, die du hinzufügen, umbenennen und verschieben kannst - Ein großer Rundenknopf mit haptischem Feedback und Schutz vor Doppeltipps - Mehrere Zyklen pro Studie; ein laufender Timer übersteht App-Wechsel und Neustarts - Mittelwert, Minimum, Maximum und Standardabweichung pro Element und pro Zyklus - Jede Beobachtung bearbeiten oder löschen, mit Rückgängig - Zeiteinheit in Sekunden, Minuten oder h:mm:ss - Ein Widget für den Startbildschirm mit deiner letzten Studie - Helles und dunkles Design nach Systemeinstellung - TalkBack-Unterstützung und große Touch-Flächen - Layouts für Smartphone und Tablet
+## Funktionen
 
-Zeitstudie Pro ist ein Einmalkauf über Google Play. Es schaltet frei: - Unbegrenzt viele Studien - Leistungsgrad pro Beobachtung (50 bis 200 Prozent) - Zuschläge (Verteilzeit) und Vorgabezeit pro Zyklus - CSV-Export an jede App über das Teilen-Menü
+### Studien und arbeitselemente
 
-Deine Daten bleiben auf deinem Gerät. Die App hat kein Konto, keine Analyse und keine Internetberechtigung. Studien sind von der Cloud-Sicherung und der Geräteübertragung ausgeschlossen. CSV-Dateien sind gegen Formel-Injection in Tabellenkalkulationen geschützt.
+- Bis zu 3 Studien mit geordneten Arbeitselementen, die du hinzufügen, umbenennen und verschieben kannst
+- Mehrere Zyklen pro Studie
+- Zeiteinheit in Sekunden, Minuten oder h:mm:ss
 
-Die Vorgabezeit ist die Normalzeit mal eins plus Zuschlag. Die Normalzeit ist die mittlere gemessene Zeit, gewichtet mit deinem Leistungsgrad.
+### Rundenknopf und zeitmessung
+
+- Ein großer Rundenknopf mit haptischem Feedback und Schutz vor Doppeltipps
+- Ein laufender Timer übersteht App-Wechsel und Neustarts
+- Jede Beobachtung bearbeiten oder löschen, mit Rückgängig
+
+### Auswertung
+
+- Mittelwert, Minimum, Maximum und Standardabweichung pro Element
+- Dieselben Werte pro Zyklus
+
+### Bedienung
+
+- Ein Widget für den Startbildschirm mit deiner letzten Studie
+- Helles und dunkles Design nach Systemeinstellung
+- TalkBack-Unterstützung und große Touch-Flächen
+- Layouts für Smartphone und Tablet
+
+### Zeitstudie pro
+
+- Einmalkauf über Google Play
+- Unbegrenzt viele Studien
+- Leistungsgrad pro Beobachtung (50 bis 200 Prozent)
+- Zuschläge (Verteilzeit) und Vorgabezeit pro Zyklus
+- CSV-Export an jede App über das Teilen-Menü
+
+### Vorgabezeit
+
+- Die Vorgabezeit ist die Normalzeit mal eins plus Zuschlag
+- Die Normalzeit ist die mittlere gemessene Zeit, gewichtet mit deinem Leistungsgrad
+
+### Datenschutz
+
+- Deine Daten bleiben auf deinem Gerät
+- Kein Konto, keine Analyse und keine Internetberechtigung
+- Studien sind von der Cloud-Sicherung und der Geräteübertragung ausgeschlossen
+- CSV-Dateien sind gegen Formel-Injection in Tabellenkalkulationen geschützt
 
 ## Screenshots
 

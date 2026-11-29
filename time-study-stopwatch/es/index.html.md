@@ -13,19 +13,55 @@
 
 ## Acerca de la app
 
-Time Study Stopwatch convierte tu teléfono en una tabla de estudio de tiempos para el taller, el almacén o el aula.
-
-Define una sola vez los elementos de trabajo de una tarea. Después toca el botón grande de vuelta cuando termine cada elemento. La app registra cada elemento en cada ciclo, sigue midiendo mientras cambias de app y mantiene la pantalla encendida mientras trabajas. ¿Te equivocaste al tocar? Deshacer recupera el tiempo.
+Time Study Stopwatch convierte tu teléfono en una tabla de estudio de tiempos para el taller, el almacén o el aula. Define una sola vez los elementos de trabajo de una tarea y toca el botón grande de vuelta cuando termine cada elemento. La app registra cada elemento en cada ciclo, sigue midiendo mientras cambias de app y mantiene la pantalla encendida mientras trabajas. ¿Te equivocaste al tocar? Deshacer recupera el tiempo.
 
 Pensada para ingenieros industriales, profesionales de lean y Six Sigma, estudiantes de ingeniería industrial y supervisores.
 
-Incluido en la app: - Hasta 3 estudios con elementos de trabajo ordenados que puedes añadir, renombrar y reordenar - Un botón de vuelta grande con respuesta háptica y protección contra dobles toques - Varios ciclos por estudio; un cronómetro en marcha sobrevive a cambios de app y reinicios - Media, mínimo, máximo y desviación estándar por elemento y por ciclo - Editar o borrar cualquier observación, con deshacer - Unidad de tiempo en segundos, minutos o h:mm:ss - Un widget de pantalla de inicio con tu último estudio - Tema claro y oscuro según el sistema - Compatible con TalkBack y áreas táctiles grandes - Diseños para teléfono y tableta
+## Funciones
 
-Time Study Pro es una compra única en Google Play. Desbloquea: - Estudios ilimitados - Valoración del rendimiento por observación (del 50 al 200 por ciento) - Suplementos (PF&D) y tiempo estándar por ciclo - Exportación CSV a cualquier app desde el menú de compartir
+### Estudios y elementos de trabajo
 
-Tus datos se quedan en tu dispositivo. La app no tiene cuenta, ni analítica, ni permiso de internet. Los estudios quedan fuera de la copia de seguridad en la nube y de la transferencia entre dispositivos. Los archivos CSV están protegidos contra la inyección de fórmulas en hojas de cálculo.
+- Hasta 3 estudios con elementos de trabajo ordenados que puedes añadir, renombrar y reordenar
+- Varios ciclos por estudio
+- Unidad de tiempo en segundos, minutos o h:mm:ss
 
-El tiempo estándar es el tiempo normal multiplicado por uno más el suplemento. El tiempo normal es la media de los tiempos observados ponderada por tu valoración.
+### Botón de vuelta y cronometraje
+
+- Un botón de vuelta grande con respuesta háptica y protección contra dobles toques
+- Un cronómetro en marcha sobrevive a cambios de app y reinicios
+- Editar o borrar cualquier observación, con deshacer
+
+### Estadísticas
+
+- Media, mínimo, máximo y desviación estándar por elemento
+- Los mismos valores por ciclo
+
+### Uso comodo en cualquier pantalla
+
+- Un widget de pantalla de inicio con tu último estudio
+- Tema claro y oscuro según el sistema
+- Compatible con TalkBack y áreas táctiles grandes
+- Diseños para teléfono y tableta
+
+### Time study pro
+
+- Compra única en Google Play
+- Estudios ilimitados
+- Valoración del rendimiento por observación (del 50 al 200 por ciento)
+- Suplementos (PF&D) y tiempo estándar por ciclo
+- Exportación CSV a cualquier app desde el menú de compartir
+
+### Tiempo estándar
+
+- El tiempo estándar es el tiempo normal multiplicado por uno más el suplemento
+- El tiempo normal es la media de los tiempos observados ponderada por tu valoración
+
+### Privacidad
+
+- Tus datos se quedan en tu dispositivo
+- Sin cuenta, sin analítica y sin permiso de internet
+- Los estudios quedan fuera de la copia de seguridad en la nube y de la transferencia entre dispositivos
+- Los archivos CSV están protegidos contra la inyección de fórmulas en hojas de cálculo
 
 ## Capturas
 
