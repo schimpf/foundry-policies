@@ -1,10 +1,10 @@
-# Snooze Time Calculator: How Late Will You Wake Up?
+# Snooze Time Calculator for Heavy Sleepers
 
-> Work out how many minutes snoozing costs you and when the last alarm rings. Includes a calculator and a worked example.
+> Work out what snoozing costs and when the last alarm rings. Calculator, worked example and a wake up mission to stop heavy sleeper snoozing.
 
 - Web: https://apps.schimpf.es/alarm-clock/snooze-time-calculator/
-- App: Alarm Clock: Wake-Up Missions, https://apps.schimpf.es/alarm-clock/index.md
-Every snooze tap pushes your wake-up later. This page shows the formula, a worked example and a small calculator, so you can see what your snooze habit really costs.
+- App: Alarm Clock for Heavy Sleepers, https://apps.schimpf.es/alarm-clock/index.md
+Every snooze tap pushes your wake-up later. This page shows the formula, a worked example and a small calculator, so you can see what your snooze habit costs. It also covers how a heavy sleeper alarm can limit snoozing.
 
 ## The formula
 
@@ -77,8 +77,8 @@ Alarm Clock lets you set both numbers for each alarm:
 
 With the defaults, the worst case is 5 × 3 = 15 minutes of extra sleep, which matches the first worked example above.
 
-## Combine snooze with a mission
+## Alarm to wake up deep sleepers: combine snooze with a mission
 
-If snooze is the habit you want to break, set the maximum to a small number and add a mission. Alarm Clock offers four: math problems, shaking the phone, scanning a QR code or barcode, and walking a number of steps. The mission cannot be skipped. If you fail it three times, the app offers an easier math problem so you are never stuck.
+If snooze is the habit you want to break, set the maximum to a small number and add a wake up mission. Alarm Clock offers four: math problems (solve math to turn off the alarm), shaking the phone, scanning a QR code or barcode, and walking a number of steps. See [math alarm problems](../math-alarm-problems-examples/). The mission cannot be skipped. If you fail it three times, the app offers an easier math problem so you are never stuck.
 
 Alarm Clock rings on the exact minute through the system alarm clock API, uses the alarm volume so it also rings on silent, and has no internet permission. It is open source under the GNU GPL v3 or later. Set your interval and snooze limit in the alarm editor.

@@ -1,6 +1,6 @@
-# Wecker: Aufwach-Aufgaben
+# Wecker für Schwerschläfer
 
-> Zuverlässiger Wecker für Langschläfer. Löse eine Aufgabe zum Ausschalten.
+> Wecker für Schwerschläfer: Wecker mit Aufgabe, Wecker QR Code, bis du wach bist
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/alarm-clock/de/
@@ -13,101 +13,106 @@
 
 ## Über die App
 
-Wecker ist für Menschen gemacht, die normale Wecker verschlafen. Er klingelt auf die Minute genau, wird Schritt für Schritt lauter und verlangt eine kurze Aufgabe, bevor du ihn ausschalten kannst.
+Dieser Wecker für Schwerschläfer geht erst aus, wenn du eine Aufgabe erledigt hast. Wähle eine Rechenaufgabe, eine Zahl Schüttelbewegungen, einen QR-Code oder Barcode zum Scannen oder eine Anzahl Schritte. Ein Schwerschläfer Wecker wirkt nur, wenn du dafür aus dem Bett musst.
+
+Der lauter werdende Wecker klingelt auf die Minute genau, auch über dem Sperrbildschirm und im Lautlos-Modus. Jeder Wecker hat seine eigene Aufgabe: am Sonntag eine leichte, am Montag eine schwere.
 
 ## Funktionen
 
-### Wecker
+### Wecker mit aufgabe
 
-- Beliebig viele Wecker, einmalig oder an gewählten Wochentagen
-- Jedem Wecker kannst du eine Bezeichnung geben
-- Nur das nächste Klingeln eines wiederholten Weckers überspringen
-- Wecker werden nach einem Neustart und nach einer Zeit- oder Zeitzonenänderung neu gestellt
-- Der Wecker nutzt die Weckerlautstärke und klingelt daher auch im Lautlos-Modus
+- Wecker mit Rechenaufgaben: 1 bis 10 Aufgaben, leicht, mittel oder schwer
+- Wecker schütteln: 10 bis 200 Schüttelbewegungen
+- Schritte zählen: 10 bis 500 Schritte, gezählt mit dem Schrittsensor oder Bewegungssensor
+- QR-Code oder Barcode scannen, den du im Bad oder in der Küche aufgeklebt hast
+- Eine Aufgabe für die Woche, eine andere fürs Wochenende
 
-### Aufwach-aufgaben
+### Wecker mit qr code
 
-Wähle pro Wecker eine Aufgabe. Überspringen geht nicht.
+- Registriere einen beliebigen QR-Code oder Barcode einmal und gib ihm einen Namen
+- Der Wecker geht nur aus, wenn die Kamera genau diesen Code scannt
+- Gespeichert wird ein SHA-256-Fingerabdruck des Codes, nicht sein Inhalt
+- Die Kamera ist nur an, solange der Scan-Bildschirm offen ist
 
-Schlägt eine Aufgabe dreimal fehl, bietet die App eine leichtere Rechenaufgabe an, damit du nie festhängst. Verlässt du die Aufgabe, klingelt der Wecker nach einer Minute erneut.
+### Kein weg drum herum
 
-- Rechnen: drei Schwierigkeitsstufen, die Anzahl der Aufgaben legst du fest
-- Schütteln: Schüttle das Handy so oft, wie du einstellst
-- QR-Code oder Barcode: Scanne einen Code, den du dort angebracht hast, wohin du laufen musst, zum Beispiel im Bad
-- Schritte: Gehe die eingestellte Anzahl Schritte
+- Nach 3 Fehlversuchen bekommst du eine leichtere Aufgabe, nie eine Überspringen-Taste
+- Verlässt du den Bildschirm oder geht er aus, klingelt der Wecker nach 1 Minute erneut
+- Auch nach einem Neustart klingelt der Wecker wieder
 
-### Schlummern
+### Laut und pünktlich
 
-Schlummern ist auf dem Weckbildschirm immer möglich. Stelle das Intervall von 1 bis 30 Minuten und die maximale Anzahl von 0 bis 10 oder unbegrenzt ein. Sobald eine Aufgabe gestartet ist, kannst du nicht mehr schlummern.
+- Exakte Alarme, die auf die Minute klingeln, auch im Energiesparmodus
+- Lauter werdender Wecker: Anstieg über 0 bis 120 Sekunden, dazu Vibration
+- Optionales Blitzlicht-Stroboskop, vorher mit Warnhinweis für lichtempfindliche Personen
+- Ein Testwecker klingelt 1 Minute nach dem Start, damit du vorher weißt, dass alles funktioniert
+- Ein Setup-Check prüft Berechtigungen, Akku-Optimierung und die Zusatzeinstellungen von Xiaomi, Samsung, Huawei, OnePlus, Oppo und Vivo
 
-### Ton und signale
+### Dein ton und schlummern
 
-- Mitgelieferte Töne, System-Klingeltöne oder eigene Audiodatei
-- Wird deine Datei verschoben oder gelöscht, klingelt stattdessen ein mitgelieferter Ton, nie Stille
-- Die Lautstärke steigt über eine Zeit an, die du wählst
-- Vibration pro Wecker an oder aus
-- Optionales Blitzlicht-Stroboskop, standardmäßig aus, mit Warnung vor Lichtempfindlichkeit, bevor du es einschalten kannst
+- Wähle einen von 6 mitgelieferten Tönen (Heavy Sleeper, Morning Brass, Soft Chime, Classic Bell, Deep Gong, Digital Beep), einen System-Klingelton oder eine eigene Audiodatei
+- Fehlt deine Datei, klingelt ein mitgelieferter Ton statt Stille
+- Schlummern-Abstand von 1 bis 30 Minuten
+- 0 bis 10 Schlummer-Wiederholungen oder unbegrenzt
 
-### Zuverlässigkeit
+### Für jeden tag und jedes gerät
 
-Handys beenden Apps oft, um Akku zu sparen. Eine Einrichtungshilfe führt dich durch die Einstellungen für exakte Wecker, Benachrichtigungen, Vollbild und Akku. Dazu gibt es Anleitungen für Xiaomi, Samsung, Huawei, OnePlus, Oppo, Vivo und Realme sowie einen Selbsttest-Wecker, der eine Minute später klingelt.
+- Wiederholung an gewählten Wochentagen, Bezeichnung und Überspringen nur des nächsten Weckers
+- Startbildschirm-Widget mit dem nächsten Wecker und einem Countdown
+- Helles und dunkles Design, passend zum System
+- Für Smartphones und Tablets, mit Unterstützung für Screenreader
+- Die App gibt es auf Deutsch und Englisch
 
-### Weiteres
+### Datenschutz und kauf
 
-- Widget mit dem nächsten Wecker und Countdown
-- Helles und dunkles Design nach Systemeinstellung
-- Für Handys und Tablets
-- Beschriftungen für Screenreader und große Touch-Flächen
-- Deutsch und Englisch
-
-### Datenschutz
-
-Die App hat keine Internetberechtigung, kein Konto und keine Analyse. Deine Wecker bleiben auf deinem Handy. Die Kamera wird nur zum Scannen eines QR-Codes für die QR-Aufgabe genutzt. Die Aktivitätserkennung zählt nur Schritte für die Schritt-Aufgabe. Beides wird erst abgefragt, wenn du es brauchst.
-
-Alle Funktionen sind in der App enthalten. Es gibt keine In-App-Käufe.
-
-### Open source
-
-Wecker ist Open Source unter der GNU GPL v3 oder neuer.
-
-Fragen oder Feedback: apps@schimpf.es
+- Keine Internet-Berechtigung, kein Konto, keine Analyse
+- Deine Wecker bleiben auf dem Handy und sind nicht Teil von Cloud-Backups
+- Bezahlte App bei Google Play mit allen Funktionen und ohne In-App-Käufe
+- Open Source unter der GNU GPL v3, auch bei F-Droid erhältlich
 
 ## Screenshots
 
 - [Alarm list](https://apps.schimpf.es/alarm-clock/screen-1.png)
-- [Alarm editor](https://apps.schimpf.es/alarm-clock/screen-2.png)
-- [Mission setup](https://apps.schimpf.es/alarm-clock/screen-3.png)
-- [Settings](https://apps.schimpf.es/alarm-clock/screen-4.png)
+- [Mission setup](https://apps.schimpf.es/alarm-clock/screen-2.png)
+- [Alarm editor](https://apps.schimpf.es/alarm-clock/screen-3.png)
+- [Sound picker](https://apps.schimpf.es/alarm-clock/screen-4.png)
 - [Reliability check](https://apps.schimpf.es/alarm-clock/screen-5.png)
+
+## Rechner
+
+- [Wie viele Stunden sind es bis zum Klingeln meines Weckers?](https://apps.schimpf.es/alarm-clock/de/hours-until-alarm-rings-calculator/index.md): Wie lange noch bis der Wecker klingelt? Rechner
+- [Wie laut ist mein Wecker in den ersten Sekunden?](https://apps.schimpf.es/alarm-clock/de/loud-alarm-clock-volume-ramp-calculator/index.md): Lauter werdender Wecker: Lautstärke-Rechner
+- [Wie lange hält mich ein Rechenwecker wach?](https://apps.schimpf.es/alarm-clock/de/math-alarm-clock-time-calculator/index.md): Wecker mit Rechenaufgaben: Zeit-Rechner
+- [Schütteln oder Schritte: Welche Weck-Aufgabe dauert länger?](https://apps.schimpf.es/alarm-clock/de/shake-or-steps-wake-up-mission-calculator/index.md): Wecker schütteln oder Schritte zählen: Rechner
 
 ## Ratgeber
 
-- [Android-Wecker klingelt nicht: Ursachen und Lösungen](https://apps.schimpf.es/alarm-clock/de/alarm-not-going-off-android/index.md): Warum der Android-Wecker nicht klingelt oder zu spät kommt, und eine Checkliste von exakten Alarmen bis zur Akku-Optimierung.
-- [Mathe-Wecker Aufgaben: leicht, mittel und schwer](https://apps.schimpf.es/alarm-clock/de/math-alarm-problems-examples/index.md): So sehen leichte, mittlere und schwere Rechenaufgaben beim Mathe-Wecker aus, wie sie aufgebaut sind und welche Stufe dich wach macht.
-- [Schlummer-Rechner: Wie spät stehst du wirklich auf?](https://apps.schimpf.es/alarm-clock/de/snooze-time-calculator/index.md): Berechne, wie viele Minuten Schlummern dich kostet und wann der letzte Wecker klingelt. Mit Rechner und Rechenbeispiel.
+- [Wecker klingelt nicht auf Android: Ursachen und Lösungen](https://apps.schimpf.es/alarm-clock/de/alarm-not-going-off-android/index.md): Der Android-Wecker bleibt stumm oder klingelt zu spät? Prüfe Lautstärke, genaue Wecker und Akku-Optimierung. Mit Tipps für Schwerschläfer.
+- [Wecker Mathe-Aufgabe: Beispiele von leicht bis schwer](https://apps.schimpf.es/alarm-clock/de/math-alarm-problems-examples/index.md): Wecker ausschalten per Aufgabe: leichte, mittlere und schwere Rechenaufgaben mit Lösungsweg. So wählst du die Stufe für Schwerschläfer.
+- [Schlummer-Rechner für Schwerschläfer](https://apps.schimpf.es/alarm-clock/de/snooze-time-calculator/index.md): Berechne, was Schlummern kostet und wann der letzte Wecker klingelt. Rechner, Beispiel und eine Weck-Aufgabe gegen Schlummern bei Schwerschläfern.
 
 ## Häufige Fragen
 
-### Was macht die App?
+### Wie geht ein Wecker für Schwerschläfer aus?
 
-Sie klingelt auf die Minute genau, wird über eine einstellbare Zeit (0 bis 120 Sekunden) lauter und verlangt eine Aufgabe, bevor du sie ausschalten kannst: Rechnen, Schütteln, QR-Code oder Barcode oder Schritte. Schlummern ist möglich, bis die Aufgabe startet.
+Der Wecker klingelt weiter, bis du eine Weck-Aufgabe erledigt hast: 1 bis 10 Rechenaufgaben, 10 bis 200 Schüttelbewegungen, einen QR-Code oder Barcode scannen oder 10 bis 500 Schritte. Eine Überspringen-Taste gibt es nicht. Nach 3 Fehlversuchen bekommst du eine leichtere Rechenaufgabe.
 
-### Wo werden meine Daten gespeichert?
+### Braucht die App Internet oder ein Konto, und zeigt sie Werbung?
 
-Nur auf deinem Handy, in einer lokalen Datenbank. Die App hat keine Internetberechtigung, kein Konto und keine Analyse, es wird also nichts versendet.
+Nein. Die App hat keine Internet-Berechtigung, kein Konto, keine Werbung und keine Analyse. Deine Wecker bleiben in einer lokalen Datenbank auf dem Handy und sind nicht Teil von Cloud-Backups.
 
-### Was kostet die App?
+### Klingelt der lauter werdende Wecker im Lautlos-Modus und nach einem Neustart?
 
-Bei Google Play zahlst du einmal beim Installieren. Bei F-Droid und GitHub ist sie kostenlos. Es gibt keine Werbung und keine In-App-Käufe, alle Funktionen sind enthalten.
+Ja. Er spielt über die Weckerlautstärke, deshalb schaltet der Lautlos-Modus ihn nicht stumm, und er nutzt exakte Alarme, die auf die Minute klingeln. Nach einem Neustart oder einer Zeitänderung werden die Wecker neu gesetzt, und ein Testwecker klingelt 1 Minute nach dem Start.
 
-### Welche Android-Versionen werden unterstützt?
+### Muss ich für etwas bezahlen?
 
-Android 8.0 (API 26) und neuer, auf Handys und Tablets. Unter Android 12 und 12L musst du eventuell exakte Alarme in den Spezialzugriffen der App erlauben.
+Bei Google Play ist die App kostenpflichtig, mit allen Funktionen und ohne In-App-Käufe. Die Open-Source-Version bei F-Droid und GitHub ist kostenlos.
 
-### Kann ich die Aufgabe überspringen, wenn ich sie nicht lösen kann?
+### Welche Android-Versionen und Sprachen werden unterstützt?
 
-Nein. Nach 3 Fehlversuchen bietet die App eine leichte Rechenaufgabe an, damit du nie festhängst. Verlässt du die Aufgabe, klingelt der Wecker nach einer Minute erneut.
+Android 8.0 (API 26) und neuer, auf Smartphones und Tablets. Die App gibt es auf Deutsch und Englisch.
 
-### Welche Sprachen hat die App?
+### Was kann die App nicht?
 
-Deutsch und Englisch. Die App folgt der Systemsprache.
+Sie zeichnet keinen Schlaf auf, synchronisiert nichts in die Cloud und exportiert keine Wecker. Der Link „Weitere Apps“ öffnet deinen Browser, und die App selbst verbindet sich nie mit dem Internet.

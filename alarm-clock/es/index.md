@@ -1,6 +1,6 @@
-# Despertador con misiones
+# Alarma para dormilones
 
-> Alarmas fiables para dormilones. Resuelve una tarea para apagar la alarma.
+> Alarma para dormilones: despertador con misiones y alarma con matemáticas
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/alarm-clock/es/
@@ -13,101 +13,106 @@
 
 ## Acerca de la app
 
-Despertador está pensado para quienes no oyen las alarmas normales. Suena en punto, sube el volumen poco a poco y te pide completar una tarea corta antes de dejarte apagarla.
+Esta alarma para dormilones no se apaga hasta que terminas una tarea. Elige un problema de matemáticas, un número de sacudidas, un código QR o de barras que escanear, o una cantidad de pasos. Un despertador para dormilones solo funciona si te obliga a salir de la cama.
+
+La alarma suena en punto, también sobre la pantalla de bloqueo y en modo silencio, y el volumen va subiendo mientras suena. Cada alarma tiene su propia misión: una fácil para el domingo y una difícil para el lunes.
 
 ## Funciones
 
-### Alarmas
+### Despertador con misiones
 
-- Crea tantas alarmas como quieras, de una sola vez o en los días de la semana que elijas
-- Añade una etiqueta a cada alarma
-- Omite solo la próxima vez que suene una alarma repetida
-- Las alarmas se programan de nuevo tras reiniciar y tras un cambio de hora o de zona horaria
-- Usa el volumen de alarma, así que suena también con el teléfono en silencio
+- Alarma con matemáticas: de 1 a 10 problemas, fáciles, medios o difíciles
+- Alarma agitar móvil: de 10 a 200 sacudidas
+- Camina de 10 a 500 pasos, contados con el sensor de pasos o el de movimiento
+- Escanea un código QR o de barras que pegaste en el baño o en la cocina
+- Una misión para la semana y otra para el fin de semana
 
-### Misiones para despertar
+### Alarma con código qr
 
-Elige una misión por alarma. No se puede saltar.
+- Registra una sola vez cualquier código QR o de barras y ponle nombre
+- La alarma se apaga solo cuando la cámara escanea ese código
+- La app guarda una huella SHA-256 del código, no su contenido
+- La cámara solo está activa mientras la pantalla de escaneo está abierta
 
-Si una misión falla tres veces, la app ofrece una operación más fácil para que nunca te quedes atascado. Si sales de la misión, la alarma vuelve a sonar al cabo de un minuto.
+### Sin atajos
 
-- Matemáticas: tres niveles de dificultad y tú decides cuántas operaciones
-- Agitar: agita el teléfono tantas veces como indiques
-- Código QR o de barras: escanea un código que hayas pegado en un sitio al que tengas que ir andando, como el baño
-- Pasos: camina el número de pasos que fijes
+- Tras 3 fallos recibes un problema más fácil, nunca un botón para saltarlo
+- Si sales de la pantalla o se apaga, la alarma vuelve a sonar al cabo de 1 minuto
+- También vuelve a sonar después de reiniciar el móvil
 
-### Posponer
+### Fuerte y puntual
 
-Posponer está siempre disponible en la pantalla de la alarma. Fija el intervalo de 1 a 30 minutos y el máximo de posposiciones de 0 a 10, o ilimitado. Una vez iniciada la misión, ya no se puede posponer.
+- Alarmas exactas que suenan en punto, también con el ahorro de batería activado
+- Volumen creciente de 0 a 120 segundos, además de vibración
+- Estroboscopio opcional con la linterna, con un aviso previo para personas fotosensibles
+- Una alarma de prueba suena 1 minuto después de iniciarla, para que compruebes que funciona antes de fiarte de ella
+- Una revisión de ajustes cubre permisos, optimización de batería y los ajustes extra de Xiaomi, Samsung, Huawei, OnePlus, Oppo y Vivo
 
-### Sonido y avisos
+### Tu sonido y la repetición
 
-- Tonos incluidos, tonos del sistema o tu propio archivo de audio
-- Si mueves o borras tu archivo, suena un tono incluido, nunca el silencio
-- El volumen sube durante el tiempo que elijas
-- Vibración activable por alarma
-- Estroboscopio opcional con la linterna, desactivado por defecto, con un aviso de fotosensibilidad antes de poder activarlo
+- Elige uno de 6 tonos incluidos (Heavy Sleeper, Morning Brass, Soft Chime, Classic Bell, Deep Gong, Digital Beep), un tono del sistema o tu propio archivo de audio
+- Si tu archivo desaparece, suena un tono incluido en lugar del silencio
+- Intervalo de repetición de 1 a 30 minutos
+- De 0 a 10 repeticiones o sin límite
 
-### Fiabilidad
+### Para cada día y cada pantalla
 
-Muchos teléfonos detienen apps para ahorrar batería. Una guía de configuración te lleva por los ajustes de alarmas exactas, notificaciones, pantalla completa y batería. Incluye guías para Xiaomi, Samsung, Huawei, OnePlus, Oppo, Vivo y Realme, y una alarma de prueba que suena un minuto después.
+- Repite en los días de la semana que elijas, añade una etiqueta u omite solo la próxima alarma
+- Widget para la pantalla de inicio con la próxima alarma y una cuenta atrás
+- Tema claro y oscuro que sigue al sistema
+- Funciona en móviles y tabletas, con compatibilidad con lectores de pantalla
+- La app está disponible en inglés y alemán
 
-### Extras
+### Privacidad y compra
 
-- Widget con tu próxima alarma y cuenta atrás
-- Tema claro y oscuro según el sistema
-- Funciona en teléfonos y tabletas
-- Etiquetas para lectores de pantalla y botones grandes
-- Inglés y alemán
-
-### Privacidad
-
-La app no tiene permiso de internet, ni cuenta, ni analíticas. Tus alarmas se quedan en tu teléfono. La cámara solo se usa para escanear un código QR en la misión QR. El reconocimiento de actividad solo cuenta pasos en la misión de pasos. Ambos permisos se piden solo cuando los necesitas.
-
-Todas las funciones están incluidas en la app. No hay compras dentro de la app.
-
-### Código abierto
-
-Despertador es de código abierto bajo la licencia GNU GPL v3 o posterior.
-
-Preguntas o comentarios: apps@schimpf.es
+- Sin permiso de internet, sin cuenta y sin análisis
+- Tus alarmas se quedan en el móvil y no forman parte de las copias de seguridad en la nube
+- App de pago en Google Play con todas las funciones y sin compras dentro de la app
+- Código abierto bajo la GNU GPL v3, también disponible en F-Droid
 
 ## Capturas
 
 - [Alarm list](https://apps.schimpf.es/alarm-clock/screen-1.png)
-- [Alarm editor](https://apps.schimpf.es/alarm-clock/screen-2.png)
-- [Mission setup](https://apps.schimpf.es/alarm-clock/screen-3.png)
-- [Settings](https://apps.schimpf.es/alarm-clock/screen-4.png)
+- [Mission setup](https://apps.schimpf.es/alarm-clock/screen-2.png)
+- [Alarm editor](https://apps.schimpf.es/alarm-clock/screen-3.png)
+- [Sound picker](https://apps.schimpf.es/alarm-clock/screen-4.png)
 - [Reliability check](https://apps.schimpf.es/alarm-clock/screen-5.png)
+
+## Calculadoras
+
+- [¿Cuántas horas faltan para que suene mi alarma?](https://apps.schimpf.es/alarm-clock/es/hours-until-alarm-rings-calculator/index.md): Calculadora: ¿cuántas horas faltan para mi alarma?
+- [¿Qué volumen tiene mi alarma en los primeros segundos?](https://apps.schimpf.es/alarm-clock/es/loud-alarm-clock-volume-ramp-calculator/index.md): Calculadora de volumen creciente de una alarma fuerte
+- [¿Cuánto tiempo me mantiene despierto una alarma con matemáticas?](https://apps.schimpf.es/alarm-clock/es/math-alarm-clock-time-calculator/index.md): Calculadora de tiempo de una alarma con matemáticas
+- [Agitar el móvil o pasos: ¿qué misión para despertar tarda más?](https://apps.schimpf.es/alarm-clock/es/shake-or-steps-wake-up-mission-calculator/index.md): Agitar el móvil o caminar: calculadora de misión
 
 ## Guías
 
-- [La alarma no suena en Android: causas y soluciones](https://apps.schimpf.es/alarm-clock/es/alarm-not-going-off-android/index.md): Por qué la alarma de Android no suena o llega tarde, y una lista de ajustes para arreglarlo: alarmas exactas, notificaciones y batería.
-- [Alarma con problemas de mates: fácil, medio y difícil](https://apps.schimpf.es/alarm-clock/es/math-alarm-problems-examples/index.md): Ejemplos de problemas de matemáticas para la alarma en nivel fácil, medio y difícil, cómo se generan y qué nivel te despierta.
-- [Calculadora para posponer la alarma: tu hora real](https://apps.schimpf.es/alarm-clock/es/snooze-time-calculator/index.md): Calcula cuántos minutos te cuesta posponer la alarma y a qué hora suena por última vez. Incluye calculadora y un ejemplo resuelto.
+- [La alarma no suena en Android: causas y soluciones](https://apps.schimpf.es/alarm-clock/es/alarm-not-going-off-android/index.md): ¿La alarma de Android no suena o llega tarde? Revisa volumen, alarmas exactas y ahorro de batería. Con consejos para dormilones.
+- [Alarma con matemáticas: ejemplos de fácil a difícil](https://apps.schimpf.es/alarm-clock/es/math-alarm-problems-examples/index.md): Resuelve problemas para apagar la alarma: ejemplos fáciles, medios y difíciles con solución paso a paso. Elige el nivel si eres dormilón.
+- [Calculadora de posponer alarma para dormilones](https://apps.schimpf.es/alarm-clock/es/snooze-time-calculator/index.md): Calcula cuánto cuesta posponer la alarma y cuándo suena la última vez. Calculadora, ejemplo y una misión para despertar que frena a los dormilones.
 
 ## Preguntas frecuentes
 
-### ¿Qué hace la app?
+### ¿Cómo se apaga una alarma para dormilones?
 
-Suena en el minuto exacto, sube el volumen durante un tiempo que fijas (de 0 a 120 segundos) y pide una misión antes de poder apagarla: matemáticas, agitar, código QR o de barras, o pasos. Puedes posponer hasta que empieza la misión.
+La alarma sigue sonando hasta que completas una misión para despertar: de 1 a 10 problemas de matemáticas, de 10 a 200 sacudidas, escanear un código QR o de barras, o de 10 a 500 pasos. No hay botón para saltarla. Tras 3 fallos recibes un problema de matemáticas más fácil.
 
-### ¿Dónde se guardan mis datos?
+### ¿Necesita internet o una cuenta, y muestra anuncios?
 
-Solo en tu teléfono, en una base de datos local. La app no tiene permiso de internet, ni cuenta, ni analíticas, así que no se envía nada.
+No. La app no tiene permiso de internet, ni cuenta, ni anuncios, ni análisis. Tus alarmas se quedan en una base de datos local del móvil y no forman parte de las copias de seguridad en la nube.
 
-### ¿Cuánto cuesta la app?
+### ¿Suena la alarma fuerte en modo silencio y después de reiniciar?
 
-En Google Play pagas una vez al instalarla. En F-Droid y GitHub es gratis. No hay anuncios ni compras dentro de la app, y todas las funciones están incluidas.
+Sí. Suena con el volumen de alarma, así que el modo silencio no la calla, y usa alarmas exactas que suenan en punto. Las alarmas se programan de nuevo tras un reinicio o un cambio de hora, y una alarma de prueba suena 1 minuto después de iniciarla.
 
-### ¿Qué versiones de Android son compatibles?
+### ¿Algo requiere una compra?
 
-Android 8.0 (API 26) y posteriores, en teléfonos y tabletas. En Android 12 y 12L quizá tengas que permitir las alarmas exactas en los accesos especiales de la app.
+En Google Play es una app de pago con todas las funciones y sin compras dentro de la app. La versión de código abierto en F-Droid y GitHub es gratuita.
 
-### ¿Puedo saltarme la misión si no consigo resolverla?
+### ¿Qué versiones de Android e idiomas admite?
 
-No. Tras 3 intentos fallidos, la app ofrece un problema de matemáticas fácil para que nunca te quedes atascado. Si sales de la misión, la alarma vuelve a sonar al cabo de un minuto.
+Android 8.0 (API 26) y posteriores, en móviles y tabletas. La app está disponible en inglés y alemán.
 
-### ¿En qué idiomas está la app?
+### ¿Qué no hace la app?
 
-En inglés y alemán. La app sigue el idioma del sistema.
+No registra el sueño, no sincroniza con la nube ni exporta alarmas. El enlace More apps abre tu navegador, y la app nunca se conecta a internet por sí misma.

@@ -7,7 +7,7 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 
 ## Apps
 
-- [Alarm Clock: Wake-Up Missions](https://apps.schimpf.es/alarm-clock/index.md): Reliable alarms for heavy sleepers. Solve a task to switch the alarm off.
+- [Alarm Clock for Heavy Sleepers](https://apps.schimpf.es/alarm-clock/index.md): Alarm clock for heavy sleepers: math alarm clock and QR code missions to get up
 - [Allotment Club Ledger](https://apps.schimpf.es/german-allotment-club-ledger/index.md): Allotment club ledger for allotment treasurers: plot rent, dues, cash audit
 - [Anti-Bucket: Decision Journal](https://apps.schimpf.es/anti-bucket-list/index.md): Decision journal, not to do list, say no journal: log your nos, check in later
 - [Boat Trailer Tongue Weight](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/index.md): Check tongue weight, axle loads and tow ratings of your boat trailer rig.
@@ -51,9 +51,13 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 
 ## Guides
 
-- [Alarm Not Going Off on Android: Causes and Fixes](https://apps.schimpf.es/alarm-clock/alarm-not-going-off-android/index.md): Alarm Clock: Wake-Up Missions, Why an Android alarm stays silent or rings late, and a checklist of settings to fix it, from exact alarms to battery limits.
-- [Math Alarm Problems: Easy, Medium and Hard Examples](https://apps.schimpf.es/alarm-clock/math-alarm-problems-examples/index.md): Alarm Clock: Wake-Up Missions, See what easy, medium and hard math alarm problems look like, how they are built, and how to pick a level that wakes you up.
-- [Snooze Time Calculator: How Late Will You Wake Up?](https://apps.schimpf.es/alarm-clock/snooze-time-calculator/index.md): Alarm Clock: Wake-Up Missions, Work out how many minutes snoozing costs you and when the last alarm rings. Includes a calculator and a worked example.
+- [Alarm Not Going Off on Android: Heavy Sleeper Fixes](https://apps.schimpf.es/alarm-clock/alarm-not-going-off-android/index.md): Alarm Clock for Heavy Sleepers, Why an Android alarm stays silent or rings late, and how to set a loud alarm clock for heavy sleepers: exact alarms, battery limits.
+- [Hours Until My Alarm Rings Calculator](https://apps.schimpf.es/alarm-clock/hours-until-alarm-rings-calculator/index.md): Alarm Clock for Heavy Sleepers, Find out how many hours you sleep before the next alarm rings, with repeat days and skip next. Useful for heavy sleepers who set several alarms.
+- [Loud Alarm Clock Volume Ramp Calculator](https://apps.schimpf.es/alarm-clock/loud-alarm-clock-volume-ramp-calculator/index.md): Alarm Clock for Heavy Sleepers, See how loud your alarm is after 5, 10 or 30 seconds. Pick a ramp for a loud alarm clock that still wakes heavy sleepers without a shock.
+- [Math Alarm Clock Time Calculator](https://apps.schimpf.es/alarm-clock/math-alarm-clock-time-calculator/index.md): Alarm Clock for Heavy Sleepers, Work out how long a math alarm clock keeps you up. Set difficulty, problems and your pace, then solve math to turn off the alarm.
+- [Math Alarm Clock Problems: Easy to Hard Examples](https://apps.schimpf.es/alarm-clock/math-alarm-problems-examples/index.md): Alarm Clock for Heavy Sleepers, Solve math to turn off alarm: see easy, medium and hard math alarm problems with worked examples, and pick a level for heavy sleepers.
+- [Shake or Steps Wake Up Mission Calculator](https://apps.schimpf.es/alarm-clock/shake-or-steps-wake-up-mission-calculator/index.md): Alarm Clock for Heavy Sleepers, Compare how long a shake mission and a steps mission take to turn off an alarm for heavy sleepers. Enter your count and pace.
+- [Snooze Time Calculator for Heavy Sleepers](https://apps.schimpf.es/alarm-clock/snooze-time-calculator/index.md): Alarm Clock for Heavy Sleepers, Work out what snoozing costs and when the last alarm rings. Calculator, worked example and a wake up mission to stop heavy sleeper snoozing.
 - [Allotment water meter cost: formula for treasurers](https://apps.schimpf.es/german-allotment-club-ledger/allotment-water-meter-cost-calculation/index.md): Allotment Club Ledger, Allotment accounting for water and electricity: bill each plot from meter readings. Formula, base fee, worked example and checks for odd readings.
 - [Allotment cash audit: cash book balance check](https://apps.schimpf.es/german-allotment-club-ledger/cash-audit-allotment-balance-calculator/index.md): Allotment Club Ledger, Check the closing balance of the bank account and cash box of your allotment club before the cash audit (Kassenprüfung). Finds differences to the count.
 - [Gemeinschaftsstunden Ersatzgeld: community work hours](https://apps.schimpf.es/german-allotment-club-ledger/gemeinschaftsstunden-ersatzgeld-berechnen/index.md): Allotment Club Ledger, Calculate the fee for missed community work hours (Gemeinschaftsstunden) in a German allotment club, incl. members who join mid-year. Worked example.

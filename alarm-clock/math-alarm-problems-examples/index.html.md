@@ -1,10 +1,10 @@
-# Math Alarm Problems: Easy, Medium and Hard Examples
+# Math Alarm Clock Problems: Easy to Hard Examples
 
-> See what easy, medium and hard math alarm problems look like, how they are built, and how to pick a level that wakes you up.
+> Solve math to turn off alarm: see easy, medium and hard math alarm problems with worked examples, and pick a level for heavy sleepers.
 
 - Web: https://apps.schimpf.es/alarm-clock/math-alarm-problems-examples/
-- App: Alarm Clock: Wake-Up Missions, https://apps.schimpf.es/alarm-clock/index.md
-A math alarm will not switch off until you solve a sum. This page shows what the three difficulty levels in Alarm Clock look like, how each problem is built, and how to choose a level.
+- App: Alarm Clock for Heavy Sleepers, https://apps.schimpf.es/alarm-clock/index.md
+A math alarm clock will not switch off until you solve a sum. This page shows what the three difficulty levels in Alarm Clock look like, how each problem is built, and how to choose a level if you sleep through normal alarms.
 
 ## How the three levels work
 
@@ -52,10 +52,10 @@ The hard level never gives a negative answer, because the smallest product is 10
 - **Do the multiply first.** In a × b + c and a × b − c, the product comes first and c comes last.
 - **Write it down.** Holding numbers in your head is the hard part when you are half asleep. A pen next to the bed turns it into a writing task.
 
-## Which level should you pick?
+## Which math alarm level wakes a heavy sleeper?
 
 - **Easy** takes a few seconds. It makes you look at the screen and use your fingers, and it is a light hurdle.
-- **Medium** takes around half a minute for most people and needs real attention. It is a sensible default.
+- **Medium** takes around half a minute per problem and needs real attention. It is a sensible default.
 - **Hard** needs two-digit multiplication. Expect a minute or more, and expect to be fully awake afterward.
 
 You can also change how many problems you must solve, from 1 to 10. The default is 3 problems at medium level.
@@ -67,7 +67,7 @@ You can also change how many problems you must solve, from 1 to 10. The default 
 - If you leave the app or turn the screen off during the mission, the alarm rings again after one minute.
 - Snooze is not possible once the mission has started, so finish it first.
 
-## Set up a math alarm
+## Set up a math alarm to solve before it turns off
 
 1. Open the alarm editor and set the time and days.
 2. Pick **Math** as the mission.
@@ -76,6 +76,8 @@ You can also change how many problems you must solve, from 1 to 10. The default 
 
 When the alarm rings, tap Dismiss. The first problem appears, and the alarm keeps ringing until you have solved them all.
 
-## Why this app
+## An alarm clock for heavy sleepers
 
-Alarm Clock is made for people who sleep through normal alarms. The volume rises over a time you choose, the alarm uses the alarm volume so it rings on silent, and a setup guide helps the alarm survive phone battery savers. It has no internet permission and no account, and it is open source under the GNU GPL v3 or later. Other missions are available too: shaking, scanning a QR code or barcode, and walking a set number of steps.
+Alarm Clock is a heavy sleeper alarm made for people who sleep through normal alarms. It is a loud alarm clock: the volume rises over a time you choose, and the alarm uses the alarm volume so it rings on silent. A setup guide helps the alarm survive phone battery savers. It has no internet permission and no account, and it is open source under the GNU GPL v3 or later.
+
+Math is one of four wake up mission types. The others are shaking the phone, scanning a QR code or barcode (a QR code alarm clock or barcode alarm clock), and walking a set number of steps.

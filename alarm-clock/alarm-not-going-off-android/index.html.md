@@ -1,10 +1,10 @@
-# Alarm Not Going Off on Android: Causes and Fixes
+# Alarm Not Going Off on Android: Heavy Sleeper Fixes
 
-> Why an Android alarm stays silent or rings late, and a checklist of settings to fix it, from exact alarms to battery limits.
+> Why an Android alarm stays silent or rings late, and how to set a loud alarm clock for heavy sleepers: exact alarms, battery limits.
 
 - Web: https://apps.schimpf.es/alarm-clock/alarm-not-going-off-android/
-- App: Alarm Clock: Wake-Up Missions, https://apps.schimpf.es/alarm-clock/index.md
-An alarm that does not ring is usually blocked by a setting. This page lists the common causes on Android and how to check each one.
+- App: Alarm Clock for Heavy Sleepers, https://apps.schimpf.es/alarm-clock/index.md
+An alarm that does not ring is usually blocked by a setting. If you also sleep deeply, a quiet alarm is easy to miss. This page lists the common causes on Android and how to check each one.
 
 ## Quick checklist
 
@@ -15,9 +15,9 @@ An alarm that does not ring is usually blocked by a setting. This page lists the
 5. The exact alarm permission is allowed, if your Android version asks for it.
 6. Battery optimization does not restrict the app.
 7. Your phone maker's background limits do not stop the app.
-8. You tested the alarm for one minute ahead.
+8. You tested an alarm set one minute ahead.
 
-## Cause 1: The alarm volume is low
+## Cause 1: The alarm volume is low (make it a loud alarm clock)
 
 Android keeps separate volumes for media, ringtone and alarms. Turning down the media volume does not change the alarm volume. Open the volume panel, expand it and check the alarm slider. Alarm Clock plays on the alarm stream, so it rings even in silent mode. It also raises the volume gradually over a time you set, from 0 to 120 seconds (the default is 30). If you set a long ramp, the first seconds are quiet by design. Set it to 0 to start at full volume.
 
@@ -49,7 +49,7 @@ An alarm must be set again after a restart, after a time change and after a time
 
 Do not wait until tomorrow to find out. Set a test alarm one minute ahead and lock the screen. If it rings and the screen turns on, the settings work.
 
-## How Alarm Clock helps
+## An alarm for heavy sleepers: how Alarm Clock helps
 
 - A first-run setup wizard walks through the exact alarm, notification, full-screen and battery settings, and shows brand-specific steps.
 - A self-test alarm rings one minute later.
@@ -57,5 +57,6 @@ Do not wait until tomorrow to find out. Set a test alarm one minute ahead and lo
 - The alarm is set through the system alarm clock API, which Android treats as a user-visible alarm.
 - If you move or delete your own sound file, a bundled tone plays instead of silence.
 - If you leave a wake-up mission, the alarm rings again after one minute, and it also rings again after a reboot while it was sounding.
+- A wake up mission keeps the alarm going until you are up. Pick a math alarm clock, shaking, a QR code alarm clock (QR code or barcode) or steps. See [math alarm problems](../math-alarm-problems-examples/).
 
 Alarm Clock has no internet permission, no account and no analytics. It is open source under the GNU GPL v3 or later. Open the app, finish the setup wizard once, and run the self-test.
