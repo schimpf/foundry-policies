@@ -1,6 +1,6 @@
-# Pizza Calc: Dough Calculator
+# Pizza Dough Calculator
 
-> Pizza dough in grams: 16 styles, yeast for any schedule, preferments.
+> Pizza dough calculator for yeast, poolish and biga, in exact grams
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/pizza-calc/
@@ -13,43 +13,56 @@
 
 ## About
 
-Pizza Calc turns the pizza you want into exact gram amounts. Pick a style, set the size and your fermentation schedule, and the app tells you how much flour, water, salt, yeast, oil and sugar to use.
+Pizza Calc is a pizza dough calculator for home bakers. Pick a style, set the size and your fermentation schedule, and it shows how much flour, water, salt, yeast, oil and sugar to use, in grams or ounces.
 
 ## Features
 
-### Styles
+### Baker's percentage calculator
 
-Start from one of 16 presets: Neapolitan, contemporary, New York, Roman, pinsa, teglia, Detroit, Sicilian, grandma, Chicago deep dish, tavern, New Haven, California, pan pizza, focaccia and gluten-free. Picking a style fills in the calculator with typical values and a short tip. Search and filter by round, pan, flatbread or gluten-free.
+Set hydration, salt, oil and sugar with sliders. The totals change as you move them. Bowl loss is added to the dough weight so you do not run short.
 
-### Baker's percent
+- Dough ball calculator for the number of balls and the weight of each
+- Pan pizza dough calculator for round or rectangular pans, with size and thickness
+- Dough weight per pan for the pan styles
 
-Set hydration, salt, oil and sugar with sliders. Make dough balls (count and weight) or pans (round or rectangular, with size and thickness). Bowl loss is added so you do not come up short.
+### Pizza dough yeast calculator
 
-### Yeast for your schedule
+Enter up to six stages, each with hours and temperature, for example 4 hours at room temperature and 48 hours in the fridge. The pizza yeast calculator gives the amount for fresh, active dry or instant yeast, or a suggested amount of sourdough starter. It works for cold ferment pizza dough and same-day dough.
 
-Enter up to six stages of hours and temperature, for example a few hours at room temperature and two days in the fridge. The app works out the yeast amount for fresh, active dry or instant yeast, or a suggested amount of sourdough starter. You can override the value by hand and go back to auto at any time. A note warns when a stage is outside the range where the model is most precise.
+- Type your own yeast percentage and return to auto at any time
+- A note appears when a stage is below 15 °C or above 27 °C, where the model is less precise
+- Pizza fermentation calculator view with a colored bar for each stage
 
-### Preferments
+### Preferment calculator
 
-Use a poolish, biga or starter, set its share of flour and its hydration, and get the dough split into two clear steps: the preferment and the final dough.
+Choose poolish, biga or starter, set its share of flour and its hydration, and read the dough in two steps: the preferment and the final dough. The preferment calculator warns you when the preferment holds more water than the whole dough. Use it as a poolish calculator or a biga calculator.
 
-### Flour blends and water temperature
+### 16 Pizza styles
 
-Mix up to four of 12 flour types and see the blend's strength (W) and protein. The app also suggests the water temperature for your target dough temperature, room temperature and mixing method.
+- Neapolitan, contemporary, New York, Roman, pinsa, teglia, Detroit, Sicilian, grandma, Chicago deep dish, tavern, New Haven, California, pan pizza, focaccia and gluten-free
+- The Neapolitan dough calculator preset uses no oil or sugar, as the style asks
+- Each style fills in typical values and a short tip
+- Search the list or filter by round, pan, flatbread or gluten-free
+
+### Flour and water
+
+- Mix up to four of 12 flour types and see the blend's strength (W) and protein
+- Water temperature for your target dough temperature, room temperature and mixing method (by hand, spiral mixer or stand mixer)
 
 ### Ovens
 
-Choose from nine ovens, from wood-fired to home oven with steel or a kettle BBQ. See heat, preheat and bake time, and apply suggested dough changes for your oven with one tap.
+- Nine ovens, from wood-fired to a home oven with steel or a kettle BBQ
+- Heat, preheat and bake time for each
+- Suggested dough changes for your oven, applied with one tap
 
-### Recipes
+### Recipes and settings
 
-Save, rename, duplicate and search your recipes. Export them to a backup file and import them again. Your current dough is saved automatically and a home-screen widget shows it at a glance.
+Pizza Calc works without an internet connection. There is no account and no tracking, and your recipes stay on your phone.
 
-### More
-
-Metric or imperial units, light and dark theme, English and German.
-
-Pizza Calc works fully offline. No account, no ads, no tracking. Your recipes stay on your phone.
+- Save, rename, duplicate, search and delete recipes
+- Export all recipes to a backup file and import them again
+- Your current dough is saved automatically, and a home-screen widget shows it
+- Metric or imperial units, light or dark theme, English or German
 
 ## Screenshots
 
@@ -62,31 +75,31 @@ Pizza Calc works fully offline. No account, no ads, no tracking. Your recipes st
 
 ## Guides
 
-- [Pizza Dough Baker's Percentage Calculator, Worked Example](https://apps.schimpf.es/pizza-calc/pizza-dough-baker-percentage-calculator/index.md): Turn baker's percentages into grams of flour, water, salt, oil, sugar and yeast for any dough weight. Formula, worked example and calculator.
-- [Pizza Dough Water Temperature Calculator and Formula](https://apps.schimpf.es/pizza-calc/pizza-dough-water-temperature/index.md): Water temperature for pizza dough. The formula, friction values by mixer, a worked example and a small calculator.
+- [Pizza Dough Calculator: Baker's Percentage Formula](https://apps.schimpf.es/pizza-calc/pizza-dough-baker-percentage-calculator/index.md): Pizza dough calculator for baker's percentages: grams of flour, water, salt, oil, sugar and yeast per dough ball. Formula, example and calculator.
+- [Pizza Dough Water Temperature Calculator (Poolish, Biga)](https://apps.schimpf.es/pizza-calc/pizza-dough-water-temperature/index.md): Water temperature for pizza dough, with poolish or biga preferment. Formula, friction by mixer, worked example and calculator for cold ferment dough.
 
 ## Questions and answers
 
 ### What does Pizza Calc do?
 
-It turns a style, dough size and fermentation schedule into grams of flour, water, salt, yeast, oil and sugar. It also handles preferments, flour blends, water temperature and oven tips. It does not give step-by-step baking instructions or photos.
+It turns a style, dough size, baker's percentages and a fermentation schedule into grams of flour, water, salt, yeast, oil and sugar. It also covers poolish, biga and sourdough starter, flour blends, water temperature and oven tips.
 
-### Does it need internet or an account?
+### What does it not do?
 
-No. The app works fully offline and has no account, no ads and no tracking.
+It does not know your brand of flour or your fridge. Flour strength and protein are typical values per flour type, and yeast for fridge stages is modeled, so cold schedules may come out a little high.
+
+### Does it need an internet connection or an account?
+
+No. The app has no network permission, no account and no analytics, and it works fully offline.
 
 ### Where are my recipes stored?
 
-Only on your phone. You can export them to a backup file and import them again through the system file picker.
+Only on your phone. You can export all recipes to a JSON backup file and import it again through the system file picker.
 
 ### Do I have to pay for anything?
 
-No. There are no purchases, no paid tier and no ads.
+No. There are no ads, no purchases and no paid tier.
 
-### Which Android versions does it support?
+### Which Android versions and languages does it support?
 
-Android 8.0 (API 26) and newer, on phones and tablets. There is no iPhone version.
-
-### Which languages and units does it use?
-
-English and German, with metric or imperial units. Light and dark themes are available.
+Android 8.0 (API 26) and newer. The app is in English and German, with metric or imperial units and a light or dark theme.

@@ -1,6 +1,6 @@
-# Pizza Calc: Teigrechner
+# Pizza Calc: Pizzateig Rechner
 
-> Pizzateig in Gramm: 16 Stile, Hefe für jeden Zeitplan, Vorteige.
+> Pizzateig Rechner: Hefemenge berechnen, Bäckerprozente, Vorteig in Gramm
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/pizza-calc/de/
@@ -13,43 +13,55 @@
 
 ## Über die App
 
-Pizza Calc macht aus der Pizza, die du backen willst, genaue Grammangaben. Wähle einen Stil, lege Größe und Gärzeiten fest, und die App sagt dir, wie viel Mehl, Wasser, Salz, Hefe, Öl und Zucker du brauchst.
+Pizza Calc ist ein Pizzateig Rechner für Hobbybäcker. Wähle einen Stil, lege Größe und Gärzeiten fest, und die App zeigt dir, wie viel Mehl, Wasser, Salz, Hefe, Öl und Zucker du brauchst, in Gramm oder Unzen.
 
 ## Funktionen
 
-### Stile
+### Bäckerprozente rechner
 
-Starte mit einer von 16 Vorlagen: neapolitanisch, contemporanea, New York, römisch, Pinsa, Teglia, Detroit, sizilianisch, Grandma, Chicago Deep Dish, Tavern, New Haven, California, Pfannenpizza, Focaccia und glutenfrei. Ein Stil füllt den Rechner mit typischen Werten und gibt dir einen kurzen Tipp. Suche und filtere nach rund, Blech, Fladenbrot oder glutenfrei.
+Stelle Hydration, Salz, Öl und Zucker mit Schiebereglern ein. Die Mengen ändern sich sofort. Der Schüsselverlust wird zum Teiggewicht addiert, damit am Ende nichts fehlt.
 
-### Bäckerprozente
+- Pizzateig in Gramm pro Teigling: Anzahl und Gewicht festlegen
+- Pizzateig berechnen für runde oder eckige Bleche, mit Größe und Teigdicke
+- Teiggewicht pro Blech bei den Blechstilen
 
-Stelle Hydration, Salz, Öl und Zucker mit Schiebereglern ein. Plane Teiglinge (Anzahl und Gewicht) oder Bleche (rund oder eckig, mit Größe und Teigdicke). Der Schüsselverlust wird draufgerechnet, damit am Ende nichts fehlt.
+### Hefemenge berechnen
 
-### Hefe für deinen zeitplan
+Gib bis zu sechs Phasen mit Stunden und Temperatur ein, zum Beispiel 4 Stunden bei Raumtemperatur und 48 Stunden im Kühlschrank. Die App berechnet die Hefemenge für Frischhefe, Trockenhefe oder Instanthefe oder schlägt eine Menge Sauerteig vor. Das passt zu langer Teigführung im Kühlschrank genauso wie zu Teig am selben Tag. Wer die Hefe für Pizza lieber selbst festlegt, gibt den Prozentwert von Hand ein und stellt jederzeit zurück auf automatisch.
 
-Gib bis zu sechs Phasen mit Stunden und Temperatur ein, zum Beispiel ein paar Stunden bei Raumtemperatur und zwei Tage im Kühlschrank. Die App berechnet die Hefemenge für Frischhefe, Trockenhefe oder Instanthefe oder schlägt eine Menge Sauerteig vor. Du kannst den Wert von Hand ändern und jederzeit zurück auf automatisch stellen. Ein Hinweis erscheint, wenn eine Phase außerhalb des Bereichs liegt, in dem das Modell am genauesten ist.
+- Ein Hinweis erscheint, wenn eine Phase unter 15 °C oder über 27 °C liegt, wo das Modell weniger genau ist
+- Jede Phase hat einen farbigen Balken in der Gärübersicht
 
-### Vorteige
+### Vorteig rechner
 
-Arbeite mit Poolish, Biga oder Sauerteig, lege Mehlanteil und Hydration fest und erhalte den Teig in zwei klaren Schritten: Vorteig und Hauptteig.
+Wähle Poolish, Biga oder Sauerteig, lege Mehlanteil und Hydration fest und lies den Teig in zwei Schritten ab: Vorteig und Hauptteig. Der Vorteig Rechner warnt dich, wenn der Vorteig mehr Wasser enthält als der ganze Teig. Er dient auch als Poolish Rechner und Biga Rechner.
 
-### Mehlmischungen und wassertemperatur
+### 16 Pizzastile
 
-Mische bis zu vier von 12 Mehlsorten und sieh Stärke (W) und Protein der Mischung. Die App schlägt außerdem die Wassertemperatur für deine Zielteigtemperatur, die Raumtemperatur und die Knetmethode vor.
+- Neapolitanisch, contemporanea, New York, römisch, Pinsa, Teglia, Detroit, sizilianisch, Grandma, Chicago Deep Dish, Tavern, New Haven, California, Pfannenpizza, Focaccia und glutenfrei
+- Die neapolitanische Vorlage kommt ohne Öl und Zucker aus, wie der Stil es verlangt
+- Jeder Stil füllt typische Werte ein und gibt einen kurzen Tipp
+- Suche in der Liste oder filtere nach rund, Blech, Fladenbrot oder glutenfrei
+
+### Mehl und wasser
+
+- Mische bis zu vier von 12 Mehlsorten und sieh Stärke (W) und Protein der Mischung
+- Wassertemperatur für deine Zielteigtemperatur, die Raumtemperatur und die Knetmethode (von Hand, Spiralkneter oder Küchenmaschine)
 
 ### Öfen
 
-Wähle aus neun Öfen, vom Holzofen bis zum Backofen mit Pizzastahl oder Kugelgrill. Sieh Hitze, Vorheizzeit und Backzeit und übernimm passende Teiganpassungen für deinen Ofen mit einem Tipp.
+- Neun Öfen, vom Holzofen bis zum Backofen mit Pizzastahl oder Kugelgrill
+- Hitze, Vorheizzeit und Backzeit für jeden Ofen
+- Passende Teiganpassungen für deinen Ofen mit einem Tipp übernehmen
 
-### Rezepte
+### Rezepte und einstellungen
 
-Speichere, benenne, dupliziere und durchsuche deine Rezepte. Exportiere sie in eine Sicherungsdatei und importiere sie wieder. Dein aktueller Teig wird automatisch gespeichert, und ein Widget zeigt ihn auf dem Startbildschirm.
+Pizza Calc funktioniert ohne Internetverbindung. Es gibt kein Konto und kein Tracking, und deine Rezepte bleiben auf deinem Handy.
 
-### Ausserdem
-
-Metrische oder imperiale Einheiten, helles und dunkles Design, Deutsch und Englisch.
-
-Pizza Calc funktioniert komplett offline. Kein Konto, keine Werbung, kein Tracking. Deine Rezepte bleiben auf deinem Handy.
+- Rezepte speichern, umbenennen, duplizieren, durchsuchen und löschen
+- Alle Rezepte in eine Sicherungsdatei exportieren und wieder importieren
+- Dein aktueller Teig wird automatisch gespeichert, und ein Widget zeigt ihn auf dem Startbildschirm
+- Metrische oder imperiale Einheiten, helles oder dunkles Design, Deutsch oder Englisch
 
 ## Screenshots
 
@@ -62,31 +74,31 @@ Pizza Calc funktioniert komplett offline. Kein Konto, keine Werbung, kein Tracki
 
 ## Ratgeber
 
-- [Pizzateig Bäckerprozente Rechner mit Rechenbeispiel](https://apps.schimpf.es/pizza-calc/de/pizza-dough-baker-percentage-calculator/index.md): Bäckerprozente in Gramm umrechnen: Mehl, Wasser, Salz, Öl, Zucker und Hefe für jedes Teiggewicht. Formel, Rechenbeispiel und Rechner.
-- [Wassertemperatur Pizzateig berechnen: Formel und Rechner](https://apps.schimpf.es/pizza-calc/de/pizza-dough-water-temperature/index.md): Wassertemperatur für Pizzateig: Formel, Reibungswärme je Knetart, Rechenbeispiel und ein kleiner Rechner.
+- [Pizzateig Rechner: Bäckerprozente und Hefemenge berechnen](https://apps.schimpf.es/pizza-calc/de/pizza-dough-baker-percentage-calculator/index.md): Pizzateig Rechner mit Bäckerprozenten: Gramm für Mehl, Wasser, Salz, Öl, Zucker und Hefe pro Teigling. Formel, Beispiel und Rechner.
+- [Pizzateig Wassertemperatur berechnen (Poolish, Biga)](https://apps.schimpf.es/pizza-calc/de/pizza-dough-water-temperature/index.md): Wassertemperatur für Pizzateig mit Poolish oder Biga berechnen. Formel, Reibungswärme je Kneter, Beispiel und Rechner für Teig mit Kühlschrankgare.
 
 ## Häufige Fragen
 
 ### Was macht Pizza Calc?
 
-Die App macht aus Stil, Teigmenge und Gärzeitplan Gramm für Mehl, Wasser, Salz, Hefe, Öl und Zucker. Sie rechnet außerdem Vorteige, Mehlmischungen, Wassertemperatur und Ofentipps. Eine Schritt-für-Schritt-Backanleitung oder Fotos gibt es nicht.
+Die App macht aus Stil, Teigmenge, Bäckerprozenten und Gärplan Gramm für Mehl, Wasser, Salz, Hefe, Öl und Zucker. Sie rechnet auch Poolish, Biga und Sauerteig, Mehlmischungen, Wassertemperatur und gibt Ofentipps.
+
+### Was macht die App nicht?
+
+Sie kennt weder deine Mehlmarke noch deinen Kühlschrank. Mehlstärke und Protein sind typische Werte je Mehlsorte, und die Hefe für Kühlschrankphasen ist modelliert, daher können lange Kühlzeiten etwas zu viel Hefe ergeben.
 
 ### Brauche ich Internet oder ein Konto?
 
-Nein. Die App funktioniert komplett offline und hat kein Konto, keine Werbung und kein Tracking.
+Nein. Die App hat keine Netzwerkberechtigung, kein Konto und kein Tracking und läuft komplett offline.
 
 ### Wo werden meine Rezepte gespeichert?
 
-Nur auf deinem Handy. Du kannst sie über die Dateiauswahl des Systems in eine Sicherungsdatei exportieren und wieder importieren.
+Nur auf deinem Handy. Du kannst alle Rezepte in eine JSON-Sicherungsdatei exportieren und über die Dateiauswahl des Systems wieder importieren.
 
 ### Muss ich für etwas bezahlen?
 
-Nein. Es gibt keine Käufe, keine Bezahlversion und keine Werbung.
+Nein. Es gibt keine Werbung, keine Käufe und keine Bezahlversion.
 
-### Welche Android-Versionen werden unterstützt?
+### Welche Android-Versionen und Sprachen werden unterstützt?
 
-Android 8.0 (API 26) und neuer, auf Handys und Tablets. Eine Version für das iPhone gibt es nicht.
-
-### Welche Sprachen und Einheiten gibt es?
-
-Deutsch und Englisch, mit metrischen oder imperialen Einheiten. Es gibt ein helles und ein dunkles Design.
+Android 8.0 (API 26) und neuer. Die App gibt es auf Deutsch und Englisch, mit metrischen oder imperialen Einheiten und hellem oder dunklem Design.

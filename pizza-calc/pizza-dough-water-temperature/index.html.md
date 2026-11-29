@@ -1,9 +1,9 @@
-# Pizza Dough Water Temperature Calculator and Formula
+# Pizza Dough Water Temperature Calculator (Poolish, Biga)
 
-> Water temperature for pizza dough. The formula, friction values by mixer, a worked example and a small calculator.
+> Water temperature for pizza dough, with poolish or biga preferment. Formula, friction by mixer, worked example and calculator for cold ferment dough.
 
 - Web: https://apps.schimpf.es/pizza-calc/pizza-dough-water-temperature/
-- App: Pizza Calc: Dough Calculator, https://apps.schimpf.es/pizza-calc/index.md
+- App: Pizza Dough Calculator, https://apps.schimpf.es/pizza-calc/index.md
 Dough that ends mixing too warm ferments too fast. Dough that ends too cold ferments slowly and can feel stiff. To control this, pick a target dough temperature, then choose the water temperature that gets you there. This page gives the formula, the numbers for each mixing method and a worked example.
 
 ## The short answer
@@ -14,11 +14,11 @@ Pick a finished dough temperature, for example 24 °C (75 °F), then work out th
 
 The method is the "desired dough temperature" method from classic bread baking (see Jeffrey Hamelman, *Bread: A Baker's Book of Techniques and Recipes*, 2nd edition, 2012). The dough's final temperature is roughly the average of everything that goes into it, plus the heat from mixing.
 
-**Straight dough (flour, water, yeast):**
+Straight dough (flour, water, yeast):
 
 Water = 3 × target dough − (flour temperature + room temperature + friction)
 
-**Dough with a preferment (poolish, biga or starter):**
+Poolish and biga calculator formula (dough with a preferment, or starter):
 
 Water = 4 × target dough − (flour temperature + room temperature + friction + preferment temperature)
 
@@ -42,7 +42,7 @@ You make a straight dough in a planetary mixer. The kitchen is 21 °C and the fl
 
 1. Multiply the target by 3: 3 × 24 = 72.
 2. Add flour, room and friction: 21 + 21 + 13 = 55.
-3. Subtract: 72 − 55 = **17 °C water**.
+3. Subtract: 72 − 55 = 17 °C water.
 
 Same kitchen, same target, different mixing:
 
@@ -56,19 +56,19 @@ Now add a biga held at 21 °C, planetary mixer:
 
 1. 4 × 24 = 96.
 2. 21 + 21 + 13 + 21 = 76.
-3. 96 − 76 = **20 °C water**.
+3. 96 − 76 = 20 °C water.
 
-## Try it
+## Try the pizza dough water temperature calculator
 
 An interactive calculator is on the web page: https://apps.schimpf.es/pizza-calc/pizza-dough-water-temperature/
 
 ## Tips for using the result
 
-- **Measure the flour.** Flour kept in a cold cellar or a warm cupboard is not at room temperature. Use a probe thermometer.
-- **Check the dough right after mixing.** Each 1 °C of error in the dough is worth 3 °C of water in a straight dough, or 4 °C with a preferment. If the dough lands 2 °C too warm, use water 6 °C cooler (8 °C with a preferment) next time.
-- **Very low or very high results.** If the formula asks for water below about 1 °C or above 60 °C, change the plan. Use ice for part of the water, or lower the target. Water above about 60 °C can harm yeast.
-- **Cold fermentation.** The target applies to the dough coming out of the mixer. The fridge stage comes after.
-- **Yeast amount.** A warmer dough ferments faster, so the same recipe needs less yeast. Plan temperature and yeast together.
+- Measure the flour. Flour kept in a cold cellar or a warm cupboard is not at room temperature. Use a probe thermometer.
+- Check the dough right after mixing. Each 1 °C of error in the dough is worth 3 °C of water in a straight dough, or 4 °C with a preferment. If the dough lands 2 °C too warm, use water 6 °C cooler (8 °C with a preferment) next time.
+- Very low or very high results. If the formula asks for water below about 1 °C or above 60 °C, change the plan. Use ice for part of the water, or lower the target. Water above about 60 °C can harm yeast.
+- Cold ferment pizza dough. The target applies to the dough coming out of the mixer. The fridge stage comes after.
+- Yeast amount. A warmer dough ferments faster, so the same recipe needs less yeast. Plan temperature and yeast together.
 
 ## Limits
 
@@ -76,7 +76,7 @@ An interactive calculator is on the web page: https://apps.schimpf.es/pizza-calc
 - Friction depends on mixer, speed, mixing time and dough stiffness.
 - Room temperature stands in for the flour and the preferment when you have no better reading.
 
-## Use it in Pizza Calc
+## Pizza fermentation and yeast calculator in Pizza Calc
 
 Pizza Calc works out the water temperature for you. Enter your target dough temperature, room temperature and mixing method (hand, spiral or planetary) in Settings. The Calculator tab then shows the water temperature, and switches to the four-temperature formula when you use a preferment. The app keeps the result between 1 °C and 60 °C.
 
