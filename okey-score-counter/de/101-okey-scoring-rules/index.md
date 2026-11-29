@@ -1,103 +1,103 @@
-# 101 Okey Regeln: Punktetabelle, Beispiel und Rechner
+# 101 Okey Punkte zählen: Regeln, Strafpunkte, Rechner
 
-> So zählst du Punkte bei 101 Okey: Ende mit Okey, Reststeine, nicht geöffnet, falsch abgelegter Okey, ein Beispiel und ein Rechner für jede Runde.
+> 101 Okey Punkte erklärt: Ausmachen, Restsumme, Okey Strafpunkte, ein Rechenbeispiel und ein Rechner zum Ausprobieren auf dieser Seite.
 
 - Web: https://apps.schimpf.es/okey-score-counter/de/101-okey-scoring-rules/
-- App: Okey Punktezähler: 101 Okey, https://apps.schimpf.es/okey-score-counter/de/index.md
-Bei 101 Okey spielt man mehrere Runden. Wer die niedrigste Summe hat, führt. Diese Seite zeigt die üblichen Punktwerte, eine Tabelle zum Kopieren, eine durchgerechnete Runde und einen kleinen Rechner.
+- App: 101 Okey Punktezähler, https://apps.schimpf.es/okey-score-counter/de/index.md
+Die Punkte bei 101 Okey werden über viele Runden gezählt. Wer die niedrigste Summe hat, führt. Diese Seite nennt die üblichen Punktwerte, eine Tabelle zum Kopieren, eine durchgerechnete Runde und einen kleinen Okey Rechner.
 
-Die Werte unten sind die Standardwerte von Okey Score Counter. Viele Runden spielen nach Hausregeln. Einigt euch deshalb vor der ersten Runde auf die Zahlen.
+Die Werte unten sind die Standardwerte von Okey Score Counter. Viele Runden spielen mit Hausregeln, also einigt euch vor der ersten Runde auf die Zahlen.
 
-## 101 Okey Punktetabelle
+## 101 Okey Punktetabelle und Okey Strafpunkte
 
 | Ereignis | Punkte |
 |---|---|
-| Normal fertig | -101 |
-| Mit dem Okey-Stein fertig | -202 |
-| Aus der Hand fertig | -202 |
-| Nicht geöffnet (keine Reihen oder Gruppen ausgelegt) | +202 |
-| Falsch abgelegter Okey oder Joker | +101 je Fehler |
+| Normal ausmachen | -101 |
+| Mit dem Okey-Stein ausmachen | -202 |
+| Aus der Hand ausmachen | -202 |
+| Nicht geöffnet (nichts ausgelegt) | +202 |
+| Falsch abgelegter Okey oder Joker | je +101 |
 | Alle anderen, die geöffnet haben | Summe der Steine auf der Hand |
 
-Minuspunkte sind gut. Wer fertig wird, bekommt Punkte abgezogen. Alle anderen bekommen welche dazu.
+Die beiden Okey Strafpunkte sind die Strafe fürs Nichtöffnen und der falsch abgelegte Okey. Negative Punkte sind gut, denn wer ausmacht, zieht Punkte von seiner Summe ab und alle anderen zählen auf ihre dazu.
 
-## So wird eine Runde gezählt
+## So rechnest du die Punkte einer Runde
 
-1. Stellt fest, wer fertig geworden ist. Pro Runde wird höchstens ein Spieler fertig.
-2. Wer fertig ist, bekommt den Wert für die Art des Endes: -101, -202 mit Okey oder -202 aus der Hand.
-3. Jeder andere Spieler, der geöffnet hat, bekommt die Summe der Steine, die noch auf seiner Hand liegen.
-4. Jeder andere Spieler, der nie geöffnet hat, bekommt 202 statt seiner Reststeine.
-5. Addiere 101 für jeden falsch abgelegten Okey oder Joker.
-6. Addiere oder subtrahiere eine Korrektur, auf die sich eure Runde geeinigt hat.
-7. Zähle die Runde zur laufenden Summe jedes Spielers.
+1. Finde heraus, wer ausgemacht hat. Pro Runde macht höchstens ein Spieler aus.
+2. Wer ausmacht, bekommt den Wert für die Art des Endes: -101, -202 mit Okey oder -202 aus der Hand.
+3. Jeder andere Spieler, der geöffnet hat, bekommt die Summe der Steine, die er noch auf der Hand hat.
+4. Jeder andere Spieler, der nie geöffnet hat, bekommt 202 statt seiner Restsumme.
+5. Zähle 101 dazu für jeden falsch abgelegten Okey oder Joker eines Spielers.
+6. Addiere oder subtrahiere eine Anpassung, auf die sich eure Runde geeinigt hat.
+7. Addiere die Runde zur laufenden Summe jedes Spielers.
 
-Die Reststeine von demjenigen, der fertig ist, zählen nicht. Sie sind null, weil er keine Steine mehr hat.
+Die eigene Restsumme des Spielers, der ausmacht, zählt nicht. Sie ist null, weil er keine Steine mehr hat.
 
-### Falsch abgelegter Okey
+### Falsch abgelegte Okeys
 
-Ein Fehlablegen ist eine Strafe zusätzlich zu den Rundenpunkten. Sie gilt für jeden Spieler, auch für den, der fertig wird. Wer in einer Runde zweimal falsch ablegt, bekommt zweimal 101 dazu.
+Ein falscher Ablegevorgang ist eine Strafe zusätzlich zu den Rundenpunkten. Sie gilt für jeden Spieler, auch für den, der ausmacht. Legt ein Spieler in einer Runde zweimal falsch ab, zähle 101 zweimal dazu.
 
-## Beispiel
+## Rechenbeispiel
 
-Vier Spieler, Standardwerte. Dana wird normal fertig.
+Vier Spieler, Standardwerte. Dana macht normal aus.
 
 | Spieler | Situation | Rechnung | Rundenpunkte |
 |---|---|---|---|
-| Dana | Normal fertig | -101 | -101 |
+| Dana | Normal ausgemacht | -101 | -101 |
 | Emre | Geöffnet, 45 auf der Hand | 45 | 45 |
 | Ayşe | Nie geöffnet | 202 | 202 |
 | Can | Geöffnet, 60 auf der Hand, ein falsch abgelegter Okey | 60 + 101 | 161 |
 
 Nach dieser Runde hat Dana -101, Emre 45, Ayşe 202 und Can 161. Dana führt.
 
-In der nächsten Runde wird Emre mit dem Okey-Stein fertig. Er bekommt -202, seine Summe wird 45 - 202 = -157. Jetzt führt er.
+In der nächsten Runde macht Emre mit dem Okey-Stein aus. Er bekommt -202, und seine Summe wird 45 - 202 = -157. Jetzt führt er.
 
 ## Paarspiel (eşli)
 
-Im Paarspiel sitzen vier Spieler in zwei Teams. Partner sitzen sich gegenüber: Platz 1 und 3 gegen Platz 2 und 4. Jeder Spieler wird wie oben gezählt. Die Paarsumme ist die Summe der Einzelsummen beider Partner, und das Paar mit der niedrigeren Summe führt.
+Im Paarmodus sitzen vier Spieler in zwei Teams. Die Partner sitzen sich gegenüber: Platz 1 und 3 gegen Platz 2 und 4. Jeder Spieler wird wie oben gewertet. Die Teamsumme ist die Summe beider Partner, und die niedrigere Teamsumme führt.
 
 ## Gleiche Summen
 
-Haben zwei Spieler oder Paare dieselbe Summe, teilen sie sich den Rang. Liegen beide bei der niedrigsten Summe, führen beide.
+Haben zwei Spieler oder Teams dieselbe Summe, teilen sie sich den Rang. Liegt die Gleichheit bei der niedrigsten Summe, führen beide.
 
-## Rechner
+## Okey Rechner
 
 An interactive calculator is on the web page: https://apps.schimpf.es/okey-score-counter/de/101-okey-scoring-rules/
 
-Der Rechner nutzt dieselben Regeln wie die App. Pro Runde zählt nur ein Spieler, der fertig wird. Wählst du zwei, gilt der erste. Reststeine und Punktwerte sind pro Eingabe auf -999 bis 999 begrenzt, falsch abgelegte Steine auf 9 pro Spieler und Runde.
+Der Okey Rechner nutzt dieselben Regeln wie die App. Pro Runde zählt nur ein Spieler, der ausmacht. Wählst du zwei, gilt der erste. Restsummen und Punktwerte sind pro Eintrag auf -999 bis 999 begrenzt, falsch abgelegte Okeys auf 9 pro Spieler und Runde.
 
 ## Werte ändern
 
-Manche Runden nutzen andere Zahlen. Häufig ist eine andere Strafe für nicht geöffnet oder ein kleinerer Bonus fürs Fertigwerden. Ändere die Werte im Rechner oben oder lege sie einmal in der App fest.
+Manche Runden spielen mit anderen Zahlen. Üblich sind eine andere Strafe fürs Nichtöffnen oder ein kleinerer Bonus fürs Ausmachen. Ändere die Werte im Rechner oben oder lege sie einmal in der App fest.
 
-## Punkte zählen in der App
+## 101 Okey Punktezähler App
 
-Okey Score Counter kennt diese Regeln und rechnet für dich.
+Okey Score Counter ist ein 101 Okey Punktezähler und zeigt einen Okey Spielstand. Die App wendet diese Regeln für dich an und ersetzt den Okey Notizblock aus Papier.
 
-- Wähle 101 Okey, dann Einzel oder Paare, für 2 bis 4 Spieler.
-- Trage von jedem Spieler die Restsumme der Steine ein und tippe, wer fertig geworden ist.
-- Mit einem Tipp wählst du Ende mit Okey, Ende aus der Hand, nicht geöffnet und falsch abgelegter Okey oder Joker.
-- Eine Vorschau zeigt die Runde, bevor du sie speicherst.
-- Bearbeite oder mache jede frühere Runde rückgängig, alle Summen werden neu berechnet.
-- Ändere die Strafwerte für eine Partie, jede Runde wird neu berechnet.
-- Teile die Anzeigetafel als Text oder als Bild.
+- Wähle 101 Okey, dann Einzel- oder Paarspiel, für 2 bis 4 Spieler.
+- Gib die Restsumme jedes Spielers ein und tippe, wer ausgemacht hat.
+- Chips decken Ausmachen mit Okey, Ausmachen aus der Hand, kein Auslegen und einen falsch abgelegten Okey oder Joker ab.
+- Eine Vorschau zeigt die Runde, bevor du speicherst.
+- Bearbeite oder mache jede frühere Runde rückgängig, und alle Summen rechnen neu.
+- Ändere die Strafpunkte für eine Partie, und jede Runde rechnet neu.
+- Teile den Spielstand als Text oder als Bild.
 
-Die App funktioniert offline und hat keine Internetberechtigung. Es gibt sie für Android auf Englisch und Türkisch. Suche bei Google Play nach Okey Score Counter.
+Die App läuft offline und hat keine Internetberechtigung. Sie gibt es auf Englisch und Türkisch für Android. Suche bei Google Play nach Okey Score Counter.
 
 ## Fragen
 
 ### Wer gewinnt bei 101 Okey?
 
-Der Spieler oder das Paar mit der niedrigsten Summe nach der vereinbarten Rundenzahl oder wenn ein Zielwert erreicht ist.
+Der Spieler oder das Team mit der niedrigsten Summe nach der vereinbarten Rundenzahl oder bei Erreichen eines Zielwerts.
 
-### Warum sind die Punkte fürs Fertigwerden negativ?
+### Warum sind die Punkte fürs Ausmachen negativ?
 
-Weil weniger besser ist. Ein negativer Wert senkt die Summe von dem, der fertig wird.
+Weil weniger besser ist. Ein negativer Wert senkt die Summe des Spielers, der ausmacht.
 
-### Was gilt, wenn niemand fertig wird?
+### Was ist, wenn niemand ausmachen kann?
 
-Das solltet ihr vor dem Spiel absprechen. Wenn du keinen Spieler als fertig markierst, zählt die App für jeden die Reststeine (oder die Strafe für nicht geöffnet). Niemand bekommt dann einen Bonus.
+Vereinbart das vor dem Spiel. Markierst du keinen Spieler, der ausgemacht hat, wertet die App jeden Spieler nach Restsumme (oder Strafe fürs Nichtöffnen), und niemand bekommt einen Bonus.
 
-### Ist die Strafe für nicht geöffnet immer 202?
+### Sind die Strafpunkte fürs Nichtöffnen immer 202?
 
-Das ist der Standardwert in der App. Manche Runden nutzen einen anderen Wert, prüft also eure Hausregeln.
+In der App ist das der Standardwert. Manche Runden nehmen einen anderen Wert, also prüft eure Hausregeln.

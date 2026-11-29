@@ -1,14 +1,14 @@
-# 101 Okey Scoring Rules: Points Table and Example
+# 101 Okey Score: Scoring Rules, Penalties, Calculator
 
-> How 101 Okey scoring works: finish bonuses, tile sums, the no-open penalty, wrong okey discards, a worked round and a round calculator.
+> 101 okey score explained: finish bonuses, tile sums, okey penalties, a worked round and an okey score calculator you can use on this page.
 
 - Web: https://apps.schimpf.es/okey-score-counter/101-okey-scoring-rules/
 - App: Okey Score Counter: 101 Okey, https://apps.schimpf.es/okey-score-counter/index.md
-101 Okey is scored over many rounds. The player with the lowest total leads. This page gives the usual point values, a table you can copy, a worked round and a small calculator.
+The 101 okey score is kept over many rounds. The player with the lowest total leads. This page gives the usual point values, a table you can copy, a worked round and a small okey score calculator.
 
 The values below are the defaults used by Okey Score Counter. Many tables play with house rules, so agree on the numbers before the first round.
 
-## 101 Okey points table
+## 101 Okey score table and okey penalty points
 
 | Event | Points |
 |---|---|
@@ -19,9 +19,9 @@ The values below are the defaults used by Okey Score Counter. Many tables play w
 | Wrong okey or joker discard | +101 each |
 | Everyone else who opened | Sum of the tiles left in their hand |
 
-Negative points are good. A finish takes points off the finisher's total. Everyone else adds to theirs.
+The two okey penalties are the no-open penalty and the wrong okey discard. Negative points are good, so a finish takes points off the finisher's total and everyone else adds to theirs.
 
-## How one round is scored
+## How to calculate the 101 okey score for one round
 
 1. Find out who finished. At most one player finishes a round.
 2. The finisher gets the finish value for how they finished: -101, -202 for okey, or -202 from hand.
@@ -60,19 +60,19 @@ In paired mode four players sit in two teams. Partners sit opposite each other: 
 
 If two players or teams have the same total, they share the same rank. Both are shown as leading if they tie for the lowest total.
 
-## Calculator
+## Okey score calculator
 
 An interactive calculator is on the web page: https://apps.schimpf.es/okey-score-counter/101-okey-scoring-rules/
 
-The calculator uses the same rules as the app. Only one finisher counts per round. If you pick two, the first one is used. Tile sums and point values are limited to the range -999 to 999 per entry, and wrong discards to 9 per player per round.
+The okey score calculator uses the same rules as the app. Only one finisher counts per round. If you pick two, the first one is used. Tile sums and point values are limited to the range -999 to 999 per entry, and wrong discards to 9 per player per round.
 
 ## Changing the values
 
 Some groups use other numbers. Common changes are a different no-open penalty or a smaller finish bonus. Edit the values in the calculator above, or set them once in the app.
 
-## Keeping score in the app
+## 101 okey scorekeeper app
 
-Okey Score Counter keeps these rules for you.
+Okey Score Counter is a 101 okey score keeper and okey score tracker. It applies these rules for you and shows an okey scoreboard.
 
 - Pick 101 Okey, then individual or paired play, for 2 to 4 players.
 - Enter each player's remaining tile sum and tap who finished.

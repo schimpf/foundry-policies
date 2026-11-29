@@ -1,6 +1,6 @@
 # Okey Score Counter: 101 Okey
 
-> Score 101 Okey and Okey: penalties, history, player stats and a widget.
+> Okey score counter with 101 okey score, penalties and an okey scoreboard
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/okey-score-counter/
@@ -13,92 +13,91 @@
 
 ## About
 
-Keep score at the Okey table without paper. Okey Score Counter scores 101 Okey and standard Okey for 2 to 4 players, individually or in pairs (eşli). The app is available in English and Turkish.
+Okey score counter for the table. Enter each round of 101 Okey or standard Okey for 2 to 4 players, and the okey scoreboard shows who leads. The lowest total leads.
+
+The app works as a 101 okey score keeper and as an okey score tracker. Finish values and penalties come from the rules you set, and you can change every one of them.
 
 ## Features
 
-### Scoring
+### 101 Okey score
 
-- Choose 101 Okey or Okey, individual or paired play.
-- Enter each round: the remaining tile sum and who finished.
-- One-tap options for finishing with okey, finishing from hand, no open and wrong okey or joker discard.
-- A live preview shows the round before you save it.
-- The lowest total leads, with a leader marker on the scoreboard.
+- Enter the remaining tile sum for each player after a round.
+- Mark who finished: normal, with okey, or from hand (elden bitirme).
+- 101 Okey defaults: finish -101, finish with okey -202, finish from hand -202.
+- Play individually, or in paired mode (eşli) with 4 players in two teams.
 
-### Fix mistakes
+### Okey penalties
 
-- Edit any past round and all totals recalculate.
-- Undo a round, and restore it if you change your mind.
-- Change the penalty values for a match and every round recalculates.
-- Default rules can be edited. Existing matches keep their own rules.
+- One-tap chips for no open (+202) and wrong okey or joker discard (+101).
+- Standard Okey defaults: finish -2, with okey -4, losers +2 (+4 after an okey finish), wrong okey +2.
+- A live preview shows the round totals before you save.
+- Change the okey penalty points for a match and every round recalculates.
 
-### History and stats
+### Okey scoreboard
 
-- Every match is kept in history, with search and a filter by game.
-- Player stats show matches, wins, win rate by game, average per round, best match, finishes and wrong okeys.
+- Standings with rank and a leader label, plus a round by round table.
+- Tap any round to edit it. All totals recalculate.
+- Undo a round and restore it later if you change your mind.
+- Finish a match to move it to history. Reopen it to make changes.
 
-### Share
+### History and player stats
 
-- Share the scoreboard as text or as an image.
-- You choose what is included: the round table, and real names or Player 1, 2 and so on.
+- Every match is saved, with search and a filter by game.
+- Per player: matches, wins, win rate by game, average per round and best match.
+- Counts of normal finishes, okey finishes, hand finishes and wrong okeys.
 
-### Widget
+### Share and widget
 
-- A home-screen widget shows the totals of your current match. Tap it to open the scoreboard.
+- Share the okey score as text or as an image, with or without the round table and real names.
+- The home-screen widget shows the totals of the current match. Tap it to open the scoreboard.
 
-### Privacy
+### Privacy and comfort
 
-- No account, no analytics, no tracking.
-- The app has no internet permission. Your data stays on your phone.
-- The app is excluded from cloud backup and device transfer.
-- You can delete one match, or all data, in the app.
-
-### Comfort
-
-- Light and dark theme, following your system setting.
-- Layouts for phones and tablets.
-- Screen reader labels and large touch targets.
-
-### Purchase
-
-The app is a paid download on Google Play. It has no in-app purchases and no subscriptions, and every feature above is included.
+- No account and no internet permission. Matches stay on your phone and are excluded from cloud backup.
+- Delete one match or all data inside the app.
+- Light and dark theme, phone and tablet layouts, screen reader labels. English and Turkish.
 
 ## Screenshots
 
-- [home-empty](https://apps.schimpf.es/okey-score-counter/screen-1.png)
-- [new-match-form](https://apps.schimpf.es/okey-score-counter/screen-2.png)
-- [scoreboard-rounds](https://apps.schimpf.es/okey-score-counter/screen-3.png)
-- [round-entry](https://apps.schimpf.es/okey-score-counter/screen-4.png)
-- [history-finished](https://apps.schimpf.es/okey-score-counter/screen-5.png)
-- [player-stats](https://apps.schimpf.es/okey-score-counter/screen-6.png)
+- [scoreboard](https://apps.schimpf.es/okey-score-counter/screen-1.png)
+- [round-entry-preview](https://apps.schimpf.es/okey-score-counter/screen-2.png)
+- [share](https://apps.schimpf.es/okey-score-counter/screen-3.png)
+- [rules](https://apps.schimpf.es/okey-score-counter/screen-4.png)
+- [home](https://apps.schimpf.es/okey-score-counter/screen-5.png)
+
+## Calculators
+
+- [Who leads my 101 Okey match after these rounds?](https://apps.schimpf.es/okey-score-counter/101-okey-scoreboard-calculator/index.md): 101 Okey Scoreboard Calculator: Who Leads the Match?
+- [Is it cheaper to open in 101 Okey or take the no-open penalty?](https://apps.schimpf.es/okey-score-counter/closed-or-open-101-okey-calculator/index.md): 101 Okey No Open Penalty: Open or Stay Closed?
+- [How many points does each player get in a standard Okey round?](https://apps.schimpf.es/okey-score-counter/okey-penalty-points-calculator/index.md): Okey Penalty Points Calculator for Standard Okey
 
 ## Guides
 
-- [101 Okey Scoring Rules: Points Table and Example](https://apps.schimpf.es/okey-score-counter/101-okey-scoring-rules/index.md): How 101 Okey scoring works: finish bonuses, tile sums, the no-open penalty, wrong okey discards, a worked round and a round calculator.
-- [Okey Scoring Chart: Points for Standard Okey](https://apps.schimpf.es/okey-score-counter/okey-scoring-chart/index.md): A scoring chart for standard Okey with finish bonuses, loser penalties, wrong okey discards, a worked four-player example and pair scoring.
+- [101 Okey Score: Scoring Rules, Penalties, Calculator](https://apps.schimpf.es/okey-score-counter/101-okey-scoring-rules/index.md): 101 okey score explained: finish bonuses, tile sums, okey penalties, a worked round and an okey score calculator you can use on this page.
+- [Okey Scoring Chart: Okey Penalty Points and Scoreboard](https://apps.schimpf.es/okey-score-counter/okey-scoring-chart/index.md): Okey scoring chart with finish bonuses, okey penalty points, wrong okey discards, a four-player okey scoreboard example and pair scoring.
 
 ## Questions and answers
 
-### What does the app do?
+### What does Okey Score Counter do?
 
-It scores 101 Okey and standard Okey for 2 to 4 players, individually or in pairs (eşli). You enter each round, edit or undo any past round, and view match history and player stats.
+It is an okey score counter for 101 Okey and standard Okey with 2 to 4 players, individual or paired (eşli). You enter each round, and the okey scoreboard shows totals, ranks and the leader. You can edit or undo any round, and the app keeps match history and player stats.
 
-### What does it not do?
+### Can I play Okey in the app?
 
-It does not offer online play, accounts, cloud backup or a tile-count calculator. You enter the remaining tile sum yourself.
+No. The app only keeps the okey score. It does not deal tiles, and it has no online play, accounts or opponents.
+
+### Can I change the okey penalty points?
+
+Yes. Every finish value and penalty can be changed for a match, and every round recalculates. You can also set your own defaults for new matches. Values stay between -999 and 999.
 
 ### Where is my data stored?
 
-Only on your phone. The app has no internet permission, no analytics and is excluded from cloud backup and device transfer. You can delete one match or all data in the app.
+Only on your phone. The app has no account and no internet permission, and matches are excluded from cloud backup. You can delete one match or all data inside the app.
 
-### Do I need to buy anything inside the app?
+### Do I have to pay for anything?
 
-No. The app is a paid download on Google Play with no in-app purchases, subscriptions or ads, and every feature is included.
+The app is a paid download on Google Play. It has no ads and no in-app purchases, so everything in it is included after you buy it.
 
-### Which Android versions are supported?
+### Which Android versions does it support?
 
-Android 8.0 (API 26) and newer, on phones and tablets.
-
-### Which languages does the app have?
-
-English and Turkish. You can switch the language in the app settings.
+Android 8.0 or newer, on phones and tablets. It follows the system light or dark theme and is available in English and Turkish.

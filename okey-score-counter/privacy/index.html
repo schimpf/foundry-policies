@@ -16,7 +16,7 @@
 <p><strong>App:</strong> Okey Score Counter (package <code>es.schimpf.okeyscorecounter</code>)<br>
 <strong>Developer:</strong> Gerrit Schimpf<br>
 <strong>Contact:</strong> <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
-<strong>Effective:</strong> 2026-11-13</p>
+<strong>Effective:</strong> 2026-11-29</p>
 
 <h2>Summary</h2>
 <p>Okey Score Counter does not collect, send or share your data. Everything you enter stays on your phone. The developer receives nothing.</p>
@@ -25,6 +25,7 @@
 <ul>
   <li>Player names, match names, rounds, scores and rule settings that you enter.</li>
   <li>Your last chosen game and mode, and your language choice.</li>
+  <li>Counters for the rating request: how many matches you finished, the last two days you finished one, and when the request was last shown.</li>
 </ul>
 <p>This data is kept in the app's private storage on your device. Other apps cannot read it. The app does not use shared storage, contacts, location, camera, microphone or any other personal data on your phone.</p>
 
@@ -32,7 +33,13 @@
 <ul>
   <li>The app declares no permissions. It has no internet permission and cannot connect to any server.</li>
   <li>The app has no account or sign-in.</li>
-  <li>The app has no ads, analytics, crash reporting or tracking, and no third-party SDKs that collect data.</li>
+  <li>The app has no ads, analytics, crash reporting or tracking.</li>
+</ul>
+
+<h2>Google Play components</h2>
+<ul>
+  <li>The app uses the Google Play In-App Review library. After you finish a match, and only after you have finished at least 3 matches on at least 2 different days, the Google Play Store app may show a rating sheet. It is shown at most once every 60 days. The app sends no match data to it. Google's own privacy policy applies to the Play Store app and the rating you give there.</li>
+  <li>Settings has a "More apps" entry. It opens the developer's app page (apps.schimpf.es) in your browser. The link is fixed and contains no data from the app. The website you open then follows its own rules, not this policy.</li>
 </ul>
 
 <h2>Backups</h2>
@@ -47,7 +54,7 @@
 <h2>Deleting your data</h2>
 <ul>
   <li>Delete one match: open it in History and choose Delete match.</li>
-  <li>Delete everything: Settings, then Delete all data.</li>
+  <li>Delete everything: Settings, then Delete all data. The date of the last rating request is kept, so the request does not come back early.</li>
   <li>Uninstalling the app removes all its data from your phone.</li>
 </ul>
 

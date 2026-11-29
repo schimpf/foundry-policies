@@ -1,14 +1,14 @@
-# Okey Scoring Chart: Points for Standard Okey
+# Okey Scoring Chart: Okey Penalty Points and Scoreboard
 
-> A scoring chart for standard Okey with finish bonuses, loser penalties, wrong okey discards, a worked four-player example and pair scoring.
+> Okey scoring chart with finish bonuses, okey penalty points, wrong okey discards, a four-player okey scoreboard example and pair scoring.
 
 - Web: https://apps.schimpf.es/okey-score-counter/okey-scoring-chart/
 - App: Okey Score Counter: 101 Okey, https://apps.schimpf.es/okey-score-counter/index.md
-In standard Okey the winner of each round takes a small bonus and the other players take a penalty. As in 101 Okey, the lowest total leads. This page gives a chart of the usual values, shows how a round adds up and explains scoring in pairs.
+In standard Okey the winner of each round takes a small bonus and the other players take a penalty. As in 101 Okey, the lowest total leads. This page gives a chart of the usual okey penalty points, shows how a round adds up on the okey scoreboard and explains scoring in pairs. For the larger 101 values, see [101 okey score rules](../101-okey-scoring-rules/).
 
 The numbers are the defaults in Okey Score Counter. Groups often agree on their own values, so settle them before you start.
 
-## Standard Okey scoring chart
+## Standard Okey scoring chart and okey penalty points
 
 | Event | Points |
 |---|---|
@@ -19,7 +19,7 @@ The numbers are the defaults in Okey Score Counter. Groups often agree on their 
 | Every other player, after a finish with okey | +4 |
 | Wrong okey or joker discard | +2 each |
 
-Negative points are good. The finisher's total goes down. Everyone else's goes up.
+Negative points are good, so the finisher's total goes down and everyone else's goes up.
 
 ## How a round is scored
 
@@ -36,7 +36,7 @@ If nobody finished, nobody scores a base value. Only wrong discards and manual a
 
 Finishing from hand pays the finisher -4, the same as finishing with okey. The other players still pay the single penalty of +2, because only a finish with the okey tile doubles it.
 
-## Worked example
+## Worked example of an okey scoreboard
 
 Four players with the default values.
 
@@ -94,9 +94,9 @@ Players or pairs with equal totals share a rank. If they tie for the lowest tota
 - Missing a wrong discard. It is added on top of the round score and applies to every player, including the finisher.
 - Changing values mid-game. If you change a penalty, every earlier round needs recalculating. The app does this for you.
 
-## Keeping score in the app
+## Okey score counter app
 
-Okey Score Counter applies this chart so you do not have to add by hand.
+Okey Score Counter is an okey score keeper and okey score app. It applies this chart so you do not have to add by hand.
 
 - Choose Okey, then individual or paired play, for 2 to 4 players.
 - Tap who finished and how. Options cover finishing with okey, finishing from hand and wrong okey or joker discards.

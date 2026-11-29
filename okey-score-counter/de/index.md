@@ -1,6 +1,6 @@
-# Okey Punktezähler: 101 Okey
+# 101 Okey Punktezähler
 
-> Punkte für 101 Okey und Okey: Strafen, Verlauf, Spielerstatistik und Widget.
+> 101 Okey Punktezähler mit Okey Spielstand und Okey Strafpunkte pro Runde
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/okey-score-counter/de/
@@ -13,92 +13,91 @@
 
 ## Über die App
 
-Zählt die Punkte am Okey-Tisch ohne Zettel. Okey Score Counter wertet 101 Okey und normales Okey für 2 bis 4 Spieler aus, einzeln oder als Paar (eşli). Die App gibt es auf Deutsch, Englisch und Türkisch.
+101 Okey Punktezähler für den Spieltisch. Trage nach jeder Runde 101 Okey oder normales Okey für 2 bis 4 Spieler ein, und der Okey Spielstand zeigt, wer vorn liegt. Die niedrigste Summe führt.
+
+Die App ersetzt den Okey Notizblock aus Papier. Bonuswerte und Strafpunkte folgen deinen Regeln, und du kannst jeden Wert ändern.
 
 ## Funktionen
 
-### Wertung
+### 101 Okey punktezähler
 
-- Wähle 101 Okey oder Okey, Einzel oder Paare.
-- Trage jede Runde ein: die Restsumme der Steine und wer fertig geworden ist.
-- Mit einem Tipp: Ende mit Okey, Ende aus der Hand, nicht geöffnet und falsch abgelegter Okey oder Joker.
-- Eine Vorschau zeigt die Runde, bevor du sie speicherst.
-- Die niedrigste Summe führt, markiert auf der Anzeigetafel.
+- Gib nach jeder Runde die Restsumme der Steine pro Spieler ein.
+- Markiere, wer beendet hat: normal, mit Okey oder aus der Hand (elden bitirme).
+- Standardwerte bei 101 Okey: Ausmachen -101, mit Okey -202, aus der Hand -202.
+- Spiele einzeln oder im Paarmodus (eşli) mit 4 Spielern in zwei Teams.
 
-### Fehler korrigieren
+### Okey strafpunkte
 
-- Bearbeite jede frühere Runde, alle Summen werden neu berechnet.
-- Mache eine Runde rückgängig und stelle sie wieder her, falls nötig.
-- Ändere die Strafwerte für eine Partie, jede Runde wird neu berechnet.
-- Die Standardregeln sind änderbar. Bestehende Partien behalten ihre eigenen Regeln.
+- Chips für kein Auslegen (+202) und falsch abgelegten Okey oder Joker (+101).
+- Standardwerte bei normalem Okey: Ausmachen -2, mit Okey -4, Verlierer +2 (+4 nach Okey-Ende), falscher Okey +2.
+- Eine Vorschau zeigt die Rundensummen, bevor du speicherst.
+- Ändere die Okey Strafpunkte für eine Partie, und alle Runden werden neu berechnet.
 
-### Verlauf und statistik
+### Okey spielstand
 
-- Jede Partie bleibt im Verlauf, mit Suche und Filter nach Spiel.
-- Die Spielerstatistik zeigt Partien, Siege, Siegquote je Spiel, Durchschnitt pro Runde, beste Partie, Enden und falsche Okeys.
+- Platzierung mit Rang und Führungsmarkierung, dazu eine Tabelle Runde für Runde.
+- Tippe auf eine Runde, um sie zu bearbeiten. Alle Summen rechnen neu.
+- Mache eine Runde rückgängig und stelle sie später wieder her.
+- Beende eine Partie, damit sie in den Verlauf wandert. Öffne sie wieder, um etwas zu ändern.
 
-### Teilen
+### Verlauf und spielerstatistik
 
-- Teile die Anzeigetafel als Text oder als Bild.
-- Du bestimmst den Inhalt: Rundentabelle, echte Namen oder Spieler 1, 2 und so weiter.
+- Jede Partie wird gespeichert, mit Suche und Filter nach Spiel.
+- Pro Spieler: Partien, Siege, Siegquote je Spiel, Schnitt pro Runde und beste Partie.
+- Zähler für normale Enden, Okey-Enden, Enden aus der Hand und falsche Okeys.
 
-### Widget
+### Teilen und widget
 
-- Ein Widget auf dem Startbildschirm zeigt die Summen der aktuellen Partie. Tippe darauf, um die Anzeigetafel zu öffnen.
+- Teile den Okey Spielstand als Text oder Bild, mit oder ohne Rundentabelle und echte Namen.
+- Das Widget auf dem Startbildschirm zeigt die Summen der laufenden Partie. Ein Tipp öffnet den Spielstand.
 
-### Datenschutz
+### Datenschutz und bedienung
 
-- Kein Konto, keine Analyse, kein Tracking.
-- Die App hat keine Internetberechtigung. Deine Daten bleiben auf deinem Handy.
-- Die App ist von der Cloud-Sicherung und der Geräteübertragung ausgenommen.
-- Du kannst in der App eine Partie oder alle Daten löschen.
-
-### Komfort
-
-- Helles und dunkles Design, passend zur Systemeinstellung.
-- Layouts für Handys und Tablets.
-- Beschriftungen für Screenreader und große Tippflächen.
-
-### Kauf
-
-Die App ist ein kostenpflichtiger Download bei Google Play. Sie hat keine In-App-Käufe und keine Abos, alle genannten Funktionen sind enthalten.
+- Kein Konto und keine Internetberechtigung. Deine Partien bleiben auf dem Handy und sind von der Cloud-Sicherung ausgenommen.
+- Lösche eine Partie oder alle Daten direkt in der App.
+- Helles und dunkles Design, Layouts für Handy und Tablet, Beschriftungen für Screenreader. Die App gibt es auf Englisch und Türkisch.
 
 ## Screenshots
 
-- [home-empty](https://apps.schimpf.es/okey-score-counter/screen-1.png)
-- [new-match-form](https://apps.schimpf.es/okey-score-counter/screen-2.png)
-- [scoreboard-rounds](https://apps.schimpf.es/okey-score-counter/screen-3.png)
-- [round-entry](https://apps.schimpf.es/okey-score-counter/screen-4.png)
-- [history-finished](https://apps.schimpf.es/okey-score-counter/screen-5.png)
-- [player-stats](https://apps.schimpf.es/okey-score-counter/screen-6.png)
+- [scoreboard](https://apps.schimpf.es/okey-score-counter/screen-1.png)
+- [round-entry-preview](https://apps.schimpf.es/okey-score-counter/screen-2.png)
+- [share](https://apps.schimpf.es/okey-score-counter/screen-3.png)
+- [rules](https://apps.schimpf.es/okey-score-counter/screen-4.png)
+- [home](https://apps.schimpf.es/okey-score-counter/screen-5.png)
+
+## Rechner
+
+- [Wer führt meine 101 Okey Partie nach diesen Runden?](https://apps.schimpf.es/okey-score-counter/de/101-okey-scoreboard-calculator/index.md): 101 Okey Spielstand: Wer führt nach den Runden?
+- [Ist es günstiger, bei 101 Okey zu öffnen oder die Strafe fürs Nichtöffnen zu nehmen?](https://apps.schimpf.es/okey-score-counter/de/closed-or-open-101-okey-calculator/index.md): 101 Okey Strafpunkte: Auslegen oder geschlossen bleiben?
+- [Wie viele Punkte bekommt jeder Spieler in einer Runde normales Okey?](https://apps.schimpf.es/okey-score-counter/de/okey-penalty-points-calculator/index.md): Okey Strafpunkte Rechner für normales Okey
 
 ## Ratgeber
 
-- [101 Okey Regeln: Punktetabelle, Beispiel und Rechner](https://apps.schimpf.es/okey-score-counter/de/101-okey-scoring-rules/index.md): So zählst du Punkte bei 101 Okey: Ende mit Okey, Reststeine, nicht geöffnet, falsch abgelegter Okey, ein Beispiel und ein Rechner für jede Runde.
-- [Okey Punktetabelle: Wertung für normales Okey](https://apps.schimpf.es/okey-score-counter/de/okey-scoring-chart/index.md): Okey Punktetabelle mit Werten fürs Fertigwerden, Strafen für die anderen, falsch abgelegtem Okey, Beispiel für vier Spieler und Paarwertung.
+- [101 Okey Punkte zählen: Regeln, Strafpunkte, Rechner](https://apps.schimpf.es/okey-score-counter/de/101-okey-scoring-rules/index.md): 101 Okey Punkte erklärt: Ausmachen, Restsumme, Okey Strafpunkte, ein Rechenbeispiel und ein Rechner zum Ausprobieren auf dieser Seite.
+- [Okey Punktetabelle: Strafpunkte und Spielstand](https://apps.schimpf.es/okey-score-counter/de/okey-scoring-chart/index.md): Okey Punktetabelle mit Bonus fürs Ausmachen, Okey Strafpunkten, falschen Okeys, einem Spielstand für vier Spieler und der Paarwertung.
 
 ## Häufige Fragen
 
-### Was kann die App?
+### Was macht Okey Score Counter?
 
-Sie zählt Punkte für 101 Okey und normales Okey mit 2 bis 4 Spielern, einzeln oder als Paar (eşli). Du trägst jede Runde ein, bearbeitest oder machst frühere Runden rückgängig und siehst Verlauf und Spielerstatistik.
+Die App ist ein 101 Okey Punktezähler für 101 Okey und normales Okey mit 2 bis 4 Spielern, einzeln oder als Paare (eşli). Du trägst jede Runde ein, und der Okey Spielstand zeigt Summen, Ränge und den Führenden. Jede Runde lässt sich bearbeiten oder rückgängig machen, und die App speichert Verlauf und Spielerstatistik.
 
-### Was kann die App nicht?
+### Kann ich in der App Okey spielen?
 
-Sie bietet kein Online-Spiel, keine Konten, keine Cloud-Sicherung und keinen Rechner für Steinsummen. Die Restsumme der Steine trägst du selbst ein.
+Nein. Die App führt nur den Okey Spielstand. Sie verteilt keine Steine und hat kein Online-Spiel, keine Konten und keine Gegner.
+
+### Kann ich die Okey Strafpunkte ändern?
+
+Ja. Jeder Wert fürs Ausmachen und jede Strafe lässt sich für eine Partie ändern, und alle Runden rechnen neu. Du kannst auch eigene Standardwerte für neue Partien festlegen. Die Werte bleiben zwischen -999 und 999.
 
 ### Wo werden meine Daten gespeichert?
 
-Nur auf deinem Handy. Die App hat keine Internetberechtigung, keine Analyse und ist von Cloud-Sicherung und Geräteübertragung ausgenommen. In der App kannst du eine Partie oder alle Daten löschen.
+Nur auf deinem Handy. Die App hat kein Konto und keine Internetberechtigung, und die Partien sind von der Cloud-Sicherung ausgenommen. Du kannst eine Partie oder alle Daten direkt in der App löschen.
 
-### Muss ich in der App etwas kaufen?
+### Muss ich für etwas bezahlen?
 
-Nein. Die App ist ein kostenpflichtiger Download bei Google Play ohne In-App-Käufe, Abos oder Werbung, alle Funktionen sind enthalten.
+Die App ist ein kostenpflichtiger Download bei Google Play. Sie hat keine Werbung und keine In-App-Käufe, mit dem Kauf ist also alles enthalten.
 
 ### Welche Android-Versionen werden unterstützt?
 
-Android 8.0 (API 26) und neuer, auf Handys und Tablets.
-
-### In welchen Sprachen gibt es die App?
-
-Auf Englisch und Türkisch. Die Sprache stellst du in den Einstellungen der App um.
+Android 8.0 oder neuer, auf Handys und Tablets. Die App folgt dem hellen oder dunklen System-Design und gibt es auf Englisch und Türkisch.

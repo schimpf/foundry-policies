@@ -1,6 +1,6 @@
-# Contador de Okey: 101 Okey
+# Okey 101 Marcador
 
-> Puntos de 101 Okey y Okey: penalizaciones, historial, estadísticas y widget.
+> Okey 101 Marcador: anotador de puntos okey y contador de puntos 101 okey
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/okey-score-counter/es/
@@ -13,92 +13,91 @@
 
 ## Acerca de la app
 
-Lleva la puntuación en la mesa de Okey sin papel. Okey Score Counter puntúa 101 Okey y Okey estándar para 2 a 4 jugadores, en individual o por parejas (eşli). La app está disponible en español, inglés y turco.
+Okey 101 marcador para la mesa. Anota cada ronda de 101 Okey o de Okey clásico para 2 a 4 jugadores, y el marcador okey muestra quién va primero. Gana el total más bajo.
+
+La app es un anotador de puntos okey que sustituye al papel. Las bonificaciones y penalizaciones siguen tus reglas, y puedes cambiar cada valor.
 
 ## Funciones
 
-### Puntuación
+### Okey 101 y contador de puntos
 
-- Elige 101 Okey u Okey, individual o por parejas.
-- Anota cada ronda: la suma de fichas que quedan y quién terminó.
-- Con un toque: terminar con okey, terminar desde la mano, sin abrir y descarte erróneo de okey o comodín.
-- Una vista previa muestra la ronda antes de guardarla.
-- Lidera el total más bajo, con una marca de líder en el marcador.
+- Escribe la suma de fichas que le queda a cada jugador al terminar la ronda.
+- Marca quién cerró: normal, con okey o desde la mano (elden bitirme).
+- Valores por defecto en 101 Okey: cerrar -101, con okey -202, desde la mano -202.
+- Juega por separado o por parejas (eşli) con 4 jugadores en dos equipos.
 
-### Corregir errores
+### Penalizaciones del okey
 
-- Edita cualquier ronda anterior y todos los totales se recalculan.
-- Deshaz una ronda y restáurala si cambias de opinión.
-- Cambia las penalizaciones de una partida y se recalculan todas las rondas.
-- Las reglas por defecto se pueden editar. Las partidas existentes conservan sus propias reglas.
+- Botones para no abrir (+202) y para descartar un okey o comodín por error (+101).
+- Valores del Okey clásico: cerrar -2, con okey -4, los demás +2 (+4 si se cierra con okey), okey erróneo +2.
+- Una vista previa muestra los totales de la ronda antes de guardar.
+- Cambia las penalizaciones de una partida y todas las rondas se recalculan.
 
-### Historial y estadísticas
+### Marcador okey
 
-- Cada partida se guarda en el historial, con búsqueda y filtro por juego.
-- Las estadísticas del jugador muestran partidas, victorias, porcentaje de victorias por juego, media por ronda, mejor partida, cierres y okeys erróneos.
+- Clasificación con puesto y marca de líder, y una tabla ronda por ronda.
+- Toca una ronda para editarla. Todos los totales se recalculan.
+- Anula una ronda y restáurala más tarde si cambias de idea.
+- Termina una partida para pasarla al historial. Reábrela para hacer cambios.
 
-### Compartir
+### Historial y estadísticas de jugadores
 
-- Comparte el marcador como texto o como imagen.
-- Tú eliges qué se incluye: la tabla de rondas, y nombres reales o Jugador 1, 2 y así sucesivamente.
+- Cada partida se guarda, con búsqueda y filtro por juego.
+- Por jugador: partidas, victorias, porcentaje de victorias por juego, media por ronda y mejor partida.
+- Recuentos de cierres normales, cierres con okey, cierres desde la mano y okeys erróneos.
 
-### Widget
+### Compartir y widget
 
-- Un widget en la pantalla de inicio muestra los totales de la partida actual. Tócalo para abrir el marcador.
+- Comparte el marcador okey como texto o como imagen, con o sin la tabla de rondas y con nombres reales.
+- El widget de la pantalla de inicio muestra los totales de la partida actual. Un toque abre el marcador.
 
-### Privacidad
+### Privacidad y uso
 
-- Sin cuenta, sin analíticas, sin seguimiento.
-- La app no tiene permiso de internet. Tus datos se quedan en tu teléfono.
-- La app está excluida de la copia de seguridad en la nube y de la transferencia entre dispositivos.
-- Puedes borrar una partida o todos los datos desde la app.
-
-### Comodidad
-
-- Tema claro y oscuro, según el ajuste del sistema.
-- Diseños para teléfonos y tabletas.
-- Etiquetas para lectores de pantalla y zonas táctiles grandes.
-
-### Compra
-
-La app es una descarga de pago en Google Play. No tiene compras dentro de la app ni suscripciones, y todas las funciones indicadas están incluidas.
+- Sin cuenta y sin permiso de internet. Tus partidas se quedan en el teléfono y no entran en la copia de seguridad en la nube.
+- Borra una partida o todos los datos desde la app.
+- Tema claro y oscuro, diseños para móvil y tableta, etiquetas para lectores de pantalla. Disponible en inglés y turco.
 
 ## Capturas
 
-- [home-empty](https://apps.schimpf.es/okey-score-counter/screen-1.png)
-- [new-match-form](https://apps.schimpf.es/okey-score-counter/screen-2.png)
-- [scoreboard-rounds](https://apps.schimpf.es/okey-score-counter/screen-3.png)
-- [round-entry](https://apps.schimpf.es/okey-score-counter/screen-4.png)
-- [history-finished](https://apps.schimpf.es/okey-score-counter/screen-5.png)
-- [player-stats](https://apps.schimpf.es/okey-score-counter/screen-6.png)
+- [scoreboard](https://apps.schimpf.es/okey-score-counter/screen-1.png)
+- [round-entry-preview](https://apps.schimpf.es/okey-score-counter/screen-2.png)
+- [share](https://apps.schimpf.es/okey-score-counter/screen-3.png)
+- [rules](https://apps.schimpf.es/okey-score-counter/screen-4.png)
+- [home](https://apps.schimpf.es/okey-score-counter/screen-5.png)
+
+## Calculadoras
+
+- [¿Quién va primero en mi partida de Okey 101 tras estas rondas?](https://apps.schimpf.es/okey-score-counter/es/101-okey-scoreboard-calculator/index.md): Okey 101 Marcador: ¿quién va primero tras las rondas?
+- [En el Okey 101, ¿sale más barato abrir o aceptar la penalización por no abrir?](https://apps.schimpf.es/okey-score-counter/es/closed-or-open-101-okey-calculator/index.md): Okey 101: ¿abrir o penalización por no abrir?
+- [¿Cuántos puntos recibe cada jugador en una ronda de Okey clásico?](https://apps.schimpf.es/okey-score-counter/es/okey-penalty-points-calculator/index.md): Calculadora de penalizaciones del okey clásico
 
 ## Guías
 
-- [Reglas del 101 Okey: tabla de puntos, ejemplo y calculadora](https://apps.schimpf.es/okey-score-counter/es/101-okey-scoring-rules/index.md): Cómo se puntúa el 101 Okey: terminar con okey, suma de fichas, no abrir, descarte erróneo de okey, un ejemplo de ronda y una calculadora.
-- [Tabla de puntuación del Okey: puntos del Okey estándar](https://apps.schimpf.es/okey-score-counter/es/okey-scoring-chart/index.md): Tabla de puntuación del Okey estándar con bonificación por terminar, penalizaciones, descarte erróneo de okey, ejemplo de cuatro jugadores y parejas.
+- [Okey 101: reglas de puntuación, penalizaciones y contador](https://apps.schimpf.es/okey-score-counter/es/101-okey-scoring-rules/index.md): Puntos del Okey 101 explicados: bonificaciones por cerrar, suma de fichas, penalizaciones del okey, un ejemplo y un contador de puntos en esta página.
+- [Tabla de puntos del Okey: penalizaciones y marcador](https://apps.schimpf.es/okey-score-counter/es/okey-scoring-chart/index.md): Tabla de puntos del Okey clásico: cerrar, penalizaciones, okeys erróneos, ejemplo de marcador okey para cuatro jugadores y puntuación por parejas.
 
 ## Preguntas frecuentes
 
-### ¿Qué hace la app?
+### ¿Qué hace Okey Score Counter?
 
-Puntúa 101 Okey y Okey estándar para 2 a 4 jugadores, en individual o por parejas (eşli). Anotas cada ronda, editas o deshaces cualquier ronda anterior y consultas el historial y las estadísticas de los jugadores.
+Es un marcador de Okey 101 y de Okey clásico para 2 a 4 jugadores, por separado o por parejas (eşli). Anotas cada ronda y el marcador okey muestra totales, puestos y quién va primero. Puedes editar o anular cualquier ronda, y la app guarda el historial de partidas y las estadísticas de jugadores.
 
-### ¿Qué no hace la app?
+### ¿Se puede jugar al Okey en la app?
 
-No ofrece juego en línea, cuentas, copia de seguridad en la nube ni calculadora de fichas. La suma de fichas que quedan la introduces tú.
+No. La app solo lleva la puntuación. No reparte fichas y no tiene juego en línea, cuentas ni rivales.
+
+### ¿Puedo cambiar las penalizaciones del okey?
+
+Sí. Cada valor de cierre y cada penalización se puede cambiar en una partida, y todas las rondas se recalculan. También puedes fijar tus propios valores por defecto para partidas nuevas. Los valores van de -999 a 999.
 
 ### ¿Dónde se guardan mis datos?
 
-Solo en tu teléfono. La app no tiene permiso de internet ni analíticas, y está excluida de la copia de seguridad en la nube y de la transferencia entre dispositivos. Puedes borrar una partida o todos los datos desde la app.
+Solo en tu teléfono. La app no tiene cuenta ni permiso de internet, y las partidas no entran en la copia de seguridad en la nube. Puedes borrar una partida o todos los datos desde la app.
 
-### ¿Tengo que comprar algo dentro de la app?
+### ¿Hay que pagar por algo?
 
-No. La app es una descarga de pago en Google Play, sin compras dentro de la app, suscripciones ni anuncios, y todas las funciones están incluidas.
+La app es de pago en Google Play. No tiene anuncios ni compras dentro de la app, así que al comprarla tienes todo incluido.
 
 ### ¿Qué versiones de Android admite?
 
-Android 8.0 (API 26) o superior, en teléfonos y tabletas.
-
-### ¿En qué idiomas está la app?
-
-En inglés y turco. Puedes cambiar el idioma en los ajustes de la app.
+Android 8.0 o superior, en móviles y tabletas. Sigue el tema claro u oscuro del sistema y está disponible en inglés y turco.
