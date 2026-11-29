@@ -1,6 +1,6 @@
-# Horse Care Log: cuidado equino
+# HorseCare: Cuidado de caballos
 
-> Cuidado del caballo: herrador, vacunas, desparasitación, veterinario y costes.
+> Cuidado de caballos: herrado caballo, vacunas caballo y desparasitación
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/horse-care-log/es/
@@ -13,55 +13,55 @@
 
 ## Acerca de la app
 
-Todo el cuidado de tus caballos en un solo sitio, en el móvil, sin cuenta y sin internet.
+Horse Care Log es un registro de caballos para tu móvil y sirve para llevar el cuidado de caballos al día. Da de alta cada caballo una vez, programa el herrado, las vacunas y la desparasitación, y la app te avisa antes de cada fecha.
 
-Horse Care Log está pensada para propietarios particulares con uno a cinco caballos. Anota las visitas del herrador, las vacunas, las desparasitaciones, las notas del veterinario, la alimentación y los gastos, y recibe un aviso antes de que toque algo.
+Está pensada para propietarios particulares con uno a cinco caballos. No necesitas cuenta y la app no tiene permiso de internet, así que tus datos se quedan en el móvil. La app está en inglés.
 
-Que no se te pase ninguna fecha • Pautas periódicas para herrador, vacunas, desparasitación y lo que necesites, como dentista, ajuste de silla o fisioterapia. • Con un toque en «Hecho» se registra la visita y se calcula la próxima fecha. ¿Te has equivocado? Deshacer. • Un aviso 3 días antes y otro el mismo día. • La pantalla Hoy muestra lo atrasado y lo que toca esta semana, de todos tus caballos. • Un widget en la pantalla de inicio te enseña de un vistazo lo que toca esta semana.
+Fechas y recordatorios - Herrado del caballo con tu propio intervalo, por ejemplo cada 6 semanas. Un toque en "Log done" anota la visita del herrador y fija la fecha siguiente. - Desparasitación del caballo cada 12 semanas por defecto y vacunas una vez al año. Puedes cambiar ambos intervalos en cada caballo. - Calendario de vacunación del caballo y pautas propias para dentista, ajuste de silla o fisioterapia. - Los recordatorios del caballo llegan 3 días antes y otra vez el mismo día. La pantalla de bloqueo muestra un número y ningún nombre. - La pantalla "Today" muestra lo atrasado y lo que toca esta semana, de todos tus caballos. Un widget en la pantalla de inicio enseña lo mismo. - Si anotas algo por error, "Undo" devuelve la fecha anterior.
 
-Todo el historial en un solo sitio • Fichas de cada caballo con foto, raza, fecha de nacimiento, sexo, capa, microchip y número de pasaporte. • Registro de vacunas con producto, lote, veterinario y próxima fecha. • Notas del veterinario con fotos y PDF adjuntos, como analíticas, pasaportes o facturas. • Una ración diaria por caballo, en kg o lb. • Gastos por categoría (veterinario, herrador, alimentación, otros) con totales por mes y año.
+Registro de caballos e historial - Ficha del caballo con foto, raza, fecha de nacimiento, sexo, capa, microchip y número de pasaporte. - Vacunas del caballo con producto, lote, veterinario y próxima fecha. - Historial veterinario del caballo con el nombre del veterinario, tus notas y fotos o PDF adjuntos, como analíticas, pasaporte o facturas (hasta 10 MB por archivo). - Ración diaria por caballo, en kg o lb. - Gastos de veterinario, herrador, alimentación y otros, con totales por mes y año.
 
-Privacidad desde el diseño • Funciona totalmente sin conexión. La app no tiene permiso de internet. • Sin cuenta, sin nube, sin seguimiento, sin anuncios. • Tus datos se quedan en tu móvil. Las fotos se reducen y se les quita la ubicación. • Los avisos en la pantalla de bloqueo no muestran el nombre del caballo.
+Un caballo y Pro Sin Pro, la app gestiona un caballo con registro de cuidados, recordatorios, gastos y widget. Pro se compra en Google Play y añade: - caballos ilimitados - un informe en PDF con el historial médico del caballo, vacunas y veterinario, para concursos, transportes y cambios de veterinario - copia de seguridad y restauración en un archivo que eliges, con contraseña opcional (AES-256)
 
-Pro, con un único pago • Caballos ilimitados. La versión gratuita admite un caballo. • Un informe sanitario en PDF con el historial de vacunas y veterinario, listo para concursos, transportes y nuevos veterinarios. • Copia de seguridad y restauración en un único archivo que eliges tú, cifrado con contraseña si quieres (AES-256).
+Tus datos La app no tiene análisis ni cuentas. Las fotos se reducen y pierden su ubicación. Las copias y los PDF solo van donde tú los guardas o compartes.
 
-Gratis para tu primer caballo: registro de cuidados, avisos, gastos y el widget. Sin suscripción.
-
-Funciona en móviles y tabletas, en modo claro y oscuro, y con lectores de pantalla.
+Funciona en móviles y tabletas, en modo claro y oscuro y con lectores de pantalla.
 
 ## Capturas
 
-- [Welcome](https://apps.schimpf.es/horse-care-log/screen-1.png)
-- [Horse care tab](https://apps.schimpf.es/horse-care-log/screen-2.png)
-- [Horse care tab placeholder](https://apps.schimpf.es/horse-care-log/screen-3.png)
+- [Today dashboard](https://apps.schimpf.es/horse-care-log/screen-1.png)
+- [Care schedules](https://apps.schimpf.es/horse-care-log/screen-2.png)
+- [Vaccine record](https://apps.schimpf.es/horse-care-log/screen-3.png)
+- [Cost summary](https://apps.schimpf.es/horse-care-log/screen-4.png)
+- [Feed ration](https://apps.schimpf.es/horse-care-log/screen-5.png)
 
 ## Guías
 
-- [Calculadora de herrador: próxima fecha de visita](https://apps.schimpf.es/horse-care-log/es/horse-farrier-schedule-calculator/index.md): Calcula la próxima fecha del herrador, la desparasitación o la vacuna de tu caballo con la última visita y el intervalo. Con ejemplo y tabla.
-- [Cartilla de vacunación del caballo: modelo y datos](https://apps.schimpf.es/horse-care-log/es/horse-vaccination-record-template/index.md): Qué anotar en el registro de vacunas de un caballo: producto, lote, veterinario, fecha y próxima dosis. Con tabla modelo y ejemplo resuelto.
+- [Calculadora de herrado del caballo y recordatorio](https://apps.schimpf.es/horse-care-log/es/horse-farrier-schedule-calculator/index.md): Calcula el herrado del caballo, la desparasitación y las vacunas a partir de la última visita y el intervalo, con ejemplo resuelto y tabla.
+- [Vacunas caballo: plantilla de registro y calendario](https://apps.schimpf.es/horse-care-log/es/horse-vaccination-record-template/index.md): Plantilla de registro de vacunas del caballo: qué anotar (producto, lote, veterinario, próxima fecha), con ejemplo y calendario de vacunación.
 
 ## Preguntas frecuentes
 
-### ¿La app necesita cuenta o internet?
+### ¿Qué hace Horse Care Log?
 
-No. Horse Care Log no tiene cuenta ni permiso de internet y funciona totalmente sin conexión.
+Lleva el herrado, la desparasitación, las vacunas, el historial veterinario, la ración y los gastos de cada caballo. Te avisa 3 días antes de cada fecha y otra vez el mismo día.
+
+### ¿Qué no hace?
+
+No tiene cuentas, sincronización en la nube ni acceso compartido para el veterinario o el herrador. No controla existencias de pienso ni gráficos de peso, y no está pensada para cuadras ni varios usuarios.
 
 ### ¿Dónde se guardan mis datos?
 
-Solo en tu móvil, en el almacenamiento privado de la app. No se envía nada a ningún servidor y la única copia de seguridad es el archivo que haces tú.
+Solo en tu móvil. La app no tiene permiso de internet, ni análisis ni cuenta. Las copias y los PDF solo van donde tú los guardas o compartes.
 
-### ¿Qué hace la app?
+### ¿Qué es gratis y qué necesita Pro?
 
-Anota visitas del herrador, vacunas, desparasitaciones, notas del veterinario, alimentación y gastos de uno a cinco caballos. Avisa 3 días antes de la fecha y otra vez el mismo día, y un widget muestra lo que toca esta semana.
+La versión gratuita admite un caballo con todas las pautas, avisos, notas del veterinario, gastos y el widget. Pro es una compra única en Google Play y añade caballos ilimitados, exportar a PDF y copia de seguridad y restauración.
 
-### ¿Qué no hace la app?
+### ¿Con qué versiones de Android funciona?
 
-No tiene sincronización en la nube, ni compartir con el veterinario o el herrador, ni inventario de pienso, ni gráficos de peso. Para compartir, usa la exportación a PDF.
+Con Android 8.0 (API 26) o superior, en móviles y tabletas.
 
-### ¿Qué es gratis y qué requiere Pro?
+### ¿Puedo pasar mis registros a un móvil nuevo?
 
-Un caballo con el registro de cuidados, los avisos, los gastos y el widget es gratis. Pro es un pago único que desbloquea más de un caballo, el informe sanitario en PDF y la copia de seguridad con restauración.
-
-### ¿Qué versiones de Android admite?
-
-Android 8.0 (API 26) y posteriores, en móviles y tabletas.
+Sí, con Pro. La copia de seguridad guarda todo en un archivo que eliges, con contraseña opcional (AES-256), y la restauración lo vuelve a leer.

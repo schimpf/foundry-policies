@@ -1,14 +1,14 @@
-# Horse Farrier Schedule Calculator: Next Due Date
+# Horse Farrier Schedule Calculator and Reminder
 
-> Work out when your horse's next farrier, worming or vaccine date falls from the last visit and the interval, with a worked example and a table.
+> Calculate your horse's farrier schedule, worming schedule and vaccine dates from the last visit and the interval, with a worked example and a table.
 
 - Web: https://apps.schimpf.es/horse-care-log/horse-farrier-schedule-calculator/
-- App: Horse Care Log: Farrier & Vet, https://apps.schimpf.es/horse-care-log/index.md
+- App: Horse Care Log: Health Record, https://apps.schimpf.es/horse-care-log/index.md
 Remembering when the next farrier visit is due, for every horse and every kind of care, takes more effort than booking it. This page shows how to work out the next due date from the last visit, with a calculator, a worked example and a table of common intervals.
 
 The same method works for worming, vaccines, dentist visits or anything else that repeats.
 
-## Calculate the next due date
+## Calculate your farrier schedule and next due date
 
 Enter the date of the last visit and how often it repeats.
 
@@ -45,9 +45,9 @@ The same last-visit date with other intervals:
 | Quarterly check | 3 months | 90 | 1 February 2027 |
 | Yearly vaccine | 1 year | 365 | 3 November 2027 |
 
-## Common farrier intervals in weeks
+## Horse worming schedule and farrier intervals in weeks
 
-Your farrier decides the right interval for your horse. Horses differ, and the interval can change with the season, the workload and the state of the hoof. Use the table to convert a number of weeks into days:
+Your farrier decides the right interval for your horse. The interval can change with the season, the workload and the state of the hoof. Use the table to convert a number of weeks into days:
 
 | Weeks | Days |
 |---|---|
@@ -59,7 +59,7 @@ Your farrier decides the right interval for your horse. Horses differ, and the i
 
 ## Which date should you count from?
 
-Count from the day the work was done. If the visit slips a week, the whole cycle moves with it. The interval is the gap between visits.
+Count from the day the work was done. If the visit slips a week, the whole cycle moves with it.
 
 Two cases to watch:
 
@@ -76,7 +76,7 @@ Once you have a due date, sort each item by how close it is:
 
 With several horses this sorting matters most. A single list of overdue and this-week items tells you what to book first.
 
-## Do it on paper or in a spreadsheet
+## Track horse care reminders on paper or in a spreadsheet
 
 You can keep this by hand:
 
@@ -87,9 +87,9 @@ You can keep this by hand:
 
 In a spreadsheet, put the last date in one cell and the days in another. Then the next due date is the sum of the two cells, formatted as a date.
 
-## Do it in the app
+## Farrier reminder in the Horse Care Log app
 
-Horse Care Log does this sum for you. It is an Android app that works offline, with no account.
+Horse Care Log is a horse care log and farrier reminder that does this sum for you. It is an Android app that works offline, with no account.
 
 - You set a schedule once: the type (farrier, worming, vaccine or custom), the interval and the next due date. New schedules start with typical intervals: 6 weeks for farrier, 12 weeks for worming and 1 year for vaccines. You can change them.
 - One tap on "Log done" records the visit for today and sets the next due date to today plus the interval. If you tapped by mistake, undo it.

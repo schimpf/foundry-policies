@@ -1,6 +1,6 @@
-# Horse Care Log: Farrier & Vet
+# Horse Care Log: Health Record
 
-> Horse care log: farrier, vaccines, worming, vet notes, costs, reminders.
+> Horse care log: farrier reminder and horse vaccine tracker for all horses
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/horse-care-log/
@@ -13,55 +13,55 @@
 
 ## About
 
-Keep every horse's care in one place, on your phone, with no account and no internet.
+Horse Care Log keeps the care records of your horses on your phone. Add each horse once, set up a farrier schedule, a horse worming schedule and vaccine dates, and the app reminds you before each one is due.
 
-Horse Care Log is made for private owners with one to five horses. Log farrier visits, vaccinations, worming, vet notes, feed and costs, and get a reminder before anything is due.
+It is made for private owners with one to five horses. Keep vaccines, horse vet notes and costs in one place. There is no account to create, and the app has no internet permission, so your records stay on your device.
 
-Never miss a due date • Recurring schedules for farrier, vaccines, worming and anything else you need, such as dentist, saddle fit or physio. • One tap on "Log done" records the visit and sets the next due date. Tapped by mistake? Undo. • A reminder 3 days before and another on the day. • The Today screen shows what is overdue and due this week, across all your horses. • A home screen widget shows what is due this week at a glance.
+Reminders and due dates - Farrier schedule with your own interval, for example every 6 weeks. One tap on "Log done" records the visit and sets the next date. - Horse worming schedule with a default of every 12 weeks. Vaccines default to once a year. You can change both for each horse. - Custom schedules for the dentist, saddle fitting, physio or anything else. - A farrier reminder and your other horse care reminders arrive 3 days before the date and again on the day. The lock screen shows a count and no horse names. - The Today screen lists overdue items and items due this week for all your horses. A home screen widget shows the same list. - If you log something by mistake, tap Undo and the old date returns.
 
-All the records in one place • Horse profiles with photo, breed, birth date, sex, colour, microchip and passport number. • Vaccine records with product, batch number, vet and next due date. • Vet notes with photos and PDFs attached, like Coggins papers, passports or invoices. • A daily feed ration per horse, in kg or lb. • Costs by category (vet, farrier, feed, other) with totals per month and year.
+Horse health record - Horse vaccination record with product, batch number, vet and the next due date. It works as a horse vaccine tracker for every horse. - Horse vet notes with the vet's name, your text, and attached photos or PDFs such as Coggins papers, passports or invoices (up to 10 MB each). - Profile with photo, breed, birth date, sex, colour, microchip and passport number. - Daily feed ration per horse, in kg or lb. - Costs for vet, farrier, feed and other, with totals per month and per year.
 
-Private by design • Fully offline. The app has no internet permission. • No account, no cloud, no tracking, no ads. • Your data stays on your phone. Photos are shrunk and their location data is removed. • Lock screen reminders do not show horse names.
+One horse and Pro Without Pro, the app covers one horse, with the full horse care log, reminders, costs and the widget. Pro is bought in Google Play and adds: - Any number of horses - A PDF horse health record with the vaccination record and vet history, for shows, transport and when you change vets - Backup and restore to one file you choose, with optional password encryption (AES-256)
 
-Pro, a one-time purchase • Unlimited horses. The free version keeps one horse. • A PDF health record with vaccine and vet history, ready for shows, transport and new vets. • Backup and restore to a single file you choose, optionally encrypted with a password (AES-256).
+Your data The app has no analytics and no account. Photos are resized and their location data is removed. Backups and PDFs go only where you save or share them.
 
-Free for your first horse: care log, reminders, costs and the widget. No subscription.
-
-Works on phones and tablets, in light and dark mode, and with screen readers.
+The app runs on phones and tablets, in light and dark mode, and works with screen readers. The app is available in English.
 
 ## Screenshots
 
-- [Welcome](https://apps.schimpf.es/horse-care-log/screen-1.png)
-- [Horse care tab](https://apps.schimpf.es/horse-care-log/screen-2.png)
-- [Horse care tab placeholder](https://apps.schimpf.es/horse-care-log/screen-3.png)
+- [Today dashboard](https://apps.schimpf.es/horse-care-log/screen-1.png)
+- [Care schedules](https://apps.schimpf.es/horse-care-log/screen-2.png)
+- [Vaccine record](https://apps.schimpf.es/horse-care-log/screen-3.png)
+- [Cost summary](https://apps.schimpf.es/horse-care-log/screen-4.png)
+- [Feed ration](https://apps.schimpf.es/horse-care-log/screen-5.png)
 
 ## Guides
 
-- [Horse Farrier Schedule Calculator: Next Due Date](https://apps.schimpf.es/horse-care-log/horse-farrier-schedule-calculator/index.md): Work out when your horse's next farrier, worming or vaccine date falls from the last visit and the interval, with a worked example and a table.
-- [Horse Vaccination Record: What to Write Down](https://apps.schimpf.es/horse-care-log/horse-vaccination-record-template/index.md): What a horse vaccination record needs: product, batch number, vet, date and next due date. Includes a template table and a worked example.
+- [Horse Farrier Schedule Calculator and Reminder](https://apps.schimpf.es/horse-care-log/horse-farrier-schedule-calculator/index.md): Calculate your horse's farrier schedule, worming schedule and vaccine dates from the last visit and the interval, with a worked example and a table.
+- [Horse Vaccination Record Template and Vaccine Tracker](https://apps.schimpf.es/horse-care-log/horse-vaccination-record-template/index.md): Horse vaccination record template: what to write down (product, batch number, vet, next due date), with a worked example and a horse vaccine tracker.
 
 ## Questions and answers
 
-### Does the app need an account or internet?
+### What does Horse Care Log do?
 
-No. Horse Care Log has no account and no internet permission, so it works fully offline.
+It keeps farrier, worming and vaccine schedules, vaccine records, vet notes, feed rations and costs for each horse. It sends a reminder 3 days before a date and again on the day.
+
+### What does it not do?
+
+It has no accounts, no cloud sync and no sharing with a vet or farrier. It does not track feed stock or weight charts, and it is not made for barns or several users.
 
 ### Where is my data stored?
 
-Only on your phone, in private app storage. Nothing is sent to a server, and the only backup is the file you make yourself.
-
-### What does the app do?
-
-It logs farrier visits, vaccines, worming, vet notes, feed and costs for one to five horses. It sends a reminder 3 days before a due date and another on the day, and a home screen widget shows what is due this week.
-
-### What does the app not do?
-
-It has no cloud sync, no sharing with a vet or farrier, no feed inventory and no weight charts. For sharing, use the PDF export.
+On your phone only. The app has no internet permission, no analytics and no account. Backups and PDFs go only where you save or share them.
 
 ### What is free and what needs Pro?
 
-One horse with the care log, reminders, costs and the widget is free. Pro is a one-time purchase that unlocks more than one horse, the PDF health record and backup and restore.
+The free version covers one horse with all schedules, reminders, vet notes, costs and the widget. Pro is a one-time purchase in Google Play and adds any number of horses, PDF export and backup and restore.
 
-### Which Android versions are supported?
+### Which Android versions does it run on?
 
 Android 8.0 (API 26) and newer, on phones and tablets.
+
+### Can I move my records to a new phone?
+
+Yes, with Pro. Backup saves everything to one file you choose, with optional password encryption (AES-256), and restore reads it back.

@@ -1,6 +1,6 @@
-# Horse Care Log: Pferdepflege
+# Pferde Gesundheitsakte
 
-> Pferdepflege: Hufschmied, Impfungen, Wurmkur, Tierarzt, Kosten, Erinnerungen.
+> Pferde Gesundheitsakte: Hufschmied Termine, Wurmkur Erinnerung, Impfungen
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/horse-care-log/de/
@@ -13,55 +13,55 @@
 
 ## Über die App
 
-Die ganze Pflege deiner Pferde an einem Ort, auf dem Handy, ohne Konto und ohne Internet.
+Horse Care Log ist die Pferde Gesundheitsakte für dein Handy. Lege jedes Pferd einmal an, richte Hufschmied Termine, die Wurmkur und Impfungen als wiederkehrende Termine ein, und die App erinnert dich, bevor etwas fällig wird.
 
-Horse Care Log ist für private Pferdebesitzer mit einem bis fünf Pferden gemacht. Halte Hufschmiedtermine, Impfungen, Wurmkuren, Tierarztnotizen, Futter und Kosten fest und lass dich erinnern, bevor etwas fällig ist.
+Sie ist für private Pferdebesitzer mit einem bis fünf Pferden gemacht. Du brauchst kein Konto, und die App hat keine Internetberechtigung. Deine Einträge bleiben auf deinem Gerät. Die App ist auf Englisch.
 
-Keinen Termin mehr verpassen • Wiederkehrende Termine für Hufschmied, Impfungen, Wurmkur und alles andere, etwa Zahnarzt, Sattelanpassung oder Physio. • Ein Tipp auf „Erledigt“ trägt den Termin ein und setzt das nächste Fälligkeitsdatum. Aus Versehen getippt? Rückgängig machen. • Eine Erinnerung 3 Tage vorher und eine am Tag selbst. • Die Heute-Ansicht zeigt, was überfällig und diese Woche fällig ist, für alle deine Pferde. • Ein Widget auf dem Startbildschirm zeigt auf einen Blick, was diese Woche ansteht.
+Termine und Erinnerungen - Hufschmied Termine mit eigenem Intervall, zum Beispiel alle 6 Wochen. Ein Tipp auf "Log done" trägt den Besuch ein und setzt das nächste Datum. - Wurmkur Erinnerung mit 12 Wochen als Standard, bei Impfungen ein Jahr. Beides lässt sich für jedes Pferd ändern. - Eigene Termine für Zahnarzt, Sattelanpassung, Physio oder alles andere. - Die Erinnerungen für Impfung, Hufschmied und Wurmkur kommen 3 Tage vorher und noch einmal am Tag selbst. Der Sperrbildschirm zeigt eine Zahl und keine Pferdenamen. - Die Ansicht "Today" zeigt überfällige und diese Woche fällige Termine für alle deine Pferde. Ein Widget auf dem Startbildschirm zeigt dieselbe Liste. - Bei einem Versehen bringt "Undo" das alte Datum zurück.
 
-Alle Unterlagen an einem Ort • Pferdeprofile mit Foto, Rasse, Geburtsdatum, Geschlecht, Farbe, Chip- und Passnummer. • Impfungen mit Impfstoff, Chargennummer, Tierarzt und nächstem Termin. • Tierarztnotizen mit angehängten Fotos und PDFs, etwa Befunde, Equidenpass oder Rechnungen. • Eine tägliche Futterration pro Pferd, in kg oder lb. • Kosten nach Kategorie (Tierarzt, Hufschmied, Futter, Sonstiges) mit Summen pro Monat und Jahr.
+Pferde Gesundheitsakte - Impfpass Pferd mit Impfstoff, Chargennummer, Tierarzt und nächstem Termin. So hast du den Impfplan für jedes Tier an einem Ort. - Tierarztnotizen mit Name des Tierarztes, deinem Text und angehängten Fotos oder PDFs, etwa Befunde, Equidenpass oder Rechnungen (bis 10 MB je Datei). - Profil mit Foto, Rasse, Geburtsdatum, Geschlecht, Farbe, Chip- und Passnummer. - Tägliche Futterration pro Pferd in kg oder lb. Mit den Notizen wird die App zu deinem Pferdetagebuch. - Kosten für Tierarzt, Hufschmied, Futter und Sonstiges, mit Summen pro Monat und Jahr.
 
-Datenschutz von Anfang an • Komplett offline. Die App hat keine Internetberechtigung. • Kein Konto, keine Cloud, kein Tracking, keine Werbung. • Deine Daten bleiben auf deinem Handy. Fotos werden verkleinert und ihre Standortdaten entfernt. • Erinnerungen auf dem Sperrbildschirm zeigen keine Pferdenamen.
+Ein Pferd und Pro Ohne Pro verwaltet die App ein Pferd mit Terminen, Erinnerungen, Kosten und Widget. Pro kaufst du über Google Play. Es bietet zusätzlich: - beliebig viele Pferde - einen PDF-Bericht mit Impfungen und Tierarztverlauf, die ganze Pferde Gesundheitsakte für Turniere, Transport und einen Tierarztwechsel - Sicherung und Wiederherstellung in einer Datei deiner Wahl, auf Wunsch mit Passwort (AES-256)
 
-Pro als einmaliger Kauf • Beliebig viele Pferde. Die kostenlose Version verwaltet ein Pferd. • Ein PDF-Gesundheitsbericht mit Impf- und Tierarztverlauf, bereit für Turniere, Transporte und neue Tierärzte. • Sicherung und Wiederherstellung in eine einzige Datei deiner Wahl, auf Wunsch mit Passwort verschlüsselt (AES-256).
-
-Kostenlos für dein erstes Pferd: Pflegebuch, Erinnerungen, Kosten und das Widget. Kein Abo.
+Deine Daten Die App hat keine Analyse und kein Konto. Fotos werden verkleinert und ihre Standortdaten entfernt. Sicherungen und PDFs landen nur dort, wo du sie speicherst oder teilst.
 
 Läuft auf Handys und Tablets, im hellen und dunklen Design und mit Screenreadern.
 
 ## Screenshots
 
-- [Welcome](https://apps.schimpf.es/horse-care-log/screen-1.png)
-- [Horse care tab](https://apps.schimpf.es/horse-care-log/screen-2.png)
-- [Horse care tab placeholder](https://apps.schimpf.es/horse-care-log/screen-3.png)
+- [Today dashboard](https://apps.schimpf.es/horse-care-log/screen-1.png)
+- [Care schedules](https://apps.schimpf.es/horse-care-log/screen-2.png)
+- [Vaccine record](https://apps.schimpf.es/horse-care-log/screen-3.png)
+- [Cost summary](https://apps.schimpf.es/horse-care-log/screen-4.png)
+- [Feed ration](https://apps.schimpf.es/horse-care-log/screen-5.png)
 
 ## Ratgeber
 
-- [Hufschmied-Intervall berechnen: nächster Termin](https://apps.schimpf.es/horse-care-log/de/horse-farrier-schedule-calculator/index.md): Berechne den nächsten Termin für Hufschmied, Wurmkur oder Impfung aus dem letzten Termin und dem Abstand, mit Rechenbeispiel und Tabelle.
-- [Impfnachweis Pferd: Vorlage und was eintragen](https://apps.schimpf.es/horse-care-log/de/horse-vaccination-record-template/index.md): Was im Impfnachweis für dein Pferd stehen muss: Impfstoff, Chargennummer, Tierarzt, Datum und nächster Termin. Mit Vorlage und Rechenbeispiel.
+- [Hufschmied Termine berechnen: Rechner und Erinnerung](https://apps.schimpf.es/horse-care-log/de/horse-farrier-schedule-calculator/index.md): Hufschmied Termine und Wurmkur Erinnerung berechnen: nächster Termin aus letztem Besuch und Abstand, mit Rechenbeispiel und Tabelle.
+- [Impfpass Pferd: Vorlage und Impfplan zum Ausfüllen](https://apps.schimpf.es/horse-care-log/de/horse-vaccination-record-template/index.md): Impfpass Pferd führen: Was du einträgst (Impfstoff, Charge, Tierarzt, nächster Termin), mit Rechenbeispiel und Impfplan Pferd als Tabelle.
 
 ## Häufige Fragen
 
-### Braucht die App ein Konto oder Internet?
+### Was kann Horse Care Log?
 
-Nein. Horse Care Log hat kein Konto und keine Internetberechtigung und läuft komplett offline.
-
-### Wo werden meine Daten gespeichert?
-
-Nur auf deinem Handy, im privaten Speicher der App. Nichts geht an einen Server, und die einzige Sicherung ist die Datei, die du selbst erstellst.
-
-### Was kann die App?
-
-Sie hält Hufschmiedtermine, Impfungen, Wurmkuren, Tierarztnotizen, Futter und Kosten für ein bis fünf Pferde fest. Sie erinnert 3 Tage vor dem Fälligkeitsdatum und noch einmal am Tag selbst, und ein Widget zeigt, was diese Woche ansteht.
+Die App führt Hufschmied-, Wurmkur- und Impftermine, Impfeinträge, Tierarztnotizen, Futterrationen und Kosten für jedes Pferd. Sie erinnert dich 3 Tage vor einem Termin und noch einmal am Tag selbst.
 
 ### Was kann die App nicht?
 
-Sie hat keine Cloud-Synchronisierung, kein Teilen mit Tierarzt oder Hufschmied, keine Futterbestandsverwaltung und keine Gewichtsdiagramme. Zum Weitergeben gibt es den PDF-Export.
+Sie hat keine Konten, keine Cloud-Synchronisierung und keine Freigabe für Tierarzt oder Hufschmied. Futterbestand und Gewichtsverlauf fehlen, und für Ställe oder mehrere Nutzer ist sie nicht gemacht.
+
+### Wo liegen meine Daten?
+
+Nur auf deinem Handy. Die App hat keine Internetberechtigung, keine Analyse und kein Konto. Sicherungen und PDFs landen nur dort, wo du sie speicherst oder teilst.
 
 ### Was ist kostenlos und was braucht Pro?
 
-Ein Pferd mit Pflegebuch, Erinnerungen, Kosten und Widget ist kostenlos. Pro ist ein einmaliger Kauf und schaltet mehr als ein Pferd, den PDF-Gesundheitsbericht sowie Sicherung und Wiederherstellung frei.
+Kostenlos gibt es ein Pferd mit allen Terminen, Erinnerungen, Tierarztnotizen, Kosten und dem Widget. Pro ist ein Einmalkauf bei Google Play und bringt beliebig viele Pferde, PDF-Export sowie Sicherung und Wiederherstellung.
 
-### Welche Android-Versionen werden unterstützt?
+### Ab welcher Android-Version läuft die App?
 
-Android 8.0 (API 26) und neuer, auf Handys und Tablets.
+Ab Android 8.0 (API 26), auf Handys und Tablets.
+
+### Kann ich meine Einträge auf ein neues Handy übernehmen?
+
+Ja, mit Pro. Die Sicherung speichert alles in einer Datei deiner Wahl, auf Wunsch mit Passwort (AES-256), und die Wiederherstellung liest sie wieder ein.
