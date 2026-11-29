@@ -1,10 +1,10 @@
-# How to Calculate Average BPM of a Practice Session
+# Average BPM of a Metronome Practice Log Session
 
-> Work out the time-weighted average tempo of a practice session when you change BPM along the way, with a worked example and common mistakes.
+> Work out the average BPM of a practice session in your metronome practice log, with a time-weighted formula, worked examples and common mistakes.
 
 - Web: https://apps.schimpf.es/metronome-and-practice-log/average-bpm-practice-session/
 - App: Metronome & Practice Log, https://apps.schimpf.es/metronome-and-practice-log/index.md
-If you change the metronome tempo during practice, one number for the whole session is useful: the average BPM. A plain average of the tempos you used gives the wrong answer. You need a time-weighted average.
+If you change the metronome tempo during practice, one number for the whole session is useful: the average BPM. A plain average of the tempos you used gives the wrong answer, so use a time-weighted average. This page shows the formula and how a metronome practice log can record it for you.
 
 ## The formula
 
@@ -45,7 +45,7 @@ A session has two tempo numbers worth keeping:
 - Last BPM is the tempo when you stopped. In the example it is 120.
 - Average BPM is the time-weighted figure. In the example it is 95.
 
-Last BPM shows where you ended. Average BPM shows how you worked. If you warm up slowly and finish fast, the last BPM looks high while the average covers the whole session. Metronome & Practice Log stores both for every session.
+Last BPM tells you where you ended. Average BPM tells you the tempo of the whole session. If you warm up slowly and finish fast, the last BPM looks high while the average stays lower. Metronome & Practice Log stores both for every session.
 
 ## A second example with seconds
 
@@ -62,9 +62,9 @@ You play for 45 seconds at 60 BPM, then 15 seconds at 90 BPM.
 - Mixing units. Do not use minutes for one part and seconds for another.
 - Expecting a late tempo change to matter. A change near the end barely moves the average, which is correct.
 
-## Using average BPM to track progress
+## Using a music practice tracker to follow progress
 
-One session says little, so log the same piece over several weeks and watch the average climb:
+One session says little, so keep a practice log of the same piece over several weeks and watch the average climb:
 
 | Week | Average BPM |
 |---|---|
@@ -75,17 +75,19 @@ One session says little, so log the same piece over several weeks and watch the 
 
 An increase of about 8 BPM per week is a clear trend. If the number stalls, hold the tempo for a few more days before you push on.
 
-## What the app records
+## What the metronome with practice log records
 
 - A session starts when you press play and ends when you pause.
 - Sessions shorter than 30 seconds are ignored, so a quick tempo test does not clutter the log.
 - Each session saves its piece (or "General"), the time signature, the last tempo and the time-weighted average tempo.
 - You can edit or delete any session, with undo.
-- Every day with at least one minute of practice counts toward your daily streak.
+- Every day with at least one minute of practice counts toward your practice streak, and the Stats tab helps you track practice time with this week's total next to last week's.
 - Per-piece tempo progress graphs and a 12-week view are part of the Pro purchase. The 7-day chart works without it.
 
 All data stays on your device. The app has no internet permission and no account.
 
 ## Try it in the app
 
-Metronome & Practice Log is an Android metronome that logs practice automatically, so you do not need to do this arithmetic by hand. Search for it on Google Play.
+Metronome & Practice Log is an Android practice tracker and tap tempo metronome in one app. It logs practice automatically, so you do not need to do this arithmetic by hand.
+
+To turn a tempo into time between clicks, see [BPM to milliseconds](../bpm-to-milliseconds-calculator/). For marking names, see the [tempo markings BPM chart](../tempo-markings-bpm-chart/).

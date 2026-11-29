@@ -1,6 +1,6 @@
 # Metronome & Practice Log
 
-> Metronome that logs your practice time automatically and tracks your streak
+> Metronome practice log, tap tempo metronome and practice tracker
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/metronome-and-practice-log/
@@ -13,94 +13,98 @@
 
 ## About
 
-Press play and practise. Metronome & Practice Log keeps time and writes your practice diary for you.
+Metronome & Practice Log is a metronome practice log for musicians. Press play and practice. The app keeps time and writes each session into your practice log for you, so you never type anything in.
+
+Use the metronome with practice log for scales, etudes and whole pieces. It works as a tap tempo metronome when you need to find a tempo, and as a music practice tracker while you play. Your practice streak and weekly totals appear on the Stats tab.
 
 ## Features
 
-### A metronome you can rely on
+### Metronome and tap tempo
 
-- Tempo from 30 to 300 BPM with large minus and plus buttons, a slider and tap tempo
-- Time signatures 2/4, 3/4, 4/4, 5/4 and 6/8, with accents you set for each beat
+- Set the tempo from 30 to 300 BPM with large minus and plus buttons or a slider
+- Tap tempo metronome: tap four beats and the app takes the tempo
+- Time signatures 2/4, 3/4, 4/4, 5/4 and 6/8, with an accent you set for each beat
 - Three sounds: click, wood and beep
-- Screen flash and vibration on the beat, with one simple switch for both
-- Steady timing in the background and with the screen off, with a notification to pause
+- Flash and vibration on the beat, with one switch for both
 
-### Practice logging without extra taps
+### Steady timing in the background
+
+- Keeps playing with the screen off or while you use another app
+- A notification with play and pause
+- Beats are counted by audio sample, so the tempo does not drift
+
+### Automatic practice log
 
 - A session starts when you press play and ends when you pause
-- Sessions shorter than 30 seconds are ignored
-- Assign a piece, or log to "General"
-- Each session saves its time signature, your last tempo and the time-weighted average tempo
-- Edit or delete any session, with undo
-- Add, rename and delete your pieces
+- Tries under 30 seconds are not saved
+- Pick a piece or log to General
+- Each entry stores the time signature, your last tempo and the time-weighted average tempo
+- Edit or delete any entry, with undo
 
-### See your progress
+### Practice streak and stats
 
-- Daily streak: every day with at least one minute of practice counts
-- Bar chart of your last 7 days
+- Practice streak: every day with at least 1 minute counts, and your best streak is shown
+- Track practice time with this week's total next to last week's
+- A bar chart of the last 7 days
 
-### Pro (ONE-TIME PURCHASE)
+### Pro version
 
-These features need the Pro purchase:
+- Export your practice log as CSV or JSON to a file you choose
+- A 12-week chart and tempo progress for each piece
+- Four accent themes: Violet, Forest, Ember and Lagoon
+- A home-screen widget with your streak, today's time and the last 7 days
+- The metronome, the log, the streak and the 7-day chart work without Pro
 
-The metronome, automatic logging, streaks and the 7-day chart work without it.
+### Privacy
 
-- Export your log as CSV or JSON to a file you choose
-- Full graphs: 12 weeks of practice time and tempo progress for each piece
-- Accent colour themes
-- Home-screen widget with your streak, today's time and the last 7 days
+- No internet permission, no account and no analytics
+- Practice data stays on your device and is left out of backups
+- Data leaves the app only when you export it
 
-### Your data stays on your device
-
-- The app has no internet permission
-- No account, no analytics, no crash reporting
-- No cloud backup of your practice data. It stays on this device unless you export it.
-
-### Made to be easy to use
-
-Contact: apps@schimpf.es
+### For phone and tablet
 
 - Follows your system light or dark mode
-- Works with TalkBack: controls are labelled, the tempo is one adjustable control, and charts have a spoken summary
-- Large touch targets for quick use on a music stand
-- Phone and tablet layouts. On tablets, the metronome and your log sit side by side.
+- TalkBack: labeled controls, the tempo as one adjustable control and spoken chart summaries
+- Large touch targets for a music stand
+- On tablets the metronome and your log sit side by side
 
 ## Screenshots
 
-- [Pieces](https://apps.schimpf.es/metronome-and-practice-log/screen-1.png)
-- [Metronome](https://apps.schimpf.es/metronome-and-practice-log/screen-2.png)
-- [Log](https://apps.schimpf.es/metronome-and-practice-log/screen-3.png)
-- [Stats](https://apps.schimpf.es/metronome-and-practice-log/screen-4.png)
-- [Settings](https://apps.schimpf.es/metronome-and-practice-log/screen-5.png)
+- [Practice session logged](https://apps.schimpf.es/metronome-and-practice-log/screen-1.png)
+- [Log](https://apps.schimpf.es/metronome-and-practice-log/screen-2.png)
+- [Stats](https://apps.schimpf.es/metronome-and-practice-log/screen-3.png)
+- [Settings](https://apps.schimpf.es/metronome-and-practice-log/screen-4.png)
+
+## Calculators
+
+- [Is my practice streak still alive today?](https://apps.schimpf.es/metronome-and-practice-log/practice-streak-calculator/index.md): Practice Streak Calculator for Your Practice Log
+- [How much did I practice in the last 7 days?](https://apps.schimpf.es/metronome-and-practice-log/practice-time-tracker-calculator/index.md): Practice Time Tracker, Weekly Total Calculator
+- [What BPM is the song I am tapping?](https://apps.schimpf.es/metronome-and-practice-log/tap-tempo-metronome-calculator/index.md): Tap Tempo Metronome Calculator, Find the BPM
 
 ## Guides
 
-- [How to Calculate Average BPM of a Practice Session](https://apps.schimpf.es/metronome-and-practice-log/average-bpm-practice-session/index.md): Work out the time-weighted average tempo of a practice session when you change BPM along the way, with a worked example and common mistakes.
-- [BPM to Milliseconds Calculator and Formula](https://apps.schimpf.es/metronome-and-practice-log/bpm-to-milliseconds-calculator/index.md): Convert BPM to milliseconds per beat with one formula, worked examples, and a table of note lengths from whole notes to sixteenths.
-- [Tempo Markings BPM Chart: Largo to Prestissimo](https://apps.schimpf.es/metronome-and-practice-log/tempo-markings-bpm-chart/index.md): A chart of Italian tempo markings with BPM ranges, what each one feels like, and how to find the right marking for your piece.
+- [Average BPM of a Metronome Practice Log Session](https://apps.schimpf.es/metronome-and-practice-log/average-bpm-practice-session/index.md): Work out the average BPM of a practice session in your metronome practice log, with a time-weighted formula, worked examples and common mistakes.
+- [BPM to Milliseconds Calculator for Metronome Practice](https://apps.schimpf.es/metronome-and-practice-log/bpm-to-milliseconds-calculator/index.md): Convert BPM to milliseconds per beat with one formula, a calculator and a note length table. Useful for any metronome practice log or click track.
+- [Tempo Markings BPM Chart: Largo to Prestissimo](https://apps.schimpf.es/metronome-and-practice-log/tempo-markings-bpm-chart/index.md): Tempo markings with BPM ranges from Largo to Prestissimo, plus how to set a tempo with a tap tempo metronome and log it in a practice tracker.
 
 ## Questions and answers
 
-### What does the app do?
+### What does the metronome practice log do?
 
-It is a metronome from 30 to 300 BPM with tap tempo, time signatures 2/4, 3/4, 4/4, 5/4 and 6/8, and three sounds. It also logs your practice automatically and counts a daily streak.
+It is a metronome from 30 to 300 BPM with tap tempo, five time signatures and three sounds. A practice session starts when you press play and ends when you pause, and the app saves it in your practice log without any typing.
 
-### How does it log my practice?
+### What does the app not do?
 
-A session starts when you press play and ends when you pause. Sessions under 30 seconds are ignored, and each one saves its piece, time signature, last tempo and time-weighted average tempo. You can edit or delete any session.
+It has no cloud sync, no account, no ads and no manual entry of sessions. Sessions under 30 seconds are not saved.
 
-### Where is my data stored?
+### Where does my practice data stay?
 
-On your device only. The app has no internet permission, no account, no analytics and no cloud backup, and your data leaves the device only if you export it.
+On your device. The app has no internet permission and no analytics, and the data is left out of backups. It leaves the app only when you export it to a file you choose.
 
-### What needs the Pro purchase?
+### What is free and what needs a purchase?
 
-Export as CSV or JSON, the full graphs (12 weeks and tempo progress per piece), accent colour themes and the home-screen widget. The metronome, automatic logging, streaks and the 7-day chart are free.
+The metronome, tap tempo metronome, practice log, practice streak and the 7-day chart are free. A one-time Pro purchase adds CSV and JSON export, a 12-week chart, tempo progress per piece, four accent themes and the home-screen widget.
 
-### Does it keep time with the screen off?
+### Which Android versions are supported?
 
-Yes. It keeps steady time in the background and with the screen off, and a notification lets you pause it.
-
-### Which Android versions does it support?
-
-Android 8.0 or newer, on phones and tablets.
+Android 8.0 or newer. The app works on phones and tablets, and on tablets the metronome and the log sit side by side.

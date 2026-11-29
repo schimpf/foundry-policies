@@ -1,10 +1,10 @@
 # Tempo Markings BPM Chart: Largo to Prestissimo
 
-> A chart of Italian tempo markings with BPM ranges, what each one feels like, and how to find the right marking for your piece.
+> Tempo markings with BPM ranges from Largo to Prestissimo, plus how to set a tempo with a tap tempo metronome and log it in a practice tracker.
 
 - Web: https://apps.schimpf.es/metronome-and-practice-log/tempo-markings-bpm-chart/
 - App: Metronome & Practice Log, https://apps.schimpf.es/metronome-and-practice-log/index.md
-Italian tempo markings such as Allegro and Andante tell you how fast to play. A metronome tells you in beats per minute (BPM). This page connects the two with a chart you can use at the music stand.
+Italian tempo markings such as Allegro and Andante tell you how fast to play. A metronome tells you in beats per minute (BPM). This page connects the two with a chart you can use at the music stand, then shows how to set the tempo and keep it in a metronome practice log.
 
 ## Tempo markings and BPM ranges
 
@@ -37,14 +37,14 @@ Composers and publishers did not agree on exact numbers. Different books and met
 3. Play a short phrase. If the fastest passage falls apart, lower the BPM by 4 to 8.
 4. Write down the number that works, so next time you start from the same place.
 
-## Setting the tempo in the app
+## Setting the tempo with a tap tempo metronome
 
 - Use the minus and plus buttons for single steps.
 - Use the slider for big jumps.
 - Use tap tempo to match a recording or another player. The app takes the median of the last four taps, which ignores one sloppy tap.
 - The marking name updates as you cross each boundary in the chart.
 
-## Practicing with markings
+## Practicing with markings and a practice tracker
 
 A common way to build speed is to start slower than the marking, play the passage cleanly, and raise the tempo in small steps over several days. For example, a passage marked Allegro at 132 BPM might start at 96 BPM (Andante) and move up by 4 BPM each day.
 
@@ -68,6 +68,6 @@ The app clicks once per beat of the bar you choose. It offers 2/4, 3/4, 4/4, 5/4
 
 ## Try it in the app
 
-Metronome & Practice Log is an Android metronome that works offline and logs your practice time automatically. It offers 30 to 300 BPM, time signatures 2/4, 3/4, 4/4, 5/4 and 6/8, three sounds (click, wood and beep), screen flash and vibration on the beat, and a daily practice streak. Search for it on Google Play.
+Metronome & Practice Log is an Android metronome with practice log that works offline and logs your practice time automatically. It offers 30 to 300 BPM, time signatures 2/4, 3/4, 4/4, 5/4 and 6/8, three sounds (click, wood and beep), screen flash and vibration on the beat, and a practice streak.
 
-To turn a BPM into milliseconds per beat, see [BPM to milliseconds](bpm-to-milliseconds-calculator). To see how the app averages tempo over a session, see [average BPM of a practice session](average-bpm-practice-session).
+To turn a BPM into milliseconds per beat, see [BPM to milliseconds](../bpm-to-milliseconds-calculator/). To see how the app averages tempo over a session, see [average BPM of a practice session](../average-bpm-practice-session/).

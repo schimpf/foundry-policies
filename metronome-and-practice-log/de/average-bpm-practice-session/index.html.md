@@ -1,10 +1,10 @@
 # Durchschnitts-BPM einer Übungseinheit berechnen
 
-> So berechnest du das zeitgewichtete Durchschnittstempo, wenn du beim Üben das Tempo änderst. Mit Rechenbeispiel und typischen Fehlern.
+> Durchschnittstempo einer Übungseinheit im Metronom Übungstagebuch berechnen, mit zeitgewichteter Formel, Beispielen und typischen Fehlern.
 
 - Web: https://apps.schimpf.es/metronome-and-practice-log/de/average-bpm-practice-session/
-- App: Metronom & Übungsprotokoll, https://apps.schimpf.es/metronome-and-practice-log/de/index.md
-Wenn du das Metronom-Tempo beim Üben änderst, ist eine Zahl für die ganze Einheit praktisch: das Durchschnitts-BPM. Der einfache Mittelwert der Tempi, die du benutzt hast, ist falsch. Du brauchst den zeitgewichteten Durchschnitt.
+- App: Metronom & Übungstagebuch, https://apps.schimpf.es/metronome-and-practice-log/de/index.md
+Wenn du das Tempo des Metronoms beim Üben änderst, ist eine Zahl für die ganze Einheit nützlich: die Durchschnitts-BPM. Der einfache Mittelwert der Tempi liefert ein falsches Ergebnis, nimm deshalb den zeitgewichteten Durchschnitt. Diese Seite zeigt die Formel und wie ein Metronom mit Übungstagebuch sie für dich aufzeichnet.
 
 ## Die Formel
 
@@ -12,7 +12,7 @@ Wenn du das Metronom-Tempo beim Üben änderst, ist eine Zahl für die ganze Ein
 
 Jedes Tempo zählt so stark, wie lange du dabei geblieben bist. Nimm für alle Teile dieselbe Zeiteinheit. Minuten oder Sekunden funktionieren beide.
 
-Diese Formel nutzt auch Metronom & Übungsprotokoll. Während du spielst, addiert die App Tempo mal vergangene Zeit und teilt beim Pausieren durch die Gesamtzeit.
+Diese Formel nutzt Metronom & Übungstagebuch. Beim Spielen addiert die App Tempo mal verstrichene Zeit und teilt beim Pausieren durch die gesamte Zeit.
 
 ## Rechenbeispiel
 
@@ -36,16 +36,16 @@ Schritt für Schritt:
 Durchschnitt: 95 BPM
 ```
 
-Der einfache Mittelwert aus 80, 100 und 120 ist 100. Das ist zu hoch, weil du die Hälfte der Einheit im langsamsten Tempo verbracht hast.
+Der einfache Mittelwert aus 80, 100 und 120 ist 100. Das ist zu hoch, weil du die Hälfte der Einheit im langsamsten Tempo gespielt hast.
 
-## Durchschnitts-BPM und letztes BPM sind verschieden
+## Durchschnitts-BPM und letzte BPM sind verschieden
 
-Eine Einheit hat zwei Tempowerte, die sich zu merken lohnen:
+Eine Einheit hat zwei Tempozahlen, die sich zu merken lohnen:
 
-- Das letzte BPM ist das Tempo, bei dem du aufgehört hast. Im Beispiel sind es 120.
-- Das Durchschnitts-BPM ist der zeitgewichtete Wert. Im Beispiel sind es 95.
+- Die letzten BPM sind das Tempo, bei dem du aufgehört hast. Im Beispiel sind es 120.
+- Die Durchschnitts-BPM sind der zeitgewichtete Wert. Im Beispiel sind es 95.
 
-Das letzte BPM zeigt, wo du gelandet bist. Das Durchschnitts-BPM zeigt, wie du gearbeitet hast. Wenn du langsam einspielst und schnell endest, wirkt das letzte BPM hoch, während der Durchschnitt die ganze Einheit abdeckt. Metronom & Übungsprotokoll speichert beide Werte für jede Einheit.
+Die letzten BPM sagen dir, wo du aufgehört hast. Die Durchschnitts-BPM sagen dir das Tempo der ganzen Einheit. Wenn du langsam einspielst und schnell endest, wirken die letzten BPM hoch, während der Durchschnitt niedriger bleibt. Metronom & Übungstagebuch speichert beide Werte für jede Einheit.
 
 ## Ein zweites Beispiel mit Sekunden
 
@@ -58,13 +58,13 @@ Du spielst 45 Sekunden bei 60 BPM und dann 15 Sekunden bei 90 BPM.
 ## Typische Fehler
 
 - Die Tempi ohne Gewichtung mitteln. Gewichte immer nach Zeit.
-- Pausen mitzählen. Zeit bei gestopptem Metronom gehört nicht in die Rechnung. Die App startet eine Einheit, wenn du Play drückst, und beendet sie, wenn du pausierst. Es zählt nur die Spielzeit.
-- Einheiten mischen. Nimm nicht für einen Teil Minuten und für einen anderen Sekunden.
-- Von einer späten Tempoänderung viel erwarten. Eine Änderung kurz vor Schluss bewegt den Durchschnitt kaum, und das ist richtig so.
+- Pausen mitzählen. Zeit bei gestopptem Metronom gehört nicht in die Rechnung. Die App startet eine Einheit mit Play und beendet sie mit Pause, deshalb zählt nur die Spielzeit.
+- Einheiten mischen. Nimm nicht Minuten für einen Teil und Sekunden für einen anderen.
+- Erwarten, dass eine späte Tempoänderung viel ausmacht. Eine Änderung kurz vor Schluss bewegt den Durchschnitt kaum, und das ist richtig so.
 
-## Mit dem Durchschnitts-BPM den Fortschritt verfolgen
+## Mit einem Übungstagebuch Fortschritte verfolgen
 
-Eine Einheit sagt wenig. Protokolliere deshalb dasselbe Stück über mehrere Wochen und sieh zu, wie der Durchschnitt steigt:
+Eine Einheit sagt wenig. Führe deshalb über mehrere Wochen ein Übungstagebuch zum selben Stück und beobachte, wie der Durchschnitt steigt:
 
 | Woche | Durchschnitts-BPM |
 |---|---|
@@ -73,19 +73,21 @@ Eine Einheit sagt wenig. Protokolliere deshalb dasselbe Stück über mehrere Woc
 | 3 | 88 |
 | 4 | 96 |
 
-Etwa 8 BPM mehr pro Woche sind ein klarer Trend. Wenn die Zahl stockt, bleib noch ein paar Tage im selben Tempo, bevor du weitergehst.
+Etwa 8 BPM mehr pro Woche sind ein klarer Trend. Wenn die Zahl stehen bleibt, halte das Tempo noch ein paar Tage, bevor du weitergehst.
 
-## Was die App aufzeichnet
+## Was das Metronom mit Übungstagebuch aufzeichnet
 
-- Eine Einheit beginnt, wenn du Play drückst, und endet, wenn du pausierst.
-- Einheiten unter 30 Sekunden werden ignoriert, damit ein kurzer Tempotest das Protokoll nicht füllt.
-- Jede Einheit speichert ihr Stück (oder „General“), die Taktart, das letzte Tempo und das zeitgewichtete Durchschnittstempo.
+- Eine Einheit startet mit Play und endet mit Pause.
+- Einheiten unter 30 Sekunden werden ignoriert, damit ein kurzer Tempotest das Tagebuch nicht füllt.
+- Jede Einheit speichert das Stück (oder "General"), die Taktart, das letzte Tempo und das zeitgewichtete Durchschnittstempo.
 - Du kannst jede Einheit bearbeiten oder löschen, mit Rückgängig.
-- Jeder Tag mit mindestens einer Minute Üben zählt für deine tägliche Serie.
-- Diagramme zum Tempofortschritt je Stück und die 12-Wochen-Ansicht gehören zum Pro-Kauf. Das 7-Tage-Diagramm funktioniert ohne.
+- Jeder Tag mit mindestens einer Minute Übung zählt für deine tägliche Übungsserie. In der Statistik kannst du die Übungszeit erfassen und siehst die Wochensumme neben der Vorwoche.
+- Der Tempo-Verlauf pro Stück und die 12-Wochen-Ansicht gehören zum Pro-Kauf. Das 7-Tage-Diagramm funktioniert ohne.
 
 Alle Daten bleiben auf deinem Gerät. Die App hat keine Internetberechtigung und kein Konto.
 
 ## In der App ausprobieren
 
-Metronom & Übungsprotokoll ist ein Android-Metronom, das deine Übezeit automatisch protokolliert, du musst also nicht von Hand rechnen. Such die App bei Google Play.
+Metronom & Übungstagebuch ist eine Android-App mit Metronom, Tap Tempo und Übungstagebuch. Sie protokolliert dein Üben automatisch, du musst also nicht von Hand rechnen.
+
+Wie du ein Tempo in die Zeit zwischen zwei Klicks umrechnest, steht unter [BPM in Millisekunden](../bpm-to-milliseconds-calculator/). Die Namen der Tempobezeichnungen findest du in der [Tabelle der Tempobezeichnungen mit BPM](../tempo-markings-bpm-chart/).

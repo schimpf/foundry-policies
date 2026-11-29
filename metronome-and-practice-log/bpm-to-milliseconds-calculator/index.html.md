@@ -1,6 +1,6 @@
-# BPM to Milliseconds Calculator and Formula
+# BPM to Milliseconds Calculator for Metronome Practice
 
-> Convert BPM to milliseconds per beat with one formula, worked examples, and a table of note lengths from whole notes to sixteenths.
+> Convert BPM to milliseconds per beat with one formula, a calculator and a note length table. Useful for any metronome practice log or click track.
 
 - Web: https://apps.schimpf.es/metronome-and-practice-log/bpm-to-milliseconds-calculator/
 - App: Metronome & Practice Log, https://apps.schimpf.es/metronome-and-practice-log/index.md
@@ -70,11 +70,11 @@ To get any of these, calculate the quarter note with the formula and multiply by
 
 ## What counts as a beat
 
-Be careful when the beat is not a quarter note. In 6/8, a score may mark a dotted quarter as the beat, which gives two beats per bar. If a metronome clicks every eighth note instead, the BPM you set is the number of eighth notes per minute, so it is three times the dotted-quarter tempo. A dotted quarter at 60 BPM equals eighth notes at 180 BPM.
+The beat is not always a quarter note. In 6/8, a score may mark a dotted quarter as the beat, which gives two beats per bar. If a metronome clicks every eighth note instead, the BPM you set is the number of eighth notes per minute, so it is three times the dotted-quarter tempo. A dotted quarter at 60 BPM equals eighth notes at 180 BPM.
 
 Metronome & Practice Log uses the same rule: the BPM you set is the number of clicks per minute, and each beat of the bar gets one click. In 6/8 that means six clicks per bar. By default the app accents the first and fourth click, so you hear two dotted-quarter pulses. You can change the accent on every beat.
 
-## Why timing precision matters
+## Why a tap tempo metronome needs precise timing
 
 At 120 BPM a beat is 500 ms. An error of 10 ms is 2 percent of the beat, and errors from ordinary timers add up over a bar or two. Phone metronomes that use them can wander, especially with the screen off.
 
@@ -88,4 +88,6 @@ The app counts audio samples instead of timers. Each beat is written to the audi
 
 ## Try it in the app
 
-Metronome & Practice Log is an Android metronome that works offline and logs each practice session automatically. It runs from 30 to 300 BPM, which is 2000 ms down to 200 ms per beat. It keeps steady time in the background and with the screen off, and offers screen flash and vibration on the beat. Search for it on Google Play.
+Metronome & Practice Log is an Android metronome practice log that works offline and writes each practice session into your practice log automatically. It is also a tap tempo metronome, and four taps set the tempo. It runs from 30 to 300 BPM, which is 2000 ms down to 200 ms per beat. It keeps steady time in the background and with the screen off, and offers screen flash and vibration on the beat.
+
+To see how the app averages tempo over a session, see [average BPM of a practice session](../average-bpm-practice-session/). For marking names such as Andante and Allegro, see the [tempo markings BPM chart](../tempo-markings-bpm-chart/).
