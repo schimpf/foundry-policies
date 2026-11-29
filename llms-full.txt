@@ -27,7 +27,7 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Minijob Calculator: Hours Log](https://apps.schimpf.es/offline-german-minijob-calculator/index.md): Minijob Calculator with a minijob hours log and minijob employer cost
 - [Numeric IBS Symptom Scorer](https://apps.schimpf.es/numeric-ibs-symptom-scorer/index.md): Rate IBS symptoms 0-10, log bowel movements and food, spot possible triggers.
 - [Okey Score Counter: 101 Okey](https://apps.schimpf.es/okey-score-counter/index.md): Score 101 Okey and Okey: penalties, history, player stats and a widget.
-- [Paint Calc: Room Paint Amount](https://apps.schimpf.es/offline-paint-coverage-calc/index.md): Work out how much paint a room needs, with coats, doors and waste
+- [Paint Coverage Calculator](https://apps.schimpf.es/offline-paint-coverage-calc/index.md): Paint coverage and room paint calculator: how much paint do I need to buy
 - [PDF Reader & Scanner: Sign PDF](https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md): Private PDF reader scanner: scan and sign PDF, files stay on your phone
 - [Pizza Calc: Dough Calculator](https://apps.schimpf.es/pizza-calc/index.md): Pizza dough in grams: 16 styles, yeast for any schedule, preferments.
 - [Plumber Invoice & Quote Maker](https://apps.schimpf.es/offline-plumber-invoice-app/index.md): Plumbing quotes, signatures, invoices and payments for plumbers
@@ -100,9 +100,9 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [IBS Food Trigger Calculator: Score Your Food Diary](https://apps.schimpf.es/numeric-ibs-symptom-scorer/ibs-food-trigger-calculator/index.md): Numeric IBS Symptom Scorer, Work out whether a food is followed by worse IBS symptoms. Step-by-step formula, a worked example and a small calculator you can use here.
 - [101 Okey Scoring Rules: Points Table and Example](https://apps.schimpf.es/okey-score-counter/101-okey-scoring-rules/index.md): Okey Score Counter: 101 Okey, How 101 Okey scoring works: finish bonuses, tile sums, the no-open penalty, wrong okey discards, a worked round and a round calculator.
 - [Okey Scoring Chart: Points for Standard Okey](https://apps.schimpf.es/okey-score-counter/okey-scoring-chart/index.md): Okey Score Counter: 101 Okey, A scoring chart for standard Okey with finish bonuses, loser penalties, wrong okey discards, a worked four-player example and pair scoring.
-- [How Much Paint Do I Need for a Room? Formula and Example](https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-do-i-need-for-a-room/index.md): Paint Calc: Room Paint Amount, Work out the paint for any room: wall area, doors and windows, coats, waste and texture, with a worked example in gallons and a small calculator.
-- [How Much Paint for a 12x12 Room? Gallons by Room Size](https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-for-a-12x12-room/index.md): Paint Calc: Room Paint Amount, A 12x12 room with 8 ft walls needs about 2 gallons and 1 quart for two coats. Table of paint by room size, with the numbers behind it.
-- [Paint Coverage Converter: sq ft per Gallon to m² per Liter](https://apps.schimpf.es/offline-paint-coverage-calc/paint-coverage-sq-ft-per-gallon-to-m2-per-liter/index.md): Paint Calc: Room Paint Amount, Convert paint coverage between sq ft per US gallon and m² per liter, with a table, the formula and a worked example for a room.
+- [How Much Paint Do I Need? Room Paint Calculator](https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-do-i-need-for-a-room/index.md): Paint Coverage Calculator, Room paint calculator and formula: wall area, doors, windows, coats, waste and texture, with a worked gallons example and a small calculator.
+- [How Much Paint for a 12x12 Room? Gallons Chart](https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-for-a-12x12-room/index.md): Paint Coverage Calculator, A 12x12 room with 8 ft walls needs about 2 gallons and 1 quart for two coats. Paint quantity table by room size, with the math behind it.
+- [Paint Coverage Calculator: sq ft per Gallon to m²/L](https://apps.schimpf.es/offline-paint-coverage-calc/paint-coverage-sq-ft-per-gallon-to-m2-per-liter/index.md): Paint Coverage Calculator, Paint coverage calculator basics: convert sq ft per US gallon to m² per liter, with a table, the formula and a worked room example.
 - [Searchable PDF on Android: Scan Documents to PDF](https://apps.schimpf.es/offline-pdf-reader-and-scanner/make-scanned-pdf-searchable/index.md): PDF Reader & Scanner: Sign PDF, Why a scan has no searchable text, how OCR adds a text layer, and how a private PDF reader scanner app makes a searchable PDF on Android.
 - [Private PDF Reader: Open Password-Protected PDFs](https://apps.schimpf.es/offline-pdf-reader-and-scanner/open-password-protected-pdf-on-android/index.md): PDF Reader & Scanner: Sign PDF, Why a PDF asks for a password, which Android versions open it in a private PDF reader scanner app, and the two PDF passwords.
 - [Scan and Sign PDF on Android With Your Finger](https://apps.schimpf.es/offline-pdf-reader-and-scanner/sign-a-pdf-on-android/index.md): PDF Reader & Scanner: Sign PDF, Scan and sign a PDF on Android: draw your signature once, sign the PDF, resize it and save a copy. Includes when a drawn signature is accepted.
@@ -2002,109 +2002,79 @@ English and Turkish. You can switch the language in the app settings.
 
 ---
 
-# Paint Calc: Room Paint Amount
+# Paint Coverage Calculator
 
-> Work out how much paint a room needs, with coats, doors and waste
+> Paint coverage and room paint calculator: how much paint do I need to buy
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-paint-coverage-calc/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.offlinepaintcoveragecalc&hl=en
 - Privacy policy: https://apps.schimpf.es/offline-paint-coverage-calc/privacy/
-- House &Amp; Home
+- Tools
 - Contact: apps@schimpf.es
 - DE: https://apps.schimpf.es/offline-paint-coverage-calc/de/index.md
 - ES: https://apps.schimpf.es/offline-paint-coverage-calc/es/index.md
 
 ## About
 
-Paint Calc works out how much paint a room needs and rounds the result up to cans you can actually buy. It runs on your device with no account and no sign-in, so you can use it on site, in the shop or in a basement with no signal.
+This paint coverage calculator works out how much paint a room needs and rounds the answer up to sizes the store sells. It runs on your device with no account, so you can use it on site, in the shop or in a basement with no signal.
 
-## Features
+Enter the room, pick the coats, and the paint calculator shows the amount for walls, ceiling, trim and primer. Use it as a room paint calculator for one bedroom or for a whole house, and see how much paint you need before you go to the store.
 
-### Quick or wall by wall
+Room sizes - Quick mode: enter length, width and height and the wall area is calculated for you. - Per-wall mode: add walls one by one for odd-shaped rooms, stairwells and attic rooms. - Subtract doors and windows with standard sizes (3 x 7 ft door, 3 x 4 ft window) or your own sizes.
 
-- Quick mode: enter length, width and height and the wall area is worked out for you.
-- Per-wall mode: add walls one by one for odd-shaped rooms, stairwells and attic rooms.
-- Take off doors and windows with one tap using standard sizes, or enter custom sizes.
+Surfaces and coats - Walls, ceiling, trim and primer, each with its own switch, 1 to 4 coats and its own coverage. - Type the coverage printed on the can, in sq ft per gallon or m2 per liter. The default is 350 sq ft per gallon. - Smooth, light or heavy texture adds 0, 10 or 20 percent more paint. - Waste slider from 0 to 25 percent, set to 10 percent at the start.
 
-### Every surface, your way
+Gallons of paint calculator and metric tins - Imperial results in gallons and quarts. When three quarts would cost more than a gallon, the result shows the gallon. - Metric results in 5 L, 2.5 L, 1 L and 0.5 L tins. - The paint quantity calculator shows the total and the amount for each surface. - Units follow your device region and can be changed in settings.
 
-- Walls, ceiling, trim and primer, each with its own on/off switch, coats (1 to 4) and coverage.
-- Type the coverage printed on the can, in sq ft per gallon or m2 per litre.
-- Smooth, light or heavy texture adds 0, 10 or 20 percent more paint.
-- Waste slider from 0 to 25 percent.
+Save and share - Save as many rooms as you like. - Share a room result as plain text with any app. - A home screen widget shows the paint for the last room or project you opened.
 
-### Answers in cans, not decimals
+Pro (one in-app purchase) The room calculator, saving, sharing and the widget need no purchase. These features need the Pro purchase through Google Play: - Projects: group rooms and get totals per surface and per paint. Paint is pooled by product, so you can buy fewer cans than room by room. - Cost estimate: save your paint prices per can size and see the cost of each project in the currency you choose. - PDF quotes: business name, client, rooms, paint amounts, paint cost and an optional labor line. Share the PDF from your phone. - Share whole projects as text.
 
-- Imperial: gallons and quarts. When three quarts would cost more than a gallon, you get the gallon.
-- Metric: 5 L, 2.5 L, 1 L and 0.5 L tins.
-- See the total and the breakdown for each surface.
+Phones and tablets - Two-pane layout on tablets and foldables. - Light and dark theme follow your system setting. - Screen reader labels on controls and large touch targets.
 
-### Save and share
+Your data stays on your device The app does not request the internet permission. Rooms, projects and client names are stored only on this device and are excluded from cloud backup. The only connection is Google Play, for the Pro purchase.
 
-- Save as many rooms as you like.
-- Share a room result as plain text with any app.
-- A home screen widget shows the paint for the last room or project you opened.
-
-### Pro (ONE IN-APP PURCHASE)
-
-The features above are included in the base app. These features need the Pro purchase, made through Google Play:
-
-- Projects: group rooms and get totals per surface and per paint. Paint is pooled by product, so you can buy fewer cans than room by room.
-- Cost estimate: save your paint prices per can size and see the cost of each project in your currency.
-- PDF quotes: your business name, the client, the rooms, paint amounts, paint cost and an optional labor line. Share the PDF from your phone.
-- Share whole projects as text.
-
-### Phones and tablets
-
-- Two-pane layout on tablets and foldables.
-- Light and dark theme follow your system setting.
-- Screen reader labels on controls and large touch targets.
-
-### Your data stays on your device
-
-Paint Calc does not request the internet permission. Your rooms, projects and client names are stored only on this device and are excluded from cloud backup. The only connection is Google Play, for the optional Pro purchase.
-
-Results are estimates. Always check the coverage printed on your paint can.
+Results are estimates. Check the coverage printed on your paint can, and use this paint coverage calculator as a guide for how much to buy.
 
 ## Screenshots
 
-- [Empty home](https://apps.schimpf.es/offline-paint-coverage-calc/screen-1.png)
-- [Room editor](https://apps.schimpf.es/offline-paint-coverage-calc/screen-2.png)
+- [Result](https://apps.schimpf.es/offline-paint-coverage-calc/screen-1.png)
+- [Editor](https://apps.schimpf.es/offline-paint-coverage-calc/screen-2.png)
 - [Room list](https://apps.schimpf.es/offline-paint-coverage-calc/screen-3.png)
-- [Result](https://apps.schimpf.es/offline-paint-coverage-calc/screen-4.png)
+- [Settings](https://apps.schimpf.es/offline-paint-coverage-calc/screen-4.png)
 
 ## Guides
 
-- [How Much Paint Do I Need for a Room? Formula and Example](https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-do-i-need-for-a-room/index.md): Work out the paint for any room: wall area, doors and windows, coats, waste and texture, with a worked example in gallons and a small calculator.
-- [How Much Paint for a 12x12 Room? Gallons by Room Size](https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-for-a-12x12-room/index.md): A 12x12 room with 8 ft walls needs about 2 gallons and 1 quart for two coats. Table of paint by room size, with the numbers behind it.
-- [Paint Coverage Converter: sq ft per Gallon to m² per Liter](https://apps.schimpf.es/offline-paint-coverage-calc/paint-coverage-sq-ft-per-gallon-to-m2-per-liter/index.md): Convert paint coverage between sq ft per US gallon and m² per liter, with a table, the formula and a worked example for a room.
+- [How Much Paint Do I Need? Room Paint Calculator](https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-do-i-need-for-a-room/index.md): Room paint calculator and formula: wall area, doors, windows, coats, waste and texture, with a worked gallons example and a small calculator.
+- [How Much Paint for a 12x12 Room? Gallons Chart](https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-for-a-12x12-room/index.md): A 12x12 room with 8 ft walls needs about 2 gallons and 1 quart for two coats. Paint quantity table by room size, with the math behind it.
+- [Paint Coverage Calculator: sq ft per Gallon to m²/L](https://apps.schimpf.es/offline-paint-coverage-calc/paint-coverage-sq-ft-per-gallon-to-m2-per-liter/index.md): Paint coverage calculator basics: convert sq ft per US gallon to m² per liter, with a table, the formula and a worked room example.
 
 ## Questions and answers
 
-### What does the app calculate?
+### What does the paint coverage calculator do?
 
-It works out how much paint a room needs from its size, doors and windows, coats, coverage, texture and waste. It rounds the result up to cans you can buy: gallons and quarts, or 5 L, 2.5 L, 1 L and 0.5 L tins.
+It works out how much paint a room needs from length, width, height, doors, windows, coats, coverage, texture and waste. It rounds the result up to cans you can buy: gallons and quarts, or 5 L, 2.5 L, 1 L and 0.5 L tins.
 
-### What does the app not do?
+### What does it not do?
 
-It does not match or mix colors, measure with the camera, look up store prices or hold a paint brand database. You type the coverage printed on your can.
+It does not mix or match colors, measure with the camera or look up store prices. You type the coverage printed on your paint can, because the app has no paint brand database.
 
-### Does it need an account or internet?
+### Does it work without internet or an account?
 
-No. There is no account or sign-in, and the app does not request the internet permission, so it works with no signal.
+Yes. The app needs no account and shows no ads, and it asks for no internet permission, so it works in a basement with no signal.
 
 ### Where is my data stored?
 
-Rooms, projects and client names stay on your device only and are excluded from cloud backup. The only connection is Google Play, for the optional Pro purchase.
+Rooms, projects and client names stay on your device and are excluded from cloud backup. The only connection is Google Play, for the Pro purchase.
 
-### What is free and what needs a purchase?
+### Which features need a purchase?
 
-Room calculations, saving rooms, sharing results as text and the home screen widget are free. Projects, cost estimates, PDF quotes and sharing whole projects need the Pro in-app purchase through Google Play.
+The room calculator, saving rooms, sharing results as text and the home screen widget are free. Projects, cost estimates, PDF quotes and sharing whole projects need the one-time Pro purchase through Google Play.
 
 ### Which Android versions does it support?
 
-Android 10 or newer. It has a two-pane layout on tablets and foldables.
+Android 10 and newer, on phones, tablets and foldables.
 
 ---
 

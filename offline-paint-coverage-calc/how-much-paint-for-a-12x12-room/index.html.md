@@ -1,10 +1,10 @@
-# How Much Paint for a 12x12 Room? Gallons by Room Size
+# How Much Paint for a 12x12 Room? Gallons Chart
 
-> A 12x12 room with 8 ft walls needs about 2 gallons and 1 quart for two coats. Table of paint by room size, with the numbers behind it.
+> A 12x12 room with 8 ft walls needs about 2 gallons and 1 quart for two coats. Paint quantity table by room size, with the math behind it.
 
 - Web: https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-for-a-12x12-room/
-- App: Paint Calc: Room Paint Amount, https://apps.schimpf.es/offline-paint-coverage-calc/index.md
-A 12 × 12 ft room with 8 ft walls, one door and one window needs about 2 gallons and 1 quart of paint for two coats on the walls. A ceiling in the same room adds about 1 gallon. This page shows the numbers and a table for other room sizes.
+- App: Paint Coverage Calculator, https://apps.schimpf.es/offline-paint-coverage-calc/index.md
+A 12 × 12 ft room with 8 ft walls, one door and one window needs about 2 gallons and 1 quart for two coats on the walls. A ceiling in the same room adds about 1 gallon. This page shows the numbers and a gallons of paint chart for other room sizes.
 
 ## Assumptions
 
@@ -34,7 +34,7 @@ If your can states a different coverage, or your walls are textured, the result 
 - With 10% waste: 0.91 gal
 - Rounded up: 4 quarts = 1 gallon
 
-## Paint by room size (walls only)
+## Paint quantity by room size: gallons of paint needed (walls only)
 
 Same assumptions as above: 8 ft walls, one door, one window, two coats, 350 sq ft per gallon, 10% waste.
 
@@ -81,8 +81,8 @@ Take a 4 × 4 m room with 2.5 m walls, one door (0.9 × 2.1 m) and one window (1
 4. With 10% waste: 8.12 L
 5. Rounded up to 0.5 L: 8.5 L, which is one 5 L tin, one 2.5 L tin and one 1 L tin
 
-## Let the app do the sums
+## Paint amount calculator for your own room
 
-Offline Paint Coverage Calc runs these steps on your Android phone without a connection. Enter the room, pick door and window presets, set coats, coverage and texture, and read the result in cans. Walls, ceiling, trim and primer each get their own line, and you can save rooms and share the result as text.
+Offline Paint Coverage Calc is a room paint calculator that runs these steps on your Android phone without a connection. Enter the room, pick door and window presets, set coats, coverage and texture, and read the result in cans. Walls, ceiling, trim and primer each get their own line, and you can save rooms and share the result as text.
 
 Results are estimates. Always check the coverage printed on your paint can.

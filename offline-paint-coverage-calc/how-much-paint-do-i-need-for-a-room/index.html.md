@@ -1,14 +1,14 @@
-# How Much Paint Do I Need for a Room? Formula and Example
+# How Much Paint Do I Need? Room Paint Calculator
 
-> Work out the paint for any room: wall area, doors and windows, coats, waste and texture, with a worked example in gallons and a small calculator.
+> Room paint calculator and formula: wall area, doors, windows, coats, waste and texture, with a worked gallons example and a small calculator.
 
 - Web: https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-do-i-need-for-a-room/
-- App: Paint Calc: Room Paint Amount, https://apps.schimpf.es/offline-paint-coverage-calc/index.md
-To find how much paint a room needs, work out the wall area, subtract doors and windows, multiply by the number of coats, divide by the coverage printed on the can, then add a margin for waste. This page shows each step with a worked example and a calculator you can use right here.
+- App: Paint Coverage Calculator, https://apps.schimpf.es/offline-paint-coverage-calc/index.md
+To find out how much paint a room needs, work out the wall area, subtract doors and windows, multiply by the number of coats, divide by the coverage printed on the can, then add a margin for waste. This page shows each step with a worked example and a wall paint calculator you can use right here.
 
 An interactive calculator is on the web page: https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-do-i-need-for-a-room/
 
-## The formula
+## Paint calculator formula for a room
 
 1. **Gross wall area** = 2 × (length + width) × height
 2. **Openings** = width × height × count, for every door and window
@@ -31,7 +31,7 @@ Rough surfaces soak up more paint. The app uses these factors:
 
 Waste covers spills, roller loss, touch-ups and the paint left in the tray. The app starts at 10% and lets you set anything from 0% to 25%.
 
-## Worked example
+## Worked example: gallons of paint for a bedroom
 
 A bedroom is 12 ft long, 14 ft wide and has 8 ft walls. It has one door (3 × 7 ft) and two windows (3 × 4 ft each). You want two coats of smooth finish, the can says 350 sq ft per gallon, and you allow 10% waste.
 
@@ -69,8 +69,8 @@ Ceilings are usually painted separately from walls, so calculate them as their o
 - **Skipping the waste margin.** Running out mid-wall can cause color differences between batches.
 - **Rounding down.** Always round up, then check whether the leftover is worth keeping for touch-ups.
 
-## Do it on site
+## Paint coverage calculator for rooms on your phone
 
-Doing the formula for every room, with doors, windows and several surfaces, takes time. Offline Paint Coverage Calc for Android does all of it on your phone with no signal and no account. Enter length, width and height, tap a door or window preset, set coats and coverage, and get the answer in gallons and quarts or in liter tins. Rooms can be saved and shared as plain text.
+Doing the formula for every room, with doors, windows and several surfaces, takes time. Offline Paint Coverage Calc for Android is a paint quantity calculator that does all of it on your phone with no signal and no account. Enter length, width and height, tap a door or window preset, set coats and coverage, and get the answer in gallons and quarts or in liter tins. Rooms can be saved and shared as plain text.
 
 Results are estimates. Always check the coverage printed on your paint can.

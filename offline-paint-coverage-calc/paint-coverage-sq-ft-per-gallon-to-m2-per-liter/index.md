@@ -1,12 +1,12 @@
-# Paint Coverage Converter: sq ft per Gallon to m² per Liter
+# Paint Coverage Calculator: sq ft per Gallon to m²/L
 
-> Convert paint coverage between sq ft per US gallon and m² per liter, with a table, the formula and a worked example for a room.
+> Paint coverage calculator basics: convert sq ft per US gallon to m² per liter, with a table, the formula and a worked room example.
 
 - Web: https://apps.schimpf.es/offline-paint-coverage-calc/paint-coverage-sq-ft-per-gallon-to-m2-per-liter/
-- App: Paint Calc: Room Paint Amount, https://apps.schimpf.es/offline-paint-coverage-calc/index.md
+- App: Paint Coverage Calculator, https://apps.schimpf.es/offline-paint-coverage-calc/index.md
 Paint cans in the US print coverage in square feet per gallon. Most of the rest of the world prints square meters per liter. To convert, use the exact factors below. 350 sq ft per gallon is 8.59 m² per liter, and 10 m² per liter is 407 sq ft per gallon.
 
-## The conversion
+## Paint coverage conversion formula
 
 The app uses these exact constants:
 
@@ -50,7 +50,7 @@ Coverage is how much surface one unit of paint covers in a single coat, on a nor
 
 The app handles texture with a factor: smooth 1.00, light texture 1.10, heavy texture 1.20. Primer has its own coverage setting, because primer cans often state a different figure than the topcoat.
 
-## Worked example in both units
+## Worked example: paint needed in gallons and liters
 
 A room measures 4 × 5 m with 2.5 m walls. It has one door (0.9 × 2.1 m) and one window (1.0 × 1.2 m). You want two coats of smooth paint at 10 m² per liter with 10% waste.
 
@@ -74,8 +74,8 @@ Switch the unit to match the can in your hand. The app starts with your device's
 
 Allowed coverage values in the app range from 0.5 to 50 m² per liter. The app does not accept values outside that range.
 
-## Skip the conversion
+## Paint calculator for gallons and liters
 
-Offline Paint Coverage Calc for Android takes the coverage in whichever unit your can uses, converts it for you, and gives the answer in gallons and quarts or in liter tins. It works fully offline, with no account.
+Offline Paint Coverage Calc for Android is a paint calculator that takes the coverage in whichever unit your can uses, converts it for you, and gives the answer in gallons and quarts or in liter tins. It works fully offline, with no account.
 
 Results are estimates. Always check the coverage printed on your paint can.
