@@ -1,109 +1,112 @@
-# Grief Letter Journal
+# Unsent: Grief Letters
 
-> Write unsent letters to someone you lost. Private and encrypted on your phone.
+> Write unsent grief letters to a loved one who died. Private and encrypted.
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/grief-letter-journal/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.griefletterjournal&hl=en
 - Privacy policy: https://apps.schimpf.es/grief-letter-journal/privacy/
-- Lifestyle
+- Health And Fitness
 - Contact: apps@schimpf.es
 - DE: https://apps.schimpf.es/grief-letter-journal/de/index.md
 - ES: https://apps.schimpf.es/grief-letter-journal/es/index.md
 
 ## About
 
-Write the letters you didn't get to send.
+Unsent: Grief Letters is a private grief journal for the letters you never got to send. Write unsent letters to a parent, partner, child, sibling, friend or pet who died. Each letter opens with "Dear" and the name you enter, and it saves itself while you type.
 
-Grief Letter Journal is a quiet, private place to write unsent letters to a parent, partner, child, sibling, friend or pet you have lost. Each letter opens with "Dear [name]", saves itself as you type, and stays only on your phone.
-
-The app has no internet permission, so it cannot send your letters anywhere. There is no account, no cloud, no tracking and no AI.
+Your grief letters stay on your phone, encrypted. The app has no internet permission, so it cannot send anything anywhere. There is no account, no AI and no streak counter. The app is in English.
 
 ## Features
 
-### Write in your own time
+### Write a letter to someone you lost
 
-- Add the person you miss, with their relation and, if you like, their birthday and the date they died.
-- Add a photo if you want. It is cropped in a circle and stored encrypted, with location and camera details removed.
-- A plain, calm editor that saves on its own.
-- Gentle, optional prompts for each relation. Pets have their own prompts.
-- No streaks, no counters, no nagging. Come back whenever you want.
+- Add a person with a name, a relation (parent, partner, child, sibling, friend, pet or other) and, if you like, a birthday and the date they died.
+- Add a photo if you want one. You crop it in a circle, and the app removes location and camera details.
+- The editor is plain text. It saves less than a second after you stop typing.
+- Each person has their own list of letters, marked Kept or Sealed.
 
-### End each letter your way
+### Gentle prompts for every relation
 
-- Keep: it stays in your journal and you can keep writing.
-- Seal: it becomes read-only. You can unseal it later.
-- Release: let it go. It is deleted for good after you confirm.
+- Prompts are optional. Examples: "What would you like to thank them for?" and "Which meal, smell or song brings them back to you?"
+- Parents, partners, children, siblings and friends each get their own prompts.
+- Pet grief letters have their own set, such as "How did they greet you when you came home?"
+- A prompt stays above your text until you dismiss it.
 
-### No internet, no account
+### Three ways to end an unsent letter
 
-- The app has no internet permission, so it cannot send your letters anywhere.
-- No account, no cloud, no tracking and no AI.
-- Everything is stored in an encrypted database. The key is protected by your phone's secure hardware.
+- Keep leaves the letter in your journal, so you can write more later.
+- Seal makes the letter read-only. You can unseal it after a confirmation.
+- Release deletes the letter permanently after a confirmation. The database is cleaned afterwards, so no text stays in unused storage.
 
-### App lock and screen privacy
+### A private grief journal
 
-- Optional app lock with your fingerprint, face or device PIN.
-- While it is on, screenshots and the recent-apps preview are blocked.
-- The home screen widget never shows letter text. With app lock on it only shows a plain "Write" button.
+- Names, letters and photos are stored in an encrypted database (SQLCipher). The Android Keystore protects the key.
+- An optional app lock asks for your fingerprint, face or device PIN. It locks again immediately, after 1 minute or after 5 minutes in the background, as you choose.
+- With app lock on, the recent-apps preview hides your letters on Android 13 and newer. Screenshots stay allowed.
+- The editor asks your keyboard not to learn from what you type.
 
-### Private reminders
+### Reminders and home screen widget
 
-- Reminders for birthdays and anniversaries are off by default.
-- When on, the notification only says "A moment for you", never a name or a date.
-- The notification is hidden on the lock screen.
+- Birthday and anniversary reminders are off by default. You turn them on per person and pick the time of day.
+- The notification only says "A moment for you". It has no name or date and is hidden on the lock screen. You can snooze it for 1 day.
+- The widget has a "Write" button and never shows letter text. With app lock off it shows the name and photo of the person you wrote to last.
 
-### Encrypted backup and restore
+### Backup and pdf export
 
-- Backups are protected by a passphrase you choose.
-- Save them wherever you pick.
-- Restore them on a new phone.
+- Create an encrypted backup with a passphrase of at least 8 characters. You choose where the file is saved.
+- Restore the backup on a new phone. The developer cannot recover a lost passphrase.
+- Export one letter, or all letters to one person, as a PDF. The PDF is not encrypted.
 
-### What is included
+### What needs a purchase
 
-This app is not a replacement for professional support. If you are struggling, please reach out to someone you trust or a local support service.
+This app does not replace professional support. If you are struggling, please talk to someone you trust or a local support service.
 
-- Available from the start: one person, basic prompts, reminders, app lock, and encrypted backup and restore.
-- Needs the one-time unlock in the app: more than one person, all prompts, and PDF export of one letter or all letters to one person.
-- It is not a subscription.
-- The purchase is checked by the Google Play Store app. Grief Letter Journal itself still has no internet permission.
+- Included from the start: one person, basic prompts, reminders, app lock, and encrypted backup and restore.
+- A purchase in the app adds more than one person, all prompts and PDF export.
+- The Google Play Store app checks the purchase. Unsent: Grief Letters itself has no internet permission.
 
 ## Screenshots
 
-- [Onboarding to people list](https://apps.schimpf.es/grief-letter-journal/screen-1.png)
-- [Writing a letter](https://apps.schimpf.es/grief-letter-journal/screen-2.png)
-- [Person detail](https://apps.schimpf.es/grief-letter-journal/screen-3.png)
-- [Gentle prompts](https://apps.schimpf.es/grief-letter-journal/screen-4.png)
-- [End of letter choices](https://apps.schimpf.es/grief-letter-journal/screen-5.png)
-- [Settings](https://apps.schimpf.es/grief-letter-journal/screen-6.png)
+- [Write a letter](https://apps.schimpf.es/grief-letter-journal/screen-1.png)
+- [Gentle prompts](https://apps.schimpf.es/grief-letter-journal/screen-2.png)
+- [End of letter choices](https://apps.schimpf.es/grief-letter-journal/screen-3.png)
+- [Letters for one person](https://apps.schimpf.es/grief-letter-journal/screen-4.png)
+- [Settings](https://apps.schimpf.es/grief-letter-journal/screen-5.png)
+
+## Calculators
+
+- [Which comes first, the birthday or the anniversary?](https://apps.schimpf.es/grief-letter-journal/birthday-or-death-anniversary-calculator/index.md): Birthday or Death Anniversary: Which Comes First?
+- [When will my anniversary reminder arrive?](https://apps.schimpf.es/grief-letter-journal/grief-anniversary-reminder-calculator/index.md): Grief Anniversary Reminder Time Calculator
+- [How long has it been since my loved one died?](https://apps.schimpf.es/grief-letter-journal/how-long-since-death-calculator/index.md): How Long Since Death Calculator for Grief Letters
 
 ## Guides
 
-- [Death Anniversary Date Calculator and Leap Day Rule](https://apps.schimpf.es/grief-letter-journal/death-anniversary-date-calculator/index.md): Find the next death anniversary or birthday of someone you lost, count the days left, and see how a 29 February date is handled.
-- [Unsent Letter Prompts for Grief, by Relationship](https://apps.schimpf.es/grief-letter-journal/unsent-letter-prompts-for-grief/index.md): Gentle prompts for an unsent letter to a parent, partner, child, sibling, friend or pet you lost, plus simple steps to start writing.
+- [Death Anniversary Date Calculator and Leap Day Rule](https://apps.schimpf.es/grief-letter-journal/death-anniversary-date-calculator/index.md): Find the next death anniversary or birthday of a loved one who died, count the days left, and see the 29 February rule. Pairs with a grief journal.
+- [Grief Letters: Unsent Letter Prompts by Relationship](https://apps.schimpf.es/grief-letter-journal/unsent-letter-prompts-for-grief/index.md): Write grief letters and unsent letters to a loved one who died. Prompts for a parent, partner, child, sibling, friend or pet, plus steps to start.
 
 ## Questions and answers
 
-### What does Grief Letter Journal do?
+### What does Unsent: Grief Letters do?
 
-You write unsent letters to a person or pet you lost. Each letter opens with "Dear" and the name, saves itself as you type, and ends as Keep, Seal or Release. It also has optional prompts, birthday and anniversary reminders, and a home screen widget.
+It is a private grief journal for unsent letters to a parent, partner, child, sibling, friend or pet who died. Each letter opens with "Dear" and the name you enter, saves itself while you type, and ends as Keep, Seal or Release.
 
-### What does it not do?
+### Does the app send my letters anywhere?
 
-It has no account, cloud sync, ads, tracking or AI, and no streaks or counters. It does not replace professional support.
+No. The app has no internet permission, no account and no AI. Names, letters and photos stay in an encrypted database on your phone.
 
-### Where are my letters stored?
+### Can someone who shares my phone read my grief letters?
 
-Only on your phone, in an encrypted database. The app has no internet permission, so it cannot send them anywhere. You can make an encrypted backup with a passphrase you choose and restore it on a new phone.
-
-### Can someone else read my letters on my phone?
-
-You can turn on an app lock with fingerprint, face or device PIN. While it is on, screenshots and the recent-apps preview are blocked. Reminders show only "A moment for you", and the widget never shows letter text.
+An optional app lock asks for your fingerprint, face or device PIN. With the lock on, the recent-apps preview hides your letters on Android 13 and newer, and the home screen widget never shows letter text.
 
 ### What is free and what needs a purchase?
 
-One person, basic prompts, reminders, app lock, and encrypted backup and restore are free. More than one person, all prompts and PDF export need a one-time purchase in the app. It is not a subscription.
+One person, basic prompts, reminders, app lock, and encrypted backup and restore are free. A one-time purchase in the app adds more than one person, all prompts and PDF export.
+
+### What happens to my unsent letters if I get a new phone?
+
+Create an encrypted backup with a passphrase of at least 8 characters, choose where the file is saved, and restore it on the new phone. The developer cannot recover a lost passphrase.
 
 ### Which Android versions does it run on?
 
-Android 11 or newer.
+Android 11 and newer. The app and its prompts are in English.

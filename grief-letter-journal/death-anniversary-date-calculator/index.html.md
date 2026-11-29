@@ -1,10 +1,10 @@
 # Death Anniversary Date Calculator and Leap Day Rule
 
-> Find the next death anniversary or birthday of someone you lost, count the days left, and see how a 29 February date is handled.
+> Find the next death anniversary or birthday of a loved one who died, count the days left, and see the 29 February rule. Pairs with a grief journal.
 
 - Web: https://apps.schimpf.es/grief-letter-journal/death-anniversary-date-calculator/
-- App: Grief Letter Journal, https://apps.schimpf.es/grief-letter-journal/index.md
-Anniversaries of a loss often arrive sooner than you expect. This page helps you find the next one, count the days until it, and plan something gentle for that day.
+- App: Unsent: Grief Letters, https://apps.schimpf.es/grief-letter-journal/index.md
+This page finds the next anniversary of a loss, counts the days until it, and helps you plan something gentle for that day, such as writing grief letters or an unsent letter to the person.
 
 ## Calculate the next anniversary
 
@@ -54,13 +54,13 @@ For the example above: 2027 minus 2021 is 6. The date of 14 March 2027 is the si
 
 ## Birthdays work the same way
 
-A birthday of someone you lost follows the same rule. The next date is the next time that month and day comes round. Many people find the birthday as heavy as the anniversary, sometimes heavier. Treat the two dates as equals when you plan.
+A birthday of someone you lost follows the same rule. The next date is the next time that month and day comes round. Plan for the birthday the same way you plan for the anniversary.
 
-## Ways to spend the day
+## Ways to spend the day: write letters to the deceased
 
 There is no correct way to mark an anniversary. Some options people choose:
 
-- Write a letter to the person and keep it or let it go.
+- Write a letter to someone you lost and keep it or let it go. The [unsent letter prompts](../unsent-letter-prompts-for-grief/) give ideas.
 - Visit a place that mattered to you both.
 - Cook a meal they loved.
 - Spend the day quietly, with no plan at all.
@@ -68,7 +68,7 @@ There is no correct way to mark an anniversary. Some options people choose:
 
 If the days around a date feel very hard, reaching out to someone you trust or to a local support service is a good step.
 
-## How Grief Letter Journal uses these dates
+## How Grief Letter Journal, a private grief journal, uses these dates
 
 Grief Letter Journal is an Android app for writing unsent letters to someone you lost. You can add a birthday and a date of death for each person. The app uses the same rule as this page.
 

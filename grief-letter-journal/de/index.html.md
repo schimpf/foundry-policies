@@ -1,109 +1,112 @@
-# Trauerbrief-Tagebuch
+# Unsent: Abschiedsbrief Trauer
 
-> Schreibe ungesendete Briefe an Verstorbene. Privat und verschlüsselt.
+> Abschiedsbrief Trauer: Brief an Verstorbene schreiben. Privates Trauertagebuch.
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/grief-letter-journal/de/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.griefletterjournal&hl=de
 - Datenschutz: https://apps.schimpf.es/grief-letter-journal/privacy/
-- Lifestyle
+- Health And Fitness
 - Kontakt: apps@schimpf.es
 - EN: https://apps.schimpf.es/grief-letter-journal/index.md
 - ES: https://apps.schimpf.es/grief-letter-journal/es/index.md
 
 ## Über die App
 
-Schreibe die Briefe, die du nicht mehr senden konntest.
+Unsent ist ein privates Trauertagebuch für die Briefe, die du nie abschicken konntest. Schreibe einen Abschiedsbrief an Mutter, Vater, Partner, Kind, Geschwister, Freunde oder dein Haustier. Jeder Brief beginnt mit „Dear“ und dem Namen, den du eingibst, und speichert sich beim Tippen von selbst.
 
-Das Trauerbrief-Tagebuch ist ein ruhiger, privater Ort für ungesendete Briefe an Eltern, Partner, Kind, Geschwister, Freunde oder ein Haustier, die du verloren hast. Jeder Brief beginnt mit „Liebe/r [Name]“, speichert sich beim Schreiben selbst und bleibt nur auf deinem Handy.
-
-Die App hat keine Internetberechtigung und kann deine Briefe deshalb nirgendwohin senden. Es gibt kein Konto, keine Cloud, kein Tracking und keine KI.
+Deine Briefe bleiben verschlüsselt auf deinem Handy. Die App hat keine Internetberechtigung und kann nichts versenden. Es gibt kein Konto, keine KI und keinen Streak-Zähler. Die App ist auf Englisch.
 
 ## Funktionen
 
-### Schreibe in deinem eigenen tempo
+### Brief an verstorbene schreiben
 
-- Lege den Menschen an, den du vermisst, mit Beziehung und, wenn du möchtest, Geburtstag und Todestag.
-- Füge bei Wunsch ein Foto hinzu. Es wird im Kreis zugeschnitten und verschlüsselt gespeichert, Standort- und Kameradaten werden entfernt.
-- Ein schlichter, ruhiger Editor, der automatisch speichert.
-- Sanfte, freiwillige Schreibanregungen für jede Beziehung. Haustiere haben eigene Anregungen.
-- Keine Serien, keine Zähler, kein Druck. Komm zurück, wann du magst.
+- Lege einen Menschen oder ein Haustier an, mit Name, Beziehung (Eltern, Partner, Kind, Geschwister, Freund, Haustier oder andere) und auf Wunsch Geburtstag und Todestag.
+- Füge ein Foto hinzu, wenn du möchtest. Du schneidest es im Kreis zu, und die App entfernt Standort- und Kameradaten.
+- Der Editor ist reiner Text. Er speichert weniger als eine Sekunde, nachdem du aufhörst zu tippen.
+- Jede Person hat eine eigene Liste mit Briefen, markiert als Kept oder Sealed.
 
-### Beende jeden brief auf deine weise
+### Sanfte anregungen für die trauer
 
-- Behalten: Der Brief bleibt in deinem Tagebuch und du kannst weiterschreiben.
-- Versiegeln: Er wird schreibgeschützt. Du kannst ihn später wieder öffnen.
-- Loslassen: Nach deiner Bestätigung wird er endgültig gelöscht.
+- Anregungen sind freiwillig. Beispiele: Wofür möchtest du ihr oder ihm danken? Welches Essen, welcher Geruch oder welches Lied bringt sie oder ihn zurück?
+- Eltern, Partner, Kinder, Geschwister und Freunde haben jeweils eigene Anregungen.
+- Für einen Brief an dein Haustier gibt es einen eigenen Satz, etwa: Wie hat es dich begrüßt, wenn du nach Hause kamst?
+- Die Anregungen sind auf Englisch. Sie bleiben über deinem Text stehen, bis du sie schließt.
 
-### Kein internet, kein konto
+### Drei arten, einen brief zu beenden
 
-- Die App hat keine Internetberechtigung und kann deine Briefe nirgendwohin senden.
-- Kein Konto, keine Cloud, kein Tracking und keine KI.
-- Alles liegt in einer verschlüsselten Datenbank. Der Schlüssel wird von der Sicherheitshardware deines Handys geschützt.
+- Mit „Keep“ bleibt der Brief in deinem Tagebuch, und du kannst später weiterschreiben.
+- Mit „Seal“ wird der Brief schreibgeschützt. Nach einer Bestätigung kannst du ihn wieder öffnen.
+- Mit „Release“ wird der Brief nach einer Bestätigung endgültig gelöscht. Danach wird die Datenbank bereinigt, damit kein Text im ungenutzten Speicher zurückbleibt.
 
-### App-sperre und bildschirmschutz
+### Privat und verschlüsselt
 
-- Optionale App-Sperre mit Fingerabdruck, Gesicht oder Geräte-PIN.
-- Solange sie aktiv ist, sind Screenshots und die Vorschau in der App-Übersicht blockiert.
-- Das Widget zeigt nie Brieftext. Bei aktiver App-Sperre zeigt es nur eine schlichte Schaltfläche „Schreiben“.
+- Namen, Briefe und Fotos liegen in einer verschlüsselten Datenbank (SQLCipher). Den Schlüssel schützt der Android Keystore.
+- Eine optionale App-Sperre fragt nach Fingerabdruck, Gesicht oder Geräte-PIN. Sie greift sofort, nach 1 Minute oder nach 5 Minuten im Hintergrund, wie du es einstellst.
+- Bei aktiver App-Sperre blendet die Vorschau in der App-Übersicht deine Briefe ab Android 13 aus. Screenshots bleiben erlaubt.
+- Der Editor bittet deine Tastatur, nicht aus deinen Eingaben zu lernen.
 
-### Diskrete erinnerungen
+### Erinnerungen und widget
 
-- Erinnerungen an Geburts- und Todestage sind standardmäßig aus.
-- Wenn aktiv, lautet die Benachrichtigung nur „Ein Moment für dich“, ohne Namen oder Datum.
-- Auf dem Sperrbildschirm ist sie verborgen.
+- Erinnerungen an Geburts- und Todestage sind standardmäßig aus. Du schaltest sie pro Person ein und wählst die Uhrzeit.
+- Die Benachrichtigung sagt nur „A moment for you“. Sie enthält weder Name noch Datum und ist auf dem Sperrbildschirm verborgen. Du kannst sie um 1 Tag verschieben.
+- Das Widget hat eine Schaltfläche „Write“ und zeigt nie Brieftext. Bei ausgeschalteter App-Sperre zeigt es Name und Foto der Person, an die du zuletzt geschrieben hast.
 
-### Verschlüsseltes backup
+### Sicherung und pdf-export
 
-- Backups sind mit einer Passphrase deiner Wahl geschützt.
-- Speichere sie, wo du möchtest.
-- Stelle sie auf einem neuen Handy wieder her.
+- Erstelle ein verschlüsseltes Backup mit einer Passphrase von mindestens 8 Zeichen. Du bestimmst, wo die Datei liegt.
+- Stelle das Backup auf einem neuen Handy wieder her. Eine vergessene Passphrase kann der Entwickler nicht wiederherstellen.
+- Exportiere einen Brief oder alle Briefe an eine Person als PDF. Das PDF ist nicht verschlüsselt.
 
-### Was enthalten ist
+### Was einen kauf braucht
 
-Diese App ersetzt keine professionelle Unterstützung. Wenn es dir schlecht geht, wende dich bitte an eine Vertrauensperson oder eine Beratungsstelle in deiner Nähe.
+Diese App ersetzt keine professionelle Hilfe. Wenn es dir schlecht geht, sprich bitte mit einer Vertrauensperson oder einer Beratungsstelle in deiner Nähe.
 
-- Von Anfang an verfügbar: eine Person, einfache Anregungen, Erinnerungen, App-Sperre sowie verschlüsseltes Backup und Wiederherstellung.
-- Mit der einmaligen Freischaltung in der App: mehr als eine Person, alle Anregungen und PDF-Export eines Briefes oder aller Briefe an eine Person.
-- Es ist kein Abo.
-- Der Kauf wird von der Google-Play-Store-App geprüft. Das Trauerbrief-Tagebuch selbst hat weiterhin keine Internetberechtigung.
+- Von Anfang an dabei: eine Person, einfache Anregungen, Erinnerungen, App-Sperre sowie verschlüsseltes Backup und Wiederherstellung.
+- Ein Kauf in der App fügt mehr als eine Person, alle Anregungen und den PDF-Export hinzu.
+- Den Kauf prüft die Google-Play-Store-App. Unsent selbst hat keine Internetberechtigung.
 
 ## Screenshots
 
-- [Onboarding to people list](https://apps.schimpf.es/grief-letter-journal/screen-1.png)
-- [Writing a letter](https://apps.schimpf.es/grief-letter-journal/screen-2.png)
-- [Person detail](https://apps.schimpf.es/grief-letter-journal/screen-3.png)
-- [Gentle prompts](https://apps.schimpf.es/grief-letter-journal/screen-4.png)
-- [End of letter choices](https://apps.schimpf.es/grief-letter-journal/screen-5.png)
-- [Settings](https://apps.schimpf.es/grief-letter-journal/screen-6.png)
+- [Write a letter](https://apps.schimpf.es/grief-letter-journal/screen-1.png)
+- [Gentle prompts](https://apps.schimpf.es/grief-letter-journal/screen-2.png)
+- [End of letter choices](https://apps.schimpf.es/grief-letter-journal/screen-3.png)
+- [Letters for one person](https://apps.schimpf.es/grief-letter-journal/screen-4.png)
+- [Settings](https://apps.schimpf.es/grief-letter-journal/screen-5.png)
+
+## Rechner
+
+- [Was kommt zuerst, der Geburtstag oder der Todestag?](https://apps.schimpf.es/grief-letter-journal/de/birthday-or-death-anniversary-calculator/index.md): Geburtstag oder Todestag: Was kommt zuerst?
+- [Wann kommt meine Erinnerung zum Todestag?](https://apps.schimpf.es/grief-letter-journal/de/grief-anniversary-reminder-calculator/index.md): Erinnerung am Todestag: Datum und Uhrzeit berechnen
+- [Wie lange ist mein geliebter Mensch schon tot?](https://apps.schimpf.es/grief-letter-journal/de/how-long-since-death-calculator/index.md): Wie lange ist der Tod her? Rechner für Jahre, Monate, Tage
 
 ## Ratgeber
 
-- [Todestag berechnen, nächster Jahrestag und 29. Februar](https://apps.schimpf.es/grief-letter-journal/de/death-anniversary-date-calculator/index.md): Berechne den nächsten Todestag oder Geburtstag eines verstorbenen Menschen, zähle die Tage bis dahin und sieh, wie der 29. Februar behandelt wird.
-- [Brief an Verstorbene schreiben, Anregungen nach Beziehung](https://apps.schimpf.es/grief-letter-journal/de/unsent-letter-prompts-for-grief/index.md): Sanfte Schreibanregungen für einen ungesendeten Brief an Mutter, Vater, Partner, Kind, Geschwister, Freund oder Haustier, dazu Schritte für den Anfang.
+- [Todestag berechnen: Jahrestag, Tage und Schalttag-Regel](https://apps.schimpf.es/grief-letter-journal/de/death-anniversary-date-calculator/index.md): Finde den nächsten Todestag oder Geburtstag eines Verstorbenen, zähle die Tage und sieh die Regel für den 29. Februar. Passt zum Trauertagebuch.
+- [Abschiedsbrief Trauer: Anregungen für Briefe an Verstorbene](https://apps.schimpf.es/grief-letter-journal/de/unsent-letter-prompts-for-grief/index.md): Abschiedsbrief in der Trauer schreiben: Anregungen für einen Brief an Verstorbene wie Eltern, Partner, Kind, Geschwister, Freunde oder Haustier.
 
 ## Häufige Fragen
 
-### Was macht das Trauerbrief-Tagebuch?
+### Was kann Unsent: Abschiedsbrief Trauer?
 
-Du schreibst ungesendete Briefe an einen Menschen oder ein Haustier, das du verloren hast. Jeder Brief beginnt mit "Dear" und dem Namen, speichert sich beim Schreiben selbst und endet als Behalten, Versiegeln oder Loslassen. Dazu gibt es freiwillige Schreibanregungen, Erinnerungen an Geburts- und Todestage und ein Widget.
+Es ist ein privates Trauertagebuch für ungesendete Briefe an Mutter, Vater, Partner, Kind, Geschwister, Freunde oder dein Haustier. Jeder Brief beginnt mit „Dear“ und dem Namen, den du eingibst, speichert sich beim Tippen von selbst und endet als Keep, Seal oder Release.
 
-### Was macht die App nicht?
+### Verschickt die App meine Briefe irgendwohin?
 
-Sie hat kein Konto, keine Cloud-Synchronisierung, keine Werbung, kein Tracking und keine KI, auch keine Serien oder Zähler. Sie ersetzt keine professionelle Unterstützung.
+Nein. Die App hat keine Internetberechtigung, kein Konto und keine KI. Namen, Briefe und Fotos bleiben in einer verschlüsselten Datenbank auf deinem Handy.
 
-### Wo werden meine Briefe gespeichert?
+### Kann jemand, der mein Handy mitnutzt, meine Briefe an Verstorbene lesen?
 
-Nur auf deinem Handy, in einer verschlüsselten Datenbank. Die App hat keine Internetberechtigung und kann sie deshalb nirgendwohin senden. Du kannst ein verschlüsseltes Backup mit einer selbst gewählten Passphrase anlegen und auf einem neuen Handy wiederherstellen.
-
-### Können andere meine Briefe auf meinem Handy lesen?
-
-Du kannst eine App-Sperre mit Fingerabdruck, Gesicht oder Geräte-PIN einschalten. Solange sie aktiv ist, sind Screenshots und die Vorschau in der App-Übersicht blockiert. Erinnerungen zeigen nur "A moment for you", und das Widget zeigt nie Brieftext.
+Eine optionale App-Sperre fragt nach Fingerabdruck, Gesicht oder Geräte-PIN. Bei aktiver Sperre blendet die Vorschau in der App-Übersicht deine Briefe ab Android 13 aus, und das Widget zeigt nie Brieftext.
 
 ### Was ist kostenlos und was braucht einen Kauf?
 
-Eine Person, einfache Anregungen, Erinnerungen, App-Sperre sowie verschlüsseltes Backup und Wiederherstellung sind kostenlos. Mehr als eine Person, alle Anregungen und der PDF-Export brauchen einen einmaligen Kauf in der App. Es ist kein Abo.
+Eine Person, einfache Anregungen, Erinnerungen, App-Sperre sowie verschlüsseltes Backup und Wiederherstellung sind kostenlos. Ein einmaliger Kauf in der App fügt mehr als eine Person, alle Anregungen und den PDF-Export hinzu.
+
+### Was passiert mit meinen Briefen, wenn ich ein neues Handy bekomme?
+
+Erstelle ein verschlüsseltes Backup mit einer Passphrase von mindestens 8 Zeichen, bestimme, wo die Datei liegt, und stelle es auf dem neuen Handy wieder her. Eine vergessene Passphrase kann der Entwickler nicht wiederherstellen.
 
 ### Auf welchen Android-Versionen läuft die App?
 
-Ab Android 11.
+Ab Android 11. Die App und ihre Anregungen sind auf Englisch.

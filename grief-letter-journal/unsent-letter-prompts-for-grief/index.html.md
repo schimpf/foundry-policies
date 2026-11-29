@@ -1,14 +1,14 @@
-# Unsent Letter Prompts for Grief, by Relationship
+# Grief Letters: Unsent Letter Prompts by Relationship
 
-> Gentle prompts for an unsent letter to a parent, partner, child, sibling, friend or pet you lost, plus simple steps to start writing.
+> Write grief letters and unsent letters to a loved one who died. Prompts for a parent, partner, child, sibling, friend or pet, plus steps to start.
 
 - Web: https://apps.schimpf.es/grief-letter-journal/unsent-letter-prompts-for-grief/
-- App: Grief Letter Journal, https://apps.schimpf.es/grief-letter-journal/index.md
-An unsent letter is a letter you write to someone who has died, and do not send. It gives you a place to say what you did not get to say. There is no reader, so there is nothing to get wrong.
+- App: Unsent: Grief Letters, https://apps.schimpf.es/grief-letter-journal/index.md
+Grief letters are letters you write to someone who has died, and do not send. An unsent letter gives you a place to say what you did not get to say. There is no reader, so there is nothing to get wrong.
 
-This page gives a simple way to begin, then prompts for each kind of relationship.
+This page gives a simple way to begin, then prompts for each kind of relationship. They work for a letter to someone you lost, whether you write in a grief diary, on paper or in an app.
 
-## How to write an unsent letter
+## How to write an unsent letter to a loved one who died
 
 1. Pick a quiet time. A few minutes is enough. Stop when you want to.
 2. Start with "Dear" and their name. A first line makes the blank page easier.
@@ -19,7 +19,7 @@ This page gives a simple way to begin, then prompts for each kind of relationshi
 
 There is no right length. One line is a letter.
 
-## Prompts for any person
+## Prompts for a letter to someone you lost
 
 - What happened today that you wish you could tell them?
 - What do you wish you had said the last time you spoke?
@@ -52,9 +52,9 @@ There is no right length. One line is a letter.
 - When did they make you laugh the hardest?
 - What would you call to tell them first?
 
-## Prompts for a pet
+## Pet grief letter prompts
 
-The loss of a pet is a real loss. These prompts are written for animals.
+The loss of a pet is a real loss. A pet grief letter is written the same way as any other. These prompts are written for animals.
 
 - Which part of your daily routine still feels like theirs?
 - How did they greet you when you came home?
@@ -82,14 +82,14 @@ Releasing on paper might mean burning or burying the page. Do this only if it is
 
 Writing is not a replacement for professional support.
 
-## Using these prompts in Grief Letter Journal
+## Using these prompts in Grief Letter Journal, a private grief journal
 
-Grief Letter Journal is an Android app for unsent letters. Each letter opens with "Dear" and the person's name, and saves itself as you type.
+Grief Letter Journal is an Android app and private grief journal for unsent letters, including letters to the deceased. Each letter opens with "Dear" and the person's name, and saves itself as you type.
 
 - The prompts above are the ones in the app, sorted by the relationship you choose for the person.
 - Pets have their own set. The people prompts never show for a pet.
 - Prompts are optional. The editor is plain text.
-- Relation-specific prompts come first in the list.
+- Free prompts come first in the list, and prompts for one relation come before general ones.
 - 11 of the 20 prompts are included from the start. The other 9 are part of the one-time unlock, which is not a subscription.
 - Keep, Seal and Release are built in. Seal can be undone after you confirm. Release deletes the letter for good after you confirm.
 - The app has no account, no cloud and no internet permission. Your letters stay on your phone, in an encrypted database.

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy – Grief Letter Journal</title>
+<title>Privacy Policy - Unsent: Grief Letters</title>
 <style>
   body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; color: #1c2b28; background: #f7faf8; }
   h1 { font-size: 1.7rem; }
@@ -13,60 +13,65 @@
 <meta name="robots" content="noindex"><link rel="canonical" href="https://apps.schimpf.es/grief-letter-journal/privacy/"></head>
 <body>
 <h1>Privacy Policy</h1>
-<p><strong>App:</strong> Grief Letter Journal (es.schimpf.griefletterjournal)<br>
+<p><strong>App:</strong> Unsent: Grief Letters, also called Grief Letter Journal (es.schimpf.griefletterjournal)<br>
 <strong>Developer:</strong> Gerrit Schimpf<br>
 <strong>Contact:</strong> <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
-<strong>Effective:</strong> 2026-11-13</p>
+<strong>Effective:</strong> 2026-11-29</p>
 
 <h2>The short version</h2>
-<p>The developer does not collect, receive or see any of your data. Everything you write stays on your phone. The app has no internet permission, so it cannot send anything anywhere.</p>
+<p>The developer does not collect, receive or see any of your data. Your letters, people and photos stay on your phone. The app has no internet permission, so it cannot send them anywhere.</p>
 
 <h2>What the app stores on your phone</h2>
 <ul>
-  <li>The people you add: name, relation, and optional birthday and date of death.</li>
-  <li>Your letters, and whether each one is kept or sealed.</li>
-  <li>An optional photo per person. You pick it with the system photo picker; the app gets only the photo you choose, saves only the part inside the circle, and removes location and camera details.</li>
-  <li>Settings: app lock on or off, lock timeout, reminder time, and whether the purchase is unlocked.</li>
+  <li>The people you add: name, relation, and an optional birthday and date of death.</li>
+  <li>Your letters, and whether each one is kept or sealed. Released letters are deleted for good.</li>
+  <li>An optional photo per person. You pick it with the system photo picker, so the app gets only the photo you choose. The app saves only the part inside the circle and removes location and camera details by re-encoding it.</li>
+  <li>Settings: app lock on or off, lock timeout, reminder time, the person shown on the widget, whether the purchase is unlocked, and the date of your last backup.</li>
+  <li>For the rating request: how many letters you finished, on how many days, and when the rating sheet was last shown. These are counts and dates only, with no letter text.</li>
 </ul>
-<p>People, letters and photos are kept in an encrypted database (SQLCipher). Its key is protected by the Android Keystore. This data is excluded from Android cloud backup and device transfer.</p>
+<p>People, letters and photos are kept in an encrypted database (SQLCipher). Its key is protected by the Android Keystore. The app turns off Android cloud backup and device-to-device transfer for this data, so it is not copied to Google or to a new phone. Use the app's own encrypted backup to move it.</p>
 
 <h2>Network and third parties</h2>
 <ul>
-  <li>The app has no INTERNET permission and no analytics, advertising, crash reporting or tracking.</li>
-  <li>The one-time unlock is sold through Google Play. The Google Play Store app checks and processes the purchase, under Google's own privacy policy. The app only receives the result (unlocked or not) and keeps it on your phone. The developer receives no payment details from you.</li>
+  <li>The app has no INTERNET permission and no analytics, advertising, crash reporting or tracking code. It has no account.</li>
+  <li><strong>Purchases:</strong> the one-time purchase is sold through Google Play. The Google Play Store app handles the purchase and checks it, under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. The app receives only the result (purchased or not) and keeps it on your phone. The developer gets no payment details from you.</li>
+  <li><strong>Rating request:</strong> after you have finished a few letters, the app may ask the Google Play Store app to show its rating sheet, at most once every 60 days. Google Play shows and processes it. The app does not see what you answer, and it never sends letter content.</li>
+  <li><strong>More apps:</strong> a row in Settings opens the developer's website (apps.schimpf.es) in your browser when you tap it. The link carries a source tag so the website can tell the visit came from this app. Nothing else is sent. Your browser and that website are separate from the app.</li>
 </ul>
 
 <h2>Permissions</h2>
 <ul>
-  <li><strong>Notifications:</strong> for optional birthday and anniversary reminders, which are off by default. The text is neutral and contains no names or dates, and it is hidden on the lock screen.</li>
-  <li><strong>Biometrics:</strong> for the optional app lock. The fingerprint or face check is done by Android; the app never sees your biometric data.</li>
-  <li><strong>Google Play billing:</strong> to offer the one-time unlock.</li>
+  <li><strong>Notifications:</strong> for optional birthday and anniversary reminders, which are off by default. The text is neutral ("A moment for you"), contains no names or dates, and is hidden on the lock screen.</li>
+  <li><strong>Run at startup:</strong> lets Android restart the reminder schedule after you reboot your phone. It is added by the scheduling library the app uses.</li>
+  <li><strong>Biometrics:</strong> for the optional app lock. Android does the fingerprint or face check, or asks for your device PIN. The app never sees your biometric data.</li>
+  <li><strong>Google Play billing:</strong> to offer the one-time purchase.</li>
 </ul>
-<p>The app does not request storage, camera, location, contacts or microphone permissions.</p>
+<p>The app does not request storage, photo library, camera, location, contacts or microphone permissions.</p>
 
 <h2>Files you create</h2>
 <ul>
-  <li><strong>Backups:</strong> you can create a backup file protected with a passphrase you choose, and save it wherever you like using the system file picker. Without the passphrase the file cannot be opened, not even by the developer. Keep the passphrase safe: it cannot be recovered.</li>
-  <li><strong>PDF export:</strong> a PDF of your letters is saved where you choose. It is not encrypted. Anyone with the file can read it.</li>
+  <li><strong>Backups:</strong> you can create a backup file protected with a passphrase you choose, and save it wherever you like with the system file picker. Without the passphrase the file cannot be opened, not even by the developer. The passphrase cannot be recovered.</li>
+  <li><strong>PDF export (paid feature):</strong> a PDF of your letters is saved where you choose. It is not encrypted, so anyone with the file can read it.</li>
 </ul>
 <p>Once you save a file outside the app, it is under your control and no longer protected by the app.</p>
 
-<h2>Widget and screenshots</h2>
+<h2>App lock, widget and keyboard</h2>
 <ul>
-  <li>The home screen widget never shows letter text. With app lock on, it shows only a plain "Write" button. With app lock off, it can show a person's name and photo.</li>
-  <li>While app lock is on, screenshots and the recent-apps preview are blocked.</li>
+  <li>With app lock on, the app locks again after the time you set (immediately, 1 minute or 5 minutes in the background). On Android 13 and newer, the recent-apps preview hides your letters while app lock is on. Screenshots are not blocked.</li>
+  <li>The home screen widget never shows letter text. With app lock on, it shows only a plain "Write" button. With app lock off, it can show the name and photo of the person you wrote to most recently.</li>
+  <li>The letter editor asks your keyboard not to learn from what you type. Whether the keyboard follows this is up to the keyboard app.</li>
 </ul>
 
 <h2>Deleting your data</h2>
 <ul>
   <li>Release a letter to delete it permanently.</li>
-  <li>Delete a person to permanently remove that person, their letters and their photo.</li>
-  <li>Uninstalling the app removes all data stored by it. Backup and PDF files you saved yourself must be deleted by you.</li>
+  <li>Delete a person to remove that person, their letters and their photo permanently.</li>
+  <li>Uninstalling the app removes all data it stores. Backup and PDF files you saved yourself stay where you put them, and you must delete them yourself.</li>
 </ul>
-<p>Because the developer holds no copy of your data, there is nothing to request from or delete at the developer's side.</p>
+<p>The developer holds no copy of your data, so there is nothing to request from or delete on the developer's side.</p>
 
 <h2>Children</h2>
-<p>The app is not directed at children and collects no data from anyone.</p>
+<p>The app is not directed at children. It collects no data from anyone.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be published at this address with a new effective date.</p>
