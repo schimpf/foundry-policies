@@ -1,16 +1,16 @@
-# Time Blocking Templates and Repeating Blocks
+# Time Block Planner: Templates and Repeating Blocks
 
-> A table of reusable time block templates with lengths, and how daily, weekday and custom repeats work in the Time Blocking Android app.
+> Reusable time block templates with lengths, and how daily, weekday and custom repeats work in this time blocking planner for Android.
 
 - Web: https://apps.schimpf.es/time-blocking/time-blocking-templates-and-repeating-blocks/
-- App: Time Blocking: Day Planner, https://apps.schimpf.es/time-blocking/index.md
+- App: Time Blocking Planner, https://apps.schimpf.es/time-blocking/index.md
 ## Why reuse blocks
 
-Most days contain the same blocks: a planning slot, lunch, a daily review. Typing them again each day takes longer than the planning itself. Two features cover this: templates for blocks you add by hand, and repeating blocks for blocks that return on a schedule.
+Most days contain the same blocks: a planning slot, lunch, a daily review. Typing them again each day takes longer than the planning itself. Templates cover blocks you add by hand. Repeating blocks cover blocks that return on a schedule.
 
-This page lists template ideas with lengths and shows how each repeat option works in Time Blocking.
+This page lists time block templates with lengths and shows how each repeat option works in the Time Blocking planner.
 
-## Template ideas with lengths
+## Time block template ideas with lengths
 
 A template in the app holds a name, a duration and a color. It has no start time, so you choose the time when you add it.
 
@@ -26,7 +26,7 @@ A template in the app holds a name, a duration and a color. It has no start time
 
 The weekly total is the length times 5. For example, 45 minutes times 5 is 225 minutes, or 3h 45m.
 
-Use one color per kind of work. The palette has 12 colors: indigo, blue, cyan, teal, green, lime, amber, orange, coral, red, pink and purple.
+Use one color per kind of work to get a color coded planner with colored time blocks. The palette has 12 colors: indigo, blue, cyan, teal, green, lime, amber, orange, coral, red, pink and purple.
 
 ## Create and use a template
 
@@ -37,7 +37,7 @@ Use one color per kind of work. The palette has 12 colors: indigo, blue, cyan, t
 
 The app stores the duration, so a 45 minute Calls template always creates a 45 minute block.
 
-## Repeating blocks
+## Repeating blocks in your time block schedule
 
 A block can repeat. The Repeat field has four choices:
 

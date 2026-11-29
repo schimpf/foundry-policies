@@ -1,6 +1,6 @@
-# Time Blocking: Planificador
+# Time Blocks: Bloques de tiempo
 
-> Planificador diario con bloques de tiempo de colores en una línea de 24 horas, v
+> Bloques de tiempo y planificador de tiempo para planificar el día por horas
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/time-blocking/es/
@@ -13,19 +13,25 @@
 
 ## Acerca de la app
 
-Time Blocking es un planificador diario que muestra tus planes como bloques de colores en una línea de tiempo de 24 horas. Cada bloque tiene un título, una nota opcional, una hora de inicio, una hora de fin y uno de 12 colores.
+Time Blocking es un planificador de tiempo con bloques de colores. Ves tu día como bloques de tiempo en una línea de tiempo de 24 horas. Cada bloque tiene un título, una nota opcional, una hora de inicio, una hora de fin y uno de 12 colores.
 
-Tus planes se quedan en tu dispositivo. La app no tiene cuenta y no envía tus planes a ningún sitio. Requiere Android 8.0 o superior. Por ahora la app está en inglés.
+Tus planes se quedan en tu dispositivo. La app no tiene cuenta y no envía tus planes a ningún sitio. Requiere Android 8.0 o superior y, por ahora, está en inglés.
 
 ## Funciones
 
-### Planificar un día
+### Planificar el día con bloques de tiempo
 
-- Toca un hueco vacío de la línea de tiempo para crear un bloque. El inicio se ajusta a la media hora anterior y el bloque dura una hora. También puedes usar el botón más.
+- Toca un hueco vacío de la línea de tiempo de 24 horas para crear un bloque. El inicio se ajusta a la media hora anterior y el bloque dura una hora. También puedes usar el botón más.
 - Mantén pulsado un bloque y arrástralo para moverlo, o arrastra su borde inferior para cambiar la duración.
-- Los bloques se ajustan a tramos de 15 minutos, el bloque más corto dura 15 minutos y los bloques no salen del día.
+- Los bloques se ajustan a tramos de 15 minutos, el más corto dura 15 minutos y ninguno sale del día.
 - Los bloques que se solapan se dibujan uno al lado del otro.
-- Si borras un bloque por error, toca Deshacer.
+- Si borras un bloque por error, toca Undo.
+
+### Bloques de colores
+
+- Elige uno de 12 colores para cada bloque, o un color propio.
+- Con bloques de tiempo de colores ves de un vistazo el trabajo, las citas y los descansos.
+- Añade una nota a cualquier bloque.
 
 ### Bloques que se repiten
 
@@ -34,31 +40,29 @@ Tus planes se quedan en tu dispositivo. La app no tiene cuenta y no envía tus p
 
 ### Plantillas
 
-- Guarda un bloque como plantilla (nombre, duración y color).
-- Al añadir un bloque, la app ofrece un bloque en blanco o tus plantillas.
-- En la pantalla Plantillas puedes crearlas, editarlas y borrarlas.
+- Guarda un bloque como plantilla con nombre, duración y color.
+- Al añadir un bloque, eliges un bloque en blanco o una de tus plantillas.
+- En la pantalla Templates puedes crear, editar y borrar plantillas.
 
 ### Días y semanas
 
 - En el móvil, la lista de días muestra cada día con el número de bloques, el tiempo total, una franja de 24 horas y los tres primeros bloques.
-- Toca un día para abrir su línea de tiempo.
-- En tablets y plegables abiertos, la vista semanal muestra siete días en paralelo y puedes arrastrar un bloque a otro día.
+- Toca un día para abrir su planificador diario.
+- En tablets y plegables abiertos, la vista semanal muestra siete días en paralelo. Arrastra un bloque a otro día.
 
-### Acciones del día
+### Copiar y vaciar
 
 - Duplica un bloque en el mismo día o en otra fecha.
-- Duplica un día entero en otra fecha.
+- Duplica un día entero en otra fecha para reutilizar tus bloques de horario.
 - Vacía un día o salta a cualquier fecha.
 
-### Widget hoy
+### Widget de hoy
 
-- El widget de la pantalla de inicio lista tus bloques actuales y próximos.
-- Marca el bloque en curso con Ahora.
+- El widget de la pantalla de inicio lista tus bloques actuales y próximos de hoy.
+- El bloque en curso aparece marcado con Now.
 - Se actualiza cada 30 minutos y justo después de editar en la app.
 
 ### Ajustes
-
-Time Blocking es un planificador sencillo de bloques de tiempo para quien organiza su agenda día a día.
 
 - Elige el tema claro, oscuro o el del sistema.
 - Desde Android 12, la app puede usar los colores de tu fondo de pantalla.
@@ -69,35 +73,41 @@ Time Blocking es un planificador sencillo de bloques de tiempo para quien organi
 - [Day timeline](https://apps.schimpf.es/time-blocking/screen-1.png)
 - [Days list](https://apps.schimpf.es/time-blocking/screen-2.png)
 - [Block editor with repeat](https://apps.schimpf.es/time-blocking/screen-3.png)
-- [Settings](https://apps.schimpf.es/time-blocking/screen-4.png)
+- [Templates](https://apps.schimpf.es/time-blocking/screen-4.png)
+
+## Calculadoras
+
+- [¿Cuánto de mi día está planificado en bloques de tiempo?](https://apps.schimpf.es/time-blocking/es/day-time-block-hours-calculator/index.md): Bloques de tiempo: horas planificadas y libres del día
+- [¿Dónde queda mi bloque de tiempo después de arrastrarlo?](https://apps.schimpf.es/time-blocking/es/drag-and-drop-planner-snap-calculator/index.md): Mover un bloque de tiempo: calculadora del ajuste a 15 min
+- [¿Cuántas horas ocupará un bloque de tiempo repetido?](https://apps.schimpf.es/time-blocking/es/repeating-time-block-hours-calculator/index.md): Bloques de tiempo repetidos: calcula veces y horas
 
 ## Guías
 
-- [Time Blocking: cómo planificar tu día con bloques de tiempo](https://apps.schimpf.es/time-blocking/es/how-to-time-block-your-day/index.md): Pasos para organizar tu jornada con bloques de tiempo, un día de ejemplo con duraciones y las reglas de ajuste de la app Time Blocking.
-- [Plantillas y bloques que se repiten en Time Blocking](https://apps.schimpf.es/time-blocking/es/time-blocking-templates-and-repeating-blocks/index.md): Tabla de plantillas de bloques de tiempo con su duración y cómo funcionan las repeticiones diarias, de lunes a viernes y personalizadas en la app.
+- [Cómo planificar el día con bloques de tiempo: ejemplo](https://apps.schimpf.es/time-blocking/es/how-to-time-block-your-day/index.md): Pasos para planificar el día con bloques de tiempo, un ejemplo de agenda por horas con duraciones y cómo se ajustan los bloques a 15 minutos.
+- [Planificador de tiempo: plantillas y bloques repetidos](https://apps.schimpf.es/time-blocking/es/time-blocking-templates-and-repeating-blocks/index.md): Plantillas de bloques de tiempo con duración y cómo funcionan las repeticiones diarias, de lunes a viernes y por días elegidos en esta app.
 
 ## Preguntas frecuentes
 
-### ¿Qué hace Time Blocking?
+### ¿Qué hace este planificador de bloques de tiempo?
 
-Muestra tu día como bloques de colores en una línea de tiempo de 24 horas. Cada bloque tiene un título, una nota opcional, inicio, fin y uno de 12 colores. Incluye bloques que se repiten, plantillas, vista semanal para tablets y un widget de hoy.
+Muestra tu día como bloques de colores en una línea de tiempo de 24 horas. Cada bloque tiene un título, una nota opcional, un inicio, un fin y uno de 12 colores, y puedes repetir bloques, guardar plantillas y copiar un día entero.
 
-### ¿Qué no hace?
+### ¿Dónde se guardan mis planes y necesito una cuenta?
 
-No tiene recordatorios ni notificaciones, ni búsqueda, ni exportación, importación o sincronización. Una serie entera de bloques que se repiten no se puede mover a otro día.
+Tus planes se quedan en tu dispositivo, y la app no tiene cuenta, sincronización ni analítica. El único uso de red es la petición de valoración de Google Play, que gestiona Google Play.
 
-### ¿Dónde se guardan mis datos?
+### ¿Algo requiere una compra?
 
-Tus planes se quedan en tu dispositivo. La app no tiene cuenta, ni acceso a la red, ni analíticas. La copia de seguridad en la nube solo se usa si está cifrada de extremo a extremo.
+No. La app no tiene anuncios ni compras dentro de la app, y todas las funciones están disponibles desde el principio.
 
-### ¿Tengo que pagar por algo?
+### ¿Qué versiones de Android y qué dispositivos admite?
 
-No. La app no tiene anuncios, compras ni código de cobro.
+Requiere Android 8.0 o superior. Los móviles tienen una lista de días, las tablets y los plegables abiertos una vista semanal, y los colores del fondo de pantalla necesitan Android 12 o superior.
 
-### ¿Qué versiones de Android admite?
+### ¿Qué no hace la app?
 
-Android 8.0 o superior. Usar los colores de tu fondo de pantalla requiere Android 12 o superior.
+No tiene recordatorios ni notificaciones, ni búsqueda, ni exportación o importación. La copia de seguridad de Android solo se usa si está cifrada de extremo a extremo.
 
-### ¿En qué idiomas está la app?
+### ¿En qué idioma está la app?
 
-Por ahora la app está en inglés. Las horas siguen tu formato de 12 o 24 horas, y la semana empieza el primer día de tu región.
+Por ahora las pantallas están solo en inglés. Las horas siguen tu formato de 12 o 24 horas, y la semana empieza el primer día de tu región.
