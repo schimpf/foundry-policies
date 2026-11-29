@@ -1,9 +1,9 @@
 # Private PDF Reader: Open Password-Protected PDFs
 
-> Why a PDF asks for a password, which Android versions open it in a private PDF reader, what to do when it fails, and the two PDF passwords.
+> Why a PDF asks for a password, which Android versions open it in a private PDF reader scanner app, and the two PDF passwords.
 
 - Web: https://apps.schimpf.es/offline-pdf-reader-and-scanner/open-password-protected-pdf-on-android/
-- App: Schimpf: PDF Reader Scanner, https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md
+- App: PDF Reader & Scanner: Sign PDF, https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md
 You tap a PDF and it asks for a password, or it will not open at all. Whether a private PDF reader can open it depends on the password and on your Android version. This page covers both.
 
 ## Two kinds of PDF password
@@ -17,7 +17,7 @@ The PDF specification (ISO 32000-1:2008, section 7.6, and ISO 32000-2:2020 for P
 
 A reader asks you for a password only when the file has a user password. The sender chose it. Nobody can read it back from the file, and the app cannot recover a lost one.
 
-## Which Android versions can open them
+## Which Android versions open a password-protected PDF
 
 In Offline PDF reader and scanner, the answer depends on the system PDF engine:
 
@@ -80,4 +80,4 @@ No. It only opens the file so you can read it.
 
 ## Try it
 
-Offline PDF reader and scanner is a PDF reader scanner app on Google Play. Open a protected PDF and enter the password.
+Offline PDF reader and scanner is a private PDF reader scanner app. Open a protected PDF and enter the password.

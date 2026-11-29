@@ -1,17 +1,17 @@
-# Make a Scanned PDF Searchable on Android (Scan to PDF)
+# Searchable PDF on Android: Scan Documents to PDF
 
 > Why a scan has no searchable text, how OCR adds a text layer, and how a private PDF reader scanner app makes a searchable PDF on Android.
 
 - Web: https://apps.schimpf.es/offline-pdf-reader-and-scanner/make-scanned-pdf-searchable/
-- App: Schimpf: PDF Reader Scanner, https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md
-You scan documents to PDF, open the file, type a word into search and get "no matches". The page shows words, yet the file holds only a picture of them. This page explains why, how to check it, and how to get a searchable PDF on Android without uploading the file anywhere.
+- App: PDF Reader & Scanner: Sign PDF, https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md
+You scan documents to PDF, open the file, type a word into search and get "no matches". The page shows words, yet the file holds only a picture of them. This page explains why, how to check it, and how to get a searchable PDF on Android with a private document scanner that uploads nothing.
 
 ## Why a scanned PDF has no searchable text
 
 A PDF page can hold two kinds of content:
 
-- **Text objects.** Real characters with a font and a position. Search, copy and highlight all work on them.
-- **Images.** A photo of a page. You see words on the screen, and the file has no characters at all.
+- Text objects are real characters with a font and a position. Search, copy and highlight all work on them.
+- Images are a photo of a page. You see words on the screen, and the file has no characters at all.
 
 A camera scan produces only an image. A PDF exported from Word or a web page usually has real text. So search fails on scans and works on documents made on a computer.
 
@@ -35,9 +35,9 @@ Accuracy depends on the scan. Sharp, flat, well-lit pages with printed text give
 
 ## Document scanner to PDF with OCR: Offline PDF reader and scanner
 
-This PDF reader scanner app runs text recognition on your phone with the bundled Google ML Kit Latin model. Nothing is uploaded, and the app has no internet permission. Text recognition is a Pro feature (a one-time purchase).
+This PDF scanner app runs text recognition on your phone with the bundled Google ML Kit Latin model. Nothing is uploaded, and the app has no internet permission. Text recognition is a Pro feature (a one-time purchase).
 
-### Option 1: scan to PDF with automatic text recognition
+### Option 1: scan to PDF with a searchable PDF result
 
 1. Open **Settings** and check that **Make scans searchable** is on. It is on by default once Pro is unlocked.
 2. Tap **Scan document** on the home screen.
@@ -70,10 +70,10 @@ Long documents take longer, because every page is processed one at a time.
 
 ## Limits to know about
 
-- **Latin alphabet only.** English, German, Spanish and other languages written in Latin letters work. Cyrillic, Greek, Arabic, Chinese, Japanese and Korean are not supported.
-- **Pro only.** Reading, plain scanning and search in PDFs that already have text do not need Pro.
-- **Google Play services.** Scanning and Pro need them. Reading PDFs works without them.
-- **Check important numbers.** OCR can misread a 5 as a 6. Compare amounts, dates and IDs against the page.
+- Only the Latin alphabet works. English, German, Spanish and other languages written in Latin letters work. Cyrillic, Greek, Arabic, Chinese, Japanese and Korean are not supported.
+- Text recognition needs Pro. Reading, plain scanning and search in PDFs that already have text do not need Pro.
+- Scanning and Pro need Google Play services. Reading PDFs works without them.
+- OCR can misread a 5 as a 6. Compare amounts, dates and IDs against the page.
 
 ## After recognition: search and highlight
 
@@ -99,4 +99,4 @@ No. Recognition runs on the phone, and the app has no internet permission.
 
 ## Try it
 
-Offline PDF reader and scanner is a private document scanner and PDF reader on Google Play. Scan a page, wait for recognition to finish and search for a word on it.
+Offline PDF reader and scanner is a private document scanner and PDF reader scanner app. Scan a page, wait for recognition to finish and search for a word on it.

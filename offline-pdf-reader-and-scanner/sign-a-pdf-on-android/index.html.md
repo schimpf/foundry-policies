@@ -1,10 +1,10 @@
-# Scan and Sign a PDF on Android With Your Finger
+# Scan and Sign PDF on Android With Your Finger
 
-> Draw your signature once, sign a PDF on your phone, resize it and save a signed copy. Includes when a drawn signature is accepted.
+> Scan and sign a PDF on Android: draw your signature once, sign the PDF, resize it and save a copy. Includes when a drawn signature is accepted.
 
 - Web: https://apps.schimpf.es/offline-pdf-reader-and-scanner/sign-a-pdf-on-android/
-- App: Schimpf: PDF Reader Scanner, https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md
-Many forms still need a signature, and printing them is a detour. You can scan and sign a PDF on your phone: draw your signature on the screen and place it on the PDF. This page shows the steps and explains what a drawn signature is.
+- App: PDF Reader & Scanner: Sign PDF, https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md
+Many forms still need a signature, and printing them is a detour. You can scan and sign a PDF on your phone. Scan the paper to PDF, draw your signature on the screen and place it on the page. This page shows the steps and explains what a drawn signature is.
 
 ## What you need
 
@@ -22,7 +22,7 @@ Many forms still need a signature, and printing them is a detour. You can scan a
 
 The app keeps one signature. It is encrypted with a key from the Android Keystore that never leaves the phone, and it is excluded from backups. To change it, draw a new one. Signatures already placed in PDFs stay as they were.
 
-## Step 2: sign the PDF
+## Step 2: sign the PDF on your phone
 
 1. Open the PDF in the reader.
 2. Tap **Add signature** in the reader tools.
@@ -56,9 +56,9 @@ Both send a PDF. The signature is stored in the file as a standard PDF stamp ann
 
 It depends on the document and the country. This is general information, not legal advice.
 
-- **EU.** Regulation (EU) No 910/2014 (eIDAS), Article 25(1), says an electronic signature cannot be denied legal effect only because it is in electronic form. A drawn image is a simple electronic signature. Stronger kinds, such as a qualified electronic signature, need a certified provider and are not what this app creates.
-- **United States.** The ESIGN Act (15 U.S.C. § 7001, 2000) says a signature cannot be denied legal effect only because it is electronic. Some documents are excluded, such as wills and certain court or utility notices.
-- **Other countries and special forms.** Rules differ. Notary, property and government forms may require a handwritten signature or a certified electronic one.
+- In the EU, Regulation (EU) No 910/2014 (eIDAS), Article 25(1), says an electronic signature cannot be denied legal effect only because it is in electronic form. A drawn image is a simple electronic signature. Stronger kinds, such as a qualified electronic signature, need a certified provider and are not what this app creates.
+- In the United States, the ESIGN Act (15 U.S.C. § 7001, 2000) says a signature cannot be denied legal effect only because it is electronic. Some documents are excluded, such as wills and certain court or utility notices.
+- In other countries and for special forms, rules differ. Notary, property and government forms may require a handwritten signature or a certified electronic one.
 
 If the other side asks for a particular kind of signature, ask them before you sign.
 
@@ -80,9 +80,9 @@ No. The app has no internet permission. Only a file you share or export leaves t
 
 No. Signatures are drawn only.
 
-### Can I scan and sign a PDF from paper?
+### Can I scan documents to PDF and sign them?
 
-Yes. Scan the paper to PDF with the app, save it, then open it and add your signature. Placing a signature needs no text layer. Highlighting text does.
+Yes. Scan the paper to PDF with the document scanner, save it, then open it and add your signature. Placing a signature needs no text layer. Highlighting text does.
 
 ### Does it work without Google Play services?
 
@@ -90,4 +90,4 @@ Reading works. Pro cannot be bought without them.
 
 ## Try it
 
-Offline PDF reader and scanner is a private PDF reader scanner app on Google Play. Draw your signature once, then place it on a PDF.
+Offline PDF reader and scanner is a private PDF reader scanner app to scan and sign PDF files on your phone. Draw your signature once, then place it on a PDF.

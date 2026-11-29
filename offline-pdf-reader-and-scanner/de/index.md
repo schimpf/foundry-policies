@@ -1,4 +1,4 @@
-# Schimpf: PDF Leser Scanner
+# PDF Leser Scanner
 
 > PDF Leser Scanner: Dokumente scannen, PDF unterschreiben, alles auf dem Handy
 
@@ -17,11 +17,11 @@ Dieser PDF Leser Scanner liest, scannt und unterschreibt PDFs direkt auf dem Han
 
 PDFs lesen - PDF über die Dateiauswahl oder „Öffnen mit“ öffnen. Zugriff auf alle Dateien braucht die App nicht. - In voller Breite scrollen, auf Handy und Tablet, und an der zuletzt gelesenen Seite weitermachen. - Das Inhaltsverzeichnis nutzen, wenn das PDF eines hat. - Text in PDFs mit Textebene durchsuchen. - Nachtseiten kehren die Seitenfarben zum Lesen im Dunkeln um. - Passwortgeschützte PDFs ab Android 15 öffnen. - Die Liste der zuletzt geöffneten Dateien jederzeit löschen.
 
-Dokumente scannen und als PDF speichern Mit Scan startet der Dokumentenscanner von Google ML Kit. Er erkennt die Seitenränder und schneidet zu. Dokumente scannen geht ohne Limit und ohne Wasserzeichen, und jedes PDF Scannen landet in deiner Bibliothek. - Jeden Scan als PDF in einer privaten Bibliothek auf dem Handy speichern. - Scans durchsuchen, sortieren und umbenennen, mit Vorschaubild der ersten Seite. - Seiten eines gespeicherten Scans hinzufügen oder löschen. - In einen beliebigen Ordner exportieren oder das PDF teilen.
+Dokumente scannen und als PDF speichern Mit Scan startet der Dokumentenscanner von Google ML Kit. Er erkennt die Seitenränder und schneidet zu. Dokumente scannen geht ohne Limit und ohne Wasserzeichen, und jedes gescannte PDF landet in deiner Bibliothek. - Jeden Scan als PDF in einer privaten Bibliothek auf dem Handy speichern. - Scans durchsuchen, sortieren und umbenennen, mit Vorschaubild der ersten Seite. - Seiten eines gespeicherten Scans hinzufügen oder löschen. - In einen beliebigen Ordner exportieren oder das PDF teilen.
 
-Pro - PDF durchsuchbar machen. Die Texterkennung (lateinisches Alphabet) läuft nach jedem Scan auf dem Handy, auch bei PDFs, die nur aus Bildern bestehen. - PDF Text markieren mit normalen PDF-Markierungen, die auch andere Reader anzeigen. - PDF unterschreiben mit einer Unterschrift, die du einmal zeichnest und dann auf der Seite platzierst und in der Größe anpasst. - Änderungen landen als Kopie in deiner Bibliothek. Die Originaldatei bleibt unverändert.
+Pro - PDF durchsuchbar machen. Die Texterkennung (lateinisches Alphabet) läuft nach jedem Scan auf dem Handy, auch bei PDFs, die nur aus Bildern bestehen. - PDF Text markieren mit normalen PDF-Markierungen, die auch andere Reader anzeigen. - PDF unterschreiben mit einer Unterschrift, die du einmal zeichnest und dann auf der Seite platzierst und in der Größe anpasst. - Änderungen landen als Kopie in deiner Bibliothek. Die Originaldatei bleibt unverändert. Pro kaufst du in Google Play. Lesen, Scannen, Exportieren und Teilen gehen auch ohne Pro.
 
-Ein Dokumentenscanner und PDF Leser Scanner ohne Cloud Die Bibliothek ist vom Android-Backup ausgeschlossen. Deine Unterschrift ist mit einem Schlüssel verschlüsselt, der das Handy nie verlässt. Nichts wird hochgeladen.
+Privater PDF Leser Scanner ohne Cloud Die Bibliothek ist vom Android-Backup ausgeschlossen. Deine Unterschrift ist mit einem Schlüssel verschlüsselt, der das Handy nie verlässt. Nichts wird hochgeladen.
 
 Widget für den Startbildschirm Zeigt deine letzten drei Scans oder geöffneten PDFs und hat einen Scan-Button.
 
@@ -38,32 +38,32 @@ Scannen und der Pro-Kauf brauchen die Google Play-Dienste. PDFs lesen geht auch 
 
 ## Ratgeber
 
-- [PDF durchsuchbar machen: Scan per Android-App mit OCR](https://apps.schimpf.es/offline-pdf-reader-and-scanner/de/make-scanned-pdf-searchable/index.md): Warum ein Scan keinen durchsuchbaren Text hat, wie OCR eine Textebene ergänzt und wie du mit dem PDF Leser Scanner ein PDF durchsuchbar machst.
-- [Passwortgeschütztes PDF auf Android öffnen, privat](https://apps.schimpf.es/offline-pdf-reader-and-scanner/de/open-password-protected-pdf-on-android/index.md): Warum ein PDF ein Passwort verlangt, ab welcher Android-Version ein privater PDF Leser es öffnet, was bei Fehlern hilft und welche Passwörter es gibt.
-- [PDF unterschreiben auf Android: Scannen und mit dem Finger](https://apps.schimpf.es/offline-pdf-reader-and-scanner/de/sign-a-pdf-on-android/index.md): Zeichne deine Unterschrift einmal, unterschreibe ein PDF auf dem Handy, passe die Größe an und speichere eine Kopie. Mit Hinweisen, wann sie gilt.
+- [PDF durchsuchbar machen: Dokumente scannen mit OCR](https://apps.schimpf.es/offline-pdf-reader-and-scanner/de/make-scanned-pdf-searchable/index.md): Warum ein gescanntes PDF keinen Text hat und wie der PDF Leser Scanner offline per Texterkennung ein durchsuchbares PDF auf Android erstellt.
+- [PDF mit Passwort öffnen auf Android: PDF Leser Scanner](https://apps.schimpf.es/offline-pdf-reader-and-scanner/de/open-password-protected-pdf-on-android/index.md): Warum ein PDF ein Passwort verlangt, ab welcher Android-Version der PDF Leser Scanner passwortgeschützte PDFs öffnet, und die zwei Passwörter.
+- [PDF unterschreiben am Handy: Dokumente scannen und signieren](https://apps.schimpf.es/offline-pdf-reader-and-scanner/de/sign-a-pdf-on-android/index.md): PDF unterschreiben und Dokumente scannen: Unterschrift einmal zeichnen, auf der Seite platzieren, Größe anpassen und als Kopie speichern.
 
 ## Häufige Fragen
 
-### Funktioniert die App ohne Internet?
+### Wo bleiben meine Dateien in diesem PDF Leser Scanner?
 
-Ja. Die App hat keine Internetberechtigung, deshalb laufen Lesen, Dokumente scannen, Texterkennung, Markieren und Unterschreiben auf deinem Handy. Eine Datei verlässt das Handy nur, wenn du sie teilst oder exportierst.
+Auf deinem Handy. Die App hat keine Internetberechtigung, kein Konto und keine Werbung, ein Dokument verlässt das Handy also nur, wenn du es teilst oder exportierst. Die Bibliothek ist vom Android-Backup ausgeschlossen.
 
-### Wo werden meine Dateien und Scans gespeichert?
+### Kann ich Dokumente scannen und als PDF speichern, und gibt es ein Limit?
 
-Scans und bearbeitete Kopien liegen in einer privaten Bibliothek in der App. Die Bibliothek ist vom Android-Backup ausgeschlossen, und nichts wird hochgeladen.
+Ja. Der Dokumentenscanner von Google ML Kit erkennt die Seitenränder und speichert jeden Scan als PDF in deiner privaten Bibliothek. Es gibt kein Scan-Limit und kein Wasserzeichen.
 
-### Was ist kostenlos und was braucht Pro?
+### Was ist kostenlos und was braucht einen Kauf?
 
-PDFs lesen, Suche in PDFs mit Text, Scannen ohne Limit und Wasserzeichen, Export und Teilen sind kostenlos. Pro ist ein einmaliger Kauf über Google Play und bringt durchsuchbare Scans (OCR), Textmarkierungen und gezeichnete Unterschriften.
+Lesen, Suche in PDFs mit Text, Scannen, Exportieren und Teilen sind kostenlos. Pro ist ein einmaliger Kauf in Google Play für PDF durchsuchbar machen (Texterkennung), Text markieren und PDF unterschreiben.
 
-### Kann die App passwortgeschützte PDFs öffnen?
+### Kann ich ein PDF scannen und unterschreiben, und ändert sich mein Original?
 
-Ja, ab Android 15. Auf älteren Versionen zeigt die App eine Meldung, dass das Gerät sie nicht öffnen kann.
+Ja. Du zeichnest eine Unterschrift, platzierst sie auf der Seite und passt die Größe an. Die App speichert das Ergebnis als Kopie in deiner Bibliothek und ändert das Original nie. Getippte Unterschriften gibt es nicht.
 
-### Ändert die App mein Original-PDF?
+### Was kann die App nicht?
 
-Nein. Markierungen, Unterschriften und die Texterkennung bei einem importierten PDF werden als Kopie in deiner Bibliothek gespeichert.
+Sie erkennt keinen Text in nicht lateinischer Schrift wie Kyrillisch oder Arabisch und führt keine Seiten zusammen, teilt, dreht oder sortiert sie nicht. Sie exportiert nur PDF.
 
-### Welche Android-Versionen und Geräte werden unterstützt?
+### Welche Android-Versionen und Geräte braucht die App?
 
-Android 8.0 (API 26) oder neuer, auf Handys und Tablets. Scannen und der Pro-Kauf brauchen die Google-Play-Dienste. PDFs lesen geht auch ohne sie.
+Android 8.0 oder neuer. Passwortgeschützte PDFs öffnen sich ab Android 15. Scannen und der Pro-Kauf brauchen die Google-Play-Dienste, PDFs lesen geht auch ohne sie.

@@ -27,13 +27,13 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Numeric IBS Symptom Scorer](https://apps.schimpf.es/numeric-ibs-symptom-scorer/index.md): Rate IBS symptoms 0-10, log bowel movements and food, spot possible triggers.
 - [Okey Score Counter: 101 Okey](https://apps.schimpf.es/okey-score-counter/index.md): Score 101 Okey and Okey: penalties, history, player stats and a widget.
 - [Paint Calc: Room Paint Amount](https://apps.schimpf.es/offline-paint-coverage-calc/index.md): Work out how much paint a room needs, with coats, doors and waste
+- [PDF Reader & Scanner: Sign PDF](https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md): Private PDF reader scanner: scan and sign PDF, files stay on your phone
 - [Pipe Sizing: IPC & UPC Water](https://apps.schimpf.es/offline-plumbing-pipe-sizing/index.md): Size water supply pipe from WSFU or GPM with velocity and friction loss
 - [Pizza Calc: Dough Calculator](https://apps.schimpf.es/pizza-calc/index.md): Pizza dough in grams: 16 styles, yeast for any schedule, preferments.
 - [Plumber Invoice & Quote Maker](https://apps.schimpf.es/offline-plumber-invoice-app/index.md): Plumbing quotes, signatures, invoices and payments for plumbers
 - [Pool Chem Log: Water Tests](https://apps.schimpf.es/offline-pool-chemistry-log/index.md): Log pool and spa water tests and get FC/CYA dosing for chlorine, pH and more.
 - [Purpose Planner: Retirement](https://apps.schimpf.es/retirement-purpose-planner/index.md): Plan your week in retirement: routines, projects, volunteering and check-ins.
 - [Schimpf: Minijob Calculator](https://apps.schimpf.es/offline-german-minijob-calculator/index.md): Minijob calculator: hours log, employer cost and how much you can still earn
-- [Schimpf: PDF Reader Scanner](https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md): Private PDF reader scanner: scan and sign PDF, files stay on your phone
 - [Sourdough Hydration Journal](https://apps.schimpf.es/sourdough-hydration-journal/index.md): Baker's percentages, starter feeding log and bake journal for home sourdough.
 - [Spain Mortgage Calculator](https://apps.schimpf.es/morgage-calc/index.md): Spain mortgage calculator for Euríbor mortgage payments, costs and taxes
 - [Steak Doneness Chart & Timer](https://apps.schimpf.es/offline-steak-doneness-chart/index.md): Pull temps for steak, pork, chicken, lamb and fish, with a rest and flip timer.
@@ -101,6 +101,9 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [How Much Paint Do I Need for a Room? Formula and Example](https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-do-i-need-for-a-room/index.md): Paint Calc: Room Paint Amount, Work out the paint for any room: wall area, doors and windows, coats, waste and texture, with a worked example in gallons and a small calculator.
 - [How Much Paint for a 12x12 Room? Gallons by Room Size](https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-for-a-12x12-room/index.md): Paint Calc: Room Paint Amount, A 12x12 room with 8 ft walls needs about 2 gallons and 1 quart for two coats. Table of paint by room size, with the numbers behind it.
 - [Paint Coverage Converter: sq ft per Gallon to m² per Liter](https://apps.schimpf.es/offline-paint-coverage-calc/paint-coverage-sq-ft-per-gallon-to-m2-per-liter/index.md): Paint Calc: Room Paint Amount, Convert paint coverage between sq ft per US gallon and m² per liter, with a table, the formula and a worked example for a room.
+- [Searchable PDF on Android: Scan Documents to PDF](https://apps.schimpf.es/offline-pdf-reader-and-scanner/make-scanned-pdf-searchable/index.md): PDF Reader & Scanner: Sign PDF, Why a scan has no searchable text, how OCR adds a text layer, and how a private PDF reader scanner app makes a searchable PDF on Android.
+- [Private PDF Reader: Open Password-Protected PDFs](https://apps.schimpf.es/offline-pdf-reader-and-scanner/open-password-protected-pdf-on-android/index.md): PDF Reader & Scanner: Sign PDF, Why a PDF asks for a password, which Android versions open it in a private PDF reader scanner app, and the two PDF passwords.
+- [Scan and Sign PDF on Android With Your Finger](https://apps.schimpf.es/offline-pdf-reader-and-scanner/sign-a-pdf-on-android/index.md): PDF Reader & Scanner: Sign PDF, Scan and sign a PDF on Android: draw your signature once, sign the PDF, resize it and save a copy. Includes when a drawn signature is accepted.
 - [Copper and PEX Pipe Size Chart by GPM and Velocity](https://apps.schimpf.es/offline-plumbing-pipe-sizing/copper-and-pex-pipe-size-chart-gpm/index.md): Pipe Sizing: IPC & UPC Water, Maximum GPM for copper Type L and PEX pipe from 1/2 to 4 inch at 5 and 8 fps, with inside diameters and a worked sizing example.
 - [Hazen-Williams Friction Loss Formula With Example](https://apps.schimpf.es/offline-plumbing-pipe-sizing/hazen-williams-friction-loss-formula/index.md): Pipe Sizing: IPC & UPC Water, The Hazen-Williams formula in psi per 100 ft for water pipe, C values for copper and PEX, and a worked example with velocity.
 - [WSFU to GPM Conversion Chart (Hunter Curve)](https://apps.schimpf.es/offline-plumbing-pipe-sizing/wsfu-to-gpm-conversion-chart/index.md): Pipe Sizing: IPC & UPC Water, Convert water supply fixture units to gallons per minute with the Hunter curve. Flush tank and flushometer values, plus a worked example.
@@ -115,9 +118,6 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Retirement Weekly Schedule Template With Example](https://apps.schimpf.es/retirement-purpose-planner/retirement-weekly-schedule-template/index.md): Purpose Planner: Retirement, A sample weekly schedule for the first months of retirement, with hours per category and how to adapt it to your own week.
 - [Minijob Employer Cost Table and Calculator 2026](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-employer-cost-table/index.md): Schimpf: Minijob Calculator, Minijob employer cost on 603 euro: pension, health, tax, U1, U2 and levies for commercial and household employers, with worked examples.
 - [Minijob Maximum Hours Calculator 2026 and 2027](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-max-hours-per-month/index.md): Schimpf: Minijob Calculator, Minijob maximum hours per month at your wage: formula, worked example and table for the 2026 limit of 603 euro and 2027, plus the yearly limit.
-- [Make a Scanned PDF Searchable on Android (Scan to PDF)](https://apps.schimpf.es/offline-pdf-reader-and-scanner/make-scanned-pdf-searchable/index.md): Schimpf: PDF Reader Scanner, Why a scan has no searchable text, how OCR adds a text layer, and how a private PDF reader scanner app makes a searchable PDF on Android.
-- [Private PDF Reader: Open Password-Protected PDFs](https://apps.schimpf.es/offline-pdf-reader-and-scanner/open-password-protected-pdf-on-android/index.md): Schimpf: PDF Reader Scanner, Why a PDF asks for a password, which Android versions open it in a private PDF reader, what to do when it fails, and the two PDF passwords.
-- [Scan and Sign a PDF on Android With Your Finger](https://apps.schimpf.es/offline-pdf-reader-and-scanner/sign-a-pdf-on-android/index.md): Schimpf: PDF Reader Scanner, Draw your signature once, sign a PDF on your phone, resize it and save a signed copy. Includes when a drawn signature is accepted.
 - [How to Scale a Sourdough Recipe With Baker's Percentages](https://apps.schimpf.es/sourdough-hydration-journal/scale-sourdough-recipe-bakers-percentage/index.md): Sourdough Hydration Journal, Scale a sourdough recipe to a target dough or flour weight. One factor, a worked example, and why hydration stays the same.
 - [Sourdough Starter Feeding Ratio Chart (1:1:1, 1:2:2, 1:5:5)](https://apps.schimpf.es/sourdough-hydration-journal/sourdough-feeding-ratio-chart/index.md): Sourdough Hydration Journal, Chart of starter, flour and water weights for 1:1:1, 1:2:2 and 1:5:5 feedings, with a worked example and the hydration formula.
 - [Sourdough True Hydration Calculator With Starter](https://apps.schimpf.es/sourdough-hydration-journal/true-hydration-calculator/index.md): Sourdough Hydration Journal, Work out sourdough hydration including the flour and water inside your starter. Formula, worked example and a small calculator.
@@ -2044,6 +2044,78 @@ Android 10 or newer. It has a two-pane layout on tablets and foldables.
 
 ---
 
+# PDF Reader & Scanner: Sign PDF
+
+> Private PDF reader scanner: scan and sign PDF, files stay on your phone
+
+- Android app, Gerrit Schimpf
+- Web: https://apps.schimpf.es/offline-pdf-reader-and-scanner/
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.offlinepdfreaderandscanner&hl=en
+- Privacy policy: https://apps.schimpf.es/offline-pdf-reader-and-scanner/privacy/
+- Productivity
+- Contact: apps@schimpf.es
+- DE: https://apps.schimpf.es/offline-pdf-reader-and-scanner/de/index.md
+- ES: https://apps.schimpf.es/offline-pdf-reader-and-scanner/es/index.md
+
+## About
+
+This PDF reader scanner app keeps your files on your phone. It has no internet permission, no account and no analytics, so a document leaves the phone only when you share or export it yourself.
+
+Read PDFs - Open a PDF from the file picker or with "Open with". The app needs no access to all your files. - Scroll at full width on phones and tablets and pick up at the last page you read. - Use the table of contents when the PDF has one. - Search text in PDFs that have a text layer. - Turn on night pages to invert page colors for reading in the dark. - Open password-protected PDFs on Android 15 and newer. - Clear the recent files list whenever you want.
+
+Scan documents to PDF Tap Scan and the Google ML Kit document scanner finds the page edges and crops them. As a document scanner to PDF it has no scan limit and adds no watermark. - Save each scan as a PDF in a private library on your phone. - Search, sort and rename scans, with a thumbnail of the first page. - Add or delete pages in a saved scan. - Export to any folder or share the PDF.
+
+Pro - Searchable PDF. Text recognition (Latin alphabet) runs on your phone after each scan and also works on PDFs that only contain images. - Highlight text with standard PDF highlights that other readers show too. - Sign PDF files with a signature you draw once, then place and resize on the page. You can scan and sign PDF documents in the same app. - Edits are saved as a copy in your library. The original file stays untouched. You buy Pro in Google Play. Reading, scanning, export and sharing work without it.
+
+A private PDF reader and private document scanner The library is excluded from Android backup. Your signature is encrypted with a key that never leaves the phone. Nothing is uploaded.
+
+Home screen widget Shows your last three scans or opened PDFs and has a Scan button.
+
+Available in English, German and Spanish.
+
+Scanning and the Pro purchase need Google Play services. Reading PDFs works without them.
+
+## Screenshots
+
+- [Pro features](https://apps.schimpf.es/offline-pdf-reader-and-scanner/screen-1.png)
+- [Night pages](https://apps.schimpf.es/offline-pdf-reader-and-scanner/screen-2.png)
+- [Private by design](https://apps.schimpf.es/offline-pdf-reader-and-scanner/screen-3.png)
+- [Library](https://apps.schimpf.es/offline-pdf-reader-and-scanner/screen-4.png)
+
+## Guides
+
+- [Searchable PDF on Android: Scan Documents to PDF](https://apps.schimpf.es/offline-pdf-reader-and-scanner/make-scanned-pdf-searchable/index.md): Why a scan has no searchable text, how OCR adds a text layer, and how a private PDF reader scanner app makes a searchable PDF on Android.
+- [Private PDF Reader: Open Password-Protected PDFs](https://apps.schimpf.es/offline-pdf-reader-and-scanner/open-password-protected-pdf-on-android/index.md): Why a PDF asks for a password, which Android versions open it in a private PDF reader scanner app, and the two PDF passwords.
+- [Scan and Sign PDF on Android With Your Finger](https://apps.schimpf.es/offline-pdf-reader-and-scanner/sign-a-pdf-on-android/index.md): Scan and sign a PDF on Android: draw your signature once, sign the PDF, resize it and save a copy. Includes when a drawn signature is accepted.
+
+## Questions and answers
+
+### Where do my files stay in this PDF reader scanner?
+
+On your phone. The app has no internet permission, no account and no ads, so a document leaves the phone only when you share or export it. The library is excluded from Android backup.
+
+### Can I scan documents to PDF, and is there a limit?
+
+Yes. The Google ML Kit document scanner finds the page edges and saves each scan as a PDF in your private library. There is no scan limit and no watermark.
+
+### What is free and what needs a purchase?
+
+Reading, search in PDFs with text, scanning, export and sharing are free. Pro is a one-time purchase in Google Play for searchable PDF (text recognition), highlighting text and signing PDF files.
+
+### Can I scan and sign a PDF, and is my original changed?
+
+Yes. You draw one signature, then place and resize it on the page. The app saves the result as a copy in your library and never changes the original. Typed signatures are not supported.
+
+### What does it not do?
+
+It does not read non-Latin text such as Cyrillic or Arabic, and it does not merge, split, rotate or reorder pages. It exports PDF only.
+
+### Which Android versions and devices does it need?
+
+Android 8.0 or newer. Password-protected PDFs open on Android 15 and newer. Scanning and the Pro purchase need Google Play services, while reading PDFs works without them.
+
+---
+
 # Pipe Sizing: IPC & UPC Water
 
 > Size water supply pipe from WSFU or GPM with velocity and friction loss
@@ -2600,78 +2672,6 @@ It tracks one job only and warns about several Minijobs and the Midijob range wi
 ### Is anything paid, and which Android versions work?
 
 Nothing in the app needs a purchase, and it has no ads. It runs on Android 10 or newer, on phones and tablets, in German and English.
-
----
-
-# Schimpf: PDF Reader Scanner
-
-> Private PDF reader scanner: scan and sign PDF, files stay on your phone
-
-- Android app, Gerrit Schimpf
-- Web: https://apps.schimpf.es/offline-pdf-reader-and-scanner/
-- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.offlinepdfreaderandscanner&hl=en
-- Privacy policy: https://apps.schimpf.es/offline-pdf-reader-and-scanner/privacy/
-- Productivity
-- Contact: apps@schimpf.es
-- DE: https://apps.schimpf.es/offline-pdf-reader-and-scanner/de/index.md
-- ES: https://apps.schimpf.es/offline-pdf-reader-and-scanner/es/index.md
-
-## About
-
-This PDF reader scanner app keeps your files on your phone. It has no internet permission, no account and no analytics, so a document leaves the phone only when you share or export it yourself.
-
-Read PDFs - Open a PDF from the file picker or with "Open with". The app needs no access to all your files. - Scroll at full width on phones and tablets and pick up at the last page you read. - Use the table of contents when the PDF has one. - Search text in PDFs that have a text layer. - Turn on night pages to invert page colors for reading in the dark. - Open password-protected PDFs on Android 15 and newer. - Clear the recent files list whenever you want.
-
-Scan documents to PDF Tap Scan and the Google ML Kit document scanner finds the page edges and crops them. As a document scanner to PDF it has no scan limit and adds no watermark. - Save each scan as a PDF in a private library on your phone. - Search, sort and rename scans, with a thumbnail of the first page. - Add or delete pages in a saved scan. - Export to any folder or share the PDF.
-
-Pro - Searchable PDF. Text recognition (Latin alphabet) runs on your phone after each scan and also works on PDFs that only contain images. - Highlight text with standard PDF highlights that other readers show too. - Sign PDF files with a signature you draw once, then place and resize on the page. You can scan and sign PDF documents in the same app. - Edits are saved as a copy in your library. The original file stays untouched.
-
-A private PDF reader and private document scanner The library is excluded from Android backup. Your signature is encrypted with a key that never leaves the phone. Nothing is uploaded.
-
-Home screen widget Shows your last three scans or opened PDFs and has a Scan button.
-
-Available in English, German and Spanish.
-
-Scanning and the Pro purchase need Google Play services. Reading PDFs works without them.
-
-## Screenshots
-
-- [Pro features](https://apps.schimpf.es/offline-pdf-reader-and-scanner/screen-1.png)
-- [Night pages](https://apps.schimpf.es/offline-pdf-reader-and-scanner/screen-2.png)
-- [Private by design](https://apps.schimpf.es/offline-pdf-reader-and-scanner/screen-3.png)
-- [Library](https://apps.schimpf.es/offline-pdf-reader-and-scanner/screen-4.png)
-
-## Guides
-
-- [Make a Scanned PDF Searchable on Android (Scan to PDF)](https://apps.schimpf.es/offline-pdf-reader-and-scanner/make-scanned-pdf-searchable/index.md): Why a scan has no searchable text, how OCR adds a text layer, and how a private PDF reader scanner app makes a searchable PDF on Android.
-- [Private PDF Reader: Open Password-Protected PDFs](https://apps.schimpf.es/offline-pdf-reader-and-scanner/open-password-protected-pdf-on-android/index.md): Why a PDF asks for a password, which Android versions open it in a private PDF reader, what to do when it fails, and the two PDF passwords.
-- [Scan and Sign a PDF on Android With Your Finger](https://apps.schimpf.es/offline-pdf-reader-and-scanner/sign-a-pdf-on-android/index.md): Draw your signature once, sign a PDF on your phone, resize it and save a signed copy. Includes when a drawn signature is accepted.
-
-## Questions and answers
-
-### Does the app work without internet?
-
-Yes. The app has no internet permission, so reading, scanning, text recognition, highlighting and signing all run on your phone. A file leaves the phone only when you share or export it.
-
-### Where are my files and scans stored?
-
-Scans and edited copies are saved in a private library inside the app. The library is excluded from Android backup and nothing is uploaded.
-
-### What is free and what needs Pro?
-
-Reading, search in PDFs with text, scanning without limit or watermark, export and share are free. Pro is a one-time purchase through Google Play and adds searchable scans (OCR), text highlights and drawn signatures.
-
-### Can it open password-protected PDFs?
-
-Yes, on Android 15 and newer. On older versions the app shows a message that the device cannot open them.
-
-### Does it change my original PDF?
-
-No. Highlights, signatures and text recognition on an imported PDF are saved as a copy in your library.
-
-### Which Android versions and devices does it need?
-
-Android 8.0 (API 26) or newer, on phones and tablets. Scanning and buying Pro need Google Play services. Reading PDFs works without them.
 
 ---
 
