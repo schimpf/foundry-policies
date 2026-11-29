@@ -15,23 +15,62 @@
 
 Numeric IBS Symptom Scorer ist ein privates Tagebuch für Menschen mit Reizdarmsyndrom oder Verdacht darauf, die ihre Beschwerden mit klaren Zahlen festhalten möchten, für sich selbst oder für die Ärztin oder den Arzt.
 
-Genaue Zahlen statt Schieberegler Bewerte Bauchschmerzen, Blähbauch, Blähungen, Krämpfe und Übelkeit von 0 bis 10, indem du eine Zahl antippst oder eintippst. Füge bis zu fünf eigene Symptome hinzu. Erfasse beliebig viele Einträge pro Tag, jeweils mit optionaler Notiz. Was du nicht bemerkt hast, bleibt einfach unbewertet.
+## Funktionen
 
-Ein richtiges Stuhlgang-Protokoll Halte jeden Stuhlgang mit Bristol-Stuhltyp (gezeichnete Symbole und Text), Dringlichkeit von 0 bis 10, vollständiger oder unvollständiger Entleerung, optionalem Hinweis auf Blut oder Schleim und einer Notiz fest.
+### Genaue zahlen statt schieberegler
 
-Essensprotokoll mit Tags Notiere, was du gegessen hast, und vergib eigene, wiederverwendbare Tags wie Milchprodukte, Zwiebel oder Kaffee.
+- Bewerte Bauchschmerzen, Blähbauch, Blähungen, Krämpfe und Übelkeit von 0 bis 10, indem du eine Zahl antippst oder eintippst.
+- Füge bis zu fünf eigene Symptome hinzu.
+- Erfasse beliebig viele Einträge pro Tag, jeweils mit optionaler Notiz.
+- Was du nicht bemerkt hast, bleibt unbewertet.
 
-Tagesansicht und Diagramme Sieh den ganzen Tag in zeitlicher Reihenfolge und bearbeite oder lösche jeden Eintrag. Diagramme zeigen Tagesdurchschnitt und Maximum je Symptom, Stuhlgänge pro Tag und die Verteilung der Bristol-Typen über 7, 30 oder 90 Tage oder den gesamten Zeitraum, ohne Begrenzung des Verlaufs. Zu jedem Diagramm gibt es eine Zusammenfassung in Textform.
+### Ein richtiges stuhlgang-protokoll
 
-Widget und Erinnerung Das Startbildschirm-Widget zeigt die neuesten Werte des Tages und die Anzahl der Stuhlgänge, mit Schnellerfassungs-Buttons. Eine optionale tägliche Erinnerung hilft dir, dranzubleiben.
+- Halte jeden Stuhlgang mit Bristol-Stuhltyp fest (gezeichnete Symbole und Text).
+- Bewerte die Dringlichkeit von 0 bis 10 und markiere vollständige oder unvollständige Entleerung.
+- Ergänze einen optionalen Hinweis auf Blut oder Schleim und eine Notiz.
 
-Privat von Grund auf Kein Konto, keine Cloud, keine Werbung, keine Analyse-Tools. Die App hat keine Internetberechtigung. Dein Tagebuch liegt in einer verschlüsselten Datenbank auf deinem Smartphone. Eine optionale App-Sperre nutzt Fingerabdruck, Gesicht, Displaysperre oder eine App-PIN, und solange sie an ist, sind Screenshots der App blockiert.
+### Essensprotokoll mit tags
 
-Pro als einmaliger Kauf • Auslöser-Bericht: dein durchschnittlicher Wert einige Stunden nach jedem Essens-Tag im Vergleich zu deinem üblichen Niveau, mit der Anzahl der zugrunde liegenden Mahlzeiten. • Export als PDF-Bericht für die Arztpraxis oder als CSV-Dateien für einen beliebigen Zeitraum. • Verschlüsselte, passwortgeschützte Sicherung und Wiederherstellung, gespeichert wo du willst. Erfassen, Diagramme, Widget, Erinnerung und App-Sperre bleiben kostenlos.
+- Notiere, was du gegessen hast.
+- Vergib eigene, wiederverwendbare Tags wie Milchprodukte, Zwiebel oder Kaffee.
 
-Helles und dunkles Design, Layouts für Smartphone und Tablet und volle Screenreader-Unterstützung. Die App ist derzeit nur auf Englisch verfügbar.
+### Tagesansicht und diagramme
 
-Diese App ist kein medizinischer Rat und stellt keine Diagnosen. Angezeigte Zusammenhänge mit Lebensmitteln sind nur mögliche Zusammenhänge. Sprich mit deiner Ärztin oder deinem Arzt über deine Beschwerden.
+- Sieh den ganzen Tag in zeitlicher Reihenfolge und bearbeite oder lösche jeden Eintrag.
+- Diagramme zeigen Tagesdurchschnitt und Maximum je Symptom, Stuhlgänge pro Tag und die Verteilung der Bristol-Typen.
+- Wähle 7, 30 oder 90 Tage oder den gesamten Zeitraum, ohne Begrenzung des Verlaufs.
+- Zu jedem Diagramm gibt es eine Zusammenfassung in Textform.
+
+### Widget und erinnerung
+
+- Das Startbildschirm-Widget zeigt die neuesten Werte des Tages und die Anzahl der Stuhlgänge.
+- Schnellerfassungs-Buttons sind direkt im Widget.
+- Eine optionale tägliche Erinnerung hilft dir, dranzubleiben.
+
+### Privat von grund auf
+
+- Kein Konto, keine Cloud, keine Werbung, keine Analyse-Tools.
+- Die App hat keine Internetberechtigung.
+- Dein Tagebuch liegt in einer verschlüsselten Datenbank auf deinem Smartphone.
+- Eine optionale App-Sperre nutzt Fingerabdruck, Gesicht, Displaysperre oder eine App-PIN.
+- Solange die Sperre an ist, bleibt die App in der Ansicht der zuletzt verwendeten Apps verborgen.
+
+### Pro als einmaliger kauf
+
+- Auslöser-Bericht mit deinem durchschnittlichen Wert einige Stunden nach jedem Essens-Tag, im Vergleich zu deinem üblichen Niveau, und der Anzahl der zugrunde liegenden Mahlzeiten.
+- Export als PDF-Bericht für die Arztpraxis oder als CSV-Dateien für einen beliebigen Zeitraum.
+- Verschlüsselte, passwortgeschützte Sicherung und Wiederherstellung, gespeichert wo du willst.
+- Erfassen, Diagramme, Widget, Erinnerung und App-Sperre bleiben kostenlos.
+
+### Wissenswertes
+
+- Helles und dunkles Design.
+- Layouts für Smartphone und Tablet.
+- Volle Screenreader-Unterstützung.
+- Die App ist derzeit nur auf Englisch verfügbar.
+- Diese App ist kein medizinischer Rat und stellt keine Diagnosen.
+- Angezeigte Zusammenhänge mit Lebensmitteln sind nur mögliche Zusammenhänge. Sprich mit deiner Ärztin oder deinem Arzt über deine Beschwerden.
 
 ## Screenshots
 
