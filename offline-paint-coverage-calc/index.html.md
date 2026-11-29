@@ -15,23 +15,58 @@
 
 This paint coverage calculator works out how much paint a room needs and rounds the answer up to sizes the store sells. It runs on your device with no account, so you can use it on site, in the shop or in a basement with no signal.
 
-Enter the room, pick the coats, and the paint calculator shows the amount for walls, ceiling, trim and primer. Use it as a room paint calculator for one bedroom or for a whole house, and see how much paint you need before you go to the store.
+Enter the room, pick the coats, and the paint calculator shows the amount for walls, ceiling, trim and primer. Use it as a room paint calculator for one bedroom or for a whole house, and see how much paint you need before you go to the store. Results are estimates, so check the coverage printed on your paint can and use the app as a guide for how much to buy.
 
-Room sizes - Quick mode: enter length, width and height and the wall area is calculated for you. - Per-wall mode: add walls one by one for odd-shaped rooms, stairwells and attic rooms. - Subtract doors and windows with standard sizes (3 x 7 ft door, 3 x 4 ft window) or your own sizes.
+## Features
 
-Surfaces and coats - Walls, ceiling, trim and primer, each with its own switch, 1 to 4 coats and its own coverage. - Type the coverage printed on the can, in sq ft per gallon or m2 per liter. The default is 350 sq ft per gallon. - Smooth, light or heavy texture adds 0, 10 or 20 percent more paint. - Waste slider from 0 to 25 percent, set to 10 percent at the start.
+### Room sizes
 
-Gallons of paint calculator and metric tins - Imperial results in gallons and quarts. When three quarts would cost more than a gallon, the result shows the gallon. - Metric results in 5 L, 2.5 L, 1 L and 0.5 L tins. - The paint quantity calculator shows the total and the amount for each surface. - Units follow your device region and can be changed in settings.
+- Quick mode takes length, width and height and calculates the wall area for you.
+- Per-wall mode lets you add walls one by one for odd-shaped rooms, stairwells and attic rooms.
+- Subtract doors and windows with standard sizes (3 x 7 ft door, 3 x 4 ft window) or your own sizes.
 
-Save and share - Save as many rooms as you like. - Share a room result as plain text with any app. - A home screen widget shows the paint for the last room or project you opened.
+### Surfaces and coats
 
-Pro (one in-app purchase) The room calculator, saving, sharing and the widget need no purchase. These features need the Pro purchase through Google Play: - Projects: group rooms and get totals per surface and per paint. Paint is pooled by product, so you can buy fewer cans than room by room. - Cost estimate: save your paint prices per can size and see the cost of each project in the currency you choose. - PDF quotes: business name, client, rooms, paint amounts, paint cost and an optional labor line. Share the PDF from your phone. - Share whole projects as text.
+- Walls, ceiling, trim and primer each have their own switch, 1 to 4 coats and their own coverage.
+- Type the coverage printed on the can, in sq ft per gallon or m2 per liter. The default is 350 sq ft per gallon.
 
-Phones and tablets - Two-pane layout on tablets and foldables. - Light and dark theme follow your system setting. - Screen reader labels on controls and large touch targets.
+### Texture and waste
 
-Your data stays on your device The app does not request the internet permission. Rooms, projects and client names are stored only on this device and are excluded from cloud backup. The only connection is Google Play, for the Pro purchase.
+- Smooth, light or heavy texture adds 0, 10 or 20 percent more paint.
+- The waste slider goes from 0 to 25 percent and starts at 10 percent.
 
-Results are estimates. Check the coverage printed on your paint can, and use this paint coverage calculator as a guide for how much to buy.
+### Gallons of paint calculator and metric tins
+
+- Imperial results show gallons and quarts. When three quarts would cost more than a gallon, the result shows the gallon.
+- Metric results show 5 L, 2.5 L, 1 L and 0.5 L tins.
+- The paint quantity calculator shows the total and the amount for each surface.
+- Units follow your device region and can be changed in settings.
+
+### Save and share
+
+- Save as many rooms as you like.
+- Share a room result as plain text with any app.
+- A home screen widget shows the paint for the last room or project you opened.
+
+### Pro (ONE IN-APP PURCHASE)
+
+- The room calculator, saving, sharing and the widget need no purchase. The features below need the Pro purchase through Google Play.
+- Projects group rooms and give totals per surface and per paint. Paint is pooled by product, so you can buy fewer cans than room by room.
+- Cost estimate saves your paint prices per can size and shows the cost of each project in the currency you choose.
+- PDF quotes include business name, client, rooms, paint amounts, paint cost and an optional labor line. Share the PDF from your phone.
+- Share whole projects as text.
+
+### Phones and tablets
+
+- Two-pane layout on tablets and foldables.
+- Light and dark theme follow your system setting.
+- Screen reader labels on controls and large touch targets.
+
+### Your data stays on your device
+
+- The app does not request the internet permission.
+- Rooms, projects and client names are stored only on this device and are excluded from cloud backup.
+- The only connection is Google Play, for the Pro purchase.
 
 ## Screenshots
 

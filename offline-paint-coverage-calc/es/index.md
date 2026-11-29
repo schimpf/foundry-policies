@@ -15,23 +15,58 @@
 
 Esta app sirve para calcular litros de pintura y redondea el resultado a botes que se venden en la tienda. Funciona en tu dispositivo, sin cuenta ni inicio de sesión, así que puedes usarla en la obra, en la tienda o en un sótano sin cobertura.
 
-Para calcular pintura para una habitación, escribe las medidas, elige las manos y la app calcula la cantidad de pintura de paredes, techo, rodapiés e imprimación. Sirve para un dormitorio o para una casa entera, y te dice cuánta pintura necesitas antes de ir a comprar.
+Para calcular pintura para una habitación, escribe las medidas, elige las manos y la app calcula la cantidad de pintura de paredes, techo, rodapiés e imprimación. Sirve para un dormitorio o para una casa entera, y te dice cuánta pintura necesitas antes de ir a comprar. Los resultados son estimaciones. Comprueba el rendimiento indicado en el bote de pintura y usa la app como guía para saber cuántos litros de pintura comprar.
 
-Medidas de la habitación - Modo rápido: escribe largo, ancho y alto y la superficie de las paredes se calcula sola. - Modo por paredes: añade las paredes una a una en habitaciones irregulares, huecos de escalera y buhardillas. - Descuenta puertas y ventanas con medidas estándar (puerta de 0,9 x 2,1 m, ventana de 1,0 x 1,2 m) o con las tuyas.
+## Funciones
 
-Superficies y manos - Paredes, techo, rodapiés e imprimación, cada uno con su interruptor, de 1 a 4 manos y su propio rendimiento. - Escribe el rendimiento que indica el bote, en m2 por litro o en sq ft por galón. Al empezar son 10 m2 por litro. - Textura lisa, ligera o fuerte: añade un 0, 10 o 20 por ciento más de pintura. - Control de desperdicio de 0 a 25 por ciento, con un 10 por ciento al empezar.
+### Medidas de la habitación
 
-Litros y botes - La calculadora de litros de pintura da el total y el desglose de cada superficie. - Los botes son de 5 L, 2,5 L, 1 L y 0,5 L. En unidades imperiales la app usa galones y cuartos. - Si tres cuartos costarían más que un galón, el resultado muestra el galón. - Cambia entre unidades métricas e imperiales en los ajustes.
+- El modo rápido pide largo, ancho y alto, y la superficie de las paredes se calcula sola.
+- El modo por paredes te deja añadir las paredes una a una en habitaciones irregulares, huecos de escalera y buhardillas.
+- Descuenta puertas y ventanas con medidas estándar (puerta de 0,9 x 2,1 m, ventana de 1,0 x 1,2 m) o con las tuyas.
 
-Guardar y compartir - Guarda tantas habitaciones como quieras. - Comparte el resultado de una habitación como texto con cualquier app. - Un widget en la pantalla de inicio muestra la pintura de la última habitación o proyecto que abriste.
+### Superficies y manos
 
-Pro (una compra integrada) La calculadora de una habitación, el guardado, el uso compartido y el widget no necesitan compra. Estas funciones necesitan la compra Pro a través de Google Play: - Proyectos: agrupa habitaciones para calcular la cantidad de pintura de toda la obra, con totales por superficie y por pintura. La app agrupa la pintura por producto, así que puedes comprar menos botes que habitación por habitación. - Estimación de coste: guarda los precios de tu pintura por tamaño de bote y consulta el coste de cada proyecto en la moneda que elijas. - Presupuestos en PDF: nombre de tu empresa, cliente, habitaciones, cantidades de pintura, coste de la pintura y una línea opcional de mano de obra. Comparte el PDF desde el móvil. - Comparte proyectos completos como texto.
+- Paredes, techo, rodapiés e imprimación tienen cada uno su interruptor, de 1 a 4 manos y su propio rendimiento.
+- Escribe el rendimiento que indica el bote, en m2 por litro o en sq ft por galón. Al empezar son 10 m2 por litro.
 
-Para móviles y tablets - Diseño de dos paneles en tablets y plegables. - El tema claro y oscuro sigue el ajuste del sistema. - Etiquetas para lectores de pantalla y zonas táctiles grandes.
+### Textura y desperdicio
 
-Tus datos se quedan en tu dispositivo La app no solicita el permiso de internet. Las habitaciones, proyectos y nombres de clientes se guardan solo en este dispositivo y quedan fuera de la copia de seguridad en la nube. La única conexión es con Google Play, para la compra Pro.
+- Una textura lisa, ligera o fuerte añade un 0, 10 o 20 por ciento más de pintura.
+- El control de desperdicio va de 0 a 25 por ciento y empieza en 10 por ciento.
 
-Los resultados son estimaciones. Comprueba el rendimiento indicado en el bote de pintura y usa la app como guía para saber cuántos litros de pintura comprar.
+### Litros de pintura y botes
+
+- La calculadora de litros de pintura da el total y el desglose de cada superficie.
+- Los botes son de 5 L, 2,5 L, 1 L y 0,5 L. En unidades imperiales la app usa galones y cuartos.
+- Si tres cuartos costarían más que un galón, el resultado muestra el galón.
+- Cambia entre unidades métricas e imperiales en los ajustes.
+
+### Guardar y compartir
+
+- Guarda tantas habitaciones como quieras.
+- Comparte el resultado de una habitación como texto con cualquier app.
+- Un widget en la pantalla de inicio muestra la pintura de la última habitación o proyecto que abriste.
+
+### Pro (UNA COMPRA INTEGRADA)
+
+- La calculadora de una habitación, el guardado, el uso compartido y el widget no necesitan compra. Las funciones siguientes necesitan la compra Pro a través de Google Play.
+- Los proyectos agrupan habitaciones para calcular la cantidad de pintura de toda la obra, con totales por superficie y por pintura. La app agrupa la pintura por producto, así que puedes comprar menos botes que habitación por habitación.
+- La estimación de coste guarda los precios de tu pintura por tamaño de bote y muestra el coste de cada proyecto en la moneda que elijas.
+- Los presupuestos en PDF incluyen el nombre de tu empresa, cliente, habitaciones, cantidades de pintura, coste de la pintura y una línea opcional de mano de obra. Comparte el PDF desde el móvil.
+- Comparte proyectos completos como texto.
+
+### Para móviles y tablets
+
+- Diseño de dos paneles en tablets y plegables.
+- El tema claro y oscuro sigue el ajuste del sistema.
+- Etiquetas para lectores de pantalla y zonas táctiles grandes.
+
+### Tus datos se quedan en tu dispositivo
+
+- La app no solicita el permiso de internet.
+- Las habitaciones, proyectos y nombres de clientes se guardan solo en este dispositivo y quedan fuera de la copia de seguridad en la nube.
+- La única conexión es con Google Play, para la compra Pro.
 
 ## Capturas
 
