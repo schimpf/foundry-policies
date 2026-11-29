@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MySQL Pocket - Privacy Policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1b1d26; background: #f1f2f7; margin: 0; padding: 24px 16px; }
+  main { max-width: 720px; margin: 0 auto; background: #fff; padding: 24px 28px; border-radius: 16px; }
+  h1 { font-size: 1.7rem; margin-top: 0; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #e0e2ea; }
+  a { color: #2f6fe0; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #111318; color: #f1f2f7; }
+    main { background: #1c1f27; }
+    th, td { border-bottom-color: #313541; }
+    a { color: #8db4ff; }
+  }
+</style>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://apps.schimpf.es/mysql-pocket/privacy/"></head>
+<body>
+<main>
+<h1>MySQL Pocket - Privacy Policy</h1>
+<p>Effective: November 29, 2026<br>
+App: MySQL Pocket (package <code>es.schimpf.mysqlpocket</code>) for Android<br>
+Developer: Gerrit Schimpf<br>
+Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>
+
+<h2>Summary</h2>
+<ul>
+  <li>The developer collects no personal data. The app has no account, no backend, no analytics, no crash reporting and no advertising.</li>
+  <li>The app connects only to the database and SSH servers you enter. Nothing it reads from them is sent to the developer.</li>
+  <li>Passwords and SSH keys stay on your device, encrypted with the Android Keystore.</li>
+</ul>
+
+<h2>What the app does with the network</h2>
+<p>MySQL Pocket opens direct connections from your device to the MySQL or MariaDB servers, and the SSH and jump hosts, that you configure. It sends your SQL statements and login details to those servers, and shows what they return. The developer runs no server in between and sees none of this traffic.</p>
+<p>Whether a connection is encrypted depends on your settings. You can use TLS 1.2 or 1.3, an SSH tunnel, or both. If you choose "Off" for TLS and no tunnel, passwords and data travel unencrypted, and the app warns you about this in the connection editor. Plain HTTP traffic is disabled in the app.</p>
+
+<h2>Permissions</h2>
+<table>
+  <tr><th>Permission</th><th>Why</th></tr>
+  <tr><td>Internet</td><td>Connect to your database and SSH servers.</td></tr>
+  <tr><td>Network state</td><td>Let background widget refreshes run only while the device has a network connection.</td></tr>
+  <tr><td>Local network (Android 17 and later)</td><td>Reach servers on your own network, for example 192.168.x.x. The app asks for it at launch.</td></tr>
+  <tr><td>Notifications</td><td>Show a threshold alert when a widget value crosses a limit you set. Alerts require the Pro purchase.</td></tr>
+  <tr><td>Biometrics</td><td>Optional app lock and per-connection lock with fingerprint, face or screen lock. The app receives only the result (success or failure) from Android, never your biometric data.</td></tr>
+  <tr><td>Google Play Billing</td><td>Buy and verify the one-time Pro purchase.</td></tr>
+</table>
+<p>The app does not request location, contacts, camera, microphone, photos or files. The file pickers for export, import and CSV use the Android system dialog, so the app sees only the one file you choose.</p>
+
+<h2>What is stored on your device</h2>
+<ul>
+  <li>Connection settings: name, host, port, user name, default database, TLS and SSH options, and SSH host key fingerprints.</li>
+  <li>Passwords, SSH passwords, SSH private keys and key passphrases. These are encrypted with a key held in the Android Keystore. The database stores only a reference to them.</li>
+  <li>Your saved queries, reports, dashboards, widget settings and alert rules.</li>
+  <li>Query history: the last 200 queries, if you leave "Save query history" on. You can turn it off or clear it in Settings.</li>
+  <li>Widget cache: the last result of each widget query, up to 50 rows and 20 columns. It can contain data from your database, so widget values are visible on your home screen even when the app lock is on. Deleting the widget or the connection removes the cache.</li>
+  <li>App settings and counters: lock and history settings, the Pro purchase status, and the counters used to decide when to ask for a Play rating (successful query runs, days of use, time of the last request).</li>
+</ul>
+<p>Query results are held in memory while you view them. None of this data is uploaded by the app. Android backup and device-to-device transfer are turned off for the app, so Google Drive backups do not include it.</p>
+
+<h2>Export, import and CSV</h2>
+<p>Export writes your connections, saved queries and dashboards to a file in a location you pick. The file is encrypted with a passphrase you choose (AES-256-GCM, with a key derived using Argon2id or PBKDF2). Passwords and keys are included only if you tick that option. "Export CSV" in the query screen writes the current result set as a plain, unencrypted CSV file to the location you pick. After that, the file is yours to protect.</p>
+
+<h2>Third parties</h2>
+<ul>
+  <li><strong>Google Play.</strong> The Pro purchase runs through Google Play Billing. Google handles payment and purchase data under its own privacy policy. The app receives only the purchase status. The app also uses Google's In-App Review API to ask for a rating. Google shows and processes that dialog. The app sends no user data to it.</li>
+  <li><strong>Developer website.</strong> "More apps" in Settings opens https://apps.schimpf.es in your browser. The link carries fixed campaign tags (utm_source=mysql-pocket) and nothing about you. Like any website visit, the site can see your IP address and browser details. This happens only if you tap the entry.</li>
+</ul>
+<p>The app contains no advertising or analytics code and shares no data with data brokers.</p>
+
+<h2>Retention and deletion</h2>
+<p>All data lives on your device. You can delete a connection (this removes its stored secrets), clear the query history, remove a widget, or uninstall the app, which deletes everything the app stored. The developer holds no copy, so there is nothing to request from the developer. Files you exported stay where you saved them until you delete them.</p>
+
+<h2>Children</h2>
+<p>MySQL Pocket is a tool for developers and database administrators. It is not directed at children, and the developer knowingly collects no data from anyone.</p>
+
+<h2>Your rights</h2>
+<p>Because the developer collects no personal data through the app, there is no stored data to access, correct or erase on the developer's side. If you live in the EU or UK and have a privacy question, write to <a href="mailto:apps@schimpf.es">apps@schimpf.es</a>.</p>
+
+<h2>Changes</h2>
+<p>If the app starts handling data differently, this page is updated before the change ships, and the effective date at the top changes.</p>
+
+<h2>Contact</h2>
+<p>Gerrit Schimpf, <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>
+</main>
+</body>
+</html>
