@@ -1,10 +1,10 @@
-# Open a Password-Protected PDF on Android
+# Private PDF Reader: Open Password-Protected PDFs
 
-> Why a PDF asks for a password, which Android versions can open it, what to do when it fails, and the difference between the two PDF passwords.
+> Why a PDF asks for a password, which Android versions open it in a private PDF reader, what to do when it fails, and the two PDF passwords.
 
 - Web: https://apps.schimpf.es/offline-pdf-reader-and-scanner/open-password-protected-pdf-on-android/
-- App: PDF Reader & Scanner, https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md
-You tap a PDF and it asks for a password, or it will not open at all. Whether you can open it depends on the password and on your Android version. This page covers both.
+- App: Schimpf: PDF Reader Scanner, https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md
+You tap a PDF and it asks for a password, or it will not open at all. Whether a private PDF reader can open it depends on the password and on your Android version. This page covers both.
 
 ## Two kinds of PDF password
 
@@ -26,7 +26,7 @@ In Offline PDF reader and scanner, the answer depends on the system PDF engine:
 | Android 15 (API 35) and newer | Opens after you enter the password |
 | Android 14 (API 34) and older | Not supported. The app shows a message. |
 
-On older versions the app tells you "Password PDFs need Android 15" and explains that the device cannot open them. It does not guess or try to work around it.
+On older versions the app shows "Password PDFs need Android 15" and explains that the device cannot open them.
 
 ## How to open one on Android 15 or newer
 
@@ -80,4 +80,4 @@ No. It only opens the file so you can read it.
 
 ## Try it
 
-Offline PDF reader and scanner is on Google Play. Open a protected PDF and enter the password.
+Offline PDF reader and scanner is a PDF reader scanner app on Google Play. Open a protected PDF and enter the password.

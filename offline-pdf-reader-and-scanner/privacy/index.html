@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy policy – PDF Reader &amp; Scanner</title>
+<title>Privacy policy – Schimpf: PDF Reader Scanner</title>
 <style>
   body { margin: 0; background: #F9F9FF; color: #1A1C20; font: 16px/1.6 "Roboto", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
   main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
@@ -20,9 +20,9 @@
 <body>
 <main>
   <h1>Privacy policy</h1>
-  <p class="meta">PDF Reader &amp; Scanner (Android, package es.schimpf.offlinepdfreaderandscanner)<br>
+  <p class="meta">Schimpf: PDF Reader Scanner (Android, package es.schimpf.offlinepdfreaderandscanner)<br>
   Developer: Gerrit Schimpf · Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
-  Effective date: 8 November 2026</p>
+  Effective date: 29 November 2026 (2026-11-29)</p>
 
   <div class="summary">
     <ul>
@@ -41,7 +41,8 @@
     <li><strong>Recent files:</strong> for PDFs you open from elsewhere, the app remembers a reference to the file (a content URI), its name, a thumbnail, the last page you read and when you opened it. It keeps at most 50 entries. The original file is only read, never changed.</li>
     <li><strong>Signature:</strong> if you draw one (Pro), it is stored encrypted (AES-256-GCM) with a key held in the Android Keystore, which cannot be exported from the device.</li>
     <li><strong>Settings:</strong> text recognition on or off, night pages, sort order.</li>
-    <li><strong>Pro status:</strong> whether Pro is unlocked, a one-way hash of the Google Play purchase token and the time it was last checked.</li>
+    <li><strong>Rating request counters:</strong> how many times you saved a scan or opened a PDF, on how many days, and when the app last asked for a rating.</li>
+    <li><strong>Pro status:</strong> whether Pro is unlocked, a one-way hash of the Google Play purchase token and the time it was last checked. A device unlocked with a reviewer code keeps a local flag for that.</li>
   </ul>
   <p>App data is excluded from Android backup and device-to-device transfer, so it is not copied to Google Drive or a new phone.</p>
   <p>If you add the app's home screen widget, it shows the names of your three most recent documents on your home screen.</p>
@@ -52,6 +53,7 @@
     <li><strong>No storage or "all files" permission.</strong> The app only sees files you pick in the Android file picker or open with "Open with".</li>
     <li><strong>No camera permission.</strong> The camera is used by the Google document scanner (see section 3), not by the app.</li>
     <li><strong>Google Play billing:</strong> needed to buy Pro.</li>
+    <li><strong>"More apps" in Settings</strong> opens the developer's website (apps.schimpf.es) in your browser, only when you tap it. The browser, not the app, connects to the site.</li>
   </ul>
 
   <h2>3. Google services the app uses</h2>
@@ -59,6 +61,7 @@
     <li><strong>Document scanner (Google ML Kit, part of Google Play services):</strong> when you tap Scan, Google Play services opens the camera, detects page edges and hands the result to the app as a PDF. The scanner runs in Google Play services on your device, not in this app.</li>
     <li><strong>Text recognition (Google ML Kit, bundled model, Pro):</strong> runs inside the app on your device. Because the app has no internet permission, page images and recognized text cannot be sent anywhere by the app.</li>
     <li><strong>Google Play Billing:</strong> if you buy Pro, the purchase is handled by Google Play. The app checks the purchase signature on the device; there is no developer server.</li>
+    <li><strong>Google Play In-App Review:</strong> after a few successful uses, the app may ask Google Play to show its rating dialog, at most once every 60 days. Google Play shows and handles the dialog. The app learns nothing about your rating.</li>
   </ul>
   <p>Google Play services and the Google Play Store are separate apps with their own network access. Their handling of data is covered by Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
 

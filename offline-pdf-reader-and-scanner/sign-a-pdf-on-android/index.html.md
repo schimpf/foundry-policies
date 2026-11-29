@@ -1,10 +1,10 @@
-# How to Sign a PDF on Android With Your Finger
+# Scan and Sign a PDF on Android With Your Finger
 
-> Draw your signature on your phone, place it on a PDF, resize it and save a signed copy. Includes a short note on when a drawn signature is accepted.
+> Draw your signature once, sign a PDF on your phone, resize it and save a signed copy. Includes when a drawn signature is accepted.
 
 - Web: https://apps.schimpf.es/offline-pdf-reader-and-scanner/sign-a-pdf-on-android/
-- App: PDF Reader & Scanner, https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md
-Many forms still need a signature, and printing them is a detour. You can draw your signature on the phone screen and place it on the PDF. This page shows the steps and explains what a drawn signature is.
+- App: Schimpf: PDF Reader Scanner, https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md
+Many forms still need a signature, and printing them is a detour. You can scan and sign a PDF on your phone: draw your signature on the screen and place it on the PDF. This page shows the steps and explains what a drawn signature is.
 
 ## What you need
 
@@ -22,7 +22,7 @@ Many forms still need a signature, and printing them is a detour. You can draw y
 
 The app keeps one signature. It is encrypted with a key from the Android Keystore that never leaves the phone, and it is excluded from backups. To change it, draw a new one. Signatures already placed in PDFs stay as they were.
 
-## Step 2: place it on the PDF
+## Step 2: sign the PDF
 
 1. Open the PDF in the reader.
 2. Tap **Add signature** in the reader tools.
@@ -80,9 +80,9 @@ No. The app has no internet permission. Only a file you share or export leaves t
 
 No. Signatures are drawn only.
 
-### Can I sign a scan?
+### Can I scan and sign a PDF from paper?
 
-Yes. Scan the paper with the app, save it, then open it and add your signature. Placing a signature needs no text layer. Highlighting text does.
+Yes. Scan the paper to PDF with the app, save it, then open it and add your signature. Placing a signature needs no text layer. Highlighting text does.
 
 ### Does it work without Google Play services?
 
@@ -90,4 +90,4 @@ Reading works. Pro cannot be bought without them.
 
 ## Try it
 
-Offline PDF reader and scanner is on Google Play. Draw your signature once, then place it on a PDF.
+Offline PDF reader and scanner is a private PDF reader scanner app on Google Play. Draw your signature once, then place it on a PDF.

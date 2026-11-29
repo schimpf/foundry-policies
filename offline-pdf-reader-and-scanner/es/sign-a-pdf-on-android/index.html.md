@@ -1,28 +1,28 @@
-# Cómo firmar un PDF en Android con el dedo
+# Firmar PDF en Android: escanea y firma con el dedo
 
-> Dibuja tu firma en el móvil, colócala en un PDF, cambia su tamaño y guarda una copia firmada. Incluye una nota sobre la validez de la firma.
+> Dibuja tu firma una vez, firma un PDF en el móvil, cambia su tamaño y guarda una copia firmada. Incluye cuándo se acepta una firma dibujada.
 
 - Web: https://apps.schimpf.es/offline-pdf-reader-and-scanner/es/sign-a-pdf-on-android/
-- App: Lector y escáner de PDF, https://apps.schimpf.es/offline-pdf-reader-and-scanner/es/index.md
-Muchos formularios siguen pidiendo una firma, e imprimirlos es dar un rodeo. Puedes dibujar tu firma en la pantalla del móvil y colocarla en el PDF. Esta página muestra los pasos y explica qué es una firma dibujada.
+- App: Schimpf: Lector y escáner PDF, https://apps.schimpf.es/offline-pdf-reader-and-scanner/es/index.md
+Muchos formularios aún necesitan una firma, e imprimirlos es un rodeo. Puedes escanear y firmar un PDF en el móvil: dibuja tu firma en la pantalla y colócala en el PDF. Esta página muestra los pasos y explica qué es una firma dibujada.
 
 ## Qué necesitas
 
 - Un móvil o tablet Android (Android 8.0 o posterior para esta app).
 - El PDF que quieres firmar.
-- Una app que admita firmas dibujadas. Offline PDF reader and scanner lo hace en Pro, un pago único.
+- Una app que admita firmas dibujadas. Offline PDF reader and scanner lo hace en Pro, una compra única.
 
 ## Paso 1: dibuja tu firma una vez
 
 1. Abre **Ajustes** y toca **Firma**.
-2. Firma con el dedo o con un lápiz óptico. Gira el móvil en horizontal para tener más espacio.
-3. Mantén tu firma sobre la línea.
+2. Firma con el dedo o con un lápiz. Gira el teléfono para tener más espacio.
+3. Mantén la firma sobre la línea.
 4. Usa **Deshacer trazo** para quitar el último trazo o **Borrar** para empezar de nuevo.
 5. Toca **Guardar firma**.
 
-La app guarda una sola firma. Se cifra con una clave del Android Keystore que nunca sale del móvil y queda excluida de las copias de seguridad. Para cambiarla, dibuja una nueva. Las firmas ya colocadas en PDF se quedan como estaban.
+La app guarda una sola firma. Está cifrada con una clave del Android Keystore que nunca sale del teléfono y queda fuera de las copias de seguridad. Para cambiarla, dibuja una nueva. Las firmas ya colocadas en PDF se mantienen como estaban.
 
-## Paso 2: colócala en el PDF
+## Paso 2: firma el PDF
 
 1. Abre el PDF en el lector.
 2. Toca **Añadir firma** en las herramientas de lectura.
@@ -30,7 +30,7 @@ La app guarda una sola firma. Se cifra con una clave del Android Keystore que nu
 4. Pellizca para cambiar su tamaño.
 5. Toca **Hecho**.
 
-La app te avisa de que guardó el resultado como copia en tu biblioteca. Tu archivo original no se toca nunca.
+La app te avisa de que guardó el resultado como copia en tu biblioteca. Tu archivo original nunca se toca.
 
 ## Paso 3: comparte o exporta
 
@@ -42,23 +42,23 @@ Ambas opciones envían un PDF. La firma se guarda en el archivo como una anotaci
 ## Quitar o repetir una firma
 
 - Toca una firma colocada para quitarla.
-- Vuelve a añadirla en otro sitio si estaba en el lugar equivocado.
+- Vuelve a añadirla en otro sitio si quedó mal.
 - Si editas el mismo archivo otra vez, se sobrescribe la copia firmada, así que no se acumulan versiones.
 
 ## Consejos para una firma limpia
 
-- Dibuja más grande de lo que crees. Puedes reducirla después, y los trazos grandes quedan más suaves.
-- Usa un lápiz óptico si tienes uno.
-- Colócala de modo que quede sobre la línea sin tapar texto impreso.
-- Haz zoom antes de soltarla para comprobar la posición.
+- Dibuja más grande de lo que crees. Puedes reducirla después y los trazos grandes quedan más suaves.
+- Usa un lápiz táctil si tienes uno.
+- Colócala sobre la línea sin tapar el texto impreso.
+- Acerca el zoom antes de soltarla para comprobar la posición.
 
 ## ¿Es válida una firma dibujada?
 
-Depende del documento y del país. Esta es información general, no asesoramiento jurídico.
+Depende del documento y del país. Es información general, no asesoramiento legal.
 
-- **UE.** El Reglamento (UE) n.º 910/2014 (eIDAS), artículo 25, apartado 1, establece que no se pueden negar efectos jurídicos a una firma electrónica por el mero hecho de ser electrónica. Una imagen dibujada es una firma electrónica simple. Los tipos más fuertes, como la firma electrónica cualificada, requieren un proveedor certificado y esta app no los crea.
-- **España.** La Ley 6/2020 regula los servicios electrónicos de confianza y completa el reglamento eIDAS en España. Una firma dibujada cuenta como firma electrónica simple. Algunos trámites ante la administración exigen una firma electrónica avanzada o cualificada.
-- **Otros países y formularios especiales.** Las reglas varían. Los formularios notariales, de propiedad y de la administración pueden exigir firma manuscrita o firma electrónica certificada.
+- **UE.** El Reglamento (UE) n.º 910/2014 (eIDAS), artículo 25, apartado 1, establece que no se pueden negar efectos jurídicos a una firma electrónica solo por su forma electrónica. Una imagen dibujada es una firma electrónica simple. Las firmas de mayor nivel, como la firma electrónica cualificada, requieren un prestador certificado y esta app no las crea.
+- **España.** La Ley 6/2020 regula los servicios electrónicos de confianza y completa eIDAS en el derecho español. Para trámites con la administración suele hacer falta un certificado digital, no una firma dibujada.
+- **Otros países y formularios especiales.** Las reglas varían. Los formularios notariales, de propiedad y de organismos públicos pueden exigir firma manuscrita o electrónica certificada.
 
 Si la otra parte pide un tipo concreto de firma, pregúntale antes de firmar.
 
@@ -68,26 +68,26 @@ Si la otra parte pide un tipo concreto de firma, pregúntale antes de firmar.
 - No prueba quién firmó. Es una imagen de tu trazo dibujado a mano.
 - No lleva certificado ni sello de tiempo.
 
-Para contratos en los que importa la prueba, añade una línea a tu correo que confirme que estás de acuerdo con la copia firmada.
+En contratos donde importa la prueba, añade a tu correo una línea que confirme que aceptas la copia firmada.
 
 ## Preguntas
 
-### ¿La firma sale de mi móvil?
+### ¿La firma sale de mi teléfono?
 
-No. La app no tiene permiso de internet. Solo sale del móvil el archivo que compartes o exportas.
+No. La app no tiene permiso de internet. Solo sale del teléfono un archivo que compartes o exportas.
 
 ### ¿Puedo escribir mi nombre en su lugar?
 
 No. Las firmas solo se dibujan.
 
-### ¿Puedo firmar un escaneo?
+### ¿Puedo escanear y firmar un PDF desde papel?
 
-Sí. Escanea el papel con la app, guárdalo, ábrelo y añade tu firma. Colocar una firma no necesita capa de texto. Resaltar texto sí.
+Sí. Escanea el papel a PDF con la app, guárdalo, ábrelo y añade tu firma. Colocar una firma no necesita capa de texto. Resaltar texto sí.
 
 ### ¿Funciona sin los servicios de Google Play?
 
-La lectura funciona. Pro no se puede comprar sin ellos.
+Leer funciona. Pro no se puede comprar sin ellos.
 
 ## Pruébalo
 
-Offline PDF reader and scanner está en Google Play. Dibuja tu firma una vez y colócala después en un PDF.
+Offline PDF reader and scanner es una app privada de lector y escáner PDF en Google Play. Dibuja tu firma una vez y colócala en un PDF.
