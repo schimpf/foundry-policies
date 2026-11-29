@@ -4,7 +4,7 @@
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-fire-extinguisher-tagging/de/
-- Bald bei Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.offlinefireextinguishertagging&hl=de
 - Datenschutz: https://apps.schimpf.es/offline-fire-extinguisher-tagging/privacy/
 - Business
 - Kontakt: apps@schimpf.es
