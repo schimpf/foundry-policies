@@ -1,12 +1,12 @@
-# Minijob Maximum Hours per Month 2026 and 2027
+# Minijob Maximum Hours Calculator 2026 and 2027
 
-> How many hours you can work in a German Minijob each month at your hourly wage. Formula, worked example and a table for 2026 and 2027.
+> Minijob maximum hours per month at your wage: formula, worked example and table for the 2026 limit of 603 euro and 2027, plus the yearly limit.
 
 - Web: https://apps.schimpf.es/offline-german-minijob-calculator/minijob-max-hours-per-month/
-- App: Minijob Calculator Germany, https://apps.schimpf.es/offline-german-minijob-calculator/index.md
-A Minijob has a monthly earnings limit. The hours you can work depend on your hourly wage. This page shows the formula, a worked example and a table for 2026 and 2027.
+- App: Schimpf: Minijob Calculator, https://apps.schimpf.es/offline-german-minijob-calculator/index.md
+A Minijob has a monthly earnings limit. The hours you can work depend on your hourly wage. This page answers "how much can I earn in a Minijob" and shows the Minijob hours calculator formula, a worked example and a table for 2026 and 2027.
 
-## The limits
+## Minijob limit 2026 and 2027: how much can I earn?
 
 | | 2026 | 2027 (provisional) |
 |---|---|---|
@@ -19,7 +19,7 @@ A Minijob has a monthly earnings limit. The hours you can work depend on your ho
 - The 2027 values are provisional until they are officially confirmed.
 - Sources: Minijob-Zentrale (minijob-zentrale.de), section 8 of Book IV of the Social Code (SGB IV), and the Mindestlohnkommission decision on the minimum wage for 2026 and 2027.
 
-## Formula
+## Minijob hours calculator formula
 
 Maximum hours per month = monthly limit / hourly wage
 
@@ -42,7 +42,7 @@ Another example at 13.90 EUR (the 2026 minimum wage):
 2. In minutes: 60,300 x 60 / 1,390 = 2,602.9, rounded down to 2,602 minutes.
 3. Result: 43 hours 22 minutes.
 
-## Table: maximum hours per month
+## Minijob maximum hours table
 
 | Hourly wage | 2026 (603 EUR) | 2027 (633 EUR, provisional) |
 |---|---|---|
@@ -57,19 +57,20 @@ Another example at 13.90 EUR (the 2026 minimum wage):
 - Your wage must not be below the minimum wage of the year you work in.
 - The rule year follows the date of the shift.
 
-## Calculator
+## Minijob calculator
 
 An interactive calculator is on the web page: https://apps.schimpf.es/offline-german-minijob-calculator/minijob-max-hours-per-month/
 
-## Things that change the picture
+## Minijob yearly limit and other rules that change the hours
 
 - **Yearly limit:** what counts is your actual earnings over the calendar year, up to 7,236 EUR in 2026. A month under the limit leaves room for another month.
 - **Occasional overruns:** the rules allow going over the monthly limit in up to 2 months a year. Each time, the excess may be at most one monthly limit, so that month's earnings reach at most twice the limit. This is meant for unforeseen cases such as covering a sick colleague.
 - **Midijob range:** above the Minijob limit, up to 2,000 EUR a month, you are in the Midijob range. Social contributions then start for you and work differently. This page does not calculate it.
 - **Several Minijobs:** the limit applies to all your Minijobs together. The app warns about several Minijobs but does not track them.
+- **Employer side:** the employer pays contributions on top of your pay. See the [Minijob employer cost table](../minijob-employer-cost-table/).
 - **Pension share:** with a commercial employer you pay 3.6% of your pay into pension insurance unless you opt out. In a private household it is 13.6%. See the app for your net pay with and without it.
 
-## Check your hours as you go
+## Minijob hours log in the app
 
 A fixed number of hours is only a plan, because real shifts run long, wages change and breaks differ. The Offline German Minijob Calculator for Android lets you:
 

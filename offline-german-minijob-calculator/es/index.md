@@ -1,6 +1,6 @@
-# Calculadora Minijob Alemania
+# Schimpf: Calculadora Minijob
 
-> Límite, horas y coste del Minijob alemán 2026/2027. Sin cuenta.
+> Calculadora Minijob Alemania: cuántas horas puedes trabajar y cuánto cuesta
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-german-minijob-calculator/es/
@@ -13,57 +13,59 @@
 
 ## Acerca de la app
 
-¿Cuánto puedo ganar en mi Minijob? ¿Cuántas horas puedo trabajar? ¿Cuánto le cuesta a mi empleador? La Calculadora Minijob responde a estas preguntas con las normas alemanas de 2026 y 2027, sin conexión a internet.
+La calculadora Minijob para Alemania te dice cuánto puedes ganar en un Minijob, cuántas horas puedes trabajar y cuánto te queda de salario neto. Introduces tu salario por hora y la app calcula el resto.
 
-Calculadora para trabajadores • Límite de ingresos 2026: 603 € al mes, 7.236 € al año (2027 provisional: 633 € al mes) • Introduce tu salario por hora y las horas o los ingresos al mes; la app calcula el otro valor • Horas máximas con tu salario por hora • Cotización a la pensión (3,6 % con empleador comercial, 13,6 % en un hogar particular) y tu salario neto • Comprueba qué cambia si renuncias a cotizar a la pensión • Avisos si el salario está por debajo del mínimo o si los ingresos entran en el rango Midijob
+El límite Minijob de 603 euros al mes (7.236 euros al año) vale para 2026. La app incluye también los valores provisionales de 2027 (633 euros al mes) y elige las normas según la fecha de cada turno.
 
-Coste para el empleador • Empleador comercial u hogar particular (Haushaltsscheck) • Cada cotización por separado: pensión, salud, impuesto a tanto alzado, U1, U2, cuota de insolvencia y seguro de accidentes • Coste mensual total del Minijob
+Calculadora para trabajadores - Introduce el salario por hora y las horas o los ingresos al mes. La app calcula el otro valor. - Horas Minijob máximas con tu salario, por ejemplo 43 h 4 min con 14,00 euros por hora. - Cotización a la pensión (3,6 % con empleador comercial, 13,6 % en un hogar particular) y salario neto, con un interruptor que muestra qué cambia si renuncias a cotizar a la pensión. - Aviso si tu salario está por debajo del mínimo (2026: 13,90 euros por hora).
 
-Registro de horas • Turnos con fecha, inicio, fin y pausa, también turnos nocturnos • Dinero y horas que te quedan este mes, actualizados al añadir turnos • Aviso antes de que un turno supere el límite mensual o anual • Los cambios de salario se aplican a los turnos correctos
+Coste para el empleador - Coste empleador Minijob para empresas y para hogares particulares (Haushaltsscheck). - Cada cuota en su propia línea: pensión, seguro de salud, impuesto a tanto alzado, U1, U2, cuota de insolvencia y seguro de accidentes. - Coste mensual total, por ejemplo con 560 euros de salario. - En empresas escribes a mano la cuota del seguro de accidentes (según el aviso de la Berufsgenossenschaft). En hogares es fija: 1,6 %.
 
-Resumen anual • Total del año frente al límite anual, mes a mes • Marca hasta 2 superaciones ocasionales al año, como permiten las normas
+Registro de horas - Horas Minijob por turno: fecha, inicio, fin y pausa. Los turnos nocturnos cuentan en el día de inicio. - Dinero y horas que te quedan este mes, actualizados con cada turno nuevo. - Aviso antes de que un turno supere el límite mensual o el límite anual Minijob. - Los cambios de salario se aplican a los turnos desde su fecha de inicio.
 
-Widget • Lo que te queda este mes y este año en la pantalla de inicio; tócalo para abrir el registro de horas
+Resumen anual - Tu total del año frente al límite de 7.236 euros, mes a mes. - Marca hasta 2 superaciones ocasionales al año, cada una de hasta un límite mensual. - Avisos si tienes varios Minijobs o si los ingresos entran en el rango Midijob. La app sigue un solo trabajo.
 
-Tus datos se quedan contigo • Sin permiso de internet, sin cuenta, sin anuncios, sin seguimiento • Sin copia de seguridad en la nube de Google; los datos solo pasan a un móvil nuevo con la transferencia entre dispositivos • Tema claro y oscuro, alemán e inglés, diseño para móvil y tableta, compatible con lectores de pantalla
+Widget - Lo que te queda este mes y este año en la pantalla de inicio. Al tocarlo se abre el registro de horas.
 
-Nota: la app está disponible en alemán e inglés. Todos los resultados son estimaciones, no asesoramiento fiscal ni legal. Los valores de 2027 son provisionales hasta su confirmación oficial y se actualizan con nuevas versiones de la app.
+Privacidad - La app no tiene permiso de internet, cuenta ni seguimiento. Tus datos se quedan en el móvil. - Sin copia de seguridad en la nube de Google. Los datos pasan a un móvil nuevo solo con la transferencia entre dispositivos. - Está en alemán e inglés, con tema claro y oscuro, diseño para móvil y tableta y compatibilidad con lectores de pantalla.
+
+Nota: los resultados son estimaciones, no asesoramiento fiscal ni legal. Las normas se actualizan con nuevas versiones de la app y los valores de 2027 son provisionales.
 
 ## Capturas
 
-- [Settings with wage](https://apps.schimpf.es/offline-german-minijob-calculator/screen-1.png)
-- [Calculator](https://apps.schimpf.es/offline-german-minijob-calculator/screen-2.png)
-- [Hours log with shift](https://apps.schimpf.es/offline-german-minijob-calculator/screen-3.png)
+- [Calculator](https://apps.schimpf.es/offline-german-minijob-calculator/screen-1.png)
+- [Employer cost](https://apps.schimpf.es/offline-german-minijob-calculator/screen-2.png)
+- [Hours log](https://apps.schimpf.es/offline-german-minijob-calculator/screen-3.png)
 - [Year overview](https://apps.schimpf.es/offline-german-minijob-calculator/screen-4.png)
-- [Employer cost](https://apps.schimpf.es/offline-german-minijob-calculator/screen-5.png)
+- [Shift editor](https://apps.schimpf.es/offline-german-minijob-calculator/screen-5.png)
 
 ## Guías
 
-- [Minijob: coste y cotizaciones del empleador (tabla)](https://apps.schimpf.es/offline-german-minijob-calculator/es/minijob-employer-cost-table/index.md): Cuánto cuesta un Minijob al empleador en Alemania. Pensión, salud, impuesto, U1, U2 y más, con tabla de porcentajes y ejemplos para 603 €.
-- [Minijob: horas máximas al mes en 2026 y 2027](https://apps.schimpf.es/offline-german-minijob-calculator/es/minijob-max-hours-per-month/index.md): Cuántas horas puedes trabajar al mes en un Minijob alemán según tu salario por hora. Fórmula, ejemplo y tabla para 2026 y 2027.
+- [Coste empleador Minijob 2026: tabla y calculadora](https://apps.schimpf.es/offline-german-minijob-calculator/es/minijob-employer-cost-table/index.md): Coste empleador Minijob con 603 euros: pensión, salud, impuesto, U1, U2 y cuotas para empresas y hogares (Haushaltsscheck), con ejemplos.
+- [Horas máximas Minijob al mes 2026 y 2027](https://apps.schimpf.es/offline-german-minijob-calculator/es/minijob-max-hours-per-month/index.md): Horas Minijob al mes según tu salario: fórmula, ejemplo y tabla para el límite Minijob de 603 euros (2026) y 2027, más el límite anual.
 
 ## Preguntas frecuentes
 
-### ¿Qué calcula la app?
+### ¿Qué calcula la calculadora Minijob?
 
-Calcula tu límite de ingresos del Minijob, las horas máximas con tu salario por hora, tu parte de la pensión, tu salario neto y el coste total para el empleador. También registra turnos y controla el límite anual, con las normas de 2026 y 2027 según la fecha del turno.
+Muestra tu límite Minijob, las horas máximas con tu salario por hora, la cotización a la pensión y tu salario neto. También detalla el coste para el empleador línea a línea, para empresas y hogares particulares (Haushaltsscheck).
+
+### ¿Puedo registrar mis turnos y controlar el límite anual?
+
+Sí. Registras cada turno con fecha, inicio, fin y pausa, y la app muestra lo que te queda este mes y este año. Avisa antes de que un turno o el total del año supere el límite.
+
+### ¿Qué años y normas usa la app?
+
+Incluye las normas de 2026 y 2027 y las elige según la fecha de cada turno. Los valores de 2027 son provisionales y las normas solo cambian con las actualizaciones de la app.
+
+### ¿Necesita internet y dónde se guardan mis datos?
+
+No. La app no tiene permiso de internet ni cuenta, y tus datos se quedan en tu móvil. No hay copia de seguridad en la nube de Google, así que los datos pasan a un móvil nuevo solo con la transferencia entre dispositivos.
 
 ### ¿Qué no hace la app?
 
-No controla varios trabajos o empleadores, no calcula un Midijob completo y no genera nóminas ni declaraciones. Solo avisa si tienes varios Minijobs o si tus ingresos entran en el rango Midijob.
+Sigue un solo trabajo y avisa si tienes varios Minijobs o entras en el rango Midijob, sin calcularlos. No genera nóminas ni trámites, y los resultados son estimaciones, no asesoramiento fiscal ni legal.
 
-### ¿Dónde se guardan mis datos?
+### ¿Hay algo de pago y qué versiones de Android admite?
 
-Todo se queda en tu móvil. La app no tiene permiso de internet, cuenta, anuncios ni seguimiento, y tus datos no van a la copia de seguridad en la nube de Google. Solo pasan a un móvil nuevo con la transferencia entre dispositivos.
-
-### ¿Hay que comprar algo?
-
-La versión actual es gratuita y todo lo que incluye funciona sin pagar. La exportación a PDF y CSV está prevista para más adelante como compra única y no forma parte de esta versión.
-
-### ¿Qué versiones de Android son compatibles?
-
-Android 10 (API 29) y posteriores, en móviles y tabletas. La app sigue el tema claro u oscuro del sistema y está en alemán e inglés.
-
-### ¿Son definitivos los valores de 2027?
-
-No. Los valores de 2027 son provisionales hasta su confirmación oficial. La app los actualiza con nuevas versiones, y todos los resultados son estimaciones, no asesoramiento fiscal ni legal.
+Nada en la app requiere una compra y no tiene anuncios. Funciona en Android 10 o posterior, en móviles y tabletas, en alemán e inglés.

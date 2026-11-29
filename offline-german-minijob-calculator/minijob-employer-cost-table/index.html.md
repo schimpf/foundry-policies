@@ -1,12 +1,12 @@
-# Minijob Employer Cost and Contribution Rates Table
+# Minijob Employer Cost Table and Calculator 2026
 
-> What a German Minijob costs the employer, with pension, health, tax, U1, U2 and more. Rates table and worked examples for commercial and household.
+> Minijob employer cost on 603 euro: pension, health, tax, U1, U2 and levies for commercial and household employers, with worked examples.
 
 - Web: https://apps.schimpf.es/offline-german-minijob-calculator/minijob-employer-cost-table/
-- App: Minijob Calculator Germany, https://apps.schimpf.es/offline-german-minijob-calculator/index.md
-Besides the wage, an employer pays flat-rate contributions on every Minijob. This page lists each rate, explains how the total is built and gives a worked example with 603 EUR, the 2026 monthly limit.
+- App: Schimpf: Minijob Calculator, https://apps.schimpf.es/offline-german-minijob-calculator/index.md
+Besides the wage, an employer pays flat-rate contributions on every Minijob. This page is a Minijob employer calculator in table form. It lists each rate, explains how the total is built and gives a worked example with 603 EUR (Minijob 603 euro), the 2026 monthly limit.
 
-## Rates table
+## Minijob employer cost: rates table
 
 All rates are a percentage of the gross pay.
 
@@ -25,7 +25,7 @@ All rates are a percentage of the gross pay.
 - The U1 and U2 rates are set by the Minijob-Zentrale and can differ by fund and by chosen reimbursement level. The values here are the standard rates the app uses.
 - Source: Minijob-Zentrale, rates and contributions for employers (minijob-zentrale.de). Always check the current rates before you pay.
 
-## How the total is built
+## Minijob employer calculator: how the total is built
 
 1. Take the gross pay for the month.
 2. For each line, multiply the pay by the rate and round to the cent (half up).
@@ -34,7 +34,7 @@ All rates are a percentage of the gross pay.
 
 Each line is rounded on its own, and the total is the sum of the rounded lines.
 
-## Worked example: commercial employer
+## Minijob 603 euro: employer cost, commercial
 
 Pay is 603.00 EUR. For accident insurance we assume a rate of 1.50% as an example. Your own rate comes from your Berufsgenossenschaft.
 
@@ -53,7 +53,7 @@ Pay is 603.00 EUR. For accident insurance we assume a rate of 1.50% as an exampl
 - Without accident insurance, the contributions are 187.95 EUR and the total is 790.95 EUR.
 - That is about 32.7% on top of the pay with the example accident rate.
 
-## Worked example: private household
+## Minijob 603 euro: employer cost, private household
 
 Pay is 603.00 EUR. The household accident rate is fixed at 1.60%.
 
@@ -83,15 +83,15 @@ Total cost on 603.00 EUR of pay (commercial uses the 1.50% example):
 - The worker pays a pension share unless they opt out: 3.6% with a commercial employer, 13.6% in a private household.
 - Below a monthly pay of 175 EUR the pension share is calculated on a minimum base of 175 EUR.
 
-## Limits to keep in mind
+## Minijob limit 2026 and other limits to keep in mind
 
-- The pay itself must stay within the monthly limit: 603 EUR in 2026, 633 EUR in 2027 (provisional).
+- The pay itself must stay within the monthly limit: 603 EUR in 2026, 633 EUR in 2027 (provisional). For the hours that fit in it, see [Minijob maximum hours](../minijob-max-hours-per-month/).
 - The hourly wage must not fall below the minimum wage: 13.90 EUR in 2026 and 14.60 EUR in 2027.
 - Contributions are on top of the pay and do not count toward the limit.
 
-## Calculate it in the app
+## Minijob calculator for employers in the app
 
-The Offline German Minijob Calculator for Android has an employer tab:
+The Offline German Minijob Calculator for Android has an employer tab and a Minijob hours log:
 
 - Switch between commercial employer and private household.
 - See every line on its own: pension, health, flat-rate tax, U1, U2, insolvency levy and accident insurance.

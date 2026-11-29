@@ -24,7 +24,6 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Horse Care Log: Farrier & Vet](https://apps.schimpf.es/horse-care-log/index.md): Horse care log: farrier, vaccines, worming, vet notes, costs, reminders.
 - [Job Loss Plan: 12-Week Guide](https://apps.schimpf.es/job-loss-12-week-plan/index.md): Laid off? A calm 12-week checklist with deadlines, budget and runway math.
 - [Metronome & Practice Log](https://apps.schimpf.es/metronome-and-practice-log/index.md): Metronome that logs your practice time automatically and tracks your streak
-- [Minijob Calculator Germany](https://apps.schimpf.es/offline-german-minijob-calculator/index.md): German Minijob limit, hours and employer cost 2026/2027. No account.
 - [Numeric IBS Symptom Scorer](https://apps.schimpf.es/numeric-ibs-symptom-scorer/index.md): Rate IBS symptoms 0-10, log bowel movements and food, spot possible triggers.
 - [Okey Score Counter: 101 Okey](https://apps.schimpf.es/okey-score-counter/index.md): Score 101 Okey and Okey: penalties, history, player stats and a widget.
 - [Paint Calc: Room Paint Amount](https://apps.schimpf.es/offline-paint-coverage-calc/index.md): Work out how much paint a room needs, with coats, doors and waste
@@ -33,6 +32,7 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Plumber Invoice & Quote Maker](https://apps.schimpf.es/offline-plumber-invoice-app/index.md): Plumbing quotes, signatures, invoices and payments for plumbers
 - [Pool Chem Log: Water Tests](https://apps.schimpf.es/offline-pool-chemistry-log/index.md): Log pool and spa water tests and get FC/CYA dosing for chlorine, pH and more.
 - [Purpose Planner: Retirement](https://apps.schimpf.es/retirement-purpose-planner/index.md): Plan your week in retirement: routines, projects, volunteering and check-ins.
+- [Schimpf: Minijob Calculator](https://apps.schimpf.es/offline-german-minijob-calculator/index.md): Minijob calculator: hours log, employer cost and how much you can still earn
 - [Schimpf: PDF Reader Scanner](https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md): Private PDF reader scanner: scan and sign PDF, files stay on your phone
 - [Sourdough Hydration Journal](https://apps.schimpf.es/sourdough-hydration-journal/index.md): Baker's percentages, starter feeding log and bake journal for home sourdough.
 - [Spain Mortgage Calculator](https://apps.schimpf.es/morgage-calc/index.md): Spain mortgage calculator for Euríbor mortgage payments, costs and taxes
@@ -94,8 +94,6 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [How to Calculate Average BPM of a Practice Session](https://apps.schimpf.es/metronome-and-practice-log/average-bpm-practice-session/index.md): Metronome & Practice Log, Work out the time-weighted average tempo of a practice session when you change BPM along the way, with a worked example and common mistakes.
 - [BPM to Milliseconds Calculator and Formula](https://apps.schimpf.es/metronome-and-practice-log/bpm-to-milliseconds-calculator/index.md): Metronome & Practice Log, Convert BPM to milliseconds per beat with one formula, worked examples, and a table of note lengths from whole notes to sixteenths.
 - [Tempo Markings BPM Chart: Largo to Prestissimo](https://apps.schimpf.es/metronome-and-practice-log/tempo-markings-bpm-chart/index.md): Metronome & Practice Log, A chart of Italian tempo markings with BPM ranges, what each one feels like, and how to find the right marking for your piece.
-- [Minijob Employer Cost and Contribution Rates Table](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-employer-cost-table/index.md): Minijob Calculator Germany, What a German Minijob costs the employer, with pension, health, tax, U1, U2 and more. Rates table and worked examples for commercial and household.
-- [Minijob Maximum Hours per Month 2026 and 2027](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-max-hours-per-month/index.md): Minijob Calculator Germany, How many hours you can work in a German Minijob each month at your hourly wage. Formula, worked example and a table for 2026 and 2027.
 - [Bristol Stool Chart: Types 1 to 7 Explained for IBS](https://apps.schimpf.es/numeric-ibs-symptom-scorer/bristol-stool-chart/index.md): Numeric IBS Symptom Scorer, The seven Bristol stool types in a table, what each can mean, and how doctors use the chart to sort IBS into constipation, diarrhea or mixed.
 - [IBS Food Trigger Calculator: Score Your Food Diary](https://apps.schimpf.es/numeric-ibs-symptom-scorer/ibs-food-trigger-calculator/index.md): Numeric IBS Symptom Scorer, Work out whether a food is followed by worse IBS symptoms. Step-by-step formula, a worked example and a small calculator you can use here.
 - [101 Okey Scoring Rules: Points Table and Example](https://apps.schimpf.es/okey-score-counter/101-okey-scoring-rules/index.md): Okey Score Counter: 101 Okey, How 101 Okey scoring works: finish bonuses, tile sums, the no-open penalty, wrong okey discards, a worked round and a round calculator.
@@ -115,6 +113,8 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Pool Volume Calculator: Gallons by Shape](https://apps.schimpf.es/offline-pool-chemistry-log/pool-volume-calculator/index.md): Pool Chem Log: Water Tests, Calculate pool volume in gallons or liters for rectangle, round, oval, kidney and freeform pools, with the formulas and worked examples.
 - [Days Until Retirement Calculator and Formula](https://apps.schimpf.es/retirement-purpose-planner/days-until-retirement-calculator/index.md): Purpose Planner: Retirement, Count the days, weeks and months to your retirement date, or the day of retirement you are on, with the formula and a worked example.
 - [Retirement Weekly Schedule Template With Example](https://apps.schimpf.es/retirement-purpose-planner/retirement-weekly-schedule-template/index.md): Purpose Planner: Retirement, A sample weekly schedule for the first months of retirement, with hours per category and how to adapt it to your own week.
+- [Minijob Employer Cost Table and Calculator 2026](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-employer-cost-table/index.md): Schimpf: Minijob Calculator, Minijob employer cost on 603 euro: pension, health, tax, U1, U2 and levies for commercial and household employers, with worked examples.
+- [Minijob Maximum Hours Calculator 2026 and 2027](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-max-hours-per-month/index.md): Schimpf: Minijob Calculator, Minijob maximum hours per month at your wage: formula, worked example and table for the 2026 limit of 603 euro and 2027, plus the yearly limit.
 - [Make a Scanned PDF Searchable on Android (Scan to PDF)](https://apps.schimpf.es/offline-pdf-reader-and-scanner/make-scanned-pdf-searchable/index.md): Schimpf: PDF Reader Scanner, Why a scan has no searchable text, how OCR adds a text layer, and how a private PDF reader scanner app makes a searchable PDF on Android.
 - [Private PDF Reader: Open Password-Protected PDFs](https://apps.schimpf.es/offline-pdf-reader-and-scanner/open-password-protected-pdf-on-android/index.md): Schimpf: PDF Reader Scanner, Why a PDF asks for a password, which Android versions open it in a private PDF reader, what to do when it fails, and the two PDF passwords.
 - [Scan and Sign a PDF on Android With Your Finger](https://apps.schimpf.es/offline-pdf-reader-and-scanner/sign-a-pdf-on-android/index.md): Schimpf: PDF Reader Scanner, Draw your signature once, sign a PDF on your phone, resize it and save a signed copy. Includes when a drawn signature is accepted.
@@ -1755,78 +1755,6 @@ Android 8.0 or newer, on phones and tablets.
 
 ---
 
-# Minijob Calculator Germany
-
-> German Minijob limit, hours and employer cost 2026/2027. No account.
-
-- Android app, Gerrit Schimpf
-- Web: https://apps.schimpf.es/offline-german-minijob-calculator/
-- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.offlinegermanminijobcalculator&hl=en
-- Privacy policy: https://apps.schimpf.es/offline-german-minijob-calculator/privacy/
-- Finance
-- Contact: apps@schimpf.es
-- DE: https://apps.schimpf.es/offline-german-minijob-calculator/de/index.md
-- ES: https://apps.schimpf.es/offline-german-minijob-calculator/es/index.md
-
-## About
-
-How much can I earn in my Minijob? How many hours can I work? What does it cost my employer? Minijob Calculator answers these questions with the German rules for 2026 and 2027, fully offline.
-
-Worker calculator • 2026 earnings limit: 603 € a month, 7,236 € a year (2027 provisional: 633 € a month) • Enter your hourly wage and either hours or earnings per month; the other value is worked out for you • Maximum hours at your hourly wage • Pension share (3.6% with a commercial employer, 13.6% in a private household) and your net pay • See what changes if you opt out of pension insurance • Warnings when the wage is below the minimum wage or earnings move into the Midijob range
-
-Employer cost • Commercial employer or private household (Haushaltsscheck) • Every levy on its own line: pension, health, flat-rate tax, U1, U2, insolvency levy and accident insurance • Total monthly cost of the Minijob
-
-Hours log • Shifts with date, start, end and break, overnight shifts included • Money and hours left this month, updated as you add shifts • Warning before a shift breaks the monthly or yearly limit • Wage changes over time are applied to the right shifts
-
-Year overview • Year total against the yearly limit, month by month • Mark up to 2 occasional overruns per year, as the rules allow
-
-Widget • Money left this month and this year on your home screen; tap it to open the hours log
-
-Your data stays with you • No internet permission, no account, no ads, no tracking • Your data is not in Google cloud backup; it moves to a new phone only by device-to-device transfer • Light and dark theme, German and English, phone and tablet layouts, screen reader support
-
-Note: all results are estimates, not tax or legal advice. The 2027 values are provisional until officially confirmed and are updated through app releases.
-
-## Screenshots
-
-- [Settings with wage](https://apps.schimpf.es/offline-german-minijob-calculator/screen-1.png)
-- [Calculator](https://apps.schimpf.es/offline-german-minijob-calculator/screen-2.png)
-- [Hours log with shift](https://apps.schimpf.es/offline-german-minijob-calculator/screen-3.png)
-- [Year overview](https://apps.schimpf.es/offline-german-minijob-calculator/screen-4.png)
-- [Employer cost](https://apps.schimpf.es/offline-german-minijob-calculator/screen-5.png)
-
-## Guides
-
-- [Minijob Employer Cost and Contribution Rates Table](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-employer-cost-table/index.md): What a German Minijob costs the employer, with pension, health, tax, U1, U2 and more. Rates table and worked examples for commercial and household.
-- [Minijob Maximum Hours per Month 2026 and 2027](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-max-hours-per-month/index.md): How many hours you can work in a German Minijob each month at your hourly wage. Formula, worked example and a table for 2026 and 2027.
-
-## Questions and answers
-
-### What does the app calculate?
-
-It works out your Minijob earnings limit, the maximum hours at your hourly wage, your pension share and net pay, and the full employer cost. It also logs shifts and tracks the yearly limit, using the 2026 and 2027 rules chosen by the shift date.
-
-### What does the app not do?
-
-It does not track several jobs or employers, calculate a full Midijob, or create payslips or payroll filings. It only warns when you have several Minijobs or your earnings move into the Midijob range.
-
-### Where is my data stored?
-
-Everything stays on your phone. The app has no internet permission, no account, no ads and no tracking, and your data is not in Google cloud backup. It moves to a new phone only by device-to-device transfer.
-
-### Does anything need a purchase?
-
-The current version is free and everything in it works without paying. PDF and CSV export is planned for later as a one-time purchase and is not in this version.
-
-### Which Android versions are supported?
-
-Android 10 (API 29) and newer, on phones and tablets. It follows the system light or dark theme and has German and English text.
-
-### Are the 2027 values final?
-
-No. The 2027 values are provisional until officially confirmed. The app updates them through app releases, and all results are estimates, not tax or legal advice.
-
----
-
 # Numeric IBS Symptom Scorer
 
 > Rate IBS symptoms 0-10, log bowel movements and food, spot possible triggers.
@@ -2598,6 +2526,80 @@ The planner, the free starter template, reminders and the Today's plan widget ar
 ### Which Android versions and languages does it support?
 
 Android 8.0 and later, on phones and tablets. The app is in English only.
+
+---
+
+# Schimpf: Minijob Calculator
+
+> Minijob calculator: hours log, employer cost and how much you can still earn
+
+- Android app, Gerrit Schimpf
+- Web: https://apps.schimpf.es/offline-german-minijob-calculator/
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.offlinegermanminijobcalculator&hl=en
+- Privacy policy: https://apps.schimpf.es/offline-german-minijob-calculator/privacy/
+- Finance
+- Contact: apps@schimpf.es
+- DE: https://apps.schimpf.es/offline-german-minijob-calculator/de/index.md
+- ES: https://apps.schimpf.es/offline-german-minijob-calculator/es/index.md
+
+## About
+
+Minijob Calculator for Germany. It shows how much you can earn in a Minijob, how many hours that is and what you take home. Enter your hourly wage and the app works out the rest.
+
+The Minijob limit 2026 is 603 euro a month and 7,236 euro a year. The app also includes the provisional 2027 values (633 euro a month) and picks the rules by the date of each shift.
+
+Worker calculator - Enter an hourly wage and either hours or earnings per month. The app calculates the other value. - Minijob maximum hours at your wage, for example 43 h 4 min at 14.00 euro an hour. - Pension share (3.6% with a commercial employer, 13.6% in a private household) and net pay, with a switch that shows what changes if you opt out of pension insurance. - A warning if your wage is below the minimum wage of the rule year (2026: 13.90 euro an hour).
+
+Employer cost - Minijob employer calculator for commercial employers and private households (Haushaltsscheck). - Every levy on its own line: pension, health insurance, flat-rate tax, U1, U2, insolvency levy and accident insurance. - Minijob employer cost per month in total, for example for a monthly pay of 560 euro. - Commercial employers enter the accident insurance rate by hand (from the Berufsgenossenschaft notice). Private households use the fixed 1.6%.
+
+Hours log - Minijob hours log with date, start, end and break for each shift. Overnight shifts count on the start date. - Money and hours left this month, updated with every new shift. - A warning before a shift breaks the monthly limit or the Minijob yearly limit. - Wage changes apply to the shifts from their start date.
+
+Year overview - Your year total against the 7,236 euro limit, month by month. - Mark up to 2 occasional overruns per year, each up to one monthly limit. - Hints about several Minijobs and about earnings in the Midijob range. The app tracks one job only.
+
+Widget - Money left this month and this year on your home screen. A tap opens the hours log.
+
+Privacy - The app has no internet permission, no account and no tracking. Your data stays on your phone. - No Google cloud backup. The data moves to a new phone only by device-to-device transfer. - German and English, light and dark theme, phone and tablet layouts, screen reader support.
+
+Note: results are estimates, not tax or legal advice. Rules are updated through app releases, and the 2027 values are provisional.
+
+## Screenshots
+
+- [Calculator](https://apps.schimpf.es/offline-german-minijob-calculator/screen-1.png)
+- [Employer cost](https://apps.schimpf.es/offline-german-minijob-calculator/screen-2.png)
+- [Hours log](https://apps.schimpf.es/offline-german-minijob-calculator/screen-3.png)
+- [Year overview](https://apps.schimpf.es/offline-german-minijob-calculator/screen-4.png)
+- [Shift editor](https://apps.schimpf.es/offline-german-minijob-calculator/screen-5.png)
+
+## Guides
+
+- [Minijob Employer Cost Table and Calculator 2026](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-employer-cost-table/index.md): Minijob employer cost on 603 euro: pension, health, tax, U1, U2 and levies for commercial and household employers, with worked examples.
+- [Minijob Maximum Hours Calculator 2026 and 2027](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-max-hours-per-month/index.md): Minijob maximum hours per month at your wage: formula, worked example and table for the 2026 limit of 603 euro and 2027, plus the yearly limit.
+
+## Questions and answers
+
+### What does the Minijob Calculator work out?
+
+It shows your Minijob limit, the maximum hours at your hourly wage, the pension share and your net pay. It also lists the employer cost line by line, for commercial employers and private households (Haushaltsscheck).
+
+### Can I log my shifts and track the yearly limit?
+
+Yes. You log each shift with date, start, end and break, and the app shows what is left this month and this year. It warns before a shift or the year total would break the limit.
+
+### Which years and rules does it use?
+
+It has the rules for 2026 and 2027 and picks them by the date of each shift. The 2027 values are provisional, and rules change only through app updates.
+
+### Does it need internet, and where is my data stored?
+
+No. The app has no internet permission and no account, and your data stays on your phone. There is no Google cloud backup, so data moves to a new phone only by device-to-device transfer.
+
+### What does it not do?
+
+It tracks one job only and warns about several Minijobs and the Midijob range without calculating them. It makes no payslips or filings, and results are estimates, not tax or legal advice.
+
+### Is anything paid, and which Android versions work?
+
+Nothing in the app needs a purchase, and it has no ads. It runs on Android 10 or newer, on phones and tablets, in German and English.
 
 ---
 

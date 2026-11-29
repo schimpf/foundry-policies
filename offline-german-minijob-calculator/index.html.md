@@ -1,6 +1,6 @@
-# Minijob Calculator Germany
+# Schimpf: Minijob Calculator
 
-> German Minijob limit, hours and employer cost 2026/2027. No account.
+> Minijob calculator: hours log, employer cost and how much you can still earn
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-german-minijob-calculator/
@@ -13,57 +13,59 @@
 
 ## About
 
-How much can I earn in my Minijob? How many hours can I work? What does it cost my employer? Minijob Calculator answers these questions with the German rules for 2026 and 2027, fully offline.
+Minijob Calculator for Germany. It shows how much you can earn in a Minijob, how many hours that is and what you take home. Enter your hourly wage and the app works out the rest.
 
-Worker calculator • 2026 earnings limit: 603 € a month, 7,236 € a year (2027 provisional: 633 € a month) • Enter your hourly wage and either hours or earnings per month; the other value is worked out for you • Maximum hours at your hourly wage • Pension share (3.6% with a commercial employer, 13.6% in a private household) and your net pay • See what changes if you opt out of pension insurance • Warnings when the wage is below the minimum wage or earnings move into the Midijob range
+The Minijob limit 2026 is 603 euro a month and 7,236 euro a year. The app also includes the provisional 2027 values (633 euro a month) and picks the rules by the date of each shift.
 
-Employer cost • Commercial employer or private household (Haushaltsscheck) • Every levy on its own line: pension, health, flat-rate tax, U1, U2, insolvency levy and accident insurance • Total monthly cost of the Minijob
+Worker calculator - Enter an hourly wage and either hours or earnings per month. The app calculates the other value. - Minijob maximum hours at your wage, for example 43 h 4 min at 14.00 euro an hour. - Pension share (3.6% with a commercial employer, 13.6% in a private household) and net pay, with a switch that shows what changes if you opt out of pension insurance. - A warning if your wage is below the minimum wage of the rule year (2026: 13.90 euro an hour).
 
-Hours log • Shifts with date, start, end and break, overnight shifts included • Money and hours left this month, updated as you add shifts • Warning before a shift breaks the monthly or yearly limit • Wage changes over time are applied to the right shifts
+Employer cost - Minijob employer calculator for commercial employers and private households (Haushaltsscheck). - Every levy on its own line: pension, health insurance, flat-rate tax, U1, U2, insolvency levy and accident insurance. - Minijob employer cost per month in total, for example for a monthly pay of 560 euro. - Commercial employers enter the accident insurance rate by hand (from the Berufsgenossenschaft notice). Private households use the fixed 1.6%.
 
-Year overview • Year total against the yearly limit, month by month • Mark up to 2 occasional overruns per year, as the rules allow
+Hours log - Minijob hours log with date, start, end and break for each shift. Overnight shifts count on the start date. - Money and hours left this month, updated with every new shift. - A warning before a shift breaks the monthly limit or the Minijob yearly limit. - Wage changes apply to the shifts from their start date.
 
-Widget • Money left this month and this year on your home screen; tap it to open the hours log
+Year overview - Your year total against the 7,236 euro limit, month by month. - Mark up to 2 occasional overruns per year, each up to one monthly limit. - Hints about several Minijobs and about earnings in the Midijob range. The app tracks one job only.
 
-Your data stays with you • No internet permission, no account, no ads, no tracking • Your data is not in Google cloud backup; it moves to a new phone only by device-to-device transfer • Light and dark theme, German and English, phone and tablet layouts, screen reader support
+Widget - Money left this month and this year on your home screen. A tap opens the hours log.
 
-Note: all results are estimates, not tax or legal advice. The 2027 values are provisional until officially confirmed and are updated through app releases.
+Privacy - The app has no internet permission, no account and no tracking. Your data stays on your phone. - No Google cloud backup. The data moves to a new phone only by device-to-device transfer. - German and English, light and dark theme, phone and tablet layouts, screen reader support.
+
+Note: results are estimates, not tax or legal advice. Rules are updated through app releases, and the 2027 values are provisional.
 
 ## Screenshots
 
-- [Settings with wage](https://apps.schimpf.es/offline-german-minijob-calculator/screen-1.png)
-- [Calculator](https://apps.schimpf.es/offline-german-minijob-calculator/screen-2.png)
-- [Hours log with shift](https://apps.schimpf.es/offline-german-minijob-calculator/screen-3.png)
+- [Calculator](https://apps.schimpf.es/offline-german-minijob-calculator/screen-1.png)
+- [Employer cost](https://apps.schimpf.es/offline-german-minijob-calculator/screen-2.png)
+- [Hours log](https://apps.schimpf.es/offline-german-minijob-calculator/screen-3.png)
 - [Year overview](https://apps.schimpf.es/offline-german-minijob-calculator/screen-4.png)
-- [Employer cost](https://apps.schimpf.es/offline-german-minijob-calculator/screen-5.png)
+- [Shift editor](https://apps.schimpf.es/offline-german-minijob-calculator/screen-5.png)
 
 ## Guides
 
-- [Minijob Employer Cost and Contribution Rates Table](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-employer-cost-table/index.md): What a German Minijob costs the employer, with pension, health, tax, U1, U2 and more. Rates table and worked examples for commercial and household.
-- [Minijob Maximum Hours per Month 2026 and 2027](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-max-hours-per-month/index.md): How many hours you can work in a German Minijob each month at your hourly wage. Formula, worked example and a table for 2026 and 2027.
+- [Minijob Employer Cost Table and Calculator 2026](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-employer-cost-table/index.md): Minijob employer cost on 603 euro: pension, health, tax, U1, U2 and levies for commercial and household employers, with worked examples.
+- [Minijob Maximum Hours Calculator 2026 and 2027](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-max-hours-per-month/index.md): Minijob maximum hours per month at your wage: formula, worked example and table for the 2026 limit of 603 euro and 2027, plus the yearly limit.
 
 ## Questions and answers
 
-### What does the app calculate?
+### What does the Minijob Calculator work out?
 
-It works out your Minijob earnings limit, the maximum hours at your hourly wage, your pension share and net pay, and the full employer cost. It also logs shifts and tracks the yearly limit, using the 2026 and 2027 rules chosen by the shift date.
+It shows your Minijob limit, the maximum hours at your hourly wage, the pension share and your net pay. It also lists the employer cost line by line, for commercial employers and private households (Haushaltsscheck).
 
-### What does the app not do?
+### Can I log my shifts and track the yearly limit?
 
-It does not track several jobs or employers, calculate a full Midijob, or create payslips or payroll filings. It only warns when you have several Minijobs or your earnings move into the Midijob range.
+Yes. You log each shift with date, start, end and break, and the app shows what is left this month and this year. It warns before a shift or the year total would break the limit.
 
-### Where is my data stored?
+### Which years and rules does it use?
 
-Everything stays on your phone. The app has no internet permission, no account, no ads and no tracking, and your data is not in Google cloud backup. It moves to a new phone only by device-to-device transfer.
+It has the rules for 2026 and 2027 and picks them by the date of each shift. The 2027 values are provisional, and rules change only through app updates.
 
-### Does anything need a purchase?
+### Does it need internet, and where is my data stored?
 
-The current version is free and everything in it works without paying. PDF and CSV export is planned for later as a one-time purchase and is not in this version.
+No. The app has no internet permission and no account, and your data stays on your phone. There is no Google cloud backup, so data moves to a new phone only by device-to-device transfer.
 
-### Which Android versions are supported?
+### What does it not do?
 
-Android 10 (API 29) and newer, on phones and tablets. It follows the system light or dark theme and has German and English text.
+It tracks one job only and warns about several Minijobs and the Midijob range without calculating them. It makes no payslips or filings, and results are estimates, not tax or legal advice.
 
-### Are the 2027 values final?
+### Is anything paid, and which Android versions work?
 
-No. The 2027 values are provisional until officially confirmed. The app updates them through app releases, and all results are estimates, not tax or legal advice.
+Nothing in the app needs a purchase, and it has no ads. It runs on Android 10 or newer, on phones and tablets, in German and English.
