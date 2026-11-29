@@ -1,6 +1,6 @@
 # Zeitstudie Stoppuhr
 
-> Arbeitselemente per Tipp stoppen. Mittelwerte, Leistungsgrad, Vorgabezeit.
+> Zeitstudie Stoppuhr zur Zeitaufnahme: Ablaufabschnitte per Tipp, Standardzeit
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/time-study-stopwatch/de/
@@ -13,92 +13,98 @@
 
 ## Über die App
 
-Zeitstudie Stoppuhr macht aus deinem Smartphone ein Zeitaufnahmebrett für die Werkhalle, das Lager oder den Unterricht. Lege die Arbeitselemente einer Tätigkeit einmal an und tippe dann auf den großen Rundenknopf, sobald ein Element endet. Die App erfasst jedes Element in jedem Zyklus, misst im Hintergrund weiter und hält den Bildschirm an, solange du arbeitest. Falsch getippt? Mit „Rückgängig“ ist die Zeit wieder da.
+Zeitstudie Stoppuhr macht dein Smartphone zum Werkzeug für die Zeitaufnahme in der Werkhalle, im Lager oder im Unterricht. Lege die Arbeitselemente einer Tätigkeit einmal an und tippe auf den großen RUNDEN-Knopf, sobald ein Element endet. Die App erfasst jedes Element in jedem Zyklus, du brauchst kein Klemmbrett mehr.
 
-Gemacht für Wirtschaftsingenieure, Lean- und Six-Sigma-Praktiker, Studierende des Wirtschaftsingenieurwesens und Schichtleiter.
+Die Zeitmessung läuft weiter, wenn du die App wechselst, und der Bildschirm bleibt beim Messen an. Falsch getippt? Mit Rückgängig ist die letzte Runde wieder weg. Gemacht für Wirtschaftsingenieure, Lean- und Six-Sigma-Praktiker, Studierende und Schichtleiter.
 
 ## Funktionen
 
-### Studien und arbeitselemente
+### Studien und ablaufabschnitte
 
-- Bis zu 3 Studien mit geordneten Arbeitselementen, die du hinzufügen, umbenennen und verschieben kannst
-- Mehrere Zyklen pro Studie
-- Zeiteinheit in Sekunden, Minuten oder h:mm:ss
+- Bis zu 30 Arbeitselemente pro Studie anlegen, umbenennen und verschieben
+- Beliebig viele Zyklen in einer Studie messen
+- Zeiten in Sekunden, Minuten oder h:mm:ss anzeigen
+- Ohne Zeitstudie Pro kannst du 3 Studien behalten
 
-### Rundenknopf und zeitmessung
+### Zykluszeit messen
 
-- Ein großer Rundenknopf mit haptischem Feedback und Schutz vor Doppeltipps
+- Ein großer Rundenknopf, mindestens ein Drittel des Bildschirms, mit haptischem Feedback
+- Schutz vor versehentlichen Doppeltipps
 - Ein laufender Timer übersteht App-Wechsel und Neustarts
-- Jede Beobachtung bearbeiten oder löschen, mit Rückgängig
+- Pausieren, fortsetzen oder die Studie nach dem letzten Zyklus beenden
 
-### Auswertung
+### Auswertung je element
 
-- Mittelwert, Minimum, Maximum und Standardabweichung pro Element
-- Dieselben Werte pro Zyklus
+- Mittelwert, Minimum, Maximum und Standardabweichung für jedes Element
+- Dieselben Werte pro Zyklus, dazu die mittlere Zykluszeit
+- Jede einzelne Beobachtung bearbeiten oder löschen, mit Rückgängig
 
-### Bedienung
+### Standardzeit berechnen
 
-- Ein Widget für den Startbildschirm mit deiner letzten Studie
+- Leistungsgrad pro Beobachtung von 50 bis 200 Prozent einstellen
+- Die Normalzeit ist die mittlere Zeit, gewichtet mit dem Leistungsgrad
+- Die Standardzeit ist die Normalzeit mal eins plus Zuschlag (Verteilzeit)
+- Die Standardzeit steht pro Zyklus in den Ergebnissen
+
+### Zeitstudie pro
+
+- Kauf über Google Play
+- Nötig für: unbegrenzt viele Studien, Leistungsgrad, Zuschlag und Standardzeit, CSV-Export
+- Eine Studie als CSV-Datei über das Android-Teilen-Menü an jede App senden
+- CSV-Zellen sind gegen Formel-Injection in Tabellenkalkulationen geschützt
+
+### Im alltag
+
+- Widget für den Startbildschirm mit deiner letzten Studie: mittlere Zykluszeit oder Standardzeit
 - Helles und dunkles Design nach Systemeinstellung
 - TalkBack-Unterstützung und große Touch-Flächen
 - Layouts für Smartphone und Tablet
 
-### Zeitstudie pro
+### Deine daten
 
-- Einmalkauf über Google Play
-- Unbegrenzt viele Studien
-- Leistungsgrad pro Beobachtung (50 bis 200 Prozent)
-- Zuschläge (Verteilzeit) und Vorgabezeit pro Zyklus
-- CSV-Export an jede App über das Teilen-Menü
-
-### Vorgabezeit
-
-- Die Vorgabezeit ist die Normalzeit mal eins plus Zuschlag
-- Die Normalzeit ist die mittlere gemessene Zeit, gewichtet mit deinem Leistungsgrad
-
-### Datenschutz
-
-- Deine Daten bleiben auf deinem Gerät
+- Studien bleiben auf deinem Gerät und sind von der Cloud-Sicherung ausgenommen
 - Kein Konto, keine Analyse und keine Internetberechtigung
-- Studien sind von der Cloud-Sicherung und der Geräteübertragung ausgeschlossen
-- CSV-Dateien sind gegen Formel-Injection in Tabellenkalkulationen geschützt
 
 ## Screenshots
 
-- [Screenshot 1](https://apps.schimpf.es/time-study-stopwatch/screen-1.png)
-- [Screenshot 2](https://apps.schimpf.es/time-study-stopwatch/screen-2.png)
-- [Screenshot 3](https://apps.schimpf.es/time-study-stopwatch/screen-3.png)
-- [Screenshot 4](https://apps.schimpf.es/time-study-stopwatch/screen-4.png)
-- [Screenshot 5](https://apps.schimpf.es/time-study-stopwatch/screen-5.png)
-- [Screenshot 6](https://apps.schimpf.es/time-study-stopwatch/screen-6.png)
+- [results-free](https://apps.schimpf.es/time-study-stopwatch/screen-1.png)
+- [timer](https://apps.schimpf.es/time-study-stopwatch/screen-2.png)
+- [study-list](https://apps.schimpf.es/time-study-stopwatch/screen-3.png)
+- [pro](https://apps.schimpf.es/time-study-stopwatch/screen-4.png)
+
+## Rechner
+
+- [Wie hoch ist meine mittlere Zykluszeit und wie stark streut sie?](https://apps.schimpf.es/time-study-stopwatch/de/cycle-time-stopwatch-calculator/index.md): Zykluszeit messen: Rechner für Mittelwert und Streuung
+- [Wie hoch ist meine Normalzeit bei diesem Leistungsgrad?](https://apps.schimpf.es/time-study-stopwatch/de/performance-rating-calculator/index.md): Leistungsgrad-Rechner für die Zeitstudie
+- [Wie viel addiert mein PF&D-Zuschlag zur Standardzeit?](https://apps.schimpf.es/time-study-stopwatch/de/pfd-allowance-calculator/index.md): Standardzeit berechnen: Zuschlag-Rechner (PF&D)
 
 ## Ratgeber
 
-- [Zeitstudie durchführen in 6 Schritten](https://apps.schimpf.es/time-study-stopwatch/de/how-to-do-a-time-study/index.md): Zeitaufnahme mit der Stoppuhr. Ablaufabschnitte festlegen, Zyklen messen, Leistungsgrad schätzen, Zuschlag addieren und die Vorgabezeit berechnen.
-- [Vorgabezeit berechnen, Formel mit Rechenbeispiel](https://apps.schimpf.es/time-study-stopwatch/de/standard-time-formula-example/index.md): So berechnest du Normalzeit und Vorgabezeit aus Stoppuhrwerten, Leistungsgrad und Zuschlag. Mit durchgerechnetem Beispiel und kleinem Rechner.
+- [Zeitstudie mit der Stoppuhr durchführen: Anleitung](https://apps.schimpf.es/time-study-stopwatch/de/how-to-do-a-time-study/index.md): Zeitstudie mit Stoppuhr in 6 Schritten: Zeitaufnahme der Ablaufabschnitte über mehrere Zyklen, Leistungsgrad und Zuschlag, dann die Standardzeit.
+- [Standardzeit berechnen: Formel und Beispiel](https://apps.schimpf.es/time-study-stopwatch/de/standard-time-formula-example/index.md): Standardzeit berechnen aus Zeitaufnahme mit Stoppuhr, Leistungsgrad und PF&D-Zuschlag: Formel, Rechenbeispiel mit Zahlen und Rechner.
 
 ## Häufige Fragen
 
-### Was macht die App?
+### Was macht Zeitstudie Stoppuhr?
 
-Du legst die Arbeitselemente einer Tätigkeit an, tippst auf einen Rundenknopf, sobald ein Element endet, und die App erfasst jedes Element in jedem Zyklus. Sie zeigt Mittelwert, Minimum, Maximum und Standardabweichung pro Element und pro Zyklus.
+Die App misst die Arbeitselemente einer Tätigkeit mit einem großen Rundenknopf über beliebig viele Zyklen, bis zu 30 Elemente pro Studie. Sie zeigt Mittelwert, Minimum, Maximum und Standardabweichung pro Element und pro Zyklus.
 
-### Berechnet sie die Vorgabezeit?
+### Läuft die Zeitmessung weiter, wenn ich die App wechsle oder falsch tippe?
 
-Ja. Die Vorgabezeit ist die Normalzeit mal eins plus Zuschlag, die Normalzeit ist die mittlere gemessene Zeit, gewichtet mit deinem Leistungsgrad. Wie viele Beobachtungen eine Studie braucht, berechnet die App nicht, und PDF-Berichte oder Vorlagen gibt es nicht.
+Die Zeitmessung läuft beim App-Wechsel weiter, und der Bildschirm bleibt beim Messen an. Ein laufender Timer übersteht Neustarts, und Rückgängig nimmt die letzte Runde zurück.
 
-### Wo werden meine Daten gespeichert?
+### Kann die App die Standardzeit berechnen?
 
-Nur auf deinem Gerät. Die App hat kein Konto, keine Analyse, keine Werbung und keine Internetberechtigung, und Studien sind von der Cloud-Sicherung und der Geräteübertragung ausgeschlossen.
+Ja, mit Zeitstudie Pro. Du stellst pro Beobachtung einen Leistungsgrad von 50 bis 200 % ein, trägst einen PF&D-Zuschlag von 0 bis 100 % ein und liest Normalzeit und Standardzeit pro Zyklus ab. Den Zuschlag gibst du selbst ein, Ausreißer markiert die App nicht.
 
-### Was ist kostenlos und was kostet etwas?
+### Wo bleiben meine Daten?
 
-Kostenlos sind bis zu 3 Studien, die Stoppuhr und die Grundstatistik. Zeitstudie Pro ist ein Einmalkauf über Google Play und bringt unbegrenzte Studien, Leistungsgrad, Zuschläge, Vorgabezeit und CSV-Export.
+Nur auf deinem Gerät. Die Studien sind von der Cloud-Sicherung ausgenommen, und die App hat kein Konto, keine Analyse und keine Internetberechtigung.
 
-### Welche Android-Versionen werden unterstützt?
+### Was ist kostenlos und was braucht einen Kauf?
 
-Android 8.0 oder neuer, auf Smartphones und Tablets.
+Zeitmessung, Grundwerte und 3 Studien sind kostenlos. Zeitstudie Pro ist ein einmaliger Kauf über Google Play und bringt unbegrenzte Studien, Leistungsgrad, Zuschlag, Standardzeit und CSV-Export.
 
-### Kann ich einen Fehltipp korrigieren?
+### Ab welcher Android-Version läuft die App?
 
-Ja. Mit „Rückgängig“ ist die Zeit wieder da, und du kannst danach jede einzelne Beobachtung bearbeiten oder löschen.
+Ab Android 8.0 (API-Level 26), auf Smartphone und Tablet.

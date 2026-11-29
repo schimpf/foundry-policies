@@ -1,10 +1,10 @@
-# How to Do a Time Study Step by Step
+# How to Do a Time Study With a Stopwatch
 
-> A practical guide to running a stopwatch time study. Define elements, time cycles, rate the pace, add allowance and get a standard time.
+> Run a time study with a stopwatch: time work elements over several cycles, apply performance rating and PF&D allowance, and get the standard time.
 
 - Web: https://apps.schimpf.es/time-study-stopwatch/how-to-do-a-time-study/
 - App: Time Study Stopwatch, https://apps.schimpf.es/time-study-stopwatch/index.md
-A time study measures how long a task takes by timing it with a stopwatch, element by element, over several cycles. This guide shows the steps in order, from choosing the task to calculating the standard time. It follows the method described in standard work-measurement texts such as Niebel and Freivalds, *Methods, Standards, and Work Design* (McGraw-Hill, 12th edition, 2009), and the International Labour Office, *Introduction to Work Study* (4th edition, 1992).
+A time study measures how long a task takes by timing it with a stopwatch, work element by work element, over several cycles. This guide shows the steps of work measurement in order, from choosing the task to calculating the standard time. It follows the method described in standard work-measurement texts such as Niebel and Freivalds, *Methods, Standards, and Work Design* (McGraw-Hill, 12th edition, 2009), and the International Labour Office, *Introduction to Work Study* (4th edition, 1992).
 
 ## Before you start
 
@@ -12,9 +12,9 @@ A time study measures how long a task takes by timing it with a stopwatch, eleme
 - Tell the operator what you are doing and why. Choose a worker who is trained and works at a typical pace.
 - Pick a spot where you can see the hands and the work without being in the way.
 
-## Step 1: Break the task into elements
+## Step 1: Break the task into work elements
 
-An element is a short, clearly defined part of the task with a start and an end point you can see or hear.
+An element is a short, clearly defined part of the task with a start and an end point you can see or hear. Work element timing is only as good as these end points.
 
 Good element rules:
 
@@ -25,9 +25,9 @@ Good element rules:
 
 Example for packing an order: 1. Pick item, 2. Place in box, 3. Seal and label.
 
-## Step 2: Time several cycles
+## Step 2: Time several cycles with the stopwatch
 
-A cycle is one full run through all elements. Start the timer, then record the end of each element as it happens.
+A cycle is one full run through all elements. For cycle time with a stopwatch, start the timer, then record the end of each element as it happens.
 
 1. Start the first cycle.
 2. At the end of each element, press lap. The time for that element is stored and the next one starts.
@@ -36,11 +36,11 @@ A cycle is one full run through all elements. Start the timer, then record the e
 
 If you make a wrong tap, correct that one reading. Note any interruption or unusual event so you can discard that reading.
 
-### How many cycles?
+### How many cycles do you need?
 
 There is no single number that fits every task. A common rule is to take more cycles when the task is short, when the readings vary a lot, or when many workers will use the standard. Read the spread of the readings: if the standard deviation is large compared with the average, take more cycles or check whether the elements are defined well. Texts such as Niebel and Freivalds give statistical methods to work out the number of observations for a chosen confidence level.
 
-## Step 3: Rate the pace
+## Step 3: Apply the performance rating
 
 While you time each element, judge the pace of the operator against a normal pace. Write it as a percent:
 
@@ -58,13 +58,13 @@ For each observation, multiply the observed time by the rating and divide by 100
 
 Example: 22 s observed at 110% gives 24.2 s of normal time.
 
-## Step 5: Add the allowance
+## Step 5: Add the PF&D allowance to get the standard time
 
 Workers need time for personal needs, fatigue and delays (PF&D). Add this as an allowance percent on top of the normal time.
 
 - Standard time = normal time × (1 + allowance ÷ 100)
 
-With a 15% allowance, a normal cycle of 60 s becomes 69 s. The size of the allowance depends on the work and on your company's policy. The ILO book above has tables for relaxation allowances.
+With a 15% allowance, a normal cycle of 60 s becomes 69 s. The size of the allowance depends on the work and on your company's policy. The ILO book above has tables for relaxation allowances. The [standard time formula with a worked example](../standard-time-formula-example/) shows the full calculation with numbers.
 
 ## Step 6: Check and report
 
@@ -72,14 +72,14 @@ With a 15% allowance, a normal cycle of 60 s becomes 69 s. The size of the allow
 - Look at the cycle totals. If they drift up or down, the operator may be learning or tiring.
 - Export the readings and share them with the team, so the standard can be checked.
 
-## Do it with Time Study Stopwatch
+## Time study app: Time Study Stopwatch
 
 The app follows these same steps on the phone:
 
-- Create a study and list the elements. You can add, rename and reorder them.
+- Create a study and list the work elements. You can add, rename and reorder them.
 - Tap the large lap button as each element ends. The timer keeps running when you switch apps, and the screen stays on while you time.
 - Use undo after a wrong tap, or edit or delete any single observation afterward.
 - See average, minimum, maximum and standard deviation per element and per cycle. Show times in seconds, minutes or h:mm:ss.
-- With Time Study Pro, set a rating from 50 to 200% for each observation, enter the allowance (0 to 100%), and read the standard time. Pro also adds unlimited studies and CSV export through the share sheet.
+- With Time Study Pro, set a rating from 50 to 200% for each observation, enter the allowance (0 to 100%), and read the standard time. Pro also adds unlimited studies and stopwatch CSV export through the share sheet.
 
 All data stays on your device. The app has no account and no internet permission.

@@ -1,6 +1,6 @@
-# Estudio de Tiempos Cronómetro
+# Cronómetro Estudio de Tiempos
 
-> Cronometra cada elemento con un toque. Medias, valoración y tiempo estándar.
+> Cronómetro estudio de tiempos: toma de tiempos y calcular tiempo estándar
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/time-study-stopwatch/es/
@@ -13,92 +13,98 @@
 
 ## Acerca de la app
 
-Time Study Stopwatch convierte tu teléfono en una tabla de estudio de tiempos para el taller, el almacén o el aula. Define una sola vez los elementos de trabajo de una tarea y toca el botón grande de vuelta cuando termine cada elemento. La app registra cada elemento en cada ciclo, sigue midiendo mientras cambias de app y mantiene la pantalla encendida mientras trabajas. ¿Te equivocaste al tocar? Deshacer recupera el tiempo.
+Esta app convierte tu teléfono en un cronómetro para estudio de tiempos en el taller, el almacén o el aula. Define una sola vez los elementos de trabajo de una tarea y toca el botón grande de VUELTA cada vez que termine un elemento. La app registra cada elemento en cada ciclo, así que la toma de tiempos queda ordenada sin papel ni tablilla.
 
-Pensada para ingenieros industriales, profesionales de lean y Six Sigma, estudiantes de ingeniería industrial y supervisores.
+El cronómetro sigue midiendo cuando cambias de app y la pantalla se mantiene encendida mientras cronometras. Si te equivocas al tocar, Deshacer quita la última vuelta. Pensada para ingenieros industriales, profesionales de lean y Six Sigma, estudiantes de ingeniería industrial y supervisores.
 
 ## Funciones
 
 ### Estudios y elementos de trabajo
 
-- Hasta 3 estudios con elementos de trabajo ordenados que puedes añadir, renombrar y reordenar
-- Varios ciclos por estudio
-- Unidad de tiempo en segundos, minutos o h:mm:ss
+- Añade, renombra y reordena hasta 30 elementos de trabajo por estudio
+- Cronometra todos los ciclos que necesites en un estudio
+- Muestra los tiempos en segundos, minutos o h:mm:ss
+- Sin Time Study Pro puedes guardar 3 estudios
 
-### Botón de vuelta y cronometraje
+### Cronómetro por vueltas
 
-- Un botón de vuelta grande con respuesta háptica y protección contra dobles toques
-- Un cronómetro en marcha sobrevive a cambios de app y reinicios
-- Editar o borrar cualquier observación, con deshacer
+- Un botón de vuelta grande, de al menos un tercio de la pantalla, con respuesta háptica
+- Protección contra dobles toques accidentales
+- El cronómetro en marcha sobrevive a cambios de app y reinicios
+- Pausa, reanuda o termina el estudio tras el último ciclo
 
-### Estadísticas
+### Estadísticas por elemento
 
-- Media, mínimo, máximo y desviación estándar por elemento
-- Los mismos valores por ciclo
+- Media, mínimo, máximo y desviación estándar de cada elemento de trabajo
+- Los mismos valores por ciclo, más el ciclo medio observado
+- Edita o borra cualquier observación, con deshacer
 
-### Uso comodo en cualquier pantalla
+### Calcular tiempo estándar
 
-- Un widget de pantalla de inicio con tu último estudio
+- Valora cada observación del 50 al 200 por ciento
+- El tiempo normal es la media de los tiempos observados ponderada por la valoración
+- El tiempo estándar es el tiempo normal multiplicado por uno más el suplemento (PF&D)
+- El tiempo estándar aparece por ciclo en los resultados
+
+### Time study pro
+
+- Se compra en Google Play
+- Necesario para: estudios ilimitados, valoración, suplemento y tiempo estándar, exportación CSV
+- Exporta un estudio como archivo CSV a cualquier app desde el menú de compartir de Android
+- Las celdas CSV están protegidas contra la inyección de fórmulas en hojas de cálculo
+
+### Uso diario
+
+- Widget de inicio con tu último estudio: ciclo medio o tiempo estándar
 - Tema claro y oscuro según el sistema
 - Compatible con TalkBack y áreas táctiles grandes
 - Diseños para teléfono y tableta
 
-### Time study pro
+### Tus datos
 
-- Compra única en Google Play
-- Estudios ilimitados
-- Valoración del rendimiento por observación (del 50 al 200 por ciento)
-- Suplementos (PF&D) y tiempo estándar por ciclo
-- Exportación CSV a cualquier app desde el menú de compartir
-
-### Tiempo estándar
-
-- El tiempo estándar es el tiempo normal multiplicado por uno más el suplemento
-- El tiempo normal es la media de los tiempos observados ponderada por tu valoración
-
-### Privacidad
-
-- Tus datos se quedan en tu dispositivo
+- Los estudios se quedan en tu dispositivo y quedan fuera de la copia de seguridad en la nube
 - Sin cuenta, sin analítica y sin permiso de internet
-- Los estudios quedan fuera de la copia de seguridad en la nube y de la transferencia entre dispositivos
-- Los archivos CSV están protegidos contra la inyección de fórmulas en hojas de cálculo
 
 ## Capturas
 
-- [Screenshot 1](https://apps.schimpf.es/time-study-stopwatch/screen-1.png)
-- [Screenshot 2](https://apps.schimpf.es/time-study-stopwatch/screen-2.png)
-- [Screenshot 3](https://apps.schimpf.es/time-study-stopwatch/screen-3.png)
-- [Screenshot 4](https://apps.schimpf.es/time-study-stopwatch/screen-4.png)
-- [Screenshot 5](https://apps.schimpf.es/time-study-stopwatch/screen-5.png)
-- [Screenshot 6](https://apps.schimpf.es/time-study-stopwatch/screen-6.png)
+- [results-free](https://apps.schimpf.es/time-study-stopwatch/screen-1.png)
+- [timer](https://apps.schimpf.es/time-study-stopwatch/screen-2.png)
+- [study-list](https://apps.schimpf.es/time-study-stopwatch/screen-3.png)
+- [pro](https://apps.schimpf.es/time-study-stopwatch/screen-4.png)
+
+## Calculadoras
+
+- [¿Cuál es mi tiempo de ciclo medio y cuánto varía?](https://apps.schimpf.es/time-study-stopwatch/es/cycle-time-stopwatch-calculator/index.md): Calculadora de tiempo de ciclo: media y desviación
+- [¿Cuál es mi tiempo normal con esta valoración?](https://apps.schimpf.es/time-study-stopwatch/es/performance-rating-calculator/index.md): Calculadora de valoración: tiempo normal
+- [¿Cuánto añade mi suplemento PF&D al tiempo estándar?](https://apps.schimpf.es/time-study-stopwatch/es/pfd-allowance-calculator/index.md): Calculadora de suplemento PF&D y tiempo estándar
 
 ## Guías
 
-- [Cómo hacer un estudio de tiempos paso a paso](https://apps.schimpf.es/time-study-stopwatch/es/how-to-do-a-time-study/index.md): Guía para hacer un estudio de tiempos con cronómetro. Define elementos, mide ciclos, valora el ritmo, añade suplementos y calcula el tiempo estándar.
-- [Fórmula del tiempo estándar con ejemplo resuelto](https://apps.schimpf.es/time-study-stopwatch/es/standard-time-formula-example/index.md): Cómo calcular el tiempo normal y el tiempo estándar a partir de lecturas del cronómetro, valoración y suplemento, con ejemplo resuelto y calculadora.
+- [Cómo hacer un estudio de tiempos con cronómetro](https://apps.schimpf.es/time-study-stopwatch/es/how-to-do-a-time-study/index.md): Estudio de tiempos con cronómetro en 6 pasos: toma de tiempos por elementos de trabajo y ciclos, valoración, suplemento PF&D y tiempo estándar.
+- [Calcular tiempo estándar: fórmula y ejemplo](https://apps.schimpf.es/time-study-stopwatch/es/standard-time-formula-example/index.md): Calcular tiempo estándar con la toma de tiempos con cronómetro, la valoración y el suplemento PF&D: fórmula, ejemplo con números y calculadora.
 
 ## Preguntas frecuentes
 
-### ¿Qué hace la app?
+### ¿Qué hace Cronómetro Estudio de Tiempos?
 
-Defines los elementos de trabajo de una tarea, tocas un botón de vuelta cuando termina cada elemento y la app registra cada elemento en cada ciclo. Muestra media, mínimo, máximo y desviación estándar por elemento y por ciclo.
+Cronometra los elementos de trabajo de una tarea con un botón de vuelta grande, en todos los ciclos que necesites y con hasta 30 elementos por estudio. Muestra media, mínimo, máximo y desviación estándar por elemento y por ciclo.
 
-### ¿Calcula el tiempo estándar?
+### ¿Sigue midiendo el cronómetro si cambio de app o toco por error?
 
-Sí. El tiempo estándar es el tiempo normal multiplicado por uno más el suplemento, y el tiempo normal es la media de los tiempos observados ponderada por tu valoración. La app no calcula cuántas observaciones necesita un estudio y no tiene informes en PDF ni plantillas.
+El cronómetro sigue midiendo cuando cambias de app y la pantalla se mantiene encendida mientras cronometras. Un cronómetro en marcha sobrevive a los reinicios, y Deshacer quita la última vuelta.
+
+### ¿Puede calcular el tiempo estándar?
+
+Sí, con Time Study Pro. Valoras cada observación del 50 al 200 %, introduces un suplemento PF&D del 0 al 100 % y lees el tiempo normal y el tiempo estándar por ciclo. El suplemento lo introduces tú, y la app no señala valores atípicos.
 
 ### ¿Dónde se guardan mis datos?
 
-Solo en tu dispositivo. La app no tiene cuenta, ni analítica, ni anuncios, ni permiso de internet, y los estudios quedan fuera de la copia de seguridad en la nube y de la transferencia entre dispositivos.
+Solo en tu dispositivo. Los estudios quedan fuera de la copia de seguridad en la nube, y la app no tiene cuenta, analítica ni permiso de internet.
 
 ### ¿Qué es gratis y qué requiere una compra?
 
-Es gratis hasta 3 estudios, el cronómetro y las estadísticas básicas. Time Study Pro es una compra única en Google Play y añade estudios ilimitados, valoración, suplementos, tiempo estándar y exportación CSV.
+El cronometraje, las estadísticas básicas y 3 estudios son gratis. Time Study Pro es una compra única en Google Play e incluye estudios ilimitados, valoración, suplemento, tiempo estándar y exportación CSV.
 
 ### ¿Qué versiones de Android admite?
 
-Android 8.0 o posterior, en teléfonos y tabletas.
-
-### ¿Puedo corregir un toque equivocado?
-
-Sí. Deshacer recupera el tiempo, y después puedes editar o borrar cualquier observación.
+Android 8.0 (nivel de API 26) y posteriores, en teléfonos y tabletas.
