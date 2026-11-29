@@ -13,19 +13,57 @@
 
 ## Acerca de la app
 
-Inspección de extintores para técnicos de mantenimiento y responsables de edificios que trabajan con la norma NFPA 10. Extinguisher Tagging guarda tus clientes, instalaciones y extintores en el móvil, te guía por las listas de comprobación mensual y anual y crea un informe PDF firmado para cada instalación. La app no pide cuenta y no tiene permiso de internet, así que funciona en sótanos y salas de máquinas sin cobertura.
+Inspección de extintores para técnicos de mantenimiento y responsables de edificios que trabajan con la norma NFPA 10. Extinguisher Tagging guarda tus clientes, instalaciones y extintores en el móvil, te guía por las listas de comprobación mensual y anual y crea un informe PDF firmado para cada instalación.
 
-Escanear e inspeccionar Escanea con la cámara el código QR o de barras de una etiqueta que ya tengas. Si la etiqueta es conocida, se abre ese extintor. Si es nueva, la app te propone añadir un extintor con el código ya rellenado. Si la etiqueta está dañada, escribe el código a mano. Con una ronda de inspección escaneas, inspeccionas y pasas al siguiente equipo de la instalación sin volver a la lista. La lista mensual sigue la sección 7.2 de NFPA 10 y la anual la sección 7.3. Marca cada punto como correcto o fallo. Un fallo necesita un motivo, y puedes añadir una acción correctiva y marcar el extintor como sustituido. Cada inspección admite hasta 3 fotos.
+La app no pide cuenta y no tiene permiso de internet, así que funciona en sótanos y salas de máquinas sin cobertura. Sirve como lista de comprobación y registro de la inspección de extintores.
 
-Fechas de vencimiento Para cada extintor la app guarda las últimas fechas de revisión mensual, mantenimiento anual, mantenimiento de 6 años y prueba hidrostática, y calcula las siguientes según el tipo de extintor. Cada equipo, instalación y cliente aparece como correcto, próximo a vencer o vencido. Una vez al día la app envía un aviso por instalación. El widget de la pantalla de inicio muestra los equipos vencidos, los próximos a vencer y la siguiente instalación que visitar.
+## Funciones
 
-Informes y pegatinas QR Cada inspección de extintores acaba en el informe de la instalación: cada extintor con su resultado, los fallos y miniaturas de las fotos, junto con tu logotipo, el nombre de la empresa, el del técnico y el número de licencia. Firma en la pantalla y envía el PDF desde el menú de compartir. Para los equipos sin etiqueta, la app crea hojas con códigos QR nuevos para etiquetas Avery 22806, 5160 y 94102. Ningún código se usa dos veces.
+### Escanear e inspeccionar
 
-Tus datos Los clientes, las fotos y las firmas se quedan en una base de datos cifrada de tu dispositivo. Puedes crear una copia de seguridad en .zip con contraseña AES-256 opcional y restaurarla después, o exportar e importar tu lista de extintores en un archivo CSV.
+- Escanea con la cámara el código QR o de barras de una etiqueta que ya tengas. Si la etiqueta es conocida, se abre ese extintor.
+- Si es nueva, la app te propone añadir un extintor con el código ya rellenado. Si la etiqueta está dañada, escribe el código a mano.
+- Con una ronda de inspección escaneas, inspeccionas y pasas al siguiente equipo de la instalación sin volver a la lista.
 
-Versión gratuita y Pro La versión gratuita incluye 1 cliente, 25 extintores y una marca de agua FREE VERSION en los informes PDF. Pro es una compra única en Google Play, sin suscripción. Quita el límite de clientes y de extintores y elimina la marca de agua. Si llegas a un límite, tus datos no se borran ni se ocultan.
+### Listas según nfpa 10
 
-La app funciona también en tabletas, sigue el tema claro u oscuro del sistema y tiene botones grandes para trabajar con guantes. Sirve como lista de comprobación y registro de la inspección de extintores. Registra inspecciones y no sustituye a un técnico cualificado ni a la normativa de tu autoridad competente. Las listas siguen la norma estadounidense NFPA 10 y están en inglés.
+- La lista mensual sigue la sección 7.2 de NFPA 10 y la anual la sección 7.3.
+- Marca cada punto como correcto o fallo. Un fallo necesita un motivo.
+- Puedes añadir una acción correctiva y marcar el extintor como sustituido.
+- Cada inspección admite hasta 3 fotos.
+- Las listas siguen la norma estadounidense NFPA 10 y están en inglés.
+
+### Fechas de vencimiento
+
+- Para cada extintor la app guarda las últimas fechas de revisión mensual, mantenimiento anual, mantenimiento de 6 años y prueba hidrostática, y calcula las siguientes según el tipo de extintor.
+- Cada equipo, instalación y cliente aparece como correcto, próximo a vencer o vencido.
+- Una vez al día la app envía un aviso por instalación.
+- El widget de la pantalla de inicio muestra los equipos vencidos, los próximos a vencer y la siguiente instalación que visitar.
+
+### Informes y pegatinas qr
+
+- Cada inspección de extintores acaba en el informe de la instalación: cada extintor con su resultado, los fallos y miniaturas de las fotos, junto con tu logotipo, el nombre de la empresa, el del técnico y el número de licencia.
+- Firma en la pantalla y envía el PDF desde el menú de compartir.
+- Para los equipos sin etiqueta, la app crea hojas con códigos QR nuevos para etiquetas Avery 22806, 5160 y 94102.
+- Ningún código se usa dos veces.
+
+### Tus datos
+
+- Los clientes, las fotos y las firmas se quedan en una base de datos cifrada de tu dispositivo.
+- Puedes crear una copia de seguridad en .zip con contraseña AES-256 opcional y restaurarla después.
+- Exporta e importa tu lista de extintores en un archivo CSV.
+
+### Versión gratuita y pro
+
+- La versión gratuita incluye 1 cliente, 25 extintores y una marca de agua FREE VERSION en los informes PDF.
+- Pro es una compra única en Google Play, sin suscripción. Quita el límite de clientes y de extintores y elimina la marca de agua.
+- Si llegas a un límite, tus datos no se borran ni se ocultan.
+
+### Dispositivo y alcance
+
+- La app funciona también en tabletas y sigue el tema claro u oscuro del sistema.
+- Tiene botones grandes para trabajar con guantes.
+- Registra inspecciones y no sustituye a un técnico cualificado ni a la normativa de tu autoridad competente.
 
 ## Capturas
 
