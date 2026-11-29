@@ -1,10 +1,10 @@
 # Easy Onset Exercises for Stuttering, Step by Step
 
-> How to practice easy onset (gentle voice start) for stuttering, with a six-step exercise ladder and the 120 ms rise-time rule.
+> Easy onset exercises for stuttering practice: a six-step ladder, how to measure a gentle start with the 120 ms rise-time rule, and a worked example.
 
 - Web: https://apps.schimpf.es/android-stutter-practice-offline/easy-onset-exercises-stuttering/
 - App: Stutter Practice: DAF, https://apps.schimpf.es/android-stutter-practice-offline/index.md
-Easy onset means starting a word with a soft, gradual voice. It is a common technique in stuttering therapy, usually taught by a speech and language therapist. This page explains the idea, gives a short exercise ladder, and shows how a gentle start can be measured.
+Easy onset means starting a word with a soft, gradual voice. It is a common technique in stuttering therapy, usually taught by a speech and language therapist. This page explains the idea, gives a short ladder of stuttering exercises, and shows how a gentle start can be measured. To combine it with paced speech, see the [syllables per minute chart](../syllables-per-minute-chart/).
 
 This is general information and not medical advice. A therapist can adjust the steps to you.
 
@@ -12,7 +12,7 @@ This is general information and not medical advice. A therapist can adjust the s
 
 When a voice starts abruptly, the vocal folds come together with a burst. In easy onset you let the voice fade in. You start the breath first, then add voice slowly, so the first sound rises like a ramp.
 
-## An exercise ladder
+## Easy onset exercises: a six-step ladder
 
 Work through these in order. Move on when a step feels easy.
 
@@ -23,7 +23,7 @@ Work through these in order. Move on when a step feels easy.
 5. **Short phrases.** Join two or three words, keeping the first word soft.
 6. **Full sentences.** Start each sentence gently, then continue at a relaxed pace.
 
-Keep your shoulders loose and don't force the first sound. Short sessions repeated often work better than one long session.
+Keep your shoulders loose and don't force the first sound. Keep sessions short and repeat them often.
 
 ## How to tell if the start was gentle
 
@@ -62,6 +62,6 @@ If the same word had gone from −44 dB to −21 dB within 60 ms, the rise time 
 - Holding tension in the neck or jaw.
 - Practicing in a noisy room. The meter reacts to any sound above the floor, so choose a quiet place.
 
-## Practice with Stutter Practice
+## Stuttering practice in the app
 
-Stutter Practice is an Android app that works without an internet connection. Its easy onset mode shows a live onset meter and tells you after each start whether it was gentle or too sudden. It includes 12 exercises that go from breath and sighs to full sentences. Your voice is processed live and never recorded or stored. The app is not a medical device and does not replace therapy.
+Stutter Practice is an Android app for stutter exercises that works without an internet connection. Its easy onset mode shows a live onset meter and tells you after each start whether it was gentle or too sudden. It includes 12 exercises that go from breath and sighs to full sentences. Your voice is processed live and never recorded or stored. The app is not a medical device and does not replace therapy.

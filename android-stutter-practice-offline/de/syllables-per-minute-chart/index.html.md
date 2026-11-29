@@ -1,24 +1,24 @@
-# Silben pro Minute: Tabelle für Sprechen im Takt
+# Metronom Sprechen: Tabelle Silben pro Minute (SPM)
 
-> Silben pro Minute in Millisekunden pro Schlag und Satzdauer umrechnen, mit Tabelle, Rechenbeispiel und Rechner für Sprechen im Takt.
+> Tabelle fürs Sprechen im Takt: Silben pro Minute (SPM) in Schlaglänge und Satzdauer, mit Rechenbeispiel und kleinem Rechner.
 
 - Web: https://apps.schimpf.es/android-stutter-practice-offline/de/syllables-per-minute-chart/
-- App: Stottern üben: DAF, https://apps.schimpf.es/android-stutter-practice-offline/de/index.md
-Beim Sprechen im Takt sagst du auf jeden Schlag eines gleichmäßigen Pulses eine Silbe. Die einzige Zahl, die du dafür brauchst, ist das Tempo in Silben pro Minute (Silben/min). Diese Seite rechnet das Tempo in Millisekunden pro Schlag, Silben pro Sekunde und die Dauer eines Satzes um.
+- App: Stutter Practice: Stottern DAF, https://apps.schimpf.es/android-stutter-practice-offline/de/index.md
+Beim Sprechen im Takt sagst du eine Silbe auf jeden Schlag eines gleichmäßigen Pulses, wie bei einem Metronom zum Sprechen. Die einzige Zahl, die du brauchst, ist das Tempo in Silben pro Minute (SPM). Diese Seite rechnet das Tempo in Millisekunden pro Schlag, Silben pro Sekunde und die Dauer eines Satzes um. Zur verzögerten Hörrückmeldung siehe die [DAF-Einstellungen in ms](../daf-delay-settings-ms/).
 
 ## Die Formel
 
-- Schlaglänge in ms = 60.000 ÷ Silben/min
-- Silben pro Sekunde = Silben/min ÷ 60
-- Zeit für einen Satz = (Silben + 1) × Schlaglänge, wobei der zusätzliche Schlag eine kurze Pause am Satzende ist
+- Schlaglänge in ms = 60.000 ÷ SPM
+- Silben pro Sekunde = SPM ÷ 60
+- Dauer eines Satzes = (Silben + 1) × Schlaglänge, wobei der zusätzliche Schlag eine kurze Pause am Satzende ist
 
-Die letzte Zeile beschreibt, wie der Vorlesemodus von Stutter Practice Texte taktet: Jedes Wort bekommt so viele Schläge, wie es Silben hat, und ein Wort am Satzende fügt einen weiteren Schlag Pause hinzu.
+So plant der Vorlesemodus in Stutter Practice seinen Text: Jedes Wort bekommt so viele Schläge, wie es Silben hat, und ein Wort am Satzende fügt einen weiteren Schlag Pause hinzu.
 
-## Tabelle Silben pro Minute
+## SPM-Tabelle
 
-Die App akzeptiert 40 bis 200 Silben/min. Diese Tabelle deckt die gängigen Schritte ab. Die letzte Spalte gilt für einen Satz mit 11 Silben (11 Schläge plus 1 Pausenschlag).
+Die App akzeptiert 40 bis 200 SPM. Die Tabelle zeigt die gängigen Stufen. Die letzte Spalte gilt für einen Satz mit 11 Silben (11 Schläge plus 1 Pausenschlag).
 
-| Silben/min | Schlaglänge | Silben pro Sekunde | Satz mit 11 Silben |
+| SPM | Schlaglänge | Silben pro Sekunde | Satz mit 11 Silben |
 |---|---|---|---|
 | 40 | 1.500 ms | 0,67 | 18,0 s |
 | 60 | 1.000 ms | 1,00 | 12,0 s |
@@ -30,34 +30,34 @@ Die App akzeptiert 40 bis 200 Silben/min. Diese Tabelle deckt die gängigen Schr
 
 ## Rechenbeispiel
 
-Nimm den Satz „Guten Morgen, ich möchte einen Kaffee.“
+Nimm den englischen Übungssatz „Good morning, I would like a cup of coffee.“
 
-1. Silben zählen: Gu-ten (2), Mor-gen (2), ich (1), möch-te (2), ei-nen (2), Kaf-fee (2). Summe: 11.
-2. Tempo wählen. Die App startet das Metronom bei 120 Silben/min und den Vorlesemodus bei 110 Silben/min.
-3. Bei 120 Silben/min dauert ein Schlag 60.000 ÷ 120 = 500 ms.
+1. Silben zählen: Good (1), morn-ing (2), I (1), would (1), like (1), a (1), cup (1), of (1), cof-fee (2). Zusammen sind das 11.
+2. Tempo wählen. Die App startet das Metronom bei 120 SPM und den Vorlesemodus bei 110 SPM.
+3. Bei 120 SPM dauert ein Schlag 60.000 ÷ 120 = 500 ms.
 4. Der Satz braucht 11 Schläge plus 1 Schlag Pause: 12 × 500 ms = 6.000 ms, also 6 Sekunden.
-5. Bei 110 Silben/min dauert ein Schlag etwa 545 ms, derselbe Satz braucht also etwa 6,5 Sekunden.
+5. Bei 110 SPM dauert ein Schlag etwa 545 ms, derselbe Satz braucht also etwa 6,5 Sekunden.
 
-Wenn sich ein Satz gehetzt anfühlt, senke das Tempo. Von 120 auf 80 Silben/min zu gehen, verlängert diesen Satz um drei Sekunden.
+Wenn sich ein Satz gehetzt anfühlt, senke das Tempo. Von 120 auf 80 SPM wird dieser Satz um drei Sekunden länger.
 
 ## Rechner
 
 An interactive calculator is on the web page: https://apps.schimpf.es/android-stutter-practice-offline/de/syllables-per-minute-chart/
 
-## So übst du mit festem Tempo
+## So übst du das Sprechen im Takt mit festem Tempo
 
-1. Fang langsam an, weit unter dem Gesprächstempo, damit du jede Silbe ruhig sprechen kannst.
-2. Sprich genau eine Silbe pro Schlag. Zähle Silben, nicht Wörter: „Kaffee“ braucht zwei Schläge.
-3. Halte die Stimme entspannt und den ersten Laut jeder Wortgruppe weich.
+1. Fang langsam an, weit unter dem Gesprächstempo, damit du jede Silbe flüssig sagen kannst.
+2. Sprich genau eine Silbe pro Schlag. Zähle Silben, nicht Wörter: „coffee“ braucht zwei Schläge.
+3. Halte die Stimme entspannt und den ersten Laut jeder Wendung sanft.
 4. Erhöhe das Tempo in kleinen Schritten, erst wenn das aktuelle Tempo leichtfällt.
-5. Kurze, regelmäßige Einheiten bringen mehr als eine lange.
+5. Halte die Einheiten kurz und regelmäßig.
 
 Eine Logopädin oder ein Logopäde kann dir sagen, welches Tempo zu dir passt. Diese Seite ist eine allgemeine Information und keine medizinische Beratung.
 
 ## Wörter pro Minute und Silben pro Minute
 
-Viele Tabellen nennen Wörter pro Minute. Wörter sind unterschiedlich lang, deshalb können gleiche Wörter pro Minute verschieden viele Silben bedeuten. Das Üben mit Metronom rechnet in Silben, weil jeder Schlag zu einer Silbe passt. Die App rechnet nicht zwischen beiden um, sie zählt die Silben ihrer Übungssätze und Texte selbst.
+Viele Tabellen nutzen Wörter pro Minute. Wörter sind verschieden lang, daher können gleiche Wörter pro Minute unterschiedlich viele Silben bedeuten. Das Training mit dem Metronom arbeitet mit Silben, weil jeder Schlag zu einer Silbe passt. Die App rechnet nicht zwischen beiden um, sondern zählt die Silben ihrer Übungssätze und Texte selbst.
 
-## Üben mit Stutter Practice
+## Stottern Übungen in der App
 
-Stutter Practice ist eine Android-App, die ohne Internetverbindung funktioniert. Der Modus Sprechen im Takt zeigt ein visuelles Metronom von 40 bis 200 Silben/min und lässt pro Schlag eine Silbe eines Übungssatzes aufleuchten, der nächste Satz steht darunter. Du kannst die Vibration einschalten, um jeden Schlag zu spüren. Der Vorlesemodus hebt in 30 englischen Texten jedes Wort in dem Tempo hervor, das du wählst. Deine Stimme wird live verarbeitet und nie aufgenommen.
+Stutter Practice ist eine Android-App für das Sprechen im Takt, die ohne Internetverbindung funktioniert. Der Modus zeigt ein visuelles Metronom von 40 bis 200 SPM und lässt pro Schlag eine Silbe eines Übungssatzes aufleuchten, der nächste Satz steht darunter. Du kannst die Vibration einschalten, um jeden Schlag zu spüren. Der Vorlesemodus hebt jedes Wort von 30 englischen Texten in deinem Tempo hervor. Deine Stimme wird live verarbeitet und nie aufgenommen.

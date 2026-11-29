@@ -37,7 +37,7 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Spain Mortgage Calculator](https://apps.schimpf.es/morgage-calc/index.md): Spain mortgage calculator for Euríbor mortgage payments, costs and taxes
 - [Steak Doneness Chart & Timer](https://apps.schimpf.es/offline-steak-doneness-chart/index.md): Pull temps for steak, pork, chicken, lamb and fish, with a rest and flip timer.
 - [Storage Analyzer: Large Files](https://apps.schimpf.es/ad-free-storage-analyzer/index.md): Storage analyzer: find large files, find duplicate files and clear space
-- [Stutter Practice: DAF](https://apps.schimpf.es/android-stutter-practice-offline/index.md): DAF, paced speech and easy onset practice for people who stutter.
+- [Stutter Practice: DAF](https://apps.schimpf.es/android-stutter-practice-offline/index.md): Stutter practice DAF, DAF stuttering exercises and paced speech
 - [TDS Section Calc India](https://apps.schimpf.es/india-offline-tds-section-calc/index.md): Calculate TDS by section with 1961 and 2025 Act numbers and due dates.
 - [Tekkno Rave DAW: Beat Maker](https://apps.schimpf.es/tekkno-rave-daw/index.md): Hard techno and hardcore groovebox with pads, a pitch grid and a song view.
 - [Time Blocking: Day Planner](https://apps.schimpf.es/time-blocking/index.md): Day planner with colored time blocks on a 24-hour timeline, plus week view and w
@@ -132,9 +132,12 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [MB to GB Chart: What Is Using My Storage](https://apps.schimpf.es/ad-free-storage-analyzer/mb-to-gb-conversion-chart/index.md): Storage Analyzer: Large Files, MB to GB conversion chart and calculator for phone storage. Learn why a 128 GB phone shows less space and what is using your storage.
 - [Old File Age Calculator: Find Old Files on Android](https://apps.schimpf.es/ad-free-storage-analyzer/old-file-age-calculator/index.md): Storage Analyzer: Large Files, Check if a file counts as old. Enter its last modified date and see the days, like a storage analyzer that finds old files after 90 days.
 - [Storage Space After Cleanup Calculator for Android](https://apps.schimpf.es/ad-free-storage-analyzer/storage-space-after-cleanup-calculator/index.md): Storage Analyzer: Large Files, See how full your phone is after a cleanup. Add duplicates, old files and APKs, like a storage analyzer that shows what is taking up space.
-- [DAF Delay Settings in ms: What to Set and Why](https://apps.schimpf.es/android-stutter-practice-offline/daf-delay-settings-ms/index.md): Stutter Practice: DAF, How much delay to set for delayed auditory feedback, why your phone adds its own delay, and a worked example with a calculator.
-- [Easy Onset Exercises for Stuttering, Step by Step](https://apps.schimpf.es/android-stutter-practice-offline/easy-onset-exercises-stuttering/index.md): Stutter Practice: DAF, How to practice easy onset (gentle voice start) for stuttering, with a six-step exercise ladder and the 120 ms rise-time rule.
-- [Syllables Per Minute Chart for Paced Speech](https://apps.schimpf.es/android-stutter-practice-offline/syllables-per-minute-chart/index.md): Stutter Practice: DAF, Convert syllables per minute to beat time and sentence time, with a worked example and a small calculator for paced speech practice.
+- [DAF Delay Settings in ms for Stuttering Practice](https://apps.schimpf.es/android-stutter-practice-offline/daf-delay-settings-ms/index.md): Stutter Practice: DAF, Delayed auditory feedback (DAF) delay in ms for stutter practice: typical values, phone latency, a formula and a worked example with calculator.
+- [Easy Onset Exercises for Stuttering, Step by Step](https://apps.schimpf.es/android-stutter-practice-offline/easy-onset-exercises-stuttering/index.md): Stutter Practice: DAF, Easy onset exercises for stuttering practice: a six-step ladder, how to measure a gentle start with the 120 ms rise-time rule, and a worked example.
+- [Paced Speech Reading Time Calculator at Any SPM](https://apps.schimpf.es/android-stutter-practice-offline/paced-speech-reading-time-calculator/index.md): Stutter Practice: DAF, How long does a text take at a paced speech rate? Paste it, set syllables per minute and get the time, using the same beat rules as the app.
+- [Stuttering Practice Streak Calculator: Does Today Count?](https://apps.schimpf.es/android-stutter-practice-offline/stuttering-practice-streak-calculator/index.md): Stutter Practice: DAF, Enter your practice minutes for the last 14 days and see your current and best streak, using the same one-minute rule as the stutter practice app.
+- [Syllable Counter for Paced Speech and Stuttering Practice](https://apps.schimpf.es/android-stutter-practice-offline/syllable-counter-paced-speech/index.md): Stutter Practice: DAF, Count the syllables of a sentence before paced speech practice. See syllables and metronome beats per sentence, counted the way the app counts them.
+- [Paced Speech Metronome: Syllables Per Minute Chart](https://apps.schimpf.es/android-stutter-practice-offline/syllables-per-minute-chart/index.md): Stutter Practice: DAF, Paced speech metronome chart: syllables per minute (SPM) to beat length and sentence time, with a worked example and a small calculator.
 - [TDS Due Dates and Late Interest Calculation](https://apps.schimpf.es/india-offline-tds-section-calc/tds-due-dates-and-late-interest/index.md): TDS Section Calc India, Monthly TDS deposit dates, 26Q return dates, and how to work out interest for late deduction or deposit and the late filing fee.
 - [TDS on Contractor Payment 194C: Calculator and Example](https://apps.schimpf.es/india-offline-tds-section-calc/tds-on-contractor-payment-194c-calculator/index.md): TDS Section Calc India, Work out TDS under section 194C: rate for individuals and companies, the Rs 30,000 and Rs 1,00,000 limits, and a worked example.
 - [TDS Rate Chart FY 2025-26 with New Section Numbers](https://apps.schimpf.es/india-offline-tds-section-calc/tds-rate-chart-fy-2025-26/index.md): TDS Section Calc India, Non-salary TDS rates, thresholds and no-PAN rates for FY 2025-26, with each section's matching number in the Income-tax Act 2025.
@@ -2997,105 +3000,117 @@ No. The app is a paid download and has no in-app purchases, subscriptions or fre
 
 # Stutter Practice: DAF
 
-> DAF, paced speech and easy onset practice for people who stutter.
+> Stutter practice DAF, DAF stuttering exercises and paced speech
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/android-stutter-practice-offline/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.androidstutterpracticeoffline&hl=en
 - Privacy policy: https://apps.schimpf.es/android-stutter-practice-offline/privacy/
-- Health & Fitness
+- Health And Fitness
 - Contact: apps@schimpf.es
 - DE: https://apps.schimpf.es/android-stutter-practice-offline/de/index.md
 - ES: https://apps.schimpf.es/android-stutter-practice-offline/es/index.md
 
 ## About
 
-Practise fluent speech on your own, anywhere, without an account or an internet connection.
+Stutter Practice is a stuttering practice app for adults who stutter. It brings DAF stuttering exercises, paced speech and easy onset exercises into one place. It needs no account and no internet connection.
 
-Stutter Practice is a toolkit for adults who stutter. It brings together exercises that many speech therapists use, in one calm, private app.
+You practice on your own with wired or USB headphones. The app and its texts are in English.
 
 ## Features
 
 ### Delayed auditory feedback (DAF)
 
-Hear your own voice a moment later through wired or USB headphones. Set the delay from 25 to 250 ms with a slider, plus and minus buttons or quick presets. A short calibration reads your phone's own audio delay, and you can fine-tune it by ear, so the delay you choose is close to the delay you hear. The app warns you when Bluetooth or the speaker is active, because they add extra delay.
+- Hear your voice 25 to 250 ms later. Set the delay with a slider, plus and minus buttons or presets of 50, 75, 100 and 150 ms.
+- A short calibration reads your phone's own audio delay. You fine-tune it by ear, so the delay you hear matches the delay you set.
+- A warning appears when Bluetooth or the speaker is active, because both change the delay.
 
-### Paced speech
+### Paced speech metronome
 
-A visual metronome sets a target rate from 40 to 200 syllables per minute. Practice sentences light up one syllable per beat, with the next sentence shown below. Turn on vibration to feel the beat without looking.
+- A visual metronome sets a target from 40 to 200 syllables per minute.
+- Each practice sentence lights up one syllable per beat, and the next sentence waits below it.
+- Vibration on each beat lets you feel the pace without looking, also in silent mode.
 
-### Easy onset
+### Easy onset exercises
 
-Start words gently. A live onset meter shows how softly your voice rises and tells you whether the start was gentle or too sudden. 12 exercises go from breath and sighs to full sentences.
+- A live onset meter shows how softly your voice starts a word and marks the start as gentle or too sudden.
+- 12 easy onset exercises go from breath and sighs to full sentences.
 
 ### Read aloud
 
-30 English texts at three levels: everyday talk, phone calls, work and stories. Each word is highlighted at your chosen pace. You can combine reading with DAF.
+- 30 English texts at three levels: everyday talk, phone calls, work and stories.
+- Each word is highlighted at the pace you choose.
+- You can read with delayed auditory feedback switched on.
 
 ### Practice log and widget
 
-Every session is saved on your phone with its settings. See your streak, today's minutes and a weekly chart. Add the home-screen widget to keep your streak in view.
+- Every session is saved on your phone with its mode, length and settings.
+- See your streak, today's minutes and a weekly chart.
+- The home-screen widget shows your streak.
 
-### Private by design
+### Your data stays on your phone
 
-- No internet permission. Nothing is sent anywhere.
+- The app has no internet permission and sends nothing anywhere.
 - Your voice is processed live and never recorded or stored.
-- No account, no ads, no analytics.
-- Your practice log stays on your phone unless you switch on Google backup.
+- There is no account and no analytics.
 
-### Free, with a one-time unlock
+### What needs a purchase
 
-Free: DAF, paced speech, 3 easy-onset exercises, 3 texts, the full practice log and the widget. One payment unlocks all 12 exercises, all 30 texts and DAF while reading. No subscription.
+- Included from the start: DAF, paced speech, 3 easy onset exercises, 3 texts, the full practice log and the widget.
+- One purchase through Google Play adds all 12 exercises, all 30 texts and DAF while reading.
 
-### Accessible
+### Good to know
 
-Light and dark theme follow your system. Works on phones and tablets. Large touch targets and screen reader labels throughout.
-
-Use wired or USB headphones for DAF. Texts are in English.
-
-Stutter Practice is not a medical device and does not replace therapy. It works well alongside guidance from a speech and language therapist.
+- DAF works best with wired or USB headphones.
+- Light and dark theme follow your system, and screen reader labels are included.
+- Stutter Practice is not a medical device and does not replace therapy with a speech and language therapist.
 
 ## Screenshots
 
-- [Onboarding](https://apps.schimpf.es/android-stutter-practice-offline/screen-1.png)
-- [Home](https://apps.schimpf.es/android-stutter-practice-offline/screen-2.png)
-- [Paced speech](https://apps.schimpf.es/android-stutter-practice-offline/screen-3.png)
-- [Practice log](https://apps.schimpf.es/android-stutter-practice-offline/screen-4.png)
+- [Paced speech](https://apps.schimpf.es/android-stutter-practice-offline/screen-1.png)
+- [Practice log](https://apps.schimpf.es/android-stutter-practice-offline/screen-2.png)
+- [Home](https://apps.schimpf.es/android-stutter-practice-offline/screen-3.png)
+- [Easy onset](https://apps.schimpf.es/android-stutter-practice-offline/screen-4.png)
 - [Read aloud](https://apps.schimpf.es/android-stutter-practice-offline/screen-5.png)
-- [Easy onset](https://apps.schimpf.es/android-stutter-practice-offline/screen-6.png)
-- [Settings](https://apps.schimpf.es/android-stutter-practice-offline/screen-7.png)
+- [DAF](https://apps.schimpf.es/android-stutter-practice-offline/screen-6.png)
+
+## Calculators
+
+- [How long will my text take at a paced speech rate?](https://apps.schimpf.es/android-stutter-practice-offline/paced-speech-reading-time-calculator/index.md): Paced Speech Reading Time Calculator at Any SPM
+- [Does my daily stuttering practice count toward a streak?](https://apps.schimpf.es/android-stutter-practice-offline/stuttering-practice-streak-calculator/index.md): Stuttering Practice Streak Calculator: Does Today Count?
+- [How many syllables and beats does my sentence have?](https://apps.schimpf.es/android-stutter-practice-offline/syllable-counter-paced-speech/index.md): Syllable Counter for Paced Speech and Stuttering Practice
 
 ## Guides
 
-- [DAF Delay Settings in ms: What to Set and Why](https://apps.schimpf.es/android-stutter-practice-offline/daf-delay-settings-ms/index.md): How much delay to set for delayed auditory feedback, why your phone adds its own delay, and a worked example with a calculator.
-- [Easy Onset Exercises for Stuttering, Step by Step](https://apps.schimpf.es/android-stutter-practice-offline/easy-onset-exercises-stuttering/index.md): How to practice easy onset (gentle voice start) for stuttering, with a six-step exercise ladder and the 120 ms rise-time rule.
-- [Syllables Per Minute Chart for Paced Speech](https://apps.schimpf.es/android-stutter-practice-offline/syllables-per-minute-chart/index.md): Convert syllables per minute to beat time and sentence time, with a worked example and a small calculator for paced speech practice.
+- [DAF Delay Settings in ms for Stuttering Practice](https://apps.schimpf.es/android-stutter-practice-offline/daf-delay-settings-ms/index.md): Delayed auditory feedback (DAF) delay in ms for stutter practice: typical values, phone latency, a formula and a worked example with calculator.
+- [Easy Onset Exercises for Stuttering, Step by Step](https://apps.schimpf.es/android-stutter-practice-offline/easy-onset-exercises-stuttering/index.md): Easy onset exercises for stuttering practice: a six-step ladder, how to measure a gentle start with the 120 ms rise-time rule, and a worked example.
+- [Paced Speech Metronome: Syllables Per Minute Chart](https://apps.schimpf.es/android-stutter-practice-offline/syllables-per-minute-chart/index.md): Paced speech metronome chart: syllables per minute (SPM) to beat length and sentence time, with a worked example and a small calculator.
 
 ## Questions and answers
 
-### What can I practice with the app?
+### What does Stutter Practice do?
 
-Delayed auditory feedback (DAF) with a delay from 25 to 250 ms, paced speech with a metronome from 40 to 200 syllables per minute, easy onset with a live onset meter, and read-aloud with 30 English texts. It also keeps a practice log with streaks and a home-screen widget.
+It has DAF (delayed auditory feedback) with a delay from 25 to 250 ms, a paced speech metronome from 40 to 200 syllables per minute, 12 easy onset exercises with a live onset meter, and 30 read-aloud texts. It also keeps a practice log with streaks and a home-screen widget.
+
+### Does it record my voice or send my data anywhere?
+
+No. Your voice is processed live and never recorded or stored. The app has no internet permission, no account and no analytics, and your practice log stays on your phone.
+
+### What is free and what needs a purchase?
+
+DAF, paced speech, 3 easy onset exercises, 3 texts, the full practice log and the widget are included from the start. One purchase through Google Play adds all 12 exercises, all 30 texts and DAF while reading.
+
+### Which Android version and headphones do I need?
+
+The app needs Android 8.1 or newer and a microphone. Wired or USB headphones work best, and the app shows a warning when Bluetooth or the phone speaker is active because both change the delay.
+
+### Is the app available in German or Spanish?
+
+No. The app and its practice texts are in English only. This website is available in English, German and Spanish.
 
 ### Does it replace speech therapy?
 
-No. It is not a medical device and does not diagnose or treat anything. It works as practice alongside a speech and language therapist.
-
-### Where does my data stay, and is my voice recorded?
-
-Your voice is processed live and never recorded or stored. Sessions, settings and calibration stay on your phone, and the app has no internet permission, no account, no ads and no analytics. The log is only included in Google backup if you switch that on.
-
-### Is the app free, or do I have to buy something?
-
-DAF, paced speech, 3 easy-onset exercises, 3 texts, the full practice log and the widget are free. One one-time purchase unlocks all 12 exercises, all 30 texts and DAF while reading. There is no subscription.
-
-### Which Android versions and headphones does it need?
-
-It runs on Android 8.1 or newer, on phones and tablets. For DAF use wired or USB headphones, because Bluetooth and the phone speaker add extra delay and the app shows a warning when either is active.
-
-### Which language are the exercises in?
-
-The app and its practice texts are in English. The website pages are also available in German and Spanish.
+No. Stutter Practice is not a medical device and does not replace therapy with a speech and language therapist. It gives you a place to practice on your own.
 
 ---
 

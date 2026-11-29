@@ -1,10 +1,10 @@
-# Syllables Per Minute Chart for Paced Speech
+# Paced Speech Metronome: Syllables Per Minute Chart
 
-> Convert syllables per minute to beat time and sentence time, with a worked example and a small calculator for paced speech practice.
+> Paced speech metronome chart: syllables per minute (SPM) to beat length and sentence time, with a worked example and a small calculator.
 
 - Web: https://apps.schimpf.es/android-stutter-practice-offline/syllables-per-minute-chart/
 - App: Stutter Practice: DAF, https://apps.schimpf.es/android-stutter-practice-offline/index.md
-Paced speech practice asks you to say one syllable on each beat of a steady pulse. The only number you need is the rate, in syllables per minute (SPM). This page turns that rate into milliseconds per beat, syllables per second and the time a sentence takes.
+Paced speech practice asks you to say one syllable on each beat of a steady pulse, like a paced speech metronome. The only number you need is the rate, in syllables per minute (SPM). This page turns that rate into milliseconds per beat, syllables per second and the time a sentence takes. For delayed auditory feedback, see the [DAF delay settings](../daf-delay-settings-ms/).
 
 ## The formula
 
@@ -44,13 +44,13 @@ If a sentence feels rushed, lower the rate. Going from 120 to 80 SPM adds three 
 
 An interactive calculator is on the web page: https://apps.schimpf.es/android-stutter-practice-offline/syllables-per-minute-chart/
 
-## How to practice at a set rate
+## How to practice paced speech at a set rate
 
 1. Start slow, well below conversational speed, so you can say each syllable smoothly.
 2. Say exactly one syllable on each beat. Count syllables, not words: "coffee" takes two beats.
 3. Keep the voice relaxed and the first sound of each phrase gentle.
 4. Raise the rate in small steps only when the current rate feels easy.
-5. Short, regular sessions matter more than one long one.
+5. Keep sessions short and regular.
 
 A speech and language therapist can tell you which rate suits you. This page is general information and not medical advice.
 
@@ -58,6 +58,6 @@ A speech and language therapist can tell you which rate suits you. This page is 
 
 Many charts use words per minute. Words differ in length, so the same WPM can mean different syllable counts. Metronome practice works on syllables because each beat lines up with one syllable. The app does not convert between the two; it counts the syllables in its practice sentences and texts itself.
 
-## Practice with Stutter Practice
+## Stuttering practice in the app
 
-Stutter Practice is an Android app that works without an internet connection. Its paced speech mode shows a visual metronome from 40 to 200 SPM and lights up one syllable of a practice sentence per beat, with the next sentence shown below. You can turn on vibration to feel each beat. Read-aloud mode highlights each word of 30 English texts at the pace you choose. Your voice is processed live and never recorded.
+Stutter Practice is an Android app for paced speech that works without an internet connection. Its paced speech mode shows a visual metronome from 40 to 200 SPM and lights up one syllable of a practice sentence per beat, with the next sentence shown below. You can turn on vibration to feel each beat. Read-aloud mode highlights each word of 30 English texts at the pace you choose. Your voice is processed live and never recorded.

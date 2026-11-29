@@ -1,16 +1,16 @@
-# DAF Delay Settings in ms: What to Set and Why
+# DAF Delay Settings in ms for Stuttering Practice
 
-> How much delay to set for delayed auditory feedback, why your phone adds its own delay, and a worked example with a calculator.
+> Delayed auditory feedback (DAF) delay in ms for stutter practice: typical values, phone latency, a formula and a worked example with calculator.
 
 - Web: https://apps.schimpf.es/android-stutter-practice-offline/daf-delay-settings-ms/
 - App: Stutter Practice: DAF, https://apps.schimpf.es/android-stutter-practice-offline/index.md
-Delayed auditory feedback (DAF) plays your own voice back to you a fraction of a second late. The setting you choose is a delay in milliseconds (ms). The catch on a phone is that the audio path adds delay of its own, so the number you set is not always the delay you hear. This page shows the formula and two worked examples.
+Delayed auditory feedback (DAF) plays your own voice back to you a fraction of a second late. For stutter practice with DAF, the setting you choose is a delay in milliseconds (ms). The catch on a phone is that the audio path adds delay of its own, so the number you set is not always the delay you hear. This page shows the formula and two worked examples. For the pacing side of practice, see the [syllables per minute chart](../syllables-per-minute-chart/).
 
-## What DAF is
+## What DAF stuttering practice is
 
-You speak into the microphone, and the app plays your voice into your headphones after a short delay. DAF is a technique used in speech therapy for stuttering. How much it helps differs from person to person, and the right setting is best found with a speech and language therapist. This page is general information and not medical advice.
+You speak into the microphone, and the app plays your voice into your headphones after a short delay. DAF (delayed auditory feedback) is a technique used in speech therapy for stuttering. How much it helps differs from person to person, and the right setting is best found with a speech and language therapist. This page is general information and not medical advice.
 
-## Typical delay values
+## Typical DAF delay values in ms
 
 Stutter Practice lets you set the delay from 25 to 250 ms. It starts at 75 ms, and offers four quick presets:
 
@@ -46,7 +46,7 @@ Assume calibration found a device latency of 40 ms.
 2. You want 75 ms. The app adds 75 − 40 = 35 ms.
 3. You want 25 ms. 25 − 40 is negative, so the app adds 0 ms. You hear about 40 ms, which is higher than you asked for. The app warns you that your setting is below the device delay.
 
-Now assume a device latency of 70 ms, which is common on some phones:
+Now assume a device latency of 70 ms:
 
 | Target | Added by app | Heard (about) |
 |---|---|---|
@@ -66,6 +66,6 @@ An interactive calculator is on the web page: https://apps.schimpf.es/android-st
 - The phone speaker is also flagged, because it adds extra delay too.
 - Calibration is stored for the output you used. If you switch to different headphones, recalibrate.
 
-## Practice with Stutter Practice
+## Stutter practice with DAF in the app
 
-Stutter Practice is an Android app for DAF, paced speech and easy onset exercises. It works without an internet connection, has no network permission, and processes your voice live without recording it. The delay can be changed with a slider, plus and minus buttons or presets, while DAF is running. You can also combine DAF with read-aloud texts.
+Stutter Practice is an Android app for DAF, paced speech and [easy onset exercises](../easy-onset-exercises-stuttering/). It works without an internet connection, has no network permission, and processes your voice live without recording it. The delay can be changed with a slider, plus and minus buttons or presets, while DAF is running. You can also combine DAF with read-aloud texts.
