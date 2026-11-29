@@ -1,6 +1,6 @@
-# Binaural Beats
+# Orb: Binaural Beats Generator
 
-> Binaural and isochronic beats to relax, focus or sleep.
+> Binaural beats generator and isochronic tones for sleep, focus and meditation
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/binaural-beats/
@@ -13,64 +13,110 @@
 
 ## About
 
-Binaural Beats creates soft beat tones live on your phone. Pick a starting preset, adjust it to your taste and let it play in the background while you relax, meditate, work or fall asleep.
+Orb is a binaural beats generator that renders every tone live on your phone. Start from one of eight presets or build custom binaural beats with a beat from 0.25 to 45 Hz and a carrier tone from 100 to 1000 Hz.
 
-Four ways to hear a beat • Binaural: each ear gets a slightly different tone, and you hear the difference as a gentle pulse. Use headphones. • Monaural: both tones are mixed into both ears. Works on speakers too. • Isochronic: one tone that softly pulses on and off. • Bilateral: one tone moves calmly back and forth between your left and right ear. Switching modes crossfades smoothly, without clicks.
+Use it for binaural beats sleep sessions, binaural beats focus work or binaural beats meditation. It keeps playing with the screen locked, and it mixes under your own music or podcast.
 
-Shape the sound • Beat from 0.25 to 45 Hz, with a live label for the band (Delta, Theta, Alpha, Beta, Gamma). • Carrier tone from 100 to 1000 Hz. • Optional white, pink or brown noise, with its own volume. • Sine or soft square pulse for isochronic and bilateral mode.
+## Features
 
-Sessions that fade gently Choose 5 to 90 minutes or no limit. Every session fades in, fades out at the end, and pause, resume and stop fade softly too.
+### Four types of beats
 
-Journeys Build a session from steps that hold a beat or glide it slowly to another one, for example from 12 Hz down to 3 Hz to wind down in the evening. A chart shows how the beat changes over time.
+- Binaural beats: each ear gets a slightly different tone. 400 Hz on the left and 410 Hz on the right make a 10 Hz beat (use headphones)
+- Monaural beats: both tones are mixed into both ears, so speakers work too
+- Isochronic tones: one tone pulses on and off at the beat rate, with a sine or soft square pulse
+- Bilateral: the tone moves between left and right ear once per beat cycle
+- Switching between types crossfades without clicks
 
-Presets Eight starting points are included: Deep Sleep, Nap, Relax, Meditation, Calm Focus, Active Focus, Gamma Attention and Wind Down. Save your own versions, duplicate, rename and delete them, and import or export them as a file.
+### Custom binaural beats
 
-Plays in the background Playback keeps going with the screen off, with controls in the notification and on the lock screen. A home-screen widget shows the current preset with a play button. The app does not pause other audio, so you can play beats quietly under your music or a podcast.
+- Set the beat on a log slider or type the exact value
+- A live label names the brain wave band: Delta, Theta, Alpha, Beta or Gamma
+- Carrier from 100 to 1000 Hz, with a hint that 200 to 500 Hz sounds clearest
+- Add white, pink or brown noise with its own volume
 
-Export as audio Save a session as a WAV file to play it anywhere.
+### Eight presets for sleep and focus
 
-Honest about the evidence The About page sums up the research in plain words: effects are modest and mixed, with the clearest results for short-term relaxation. This app is a relaxation tool, not a medical device. Before the first play it shows a short safety note about volume, driving and medical conditions.
+- Deep Sleep, Nap, Relax, Meditation, Calm Focus, Active Focus, Gamma Attention and Wind Down
+- Change any preset while it plays, then save it under your own name
+- Duplicate, rename and delete your presets
+- Import and export presets as JSON files
 
-Private by design No account, no ads, no tracking and no internet access. Your presets and settings stay on your device.
+### Beat glides over time
 
-Also: light and dark theme, a reduce motion option, and English, German and Spanish.
+- Chain steps that hold a beat or glide it from one value to another
+- Wind Down moves from 12 Hz to 3 Hz in 30 minutes
+- A chart shows the beat over the whole session
+- Add, edit and delete steps on the third tab
+
+### Sessions and background playback
+
+- Choose 5, 10, 15, 20, 30, 45, 60 or 90 minutes, or no limit
+- Each session fades in over 10 seconds and fades out at the end
+- Controls in the notification and on the lock screen
+- A home-screen widget shows the preset and a play button
+- The app does not pause other audio
+
+### Wav export
+
+- Render the current preset as a 44.1 kHz, 16-bit stereo WAV file
+- Export the first 5, 10 or 30 minutes, or the full session
+- You pick where the file is saved
+
+### Plain facts about the evidence
+
+- The About tab sums up the research: effects are modest and mixed, clearest for short-term relaxation
+- Listening before a task tends to work better than only during it
+- A safety note before the first play covers volume, driving, epilepsy and pacemakers
+- The app does not diagnose or treat anything
+
+### Data stays on your phone
+
+- No account, no analytics and no internet permission
+- The binaural beats generator and your presets run entirely on the device
+- Light and dark theme, a reduce motion option, English, German and Spanish
 
 ## Screenshots
 
-- [Player running](https://apps.schimpf.es/binaural-beats/screen-1.png)
-- [Presets list](https://apps.schimpf.es/binaural-beats/screen-2.png)
-- [Wind Down journey](https://apps.schimpf.es/binaural-beats/screen-3.png)
-- [Deep Sleep tune sheet](https://apps.schimpf.es/binaural-beats/screen-4.png)
+- [Wind Down chart](https://apps.schimpf.es/binaural-beats/screen-1.png)
+- [Player running](https://apps.schimpf.es/binaural-beats/screen-2.png)
+- [Deep Sleep tune sheet](https://apps.schimpf.es/binaural-beats/screen-3.png)
+- [Presets list](https://apps.schimpf.es/binaural-beats/screen-4.png)
 - [Gamma Attention player](https://apps.schimpf.es/binaural-beats/screen-5.png)
 - [About](https://apps.schimpf.es/binaural-beats/screen-6.png)
 
+## Calculators
+
+- [How big is my binaural beats WAV file?](https://apps.schimpf.es/binaural-beats/binaural-beats-wav-file-size-calculator/index.md): Binaural Beats WAV File Size Calculator
+- [Which beat type fits my beat rate and speakers?](https://apps.schimpf.es/binaural-beats/isochronic-tones-or-binaural-beats-calculator/index.md): Isochronic Tones or Binaural Beats? Beat Type Picker
+- [How long does a beat glide spend in each brain wave band?](https://apps.schimpf.es/binaural-beats/sleep-binaural-beats-glide-calculator/index.md): Sleep Binaural Beats Glide Calculator by Band
+
 ## Guides
 
-- [Binaural Beat Frequency Calculator and Formula](https://apps.schimpf.es/binaural-beats/binaural-beat-frequency-calculator/index.md): Work out the left and right tone for any binaural beat with one formula, a worked example and a small calculator. Includes how a beat glides over time.
-- [Brainwave Frequency Chart: Delta, Theta, Alpha, Beta, Gamma](https://apps.schimpf.es/binaural-beats/brainwave-frequency-chart/index.md): A chart of the five brainwave bands in Hz, what each is usually linked to, and which beat rates to use when you listen to binaural beats.
+- [Binaural Beats Generator: Frequency Calculator](https://apps.schimpf.es/binaural-beats/binaural-beat-frequency-calculator/index.md): Binaural beat maker math: find the left and right tone for custom binaural beats with one formula, a worked example and a small calculator.
+- [Brainwave Frequency Chart: Delta, Theta, Alpha, Beta, Gamma](https://apps.schimpf.es/binaural-beats/brainwave-frequency-chart/index.md): Brain waves chart in Hz: delta, theta, alpha, beta, gamma, and the beat rates to pick for binaural beats sleep, focus and meditation.
 
 ## Questions and answers
 
 ### What does the app do?
 
-It generates binaural, monaural, isochronic and bilateral beats live on your phone, with a beat from 0.25 to 45 Hz and a carrier from 100 to 1000 Hz. It plays sessions of 5 to 90 minutes or without a limit, and it can save a session as a WAV file.
+It generates binaural, monaural, isochronic and bilateral beats live on your phone, with a beat from 0.25 to 45 Hz and a carrier from 100 to 1000 Hz. It has eight presets, beat glides over time, background noise, timed sessions and WAV export.
 
-### Does it treat or diagnose anything?
+### Does it treat insomnia, anxiety or any other condition?
 
-No. It is a relaxation tool and not a medical device. The About page says the research effects are modest and mixed, and a safety note about volume, driving, epilepsy and pacemakers appears before the first play.
-
-### Where is my data stored?
-
-Your presets and settings stay in the app's storage on your device. The app has no account, no ads, no tracking and no internet permission, so nothing leaves the phone.
+No. It is not a medical device and does not diagnose or treat anything. The About tab says research on binaural beats is modest and mixed, and a safety notice before the first play covers volume, driving, epilepsy and pacemakers.
 
 ### Do I need headphones?
 
-Binaural mode needs headphones, because each ear must hear its own tone. Monaural and isochronic modes also work on speakers.
+For binaural beats and bilateral beats, yes, because each ear must hear its own tone. Monaural beats and isochronic tones also work on speakers.
 
-### Does it keep playing with the screen off?
+### Does it need internet, and where does my data stay?
 
-Yes. A background service keeps playing with notification and lock-screen controls. The app does not pause other audio, so you can play beats quietly under music or a podcast.
+It has no internet permission, no account and no analytics. Settings and your presets stay on your phone, and you can export presets and WAV files only to a place you pick.
 
-### Does it need a purchase, and which Android versions work?
+### Does it play with the screen off or under my music?
 
-The app is meant to be bought once on Google Play. It has no ads, no in-app purchases and no account. It runs on Android 8.0 (API 26) and newer.
+Yes. It keeps playing with the screen locked, shows controls in the notification and on the lock screen, and mixes under other audio without pausing it.
+
+### Do I need to pay for features, and which Android versions work?
+
+There are no ads, no in-app purchases and no account, so every feature comes with the install. It runs on Android 8.0 and newer.

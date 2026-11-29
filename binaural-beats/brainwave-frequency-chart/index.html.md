@@ -1,12 +1,12 @@
 # Brainwave Frequency Chart: Delta, Theta, Alpha, Beta, Gamma
 
-> A chart of the five brainwave bands in Hz, what each is usually linked to, and which beat rates to use when you listen to binaural beats.
+> Brain waves chart in Hz: delta, theta, alpha, beta, gamma, and the beat rates to pick for binaural beats sleep, focus and meditation.
 
 - Web: https://apps.schimpf.es/binaural-beats/brainwave-frequency-chart/
-- App: Binaural Beats, https://apps.schimpf.es/binaural-beats/index.md
-Brainwave bands are ranges of frequency, measured in hertz (Hz), meaning cycles per second. Delta is the slowest and gamma the fastest. This page gives the chart, explains how to read it, and shows how the ranges map to beat rates in a beat generator.
+- App: Orb: Binaural Beats Generator, https://apps.schimpf.es/binaural-beats/index.md
+Brainwave bands are ranges of frequency, measured in hertz (Hz), meaning cycles per second. Delta is the slowest and gamma the fastest. This page gives the chart, explains how to read it, and shows how the ranges map to beat rates in a binaural beats generator.
 
-## Brainwave frequency chart
+## Brain waves frequency chart
 
 | Band | Range (Hz) | Usually linked to |
 |---|---|---|
@@ -23,10 +23,10 @@ The exact edges differ between textbooks. Some start beta at 13 Hz, some end del
 ## How to read the chart
 
 - A band is a range of frequencies. Your brain produces activity in several bands at once.
-- The labels are rough. "Alpha" is linked to relaxed wakefulness, but that does not mean 10 Hz sound will put you there.
+- The labels are rough. "Alpha" is linked to relaxed wakefulness, and a 10 Hz sound may not put you there.
 - The chart describes recorded brain activity. It does not promise what a sound will do.
 
-## From brainwave bands to beat rates
+## Binaural beats for sleep, focus and meditation: beat rates by band
 
 A beat is a slow pulse in loudness or in the difference between two tones. Its rate is also measured in Hz, so you can pick a beat rate that falls inside a band. A 10 Hz beat is an alpha-range beat. A 3 Hz beat is a delta-range beat.
 
@@ -45,7 +45,7 @@ Here is how the eight starting presets in the app fall into the bands:
 
 The Deep Sleep and Wind Down presets are made of steps. They pass through more than one band during a session. Wind Down, for example, starts at 12 Hz, which is already beta by the cut-offs above, and ends at 3 Hz.
 
-## Which type of beat suits which rate
+## Binaural beats, monaural beats and isochronic tones by rate
 
 The type of beat changes what you hear. The band name stays the same.
 
@@ -60,15 +60,15 @@ For fast beats such as 40 Hz, an isochronic or monaural beat is the more practic
 
 The evidence for beats is mixed. A 2019 meta-analysis, Garcia-Argibay, Santed and Reales, "Efficacy of binaural auditory beats in cognition, anxiety, and pain perception: a meta-analysis" (Psychological Research, 2019), pooled many small studies. It reported small to moderate effects, with anxiety among the clearer results, and large differences between studies.
 
-The idea that the brain "follows" an outside rhythm, called entrainment, has not been shown consistently. Treat the chart as a way to choose a starting point and try what feels pleasant to you.
+The idea that the brain "follows" an outside rhythm, called entrainment, is not settled. Treat the chart as a way to choose a starting point and try what feels pleasant to you.
 
 ## Safety
 
 Binaural beats are a relaxation tool. They do not treat any condition. Keep the volume low. Do not listen while driving or operating machinery. If you have epilepsy or a pacemaker, or any other medical condition, ask your doctor before using rhythmic sound or flashing visuals.
 
-## Try the bands on your phone
+## Try the bands with custom binaural beats on your phone
 
-Binaural Beats for Android generates all four beat types live on your phone. The beat runs from 0.25 to 45 Hz, and a label on the screen shows the band for the beat you set. Carrier tones run from 100 to 1000 Hz, with 200 to 500 Hz suggested as a comfortable range.
+Binaural Beats for Android is a binaural beats generator that renders all four beat types live on your phone, including isochronic tones and monaural beats. The beat runs from 0.25 to 45 Hz, and a label on the screen shows the band for the beat you set. Carrier tones run from 100 to 1000 Hz, with 200 to 500 Hz suggested as a comfortable range.
 
 1. Open the app and choose a preset from the table above.
 2. Move the beat slider and watch the band label change at 4, 8, 12 and 30 Hz.
