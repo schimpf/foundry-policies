@@ -1,9 +1,9 @@
-# Pool Volume Calculator: Gallons by Shape
+# Pool Volume Calculator: Gallons for Pool Dose Math
 
-> Calculate pool volume in gallons or liters for rectangle, round, oval, kidney and freeform pools, with the formulas and worked examples.
+> Pool volume calculator for rectangle, round, oval, kidney and freeform pools in gallons or liters, with formulas. Every pool dose calculator needs it.
 
 - Web: https://apps.schimpf.es/offline-pool-chemistry-log/pool-volume-calculator/
-- App: Pool Chem Log: Water Tests, https://apps.schimpf.es/offline-pool-chemistry-log/index.md
+- App: Pool Chem: Pool Chemistry Log, https://apps.schimpf.es/offline-pool-chemistry-log/index.md
 Every chemical dose depends on your pool volume. If the volume is off by 20%, every dose is off by 20%. This page gives you a calculator and the formulas behind it.
 
 ## Pool volume calculator
@@ -83,6 +83,6 @@ If you know how many gallons a hose adds per hour, or you read a water meter whi
 
 Doses are estimates. Retest before you add more, never mix chemicals, wear protection, and follow the product label.
 
-## Use it inside your dosing
+## Use it inside your pool dose calculator
 
-Pool Chem Log is an Android app that works offline. When you set up a pool or spa, you can type in the volume or use the built-in volume calculator for rectangle, round, oval, kidney and freeform shapes. It uses the same formulas as above, in US units or metric. The volume is then used for every dose the app calculates, from chlorine to pH, alkalinity, calcium, stabilizer, salt and borates.
+Pool Chem Log is an Android pool chemistry log that works offline. When you set up a pool or spa, you can type in the volume or use the built-in volume calculator for rectangle, round, oval, kidney and freeform shapes. It uses the same formulas as above, in US units or metric. The volume is then used for every dose the app calculates, from chlorine to pH, alkalinity, calcium, stabilizer, salt and borates.

@@ -1,9 +1,9 @@
-# Pool CSI Calculator: Saturation Index Explained
+# Pool CSI Calculator for Your Pool Chemistry Log
 
-> Calculate the calcite saturation index (CSI) of your pool water with the full formula, a worked example, and what to change when it is off.
+> Pool CSI calculator with the full formula and a worked example. Add the result to your pool water test log and see what to change when it is off.
 
 - Web: https://apps.schimpf.es/offline-pool-chemistry-log/pool-csi-calculator/
-- App: Pool Chem Log: Water Tests, https://apps.schimpf.es/offline-pool-chemistry-log/index.md
+- App: Pool Chem: Pool Chemistry Log, https://apps.schimpf.es/offline-pool-chemistry-log/index.md
 The calcite saturation index (CSI) tells you if your pool water tends to dissolve plaster and metal, or to leave scale behind. A CSI near zero means the water is balanced. This page gives you a calculator, the formula and a worked example.
 
 ## CSI calculator
@@ -97,6 +97,6 @@ Borates are optional. Some owners keep 30 to 50 ppm as a pH buffer. If you use t
 
 CSI is a model, and it depends on accurate tests, especially for TA, CH and pH. A small test error can move CSI by 0.1 or more. Retest before you change anything big, never mix chemicals, wear protection, and follow the product label.
 
-## Track CSI over time
+## Track CSI in your pool chemistry log
 
-Pool Chem Log is an Android app that works offline. It calculates CSI from every test you enter, with borates and salt included, and it uses your temperature from the last test. It also shows your targets by surface type, calculates doses for calcium, alkalinity and pH, and keeps a history of all your tests. The formula in the app is the same as the one on this page.
+Pool Chem Log is an Android pool chemistry log that works offline. It calculates CSI from every test you enter, with borates and salt included, and it uses your temperature from the last test. It also shows your targets by surface type, calculates doses for calcium, alkalinity and pH, and keeps a history of all your tests. The formula in the app is the same as the one on this page.

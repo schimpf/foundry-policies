@@ -1,12 +1,12 @@
-# Pool-Volumenrechner: Liter und m³ nach Form
+# Pool Volumen berechnen: Liter für die Chlor Dosierung
 
-> Poolvolumen in m³ oder Litern berechnen für Rechteck-, Rund-, Oval-, Nieren- und Freiform-Pools, mit Formeln und Rechenbeispielen.
+> Pool Volumen Rechner für Rechteck, rund, oval, Nieren- und Freiform-Pools in Litern oder Gallonen, mit Formeln. Basis jedes Poolchemie Rechners.
 
 - Web: https://apps.schimpf.es/offline-pool-chemistry-log/de/pool-volume-calculator/
-- App: Pool Chem Log: Wassertests, https://apps.schimpf.es/offline-pool-chemistry-log/de/index.md
-Jede Dosierung hängt vom Poolvolumen ab. Liegt das Volumen um 20 % daneben, liegt jede Dosierung um 20 % daneben. Diese Seite bietet dir einen Rechner und die Formeln dahinter.
+- App: Pool Wassertest Protokoll, https://apps.schimpf.es/offline-pool-chemistry-log/de/index.md
+Jede Dosierung hängt vom Poolvolumen ab. Liegt das Volumen 20 % daneben, liegt jede Dosierung 20 % daneben. Auf dieser Seite findest du einen Rechner und die Formeln dahinter.
 
-## Pool-Volumenrechner
+## Pool Volumen Rechner
 
 An interactive calculator is on the web page: https://apps.schimpf.es/offline-pool-chemistry-log/de/pool-volume-calculator/
 
@@ -16,16 +16,16 @@ Alle Formen funktionieren gleich: Oberfläche mal mittlere Tiefe ergibt Kubikmet
 
 1. Mittlere Tiefe = (flache Tiefe + tiefe Tiefe) / 2.
 2. Die Oberfläche hängt von der Form ab (siehe unten).
-3. Volumen = Fläche × mittlere Tiefe.
+3. Volumen = Fläche x mittlere Tiefe.
 4. In Liter oder Gallonen umrechnen.
 
 ### Fläche nach Form
 
-- **Rechteck:** Länge × Breite.
-- **Rund:** Pi × (Durchmesser / 2) × (Durchmesser / 2).
-- **Oval:** Pi × (Länge / 2) × (Breite / 2).
-- **Niere:** 0,9 × Länge × mittlere Breite. Das ist die in der Poolbranche übliche Formel (A + B) × 0,45 × Länge, wobei A und B die Breiten der beiden Enden sind. Der Rechner nutzt eine mittlere Breite.
-- **Freiform:** Miss oder schätze die Fläche selbst und nutze sie direkt.
+- **Rechteck:** Länge x Breite.
+- **Rund:** pi x (Durchmesser / 2) x (Durchmesser / 2).
+- **Oval:** pi x (Länge / 2) x (Breite / 2).
+- **Niere:** 0,9 x Länge x mittlere Breite. Das ist die in der Branche übliche Formel (A + B) x 0,45 x Länge, wobei A und B die Breiten der beiden Enden sind. Der Rechner nutzt eine mittlere Breite.
+- **Freiform:** Miss oder schätze die Oberfläche selbst und nutze sie direkt.
 
 ### Umrechnungen
 
@@ -38,51 +38,51 @@ Alle Formen funktionieren gleich: Oberfläche mal mittlere Tiefe ergibt Kubikmet
 
 ### Rechteck
 
-Ein Pool ist 8 m lang und 4 m breit. Er ist am flachen Ende 1,0 m tief und am tiefen Ende 1,8 m.
+Ein Pool ist 8 m lang und 4 m breit. Er ist am flachen Ende 1 m tief und am tiefen Ende 1,5 m.
 
-1. Mittlere Tiefe = (1,0 + 1,8) / 2 = 1,4 m.
-2. Fläche = 8 × 4 = 32 m².
-3. Volumen = 32 × 1,4 = 44,8 m³.
-4. Liter = 44,8 × 1.000 = 44.800 Liter.
+1. Mittlere Tiefe = (1 + 1,5) / 2 = 1,25 m.
+2. Fläche = 8 x 4 = 32 m².
+3. Volumen = 32 x 1,25 = 40 m³.
+4. Liter = 40 x 1.000 = 40.000 Liter.
 
 ### Rund
 
 Ein Aufstellpool hat 4,5 m Durchmesser und ist durchgehend 1,2 m tief.
 
-1. Fläche = 3,1416 × 2,25 × 2,25 = 15,904 m².
-2. Volumen = 15,904 × 1,2 = 19,085 m³.
-3. Liter = 19,085 × 1.000 = etwa 19.085 Liter.
+1. Fläche = 3,1416 x 2,25 x 2,25 = 15,90 m².
+2. Volumen = 15,90 x 1,2 = 19,09 m³.
+3. Liter = 19,09 x 1.000 = etwa 19.085 Liter.
 
 ### Oval
 
-Ein ovaler Pool misst 7 m mal 3,5 m und ist 1,5 m tief.
+Ein ovaler Pool misst 6,2 m mal 3,6 m und ist 1,2 m tief.
 
-1. Fläche = 3,1416 × 3,5 × 1,75 = 19,242 m².
-2. Volumen = 19,242 × 1,5 = 28,863 m³.
-3. Liter = 28,863 × 1.000 = etwa 28.863 Liter.
+1. Fläche = 3,1416 x 3,1 x 1,8 = 17,53 m².
+2. Volumen = 17,53 x 1,2 = 21,04 m³.
+3. Liter = 21,04 x 1.000 = etwa 21.036 Liter.
 
 ## So misst du
 
-- Miss die Wasseroberfläche. Ignoriere die Außenseite der Beckenwand.
-- Miss die Tiefe von der Wasserlinie bis zum Boden. Fange nicht an der Beckenrandabdeckung an.
-- Bei schrägem Boden miss das flache und das tiefe Ende. Der Rechner bildet den Mittelwert. Fällt der Boden in der Mitte steil ab, teile den Pool in zwei Teile und addiere die Ergebnisse.
-- Bei einem Freiform-Pool teile die Form in Rechtecke und Kreise, berechne jede Fläche und addiere sie.
+- Miss die Wasseroberfläche. Die Außenseite der Beckenwand zählt nicht.
+- Miss die Tiefe von der Wasserlinie bis zum Boden. Fang nicht am Beckenrand an.
+- Bei schrägem Boden misst du das flache und das tiefe Ende. Der Rechner bildet den Mittelwert. Hat der Boden in der Mitte einen steilen Abfall, teile den Pool in zwei Teile und addiere die Ergebnisse.
+- Bei einem Freiform-Pool teilst du die Form in Rechtecke und Kreise, berechnest jede Fläche und addierst sie.
 - Das Volumen eines Spas oder Whirlpools steht oft im Datenblatt des Herstellers. Nutze diesen Wert, wenn du ihn hast.
 
 ## Wie genau ist das?
 
-Die Formeln gehen von geraden Wänden und einem gleichmäßig abfallenden Boden aus. Echte Pools haben Stufen, Bänke und gewölbte Böden. Rechne mit einem Fehler von etwa 5 bis 10 %. Für die Dosierung reicht eine gute Schätzung, denn du testest nach jeder Zugabe ohnehin erneut.
+Die Formeln gehen von geraden Wänden und einem gleichmäßig geneigten Boden aus. Echte Pools haben Treppen, Bänke und gewölbte Böden. Rechne mit einem Fehler von etwa 5 bis 10 %. Für die Dosierung reicht eine gute Schätzung, weil du nach jeder Zugabe ohnehin erneut testest.
 
-Wenn du weißt, wie viele Liter ein Schlauch pro Stunde einfüllt, oder beim Befüllen einen Wasserzähler abliest, vergleiche das mit dem Ergebnis.
+Wenn du weißt, wie viele Liter dein Schlauch pro Stunde liefert, oder beim Befüllen den Wasserzähler abliest, vergleiche das mit dem Ergebnis.
 
 ## Warum es wichtig ist
 
-- **Chlor:** Die Menge Chlorprodukt, die FC um 1 ppm erhöht, wächst direkt mit dem Volumen.
+- **Chlor:** Die Menge in Gramm, die FC um 1 ppm erhöht, wächst direkt mit dem Volumen.
 - **Säure und Natron:** Die Dosierungen für pH und Gesamtalkalinität wachsen genauso.
-- **Stabilisator und Calcium:** Diese Werte lassen sich nur langsam korrigieren, deshalb kann ein Fehler beim Volumen dich Wochen kosten.
+- **Stabilisator und Calcium:** Beide lassen sich nur langsam korrigieren, ein Fehler beim Volumen kann dich Wochen kosten.
 
-Dosierungen sind Schätzwerte. Teste erneut, bevor du mehr zugibst, mische niemals Chemikalien, trage Schutzausrüstung und folge dem Etikett des Produkts.
+Dosierungen sind Schätzwerte. Teste erneut, bevor du mehr zugibst. Mische niemals Chemikalien, trage Schutzausrüstung und folge dem Etikett des Produkts.
 
-## In deiner Dosierung nutzen
+## Nutze es in deiner Chlor Dosierung
 
-Pool Chem Log ist eine Android-App, die ohne Internet funktioniert. Wenn du einen Pool oder Spa anlegst, kannst du das Volumen eintippen oder den eingebauten Volumenrechner für Rechteck, rund, oval, nierenförmig und Freiform nutzen. Er rechnet mit denselben Formeln wie oben, in US-Einheiten oder metrisch. Das Volumen fließt danach in jede Dosierung ein, die die App berechnet, von Chlor über pH, Alkalinität, Calcium und Stabilisator bis zu Salz und Boraten.
+Pool Chem Log ist ein Pool Wassertest Protokoll für Android, das ohne Internet arbeitet. Wenn du einen Pool oder ein Spa anlegst, kannst du das Volumen eintippen oder den eingebauten Volumenrechner für Rechteck, rund, oval, Niere und Freiform nutzen. Er rechnet mit denselben Formeln wie oben, in metrischen oder US-Einheiten. Das Volumen fließt dann in jede Dosierung ein, die die App berechnet, von Chlor über pH, Alkalinität, Calcium und Stabilisator bis zu Salz und Boraten. Die App ist auf Englisch.

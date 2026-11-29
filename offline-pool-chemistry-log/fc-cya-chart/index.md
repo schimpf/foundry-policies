@@ -1,14 +1,14 @@
-# FC/CYA Chart for Pool Chlorine Levels
+# FC CYA Calculator and Chart for Pool Chlorine
 
-> The FC/CYA chart as a table: minimum, target, SLAM and mustard chlorine levels for every CYA from 0 to 100 ppm, with a worked example.
+> FC CYA calculator chart: minimum, target, SLAM and mustard chlorine levels for CYA 0 to 100 ppm, with the FC/CYA method and a worked example.
 
 - Web: https://apps.schimpf.es/offline-pool-chemistry-log/fc-cya-chart/
-- App: Pool Chem Log: Water Tests, https://apps.schimpf.es/offline-pool-chemistry-log/index.md
+- App: Pool Chem: Pool Chemistry Log, https://apps.schimpf.es/offline-pool-chemistry-log/index.md
 The right chlorine level for your pool depends on how much stabilizer (cyanuric acid, CYA) is in the water. CYA protects chlorine from sunlight, but it also slows chlorine down. More CYA means you need more FC to get the same sanitizing power. The FC/CYA chart gives you the numbers.
 
 FC is free chlorine, the active chlorine your test kit reads in the water. Both FC and CYA are in ppm (parts per million).
 
-## FC/CYA chart for chlorine pools
+## FC CYA calculator chart: the FC/CYA method for chlorine pools
 
 Find your CYA in the first column. Read across for your FC levels.
 
@@ -85,6 +85,6 @@ Use the nearest row. CYA 44 uses the 40 row, and CYA 46 uses the 50 row. Above 1
 
 Doses are estimates. Retest before you add more. Never mix chemicals, wear protection, and follow the product label. If a label and a chart disagree, follow the label.
 
-## Get the chart and the dose in one place
+## Pool chemistry log with the chart and the pool dose calculator
 
-Pool Chem Log is an Android app that works offline. You enter your test results, and it picks the right row of the chart from your CYA, shows what is out of range, and calculates the dose for the chlorine product you actually use. It splits big changes into several additions with a wait time between them. For SWG pools it suggests a change to the cell output. The app targets follow TFP guidance. It is not affiliated with or endorsed by TFP.
+Pool Chem Log is an Android pool chemistry log that works offline. It has presets for Taylor K-2006, TF-100 and test strips, so your pool water test log matches your kit. You enter your test results, and it picks the right row of the chart from your CYA, shows what is out of range, and calculates the dose for the chlorine product you use. It splits big changes into several additions with a wait time between them. For SWG pools it suggests a change to the cell output. The app targets follow TFP guidance. It is not affiliated with or endorsed by TFP.
