@@ -1,12 +1,12 @@
-# Carryover Cooking: When to Pull Steak Off the Heat
+# Steak Carryover Cooking: Pull Temp and Rest Time
 
-> How much a steak or roast rises while resting, with a worked example for finding your pull temperature in °F and °C.
+> Carryover cooking explained: how far steak and roasts rise while resting, with worked pull temperature examples in °F and °C.
 
 - Web: https://apps.schimpf.es/offline-steak-doneness-chart/steak-carryover-cooking-when-to-pull/
 - App: Steak Doneness Chart & Timer, https://apps.schimpf.es/offline-steak-doneness-chart/index.md
-You take a steak off the grill at 135°F, and by the time you slice it, it reads 140°F or more. That rise is called carryover cooking. If you plan for it, you pull earlier and the steak lands where you want it.
+You take a steak off the grill at 135°F, and by the time you slice it, it reads 140°F or more. That rise is called carryover cooking. If you plan for it, you pull earlier and the steak lands where you want it. The pull temp is the reading at which you remove the meat. See the [steak doneness chart](../steak-doneness-temperature-chart/) for the numbers by doneness.
 
-## The formula
+## Pull temperature formula for carryover cooking
 
 Pull temperature = target final temperature − carryover rise
 
@@ -65,13 +65,13 @@ The app stores every temperature in tenths of a degree Celsius and converts for 
 | 155 | 68 |
 | 160 | 71 |
 
-## Why resting matters
+## Rest time for steak and the meat rest timer
 
 Resting does two jobs. The temperature evens out, so the center catches up with the outside. The juices also settle, so they stay in the meat when you cut it. Rest times in the app run from 2 minutes for tuna to 60 minutes for brisket. Steaks and chops get 5 minutes, roasts 15 to 20, ground meat 3.
 
 ## Check against food safety
 
-Carryover helps you hit a final temperature, but it does not change the safe minimum. USDA FSIS lists 145°F (63°C) with a 3-minute rest for whole cuts of beef, pork and lamb, and 160°F (71°C) for ground meat (source: USDA FSIS, "Safe Minimum Internal Temperature Chart"). A medium rare steak finishing at 135°F is below that figure. The app flags it, and you decide the risk.
+Carryover does not change the safe minimum. USDA FSIS lists 145°F (63°C) with a 3-minute rest for whole cuts of beef, pork and lamb, and 160°F (71°C) for ground meat (source: USDA FSIS, "Safe Minimum Internal Temperature Chart"). A medium rare steak finishing at 135°F is below that figure. The app flags it, and you decide the risk.
 
 ## Tips for accurate pulls
 
@@ -80,9 +80,9 @@ Carryover helps you hit a final temperature, but it does not change the safe min
 - Do not leave a roast uncovered in a cold kitchen. It will rise less.
 - Do not wrap a steak tightly. Trapped steam can push the rise higher and soften the crust.
 
-## Let the app do the subtraction
+## Steak rest timer in the app
 
-In the Offline Steak Doneness Chart app, you pick the meat, the cut and the doneness. It shows the pull temp and the final temp together, so there is no math at the grill. A "Start rest timer" button sets the rest time for that cut.
+In the Offline Steak Doneness Chart app, you pick the meat, the cut and the doneness. It shows the pull temp and the final temp together, so there is no math at the grill. A "Start rest timer" button sets the steak rest timer to the rest time for that cut.
 
 - The timer counts down with the screen on and sounds an alarm when the app is open.
 - Tap "Set in Clock app" to hand the countdown to your phone's Clock app if you leave the app.

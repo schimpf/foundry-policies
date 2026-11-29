@@ -1,10 +1,10 @@
-# Safe Internal Temperature Chart for Meat and Fish
+# Meat Temperature Guide: Safe Internal Temps (USDA)
 
-> USDA minimum internal temperatures for beef, pork, lamb, chicken and fish, plus how chef-style doneness compares.
+> Meat temperature guide with USDA minimum internal temps for beef, pork, lamb, chicken and fish, and how medium rare temp compares.
 
 - Web: https://apps.schimpf.es/offline-steak-doneness-chart/safe-internal-temperature-chart-meat/
 - App: Steak Doneness Chart & Timer, https://apps.schimpf.es/offline-steak-doneness-chart/index.md
-This page lists the minimum internal temperatures the USDA gives for meat, poultry and fish, then compares them with the temperatures many cooks aim for. All numbers are the final temperature after resting.
+This meat temperature guide lists the minimum internal temperatures the USDA gives for meat, poultry and fish, then compares them with the temperatures many cooks aim for. All numbers are the final temperature after resting.
 
 ## USDA safe minimum chart
 
@@ -19,11 +19,11 @@ Source: USDA Food Safety and Inspection Service (FSIS), "Safe Minimum Internal T
 
 Measure with a food thermometer in the thickest part of the meat. Color is not a reliable sign of safety.
 
-## Where common doneness levels fall
+## Meat doneness and meat cooking temps versus the USDA minimum
 
 The table below shows the final temperatures from the Offline Steak Doneness Chart app next to the USDA minimum. A "below" means the final temperature is under the USDA number.
 
-### Beef steak (USDA 145°F)
+### Steak temp chart: medium rare temp and more (USDA 145°F)
 
 | Doneness | Final temp | Versus USDA |
 |---|---|---|
@@ -65,7 +65,7 @@ Ribs are cooked far past the minimum so the meat turns tender.
 | Thigh, tender | 180°F / 82°C | above |
 | Thigh, fall apart | 195°F / 91°C | above |
 
-Dark meat needs a higher temperature than breast to turn tender. Thighs are fine at 165°F for safety, but the connective tissue is still firm.
+Dark meat needs a higher temperature than breast to turn tender. Thighs are safe at 165°F, and the connective tissue is still firm.
 
 ### Lamb (USDA 145°F)
 
@@ -86,9 +86,9 @@ Dark meat needs a higher temperature than breast to turn tender. Thighs are fine
 | Cod, flaky | 140°F / 60°C | below |
 | Cod or salmon, USDA safe or well done | 145°F / 63°C | meets |
 
-## Pull temperature versus final temperature
+## Pull temp versus final temp
 
-The USDA numbers are what the meat should read at the end. If you pull at the minimum, carryover pushes it higher. If you want the meat to land at 145°F, take it off about 5°F earlier for a steak and about 10°F earlier for a large roast. A chicken breast aimed at 165°F comes off at about 160°F.
+The [steak doneness chart](../steak-doneness-temperature-chart/) and the page on [carryover cooking](../steak-carryover-cooking-when-to-pull/) cover this in detail. The USDA numbers are what the meat should read at the end. If you pull at the minimum, carryover pushes it higher. If you want the meat to land at 145°F, take it off about 5°F earlier for a steak and about 10°F earlier for a large roast. A chicken breast aimed at 165°F comes off at about 160°F.
 
 ## What the warnings mean
 
@@ -103,7 +103,7 @@ Practical rules:
 
 ## Check it in the app
 
-The Offline Steak Doneness Chart app shows every entry above with its pull temp, final temp and rest time. When a chef-style temperature is below the USDA minimum, it still shows the number but adds a warning and the USDA minimum next to it. If you edit a temperature or add your own cut, the same warning applies.
+The Offline Steak Doneness Chart app shows every entry above with its pull temp, final temp and rest time. When a chef-style temperature is below the USDA minimum, it shows the number with a warning and the USDA minimum next to it. If you edit a temperature or add your own cut, the same warning applies.
 
 - Beef, pork, chicken, lamb and fish
 - °F or °C, remembered between sessions

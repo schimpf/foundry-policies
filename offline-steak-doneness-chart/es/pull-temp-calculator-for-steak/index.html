@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Temperatura de retirada carne: calculadora por punto</title><meta name="description" content="Elige el corte y el punto y obtén la temperatura de retirada, la final y el reposo de ternera, cerdo, pollo, cordero y pescado, en °C o °F."><meta name="theme-color" content="#8f4c38"><meta name="author" content="Gerrit Schimpf"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://apps.schimpf.es/offline-steak-doneness-chart/es/pull-temp-calculator-for-steak/"><link rel="alternate" hreflang="en" href="https://apps.schimpf.es/offline-steak-doneness-chart/pull-temp-calculator-for-steak/"><link rel="alternate" hreflang="de-DE" href="https://apps.schimpf.es/offline-steak-doneness-chart/de/pull-temp-calculator-for-steak/"><link rel="alternate" hreflang="es-ES" href="https://apps.schimpf.es/offline-steak-doneness-chart/es/pull-temp-calculator-for-steak/"><link rel="alternate" hreflang="x-default" href="https://apps.schimpf.es/offline-steak-doneness-chart/pull-temp-calculator-for-steak/"><link rel="alternate" type="text/markdown" href="index.md"><meta property="og:type" content="website"><meta property="og:site_name" content="Apps by Gerrit Schimpf"><meta property="og:locale" content="es_ES"><meta property="og:title" content="Temperatura de retirada carne: calculadora por punto"><meta property="og:description" content="Elige el corte y el punto y obtén la temperatura de retirada, la final y el reposo de ternera, cerdo, pollo, cordero y pescado, en °C o °F."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Temperatura de retirada carne: calculadora por punto"><meta name="twitter:description" content="Elige el corte y el punto y obtén la temperatura de retirada, la final y el reposo de ternera, cerdo, pollo, cordero y pescado, en °C o °F."><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:url" content="https://apps.schimpf.es/offline-steak-doneness-chart/es/pull-temp-calculator-for-steak/"><meta property="og:image" content="https://apps.schimpf.es/offline-steak-doneness-chart/feature.png"><meta name="twitter:image" content="https://apps.schimpf.es/offline-steak-doneness-chart/feature.png"><meta property="og:image:width" content="1024"><meta property="og:image:height" content="500"><meta property="og:image:alt" content="Punto de la carne y reposo"><link rel="icon" href="../../icon.png"><link rel="apple-touch-icon" href="../../icon.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Temperatura de retirada carne: calculadora por punto", "description": "Elige el corte y el punto y obtén la temperatura de retirada, la final y el reposo de ternera, cerdo, pollo, cordero y pescado, en °C o °F.", "datePublished": "2026-11-29", "dateModified": "2026-11-29", "inLanguage": "es", "author": {"@type": "Person", "name": "Gerrit Schimpf"}, "publisher": {"@type": "Person", "name": "Gerrit Schimpf"}, "about": {"@type": "MobileApplication", "name": "Punto de la carne y reposo", "operatingSystem": "Android", "url": "https://apps.schimpf.es/offline-steak-doneness-chart/es/"}, "url": "https://apps.schimpf.es/offline-steak-doneness-chart/es/pull-temp-calculator-for-steak/", "mainEntityOfPage": "https://apps.schimpf.es/offline-steak-doneness-chart/es/pull-temp-calculator-for-steak/", "image": "https://apps.schimpf.es/offline-steak-doneness-chart/feature.png"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Todas las apps", "item": "https://apps.schimpf.es/"}, {"@type": "ListItem", "position": 2, "name": "Punto de la carne y reposo", "item": "https://apps.schimpf.es/offline-steak-doneness-chart/es/"}, {"@type": "ListItem", "position": 3, "name": "Temperatura de retirada carne: calculadora por punto", "item": "https://apps.schimpf.es/offline-steak-doneness-chart/es/pull-temp-calculator-for-steak/"}]}</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4b109ced8c534fad864090261d3eb430"}'></script><style>
+:root{--bg:#0b0d0c;--bg2:#111413;--card:#161a19;--fg:#f2f4f3;--muted:#a1a8a4;--line:#252b29;--accent:#0f766e;--on:#fff;
+--hi:color-mix(in srgb,var(--accent) 55%,#fff);--soft:color-mix(in srgb,var(--accent) 18%,transparent);
+--frame:#050606;--edge:#2c3230;--shadow:0 40px 80px -30px rgba(0,0,0,.75);--navbg:rgba(11,13,12,.8)}
+@media (prefers-color-scheme:light){:root{--bg:#f7f7f5;--bg2:#eeefec;--card:#fff;--fg:#151816;--muted:#5a615d;--line:#e2e5e1;
+--hi:color-mix(in srgb,var(--accent) 80%,#000);--soft:color-mix(in srgb,var(--accent) 12%,transparent);
+--frame:#101312;--edge:#1f2422;--shadow:0 30px 60px -30px rgba(20,30,25,.45);--navbg:rgba(247,247,245,.85)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--hi)}img{max-width:100%;height:auto}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,5vw,3.6rem);overflow-wrap:break-word;font-weight:800}h2{font-size:clamp(1.7rem,3.5vw,2.6rem);font-weight:750}
+h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}@media (max-width:640px){.wrap{padding:0 16px}}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 12px;z-index:9}.skip:focus{left:8px}
+.nav{position:sticky;top:0;z-index:5;background:var(--navbg);
+backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-weight:700;min-width:0}
+.brand img{border-radius:9px;flex:none}.brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.links{display:flex;gap:22px;margin-left:auto}.links a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.links a:hover{color:var(--fg)}@media (max-width:760px){.links{display:none}.nav .btn{margin-left:auto}}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--on);padding:12px 22px;
+border-radius:999px;text-decoration:none;font-weight:650;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px -10px var(--accent)}.nav .btn{padding:8px 16px;font-size:.9rem}
+.chip{display:inline-block;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--soft);
+color:var(--hi);font-weight:600;font-size:.95rem}
+.band{padding:96px 0;position:relative}.band.alt{background:var(--bg2)}@media (max-width:640px){.band{padding:64px 0}}
+.eyebrow{display:block;color:var(--hi);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.lead{color:var(--muted);font-size:clamp(1.05rem,1.8vw,1.3rem);max-width:640px}
+.hero{overflow:hidden;padding:72px 0 40px;background:
+radial-gradient(55% 60% at 78% 30%,color-mix(in srgb,var(--accent) 38%,transparent),transparent 70%),
+radial-gradient(40% 50% at 5% 100%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero .icon{border-radius:24px;box-shadow:0 20px 40px -18px var(--accent);margin-bottom:24px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
+.hero .actions .badge img{display:block;height:60px;width:auto}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);text-align:center}.hero .lead{margin:0 auto}
+.hero .actions{justify-content:center}.hero .icon{margin:0 auto 20px}}
+.stack{display:flex;justify-content:center;align-items:flex-end;padding:20px 0 40px}
+.stack .phone{width:250px}.stack .phone:nth-child(2){width:280px;z-index:2}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(40px,30px)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-40px,30px)}
+@media (max-width:640px){.stack .phone{width:32vw;padding:6px;border-radius:26px}.stack .phone img{border-radius:21px}
+.stack .phone:nth-child(2){width:46vw}.stack .phone::before{top:12px;width:7px;height:7px;margin-left:-3.5px}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(9vw,4vw)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-9vw,4vw)}}
+.phone{position:relative;flex:none;margin:0;padding:9px;background:var(--frame);border-radius:42px;
+box-shadow:0 0 0 1.5px var(--edge),inset 0 0 0 1px #000,var(--shadow)}
+.phone::before{content:"";position:absolute;top:20px;left:50%;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;
+background:#000;box-shadow:0 0 0 2px #111;z-index:1}
+.phone picture,.tablet picture{display:block}.phone img{display:block;width:100%;height:auto;border-radius:33px;background:#000}
+.tablet{max-width:860px;margin:0 auto;padding:14px;background:var(--frame);border-radius:30px;
+box-shadow:0 0 0 1.5px var(--edge),var(--shadow)}.tablet img{display:block;width:100%;border-radius:18px}
+.tablets{display:grid;gap:32px}
+.gallery{display:flex;gap:32px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px max(24px,calc(50vw - 576px)) 40px;
+scrollbar-width:thin}.gallery figure{margin:0;flex:none;width:240px;scroll-snap-align:center;text-align:center}
+.gallery figcaption{margin-top:18px;color:var(--muted);font-size:.95rem;font-weight:500}
+@media (max-width:640px){.gallery{gap:20px;padding:16px 16px 32px}.gallery figure{width:200px}}
+.head{max-width:720px;margin-bottom:48px}.center{text-align:center;margin-left:auto;margin-right:auto}
+.about p{max-width:720px;color:var(--muted);font-size:1.1rem}
+.features{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;transition:transform .25s,border-color .25s}
+.fcard:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.num{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--soft);color:var(--hi);
+font-weight:800;margin-bottom:18px}.fcard p{color:var(--muted);margin:0 0 12px}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:9px}.checks li{position:relative;padding-left:28px;color:var(--muted);font-size:.97rem}
+.checks li::before{content:"";position:absolute;left:0;top:.42em;width:16px;height:16px;border-radius:50%;background:var(--soft);
+box-shadow:inset 0 0 0 1.5px var(--hi)}
+.checks li::after{content:"";position:absolute;left:5.5px;top:calc(.42em + 4px);width:4px;height:7px;border:solid var(--hi);
+border-width:0 2px 2px 0;transform:rotate(45deg)}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.cards li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;transition:transform .2s,border-color .2s}
+.cards li:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.cards a{color:var(--fg);font-weight:700;text-decoration:none;font-size:1.08rem}.cards a::after{content:"";position:absolute;inset:0}
+.cards small{display:block;color:var(--muted);margin-top:6px;font-size:.93rem}
+.apps li{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 16%,var(--card)),var(--card) 60%)}
+.apps img{border-radius:14px;flex:none}.apps small{margin-top:2px}
+.cta-band{border-radius:32px;padding:64px 32px;text-align:center;border:1px solid var(--line);background:
+radial-gradient(70% 90% at 50% 0%,color-mix(in srgb,var(--accent) 35%,transparent),transparent 70%),var(--card)}
+.cta-band img.icon{border-radius:22px;margin-bottom:20px}.cta-band .lead{margin:0 auto 28px}.cta-band .badge img{height:60px;width:auto}
+.foot{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.92rem}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between}.foot nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+.foot a{color:var(--muted)}.foot a:hover{color:var(--fg)}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 20px;font-size:.92rem;color:var(--muted)}
+.crumbs li+li::before{content:"›";margin-right:6px}.crumbs a{color:var(--muted)}
+.ghero{padding:64px 0 32px;background:radial-gradient(60% 80% at 85% 0%,color-mix(in srgb,var(--accent) 30%,transparent),transparent 70%)}
+.ghero h1{font-size:clamp(2rem,4.5vw,3.2rem);max-width:860px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start;padding-bottom:96px}
+@media (max-width:900px){.layout{grid-template-columns:1fr}}
+.guide{max-width:740px;font-size:1.06rem}.guide h2{font-size:1.7rem;margin-top:1.8em}.guide h3{margin-top:1.5em}
+.guide li{margin:.35em 0}.guide code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.9em}
+.table{overflow-x:auto;margin:20px 0;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;font-size:.96rem}th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--card);font-weight:700}tr:last-child td{border-bottom:0}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin:28px 0;box-shadow:var(--shadow)}
+.calc input,.calc select,.calc button{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.calc .ch{font-weight:700;font-size:1.1rem;margin:0 0 12px}.calc button{background:var(--accent);color:var(--on);border:0;font-weight:650;cursor:pointer}
+.tool-cta{display:flex;gap:16px;align-items:center;background:color-mix(in srgb,var(--accent) 10%,var(--card));border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));border-radius:20px;padding:18px 22px;margin:-12px 0 32px}
+.tool-cta img{border-radius:12px;flex:none}.tool-cta p{color:var(--muted);font-size:.95rem;margin:4px 0 8px}.tool-cta .badge img{height:48px;width:auto;display:block}
+.cta{position:sticky;top:88px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;text-align:center}
+.cta .phone{width:170px;margin:0 auto 20px}.cta img.icon{border-radius:14px}.cta p{color:var(--muted);font-size:.95rem;margin:6px 0 16px}
+.cta .badge img{height:52px;width:auto;margin:12px auto 0;display:block}
+.faq{max-width:820px;display:grid;gap:12px}.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.faq summary{cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--hi);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}.faq details p{color:var(--muted);margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+:root{--accent:#8f4c38;--on:#ffffff;--hi:#c19d92;--soft:rgba(143,76,56,.18)}@media (prefers-color-scheme:light){:root{--hi:#723d2d;--soft:rgba(143,76,56,.12)}}</style></head><body><a class="skip" href="#main">Ir al contenido</a><header class="nav"><div class="wrap"><a class="brand" href="../"><img src="../../icon.png" alt="" width="32" height="32"><span>Punto de la carne y reposo</span></a><a class="btn" href="https://play.google.com/store/apps/details?id=es.schimpf.offlinesteakdonenesschart&amp;hl=es&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dnav%26utm_campaign%3Doffline-steak-doneness-chart-pull-temp-calculator-for-steak">Obtener la app</a></div></header><main id="main"><section class="ghero"><div class="wrap"><ol class="crumbs"><li><a href="../../../">Todas las apps</a></li><li><a href="../">Punto de la carne y reposo</a></li><li>Temperatura de retirada carne: calculadora por punto</li></ol><h1>Temperatura de retirada carne: calculadora por punto</h1><p class="lead">Elige el corte y el punto y obtén la temperatura de retirada, la final y el reposo de ternera, cerdo, pollo, cordero y pescado, en °C o °F.</p></div></section><div class="wrap layout"><article class="guide"><div class="calc"><form id="pull-form" onsubmit="return false">
+  <p><label for="pull-meat">Carne</label>
+  <select id="pull-meat"></select></p>
+  <p><label for="pull-cut">Corte</label>
+  <select id="pull-cut"></select></p>
+  <p><label for="pull-done">Punto</label>
+  <select id="pull-done"></select></p>
+  <p><label for="pull-unit">Unidad</label>
+  <select id="pull-unit"><option value="C">°C</option><option value="F">°F</option></select></p>
+  <div id="pull-result" aria-live="polite"></div>
+</form>
+<script>
+(function () {
+  var N = {BEEF: "Ternera", PORK: "Cerdo", CHICKEN: "Pollo", LAMB: "Cordero", FISH: "Pescado"};
+  var S = [["Poco hecho (rare)",489,517],["Al punto (medium rare)",544,572],["Medio hecho (medium)",600,628],["Hecho (medium well)",628,656],["Muy hecho (well done)",683,711]];
+  // [meat, cut, rest minutes, USDA minimum in tenths of °C, [[doneness, pull, final], ...]]
+  var T = [
+    ["BEEF","Ribeye (entrecot)",5,628,S],
+    ["BEEF","Strip steak (lomo alto)",5,628,S],
+    ["BEEF","Solomillo (filet mignon)",5,628,S],
+    ["BEEF","Sirloin (lomo bajo)",5,628,S],
+    ["BEEF","Falda o entraña",5,628,S.slice(0,3)],
+    ["BEEF","Asado de costillar (prime rib)",20,628,[["Poco hecho (rare)",461,517],["Al punto (medium rare)",517,572],["Medio hecho (medium)",572,628]]],
+    ["BEEF","Brisket (pecho de ternera)",60,628,[["Tierno, en lonchas",933,950]]],
+    ["BEEF","Hamburguesa de ternera",3,711,[["Al punto (medium rare)",544,572],["Medio hecho (medium)",600,628],["Muy hecho (well done)",683,711]]],
+    ["PORK","Chuleta de cerdo",5,628,[["Al punto (medium rare)",572,600],["Medio hecho (medium)",600,628],["Muy hecho (well done)",656,683]]],
+    ["PORK","Solomillo de cerdo",5,628,[["Al punto (medium rare)",572,600],["Medio hecho (medium)",600,628],["Muy hecho (well done)",656,683]]],
+    ["PORK","Asado de lomo de cerdo",15,628,[["Medio hecho (medium)",600,628],["Muy hecho (well done)",656,683]]],
+    ["PORK","Costillas de cerdo",10,628,[["Tierno",906,922]]],
+    ["PORK","Carne picada de cerdo",3,711,[["Muy hecho (well done)",683,711]]],
+    ["CHICKEN","Pechuga de pollo",5,739,[["Jugoso",683,711],["Seguro (USDA)",711,739]]],
+    ["CHICKEN","Contramuslo de pollo",5,739,[["Tierno",794,822],["Se deshace",878,906]]],
+    ["CHICKEN","Muslo de pollo",5,739,[["Tierno",794,822]]],
+    ["CHICKEN","Pollo entero",15,739,[["Jugoso",683,711],["Seguro (USDA)",711,739]]],
+    ["CHICKEN","Carne picada de pollo",3,739,[["Muy hecho (well done)",711,739]]],
+    ["LAMB","Chuleta de cordero",5,628,[["Poco hecho (rare)",489,517],["Al punto (medium rare)",544,572],["Medio hecho (medium)",600,628],["Muy hecho (well done)",683,711]]],
+    ["LAMB","Pierna de cordero",15,628,[["Al punto (medium rare)",517,572],["Medio hecho (medium)",572,628],["Muy hecho (well done)",656,711]]],
+    ["LAMB","Carré de cordero",10,628,[["Poco hecho (rare)",461,489],["Al punto (medium rare)",517,544],["Medio hecho (medium)",572,600]]],
+    ["LAMB","Carne picada de cordero",3,711,[["Muy hecho (well done)",683,711]]],
+    ["FISH","Salmón",3,628,[["Al punto (medium rare)",489,517],["Medio hecho (medium)",517,544],["Muy hecho (well done)",600,628]]],
+    ["FISH","Filete de atún",2,628,[["Poco hecho (rare)",433,461],["Al punto (medium rare)",489,517]]],
+    ["FISH","Bacalao o pescado blanco",3,628,[["En lascas",572,600],["Seguro (USDA)",600,628]]],
+    ["FISH","Pez espada",3,628,[["Medio hecho (medium)",544,572],["Muy hecho (well done)",600,628]]]
+  ];
+  var $ = function (id) { return document.getElementById(id); };
+  var meat = $("pull-meat"), cut = $("pull-cut"), done = $("pull-done"), unit = $("pull-unit"), out = $("pull-result");
+
+  function fill(sel, items, keep) {
+    sel.textContent = "";
+    items.forEach(function (it) {
+      var o = document.createElement("option");
+      o.value = it[0]; o.textContent = it[1];
+      sel.appendChild(o);
+    });
+    if (keep) { for (var i = 0; i < items.length; i++) if (items[i][1] === keep) sel.selectedIndex = i; }
+  }
+  function show(c10, u) {
+    return u === "C" ? Math.round(c10 / 10) + " °C" : Math.round(c10 * 9 / 50 + 32) + " °F";
+  }
+  function cuts() {
+    return T.map(function (t, i) { return [i, t[1], t]; }).filter(function (x) { return x[2][0] === meat.value; });
+  }
+  function onMeat() { fill(cut, cuts().map(function (x) { return [x[0], x[1]]; })); onCut(); }
+  function onCut() {
+    var t = T[+cut.value], prev = done.options[done.selectedIndex] ? done.options[done.selectedIndex].textContent : "";
+    fill(done, t[4].map(function (d, i) { return [i, d[0]]; }), prev);
+    render();
+  }
+  function line(parent, label, value) {
+    var p = document.createElement("p");
+    p.textContent = label + ": " + value;
+    parent.appendChild(p);
+  }
+  function render() {
+    var t = T[+cut.value], d = t[4][+done.value], u = unit.value;
+    out.textContent = "";
+    var head = document.createElement("p");
+    var b = document.createElement("strong");
+    b.textContent = t[1] + ", " + d[0] + ": retirar a " + show(d[1], u) + ". Tras " + t[2] +
+      " minutos de reposo llega a " + show(d[2], u) + ".";
+    head.appendChild(b);
+    out.appendChild(head);
+    line(out, "Temperatura de retirada", show(d[1], u));
+    line(out, "Temperatura final", show(d[2], u));
+    line(out, "Tiempo de reposo", t[2] + " min");
+    var rest = (t[3] === 628 && t[0] !== "FISH") ? " + 3 min de reposo" : "";
+    var usda = "USDA: " + show(t[3], u) + rest + " para " + N[t[0]].toLowerCase() + ".";
+    var w = document.createElement("p");
+    w.textContent = d[2] < t[3]
+      ? "Aviso: la temperatura final queda por debajo del mínimo seguro del USDA. " + usda
+      : "La temperatura final cumple el mínimo seguro del USDA. " + usda;
+    out.appendChild(w);
+  }
+
+  fill(meat, Object.keys(N).map(function (k) { return [k, N[k]]; }));
+  meat.value = "BEEF";
+  onMeat();
+  cut.value = "0";
+  onCut();
+  done.selectedIndex = 1;
+  render();
+  meat.addEventListener("change", onMeat);
+  cut.addEventListener("change", onCut);
+  done.addEventListener("change", render);
+  unit.addEventListener("change", render);
+})();
+</script>
+</div><div class="tool-cta"><img src="../../icon.png" alt="" width="48" height="48" loading="lazy"><div><b>Más cálculos en la app</b><p>Punto de la carne, temperatura de retirada y temporizador de reposo</p><a class="badge" href="https://play.google.com/store/apps/details?id=es.schimpf.offlinesteakdonenesschart&amp;hl=es&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbadge%26utm_campaign%3Doffline-steak-doneness-chart-pull-temp-calculator-for-steak-tool"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="155" height="60"></a></div></div><h2>Cómo se calcula la temperatura de retirada</h2>
+<p>La temperatura de retirada es el valor al que sacas la carne del fuego. La temperatura final es la que alcanza al terminar la cocción residual, mientras la carne reposa. La calculadora lee las dos de la misma tabla de cortes y puntos que usa la app, y añade el tiempo de reposo de ese corte.</p>
+<p>La diferencia entre las dos depende del tamaño del corte:</p>
+<div class="table"><table><thead><tr><th>Tipo de corte</th><th>Diferencia habitual</th></tr></thead><tbody><tr><td>Filete, chuleta, pescado</td><td>unos 3 °C (5 °F)</td></tr><tr><td>Asado grande (costillar, pierna de cordero)</td><td>unos 5 a 6 °C (10 °F)</td></tr><tr><td>Brisket</td><td>unos 2 °C (3 °F)</td></tr><tr><td>Carne picada</td><td>unos 3 °C (5 °F)</td></tr></tbody></table></div>
+<p>Cada valor se guarda en décimas de grado Celsius. Para mostrarlo, los °C se redondean a grado entero y los °F son el valor en Celsius por 9 ÷ 5 más 32, también redondeado a grado entero.</p>
+<h2>Ejemplo: un ribeye al punto (medium rare)</h2>
+<ol><li>Elige Ternera, Ribeye (entrecot), Al punto (medium rare).</li><li>La tabla indica una temperatura de retirada de 54,4 °C, que se muestra como 54 °C.</li><li>La temperatura final es 57,2 °C, que se muestra como 57 °C.</li><li>Déjalo reposar 5 minutos. La carne sube unos 3 °C mientras reposa.</li></ol>
+<p>Un asado de costillar al punto tiene una temperatura de retirada de 52 °C y una final de 57 °C tras 20 minutos de reposo. La diferencia es el doble que en el filete.</p>
+<h2>Comprobación del USDA</h2>
+<p>La calculadora compara la temperatura final con el mínimo seguro del USDA FSIS (fuente: USDA FSIS, "Safe Minimum Internal Temperature Chart"). Son 63 °C con 3 minutos de reposo para piezas enteras de ternera, cerdo y cordero, 63 °C para el pescado, 71 °C para la carne picada y 74 °C para las aves. Un filete al punto que termina en 57 °C queda por debajo de ese mínimo, y el resultado lo indica.</p>
+<h2>Lo que la calculadora no cubre</h2>
+<ul><li>Tus propias temperaturas de retirada y final. La app te deja editar cualquier entrada y añadir cortes como tomahawk o picaña.</li><li>El temporizador de reposo. La app inicia una cuenta atrás con el reposo de tu corte y puede pasarla a la app Reloj.</li><li>El grosor, el calor de la sartén y el de la parrilla. La cocción residual varía con los tres, así que usa las cifras como punto de partida y comprueba con un termómetro calibrado.</li></ul></article><aside class="cta"><div class="phone"><picture><source type="image/webp" srcset="../../screen-1.webp"><img src="../../screen-1.png" alt="Punto de la carne y reposo" width="1080" height="2160" loading="lazy" decoding="async"></picture></div><div><b>Punto de la carne y reposo</b><p>Punto de la carne, temperatura de retirada y temporizador de reposo</p><a href="../">Más sobre la app</a><a class="badge" href="https://play.google.com/store/apps/details?id=es.schimpf.offlinesteakdonenesschart&amp;hl=es&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbadge%26utm_campaign%3Doffline-steak-doneness-chart-pull-temp-calculator-for-steak"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="155" height="60"></a></div></aside></div><section class="band alt"><div class="wrap"><div class="head"><h2>Más guías</h2></div><ul class="cards"><li><a href="../meat-temp-usda-safe-check/">Temperatura interna carne: comprobar mínimo USDA</a><small>Introduce la temperatura final de tu filete, cerdo, pollo, cordero o pescado y comprueba si llega al mínimo seguro del USDA, en °C o °F.</small></li><li><a href="../safe-internal-temperature-chart-meat/">Temperatura interna carne: tabla de mínimos seguros USDA</a><small>Temperatura interna de la carne: mínimos seguros del USDA para ternera, cerdo, cordero, pollo y pescado, comparados con el punto de la carne.</small></li><li><a href="../steak-carryover-cooking-when-to-pull/">Cocción residual de la carne: temperatura de retirada</a><small>Cocción residual explicada: cuánto sube la temperatura del filete y del asado en reposo, con ejemplos de retirada en °C y °F.</small></li><li><a href="../steak-doneness-temperature-chart/">Punto de la carne: tabla de temperaturas de retirada</a><small>Tabla de temperaturas de carne con temperatura de retirada, temperatura final y reposo, del poco hecho al muy hecho en °C, y el mínimo del USDA.</small></li><li><a href="../steak-rest-time-calculator/">Temporizador de reposo: tiempo de reposo de la carne</a><small>Elige el corte y la hora a la que lo retiras del fuego. La calculadora muestra el tiempo de reposo y el minuto exacto para cortar la carne.</small></li></ul></div></section><section class="band"><div class="wrap"><div class="head"><h2>Más apps</h2></div><ul class="cards apps"><li style="--accent:#4355b9"><img src="../../../alarm-clock/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../../alarm-clock/">Alarm Clock: Wake-Up Missions</a><small>Reliable alarms for heavy sleepers. Solve a task to switch the alarm off.</small></span></li><li style="--accent:#3a6a2a"><img src="../../../german-allotment-club-ledger/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../../german-allotment-club-ledger/">Allotment Club Ledger</a><small>Allotment club ledger for allotment treasurers: plot rent, dues, cash audit</small></span></li><li style="--accent:#006a63"><img src="../../../anti-bucket-list/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../../anti-bucket-list/">Anti-Bucket List: No Journal</a><small>Write down what you said no to and check later if you&#x27;re still glad.</small></span></li></ul></div></section></main><footer class="foot"><div class="wrap"><nav aria-label="Footer"><a href="../">Punto de la carne y reposo</a><a href="../../privacy/">Privacidad</a><a href="../../../">Todas las apps</a><a href="https://apps.schimpf.es/offline-steak-doneness-chart/pull-temp-calculator-for-steak/" hreflang="en">EN</a><a href="https://apps.schimpf.es/offline-steak-doneness-chart/de/pull-temp-calculator-for-steak/" hreflang="de-DE">DE</a></nav><span>© 2026 Gerrit Schimpf</span></div></footer></body></html>

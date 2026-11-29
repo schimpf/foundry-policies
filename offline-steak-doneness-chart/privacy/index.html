@@ -16,7 +16,7 @@
 <p>App: Steak Doneness Chart &amp; Timer (package es.schimpf.offlinesteakdonenesschart)<br>
 Developer: Gerrit Schimpf<br>
 Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
-Effective: 2026-11-13</p>
+Effective: 2026-11-29</p>
 
 <h2>Summary</h2>
 <p>The app does not collect, send or share any data. It has no internet permission, so it cannot connect to any server. It has no accounts, ads, analytics or crash reporting.</p>
@@ -26,18 +26,28 @@ Effective: 2026-11-13</p>
   <li>Your custom and edited temperatures (meat, cut name, doneness label, temps, rest time), in a private app database.</li>
   <li>Your settings: the °F/°C choice and your last lookup (used by the home-screen widget).</li>
   <li>The state of a running timer, so it can be restored.</li>
+  <li>Three counters for the rating prompt: finished lookups, days with a lookup, and the time of the last prompt.</li>
 </ul>
 <p>This data stays in the app's private storage. I cannot see it. Uninstalling the app deletes it.</p>
 
 <h2>Permissions</h2>
 <ul>
-  <li>Set alarm: only when you tap "Set in Clock app", to start a timer in your phone's Clock app. It gets the time and the timer label (for example "Rest · Ribeye steak, medium rare"). Nothing else is shared.</li>
+  <li>Set alarm: used only when you tap "Set in Clock app", to start a timer in your phone's Clock app. The Clock app receives the time and the timer label (for example "Rest · Ribeye steak, medium rare"). Nothing else is shared.</li>
   <li>Wake lock and foreground service: added by an Android library used for the home-screen widget. The app does not use them for the timer. No data is involved.</li>
   <li>No internet, network state, location, contacts, camera, microphone or storage permissions.</li>
 </ul>
 
+<h2>Rating prompt</h2>
+<p>After a few finished lookups on different days, the app can ask Google Play to show its rating sheet. Google Play shows and handles that sheet under Google's own privacy policy. The app sends nothing to Google and does not learn whether you rated.</p>
+
+<h2>"More apps" link</h2>
+<p>The "More apps" row in Settings opens https://apps.schimpf.es in your browser, only when you tap it. The link carries no personal data. The app itself makes no connection. Your browser and that website then handle the visit like any other website.</p>
+
 <h2>Android backup</h2>
-<p>Your custom and edited temperatures are included in Android's backup and device transfer, if you have them turned on. Google handles that backup under its own terms and privacy policy. Settings and timer state are excluded. I do not receive any backup data.</p>
+<p>Your custom and edited temperatures are included in Android's backup and device transfer, if you have them turned on. Cloud backup happens only when it is end-to-end encrypted. Google handles that backup under its own terms and privacy policy. Settings and timer state are excluded. I do not receive any backup data.</p>
+
+<h2>Purchase</h2>
+<p>The app is a paid download on Google Play. Google handles the payment and its records. I receive no payment details and no information about you.</p>
 
 <h2>Third parties</h2>
 <p>None. The app contains no advertising, analytics or tracking libraries and shares nothing with anyone.</p>
@@ -46,7 +56,7 @@ Effective: 2026-11-13</p>
 <p>The app collects no personal information from anyone, including children.</p>
 
 <h2>Your rights and deletion</h2>
-<p>Since I hold no data about you, there is nothing to access, correct or delete on my side. You can delete your custom temps inside the app (My Temps) or remove all data by clearing app storage or uninstalling.</p>
+<p>I hold no data about you, so there is nothing to access, correct or delete on my side. You can delete your custom temps inside the app (My Temps) or remove all data by clearing app storage or uninstalling.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be published at this address with a new effective date.</p>

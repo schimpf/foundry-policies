@@ -1,6 +1,6 @@
-# Punto de carne y temporizador
+# Punto de la carne y reposo
 
-> Temperaturas para ternera, cerdo, pollo, cordero y pescado, con temporizador.
+> Punto de la carne, temperatura de retirada y temporizador de reposo
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-steak-doneness-chart/es/
@@ -13,88 +13,104 @@
 
 ## Acerca de la app
 
-Sabe justo cuándo retirar la carne del fuego.
+Steak Doneness: Punto de carne te muestra el punto de la carne para ternera, cerdo, pollo, cordero y pescado. Eliges la carne, el corte y el punto, y ves la temperatura de retirada, la temperatura final y el tiempo de reposo en letra grande.
 
-Elige la carne, el corte y el punto que te gusta. Obtienes tres datos en letra grande:
-
-- Temperatura de retirada: cuándo sacarla del fuego - Temperatura final: a cuánto llega tras el reposo con calor residual - Tiempo de reposo: cuánto dejarla reposar antes de cortar
-
-Después, un toque inicia el temporizador de reposo.
+Un chuletón ribeye al punto (medium rare) se retira del fuego a 54 °C y llega a 57 °C tras 5 minutos de reposo. La tabla ya cuenta con la cocción residual, así que sacas la carne antes de que alcance la temperatura que quieres en el plato.
 
 ## Funciones
 
-### Avisos de seguridad
+### Temperatura interna de cada corte
 
-Las temperaturas de estilo chef, como una hamburguesa poco hecha o una pechuga de pollo jugosa, pueden estar por debajo del mínimo seguro del USDA. La app las muestra igualmente, pero con una advertencia clara y el mínimo del USDA a su lado.
+- Temperatura de retirada: el valor al que sacas la carne del fuego
+- Temperatura final: dónde termina la carne tras el reposo
+- Tiempo de reposo carne en minutos para cada corte y cada punto
+- Unas 70 entradas, entre ellas ribeye, strip steak, filet mignon, chuleta de cerdo, muslo de pollo, pierna de cordero y salmón
 
-### Personalízalo
+### Punto de cocción de poco a muy hecho
 
-¿Prefieres el chuletón algo más crudo? Edita las temperaturas de cualquier corte incluido. Añade tus propios cortes, como picanha o paleta de cerdo para deshilachar. Restablece cualquier cambio con un toque. Tus temperaturas también muestran la advertencia del USDA.
+- Filetes de ternera en cinco términos de la carne, de rare a well done
+- Punto de la carne y temperatura de cada corte en una tabla de temperaturas carne
+- Cerdo, pollo, cordero y pescado muestran los mismos tres valores
+- Cambia entre °C y °F, la app recuerda tu elección
 
-### Un temporizador sencillo
+### Aviso bajo el mínimo del usda
 
-Presets de reposo de 3 a 20 minutos y de darle la vuelta de 1 a 4 minutos. Suena una alarma al terminar y la pantalla se mantiene encendida durante la cuenta atrás. ¿Vas a salir de la app? Con un toque, la app Reloj del móvil sigue con la cuenta atrás.
+- Si la temperatura final queda por debajo del mínimo seguro del USDA, aparece un aviso
+- El mínimo del USDA se muestra justo al lado
+- Los mínimos vienen del USDA FSIS
+- Tus propias entradas reciben el mismo aviso
 
-### Widget para la pantalla de inicio
+### Temporizador de reposo
 
-Tu última consulta se queda en la pantalla de inicio: corte, punto, temperatura de retirada y temperatura final. Tócala para volver a la app.
+- Ajustes de reposo de 3, 5, 10, 15 y 20 minutos, y de vuelta de 1 a 4 minutos
+- Un toque en la tarjeta de resultado inicia el temporizador con el reposo de tu corte
+- Suena una alarma cuando termina con la app abierta, y la pantalla sigue encendida
+- Con Set in Clock app pasas el tiempo restante a la app Reloj, que avisa aunque cierres esta app
+
+### Tus propias temperaturas
+
+- Cambia la temperatura de retirada, la final o el reposo de cualquier corte incluido
+- Añade cortes como tomahawk o picaña con tu propio nombre de punto
+- Restablece una entrada editada con un toque
+- Tus temperaturas se incluyen en la copia de seguridad de Android
+
+### Widget en la pantalla de inicio
+
+- Muestra corte, punto, temperatura de retirada y final de tu última consulta
+- Un toque abre la misma consulta
+- En tamaño 2x1 solo muestra la temperatura de retirada
 
 ### Pensada para la parrilla
 
-- Texto grande y botones grandes para dedos grasientos
-- °F o °C, se recuerda tu elección
+La app no tiene permiso de internet, ni cuenta, ni analíticas. Las temperaturas son orientativas. Comprueba la carne con un termómetro calibrado. La app está en inglés.
+
+- Letra grande y botones grandes para manos con grasa
 - Tema claro y oscuro según tu móvil
-- Diseños para móvil y tableta; en tableta la tabla y el temporizador van lado a lado
+- En tabletas, la tabla y el temporizador van lado a lado
 - Compatible con lectores de pantalla
-
-### Privacidad
-
-- La app no tiene permiso de internet, así que no puede conectarse
-- Sin cuenta, sin seguimiento, sin analíticas
-- Tus temperaturas personalizadas se incluyen en la copia de seguridad de Android. Nada más sale del dispositivo.
-
-### Compra
-
-La app es de pago. Todas las funciones están incluidas tras la compra. No hay compras dentro de la app.
-
-Incluye ternera, cerdo, pollo, cordero y pescado. Los mínimos seguros se basan en el USDA FSIS. Las temperaturas son orientativas; usa siempre un termómetro calibrado.
 
 ## Capturas
 
-- [Cut list](https://apps.schimpf.es/offline-steak-doneness-chart/screen-1.png)
-- [Ribeye medium rare result](https://apps.schimpf.es/offline-steak-doneness-chart/screen-2.png)
-- [Rest timer](https://apps.schimpf.es/offline-steak-doneness-chart/screen-3.png)
-- [Add entry form](https://apps.schimpf.es/offline-steak-doneness-chart/screen-4.png)
-- [My Temps with custom entry](https://apps.schimpf.es/offline-steak-doneness-chart/screen-5.png)
+- [Ribeye medium rare result](https://apps.schimpf.es/offline-steak-doneness-chart/screen-1.png)
+- [Rest timer running](https://apps.schimpf.es/offline-steak-doneness-chart/screen-2.png)
+- [Pork chop USDA warning](https://apps.schimpf.es/offline-steak-doneness-chart/screen-3.png)
+- [Add custom entry form](https://apps.schimpf.es/offline-steak-doneness-chart/screen-4.png)
+- [My Temps list](https://apps.schimpf.es/offline-steak-doneness-chart/screen-5.png)
+
+## Calculadoras
+
+- [¿Está la temperatura final de mi carne por encima del mínimo del USDA?](https://apps.schimpf.es/offline-steak-doneness-chart/es/meat-temp-usda-safe-check/index.md): Temperatura interna carne: comprobar mínimo USDA
+- [¿A qué temperatura debo retirar mi filete?](https://apps.schimpf.es/offline-steak-doneness-chart/es/pull-temp-calculator-for-steak/index.md): Temperatura de retirada carne: calculadora por punto
+- [¿Cuánto debo dejar reposar el filete y cuándo lo corto?](https://apps.schimpf.es/offline-steak-doneness-chart/es/steak-rest-time-calculator/index.md): Temporizador de reposo: tiempo de reposo de la carne
 
 ## Guías
 
-- [Temperatura interna segura de la carne: tabla USDA](https://apps.schimpf.es/offline-steak-doneness-chart/es/safe-internal-temperature-chart-meat/index.md): Temperaturas mínimas seguras del USDA para ternera, cerdo, cordero, pollo y pescado en °C y °F, y cómo se comparan con el punto de cocción.
-- [Calor residual: cuándo retirar el filete del fuego](https://apps.schimpf.es/offline-steak-doneness-chart/es/steak-carryover-cooking-when-to-pull/index.md): Cuánto sube la temperatura de un filete o un asado al reposar, con un ejemplo para calcular la temperatura de retirada en °C y °F.
-- [Punto de la carne: tabla de temperaturas en °C y °F](https://apps.schimpf.es/offline-steak-doneness-chart/es/steak-doneness-temperature-chart/index.md): Temperatura de retirada y temperatura final del filete, de poco hecho a muy hecho, en °C y °F, con tiempos de reposo y el mínimo del USDA.
+- [Temperatura interna carne: tabla de mínimos seguros USDA](https://apps.schimpf.es/offline-steak-doneness-chart/es/safe-internal-temperature-chart-meat/index.md): Temperatura interna de la carne: mínimos seguros del USDA para ternera, cerdo, cordero, pollo y pescado, comparados con el punto de la carne.
+- [Cocción residual de la carne: temperatura de retirada](https://apps.schimpf.es/offline-steak-doneness-chart/es/steak-carryover-cooking-when-to-pull/index.md): Cocción residual explicada: cuánto sube la temperatura del filete y del asado en reposo, con ejemplos de retirada en °C y °F.
+- [Punto de la carne: tabla de temperaturas de retirada](https://apps.schimpf.es/offline-steak-doneness-chart/es/steak-doneness-temperature-chart/index.md): Tabla de temperaturas de carne con temperatura de retirada, temperatura final y reposo, del poco hecho al muy hecho en °C, y el mínimo del USDA.
 
 ## Preguntas frecuentes
 
-### ¿Qué hace la app?
+### ¿Qué muestra la app para un filete?
 
-Eliges la carne, el corte y el punto, y te muestra la temperatura de retirada, la temperatura final tras el calor residual y el tiempo de reposo. Cubre ternera, cerdo, pollo, cordero y pescado, y puedes editar cualquier temperatura o añadir tus propios cortes.
+Eliges la carne, el corte y el punto de la carne, y ves la temperatura de retirada, la temperatura interna final tras la cocción residual y el tiempo de reposo. Cubre ternera, cerdo, pollo, cordero y pescado con unas 70 entradas, en °C o °F.
 
 ### ¿Qué no hace la app?
 
-No se conecta a termómetros Bluetooth, no da tiempos de cocción según el grosor, no incluye temperaturas de sous-vide ni recetas. El temporizador cuenta una sola cuenta atrás a la vez.
+No se conecta a termómetros ni a sondas Bluetooth, no estima el tiempo de cocción según el grosor y no trae recetas. Tiene un solo temporizador a la vez, y la app está en inglés.
 
-### ¿Funciona sin internet y dónde se guardan mis datos?
+### ¿Me avisa el temporizador con la app cerrada?
 
-Funciona totalmente sin conexión, porque la app no tiene permiso de internet. Tus temperaturas personalizadas y tus ajustes se quedan en tu móvil, y las temperaturas personalizadas entran en la copia de seguridad de Android. No hay cuenta, ni anuncios, ni seguimiento.
+La alarma suena solo mientras la app está abierta, y la pantalla sigue encendida. Con Set in Clock app pasas el tiempo restante a la app Reloj del móvil, que avisa aunque cierres la app.
 
-### ¿Tengo que comprar algo además de la app?
+### ¿Dónde se quedan mis datos?
 
-No. La app es de pago, incluye todas las funciones y no tiene compras dentro de la app.
+La app no tiene permiso de internet, ni cuenta, ni analíticas, así que tus ajustes y tus temperaturas propias se quedan en el móvil. Las temperaturas propias se incluyen en la copia de seguridad de Android.
 
-### ¿Con qué versiones de Android funciona?
+### ¿Hay que pagar algo más?
 
-Con Android 10 y posteriores, en móviles y tabletas. En tableta, la tabla y el temporizador van lado a lado.
+No. La app es de pago al descargarla, sin anuncios y sin compras dentro de la app, y todas las funciones están incluidas.
 
-### ¿Me avisa el temporizador si salgo de la app?
+### ¿En qué versiones de Android funciona?
 
-El temporizador solo suena con la app abierta. Con Set in Clock app pasas la cuenta atrás a la app Reloj del móvil, que te avisa con la app cerrada.
+Desde Android 10, en móviles y tabletas. El widget de la pantalla de inicio muestra tu última consulta.

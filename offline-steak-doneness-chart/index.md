@@ -1,6 +1,6 @@
 # Steak Doneness Chart & Timer
 
-> Pull temps for steak, pork, chicken, lamb and fish, with a rest and flip timer.
+> Steak doneness chart and meat temperature guide with a steak rest timer
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-steak-doneness-chart/
@@ -13,88 +13,104 @@
 
 ## About
 
-Know exactly when to take your meat off the heat.
+Steak Doneness Chart & Timer is a steak doneness chart and meat temperature guide for beef, pork, chicken, lamb and fish. Pick the meat, the cut and the doneness. The app shows the pull temp, the final temp and the rest time in large type.
 
-Pick the meat, the cut and how you like it done. You get three numbers in big type:
-
-- Pull temp: when to take it off the heat - Final temp: where it ends up after carryover - Rest time: how long to let it sit before slicing
-
-Then tap one button to start the rest timer.
+A ribeye at medium rare comes off the heat at 130°F (54°C) and reaches 135°F (57°C) after a 5 minute rest. The numbers allow for carryover cooking, so you pull the meat before it hits the temperature you want on the plate.
 
 ## Features
 
-### Safety warnings
+### Pull temp and final temp for every cut
 
-Chef-style temps, such as a medium rare burger or a juicy chicken breast, can be below the USDA safe minimum. The app still shows them, but marks them with a clear warning and shows the USDA minimum next to them.
+- Pull temp: the reading at which you take the meat off the heat
+- Final temp: where the meat ends up after carryover cooking
+- Rest time in minutes for each cut and doneness
+- About 70 entries, including ribeye, strip steak, filet mignon, pork chop, chicken thigh, leg of lamb and salmon
 
-### Make it yours
+### Steak doneness chart from rare to well done
 
-Like your ribeye a little rarer? Edit the temps for any built-in cut. Add your own cuts, like picanha or pulled pork shoulder. Reset any edit to the default with one tap. Custom temps get the same USDA warning.
+- Beef steaks in five levels, from rare to well done
+- Medium rare temp, medium temp and more for each cut in one steak doneness chart
+- Pork, chicken, lamb and fish use the same three numbers
+- Switch between °F and °C, the app remembers your choice
 
-### One simple timer
+### Usda warnings on low temps
 
-Rest presets from 3 to 20 minutes and flip presets from 1 to 4 minutes. An alarm sounds when it ends, and the screen stays on while it counts down. Leaving the app? Tap Set in Clock app and your phone's Clock app takes over the countdown.
+- Chef-style temps below the USDA safe minimum show a warning
+- The USDA minimum appears right next to the warning
+- Minimums come from USDA FSIS
+- Your own entries get the same warning
+
+### Steak rest timer
+
+- Rest presets of 3, 5, 10, 15 and 20 minutes, flip presets of 1 to 4 minutes
+- One tap on the result card starts the steak rest timer with the rest time of your cut
+- An alarm sounds when the timer ends while the app is open, and the screen stays on
+- Set in Clock app hands the remaining time to your Clock app, which alerts you with this app closed
+
+### Edit and add your own temps
+
+- Change the pull temp, final temp or rest time of any built-in cut
+- Add cuts such as tomahawk or picanha with your own doneness label
+- Reset an edited entry to the default with one tap
+- Custom temps are included in your Android backup
 
 ### Home-screen widget
 
-Your last lookup stays on your home screen: cut, doneness, pull temp and final temp. Tap it to jump back in.
+- Shows cut, doneness, pull temp and final temp of your last lookup
+- Tap it to open the same lookup
+- Shrinks to 2x1 and shows only the pull temp
 
 ### Built for the grill
 
-- Big text and large buttons for greasy fingers
-- °F or °C, remembered
-- Light and dark theme that follows your phone
-- Phone and tablet layouts; on tablets the chart and timer sit side by side
-- Screen reader support
+The app has no internet permission, no account and no analytics. Temperatures are guidance. Check the meat with a calibrated thermometer. The app is in English.
 
-### Privacy
-
-- The app has no internet permission, so it cannot go online
-- No account, no tracking, no analytics
-- Your custom temps are included in your Android backup. Nothing else leaves the device.
-
-### Purchase
-
-The app is a paid download. All features are included after purchase. There are no in-app purchases.
-
-Covers beef, pork, chicken, lamb and fish. Safe minimums are based on USDA FSIS. Temperatures are guidance only; always use a calibrated thermometer.
+- Large text and large buttons for greasy hands
+- Light and dark theme follow your phone
+- On tablets, the chart and the timer sit side by side
+- Screen reader support for every button and result
 
 ## Screenshots
 
-- [Cut list](https://apps.schimpf.es/offline-steak-doneness-chart/screen-1.png)
-- [Ribeye medium rare result](https://apps.schimpf.es/offline-steak-doneness-chart/screen-2.png)
-- [Rest timer](https://apps.schimpf.es/offline-steak-doneness-chart/screen-3.png)
-- [Add entry form](https://apps.schimpf.es/offline-steak-doneness-chart/screen-4.png)
-- [My Temps with custom entry](https://apps.schimpf.es/offline-steak-doneness-chart/screen-5.png)
+- [Ribeye medium rare result](https://apps.schimpf.es/offline-steak-doneness-chart/screen-1.png)
+- [Rest timer running](https://apps.schimpf.es/offline-steak-doneness-chart/screen-2.png)
+- [Pork chop USDA warning](https://apps.schimpf.es/offline-steak-doneness-chart/screen-3.png)
+- [Add custom entry form](https://apps.schimpf.es/offline-steak-doneness-chart/screen-4.png)
+- [My Temps list](https://apps.schimpf.es/offline-steak-doneness-chart/screen-5.png)
+
+## Calculators
+
+- [Is my meat's final temp above the USDA safe minimum?](https://apps.schimpf.es/offline-steak-doneness-chart/meat-temp-usda-safe-check/index.md): Meat Temperature Guide: USDA Safe Temp Check
+- [What pull temp should I use for my steak?](https://apps.schimpf.es/offline-steak-doneness-chart/pull-temp-calculator-for-steak/index.md): Pull Temp Calculator for Steak by Doneness
+- [How long should I rest my steak, and when do I slice?](https://apps.schimpf.es/offline-steak-doneness-chart/steak-rest-time-calculator/index.md): Steak Rest Timer: How Long to Rest Steak
 
 ## Guides
 
-- [Safe Internal Temperature Chart for Meat and Fish](https://apps.schimpf.es/offline-steak-doneness-chart/safe-internal-temperature-chart-meat/index.md): USDA minimum internal temperatures for beef, pork, lamb, chicken and fish, plus how chef-style doneness compares.
-- [Carryover Cooking: When to Pull Steak Off the Heat](https://apps.schimpf.es/offline-steak-doneness-chart/steak-carryover-cooking-when-to-pull/index.md): How much a steak or roast rises while resting, with a worked example for finding your pull temperature in °F and °C.
-- [Steak Doneness Temperature Chart (°F and °C)](https://apps.schimpf.es/offline-steak-doneness-chart/steak-doneness-temperature-chart/index.md): Pull and final temperatures for rare to well done steak in °F and °C, with rest times and the USDA safe minimum explained.
+- [Meat Temperature Guide: Safe Internal Temps (USDA)](https://apps.schimpf.es/offline-steak-doneness-chart/safe-internal-temperature-chart-meat/index.md): Meat temperature guide with USDA minimum internal temps for beef, pork, lamb, chicken and fish, and how medium rare temp compares.
+- [Steak Carryover Cooking: Pull Temp and Rest Time](https://apps.schimpf.es/offline-steak-doneness-chart/steak-carryover-cooking-when-to-pull/index.md): Carryover cooking explained: how far steak and roasts rise while resting, with worked pull temperature examples in °F and °C.
+- [Steak Doneness Chart: Pull Temp and Final Temp](https://apps.schimpf.es/offline-steak-doneness-chart/steak-doneness-temperature-chart/index.md): Steak temp chart with pull temp, final temp and rest time from rare to well done in °F and °C, plus the USDA safe minimum.
 
 ## Questions and answers
 
-### What does the app do?
+### What does the app show for a steak?
 
-You pick the meat, the cut and the doneness, and it shows the pull temp, the final temp after carryover and the rest time. It covers beef, pork, chicken, lamb and fish, and you can edit any temp or add your own cuts.
+It is a steak doneness chart and meat temperature guide. Pick the meat, the cut and the doneness, and it shows the pull temp, the final temp after carryover cooking and the rest time. It covers beef, pork, chicken, lamb and fish with about 70 entries, in °F or °C.
 
 ### What does the app not do?
 
-It does not connect to Bluetooth thermometers, give cooking times by thickness, list sous-vide temps or include recipes. The timer runs one countdown at a time.
+It does not connect to thermometers or Bluetooth probes, estimate cooking time from thickness, or give recipes. It has one timer at a time, and the app is in English.
 
-### Does it work without internet, and where does my data stay?
+### Does the timer alert me when the app is closed?
 
-It works fully offline because the app has no internet permission. Your custom temps and settings stay on your phone, and the custom temps are included in your Android backup. There is no account, no ads and no tracking.
+The alarm sounds only while the app is open, and the screen stays on. Set in Clock app hands the remaining time to your phone's Clock app, which alerts you with this app closed.
 
-### Do I need to buy anything besides the app?
+### Where does my data stay?
 
-No. The app is a paid download, every feature is included and there are no in-app purchases.
+The app has no internet permission, no account and no analytics, so your settings and custom temps stay on your phone. Custom temps are included in the Android backup.
 
-### Which Android versions does it support?
+### Does anything need an extra purchase?
 
-Android 10 and newer, on phones and tablets. On tablets the chart and the timer sit side by side.
+No. The app is a paid download with no ads and no in-app purchases, and every feature is included.
 
-### Will the timer alert me if I leave the app?
+### Which Android versions does it run on?
 
-The timer sounds its alarm only while the app is open. Tap Set in Clock app to hand the countdown to your phone's Clock app, which alerts you with the app closed.
+Android 10 or newer, on phones and tablets. The home-screen widget shows your last lookup.

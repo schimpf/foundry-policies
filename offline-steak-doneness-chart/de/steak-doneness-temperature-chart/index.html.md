@@ -1,78 +1,77 @@
-# Steak Kerntemperatur: Garstufen-Tabelle in °C und °F
+# Steak Garstufen Tabelle: Kerntemperatur und Ruhezeit
 
-> Garstufen-Tabelle für Steak von rare bis well done: Herausnahme- und Endtemperatur in °C und °F, Ruhezeit und USDA-Mindestwert erklärt.
+> Kerntemperatur Steak von rare bis well done in °C: Entnahmetemperatur, Endtemperatur und Ruhezeit, dazu der sichere USDA-Mindestwert.
 
 - Web: https://apps.schimpf.es/offline-steak-doneness-chart/de/steak-doneness-temperature-chart/
-- App: Steak-Garstufen & Timer, https://apps.schimpf.es/offline-steak-doneness-chart/de/index.md
-Mit dieser Tabelle weißt du, wann du ein Steak von der Hitze nimmst. Jede Zeile nennt zwei Werte: die Herausnahme-Temperatur (wenn du das Steak aus Pfanne oder Grill nimmst) und die Endtemperatur (wo es nach dem Ruhen ankommt). Die beiden unterscheiden sich, weil das Steak nach dem Herausnehmen noch einige Minuten nachgart.
+- App: Kerntemperatur Steak & Timer, https://apps.schimpf.es/offline-steak-doneness-chart/de/index.md
+Mit dieser Steak-Garstufen-Tabelle weißt du, wann du ein Steak von der Hitze nimmst. Jede Zeile nennt zwei Zahlen: die Entnahmetemperatur (wenn du das Steak entnimmst) und die Endtemperatur (wo es nach dem Ruhen landet). Beide unterscheiden sich, weil das Steak nach dem Verlassen von Pfanne oder Grill noch einige Minuten nachgart.
 
-## Garstufen-Tabelle für Steak
+## Kerntemperatur Steak Tabelle: rare bis well done
 
-Diese Werte gelten für Ribeye (Entrecôte), Strip Steak (Roastbeef), Filet (Filet Mignon) und Hüftsteak (Sirloin). Lass jedes Steak 5 Minuten ruhen.
+Diese Werte gelten für Ribeye, Strip, Filet mignon und Hüftsteak (Sirloin). Lass jedes Steak 5 Minuten ruhen.
 
-| Garstufe | Herausnahme | Endtemperatur | Ruhezeit |
+| Garstufe | Entnahmetemperatur | Endtemperatur | Ruhezeit |
 |---|---|---|---|
-| Rare (blutig) | 49 °C / 120 °F | 52 °C / 125 °F | 5 Min. |
-| Medium rare (englisch) | 54 °C / 130 °F | 57 °C / 135 °F | 5 Min. |
-| Medium (rosa) | 60 °C / 140 °F | 63 °C / 145 °F | 5 Min. |
-| Medium well (fast durch) | 63 °C / 145 °F | 66 °C / 150 °F | 5 Min. |
-| Well done (durch) | 68 °C / 155 °F | 71 °C / 160 °F | 5 Min. |
+| Rare (blutig) | 49 °C | 52 °C | 5 Min. |
+| Medium rare (englisch) | 54 °C | 57 °C | 5 Min. |
+| Medium (rosa) | 60 °C | 63 °C | 5 Min. |
+| Medium well (halb durch) | 63 °C | 66 °C | 5 Min. |
+| Well done (durch) | 68 °C | 71 °C | 5 Min. |
 
-Flank- und Skirt-Steak haben dieselben Werte für rare, medium rare und medium. Es sind dünne, magere Stücke, die zäh werden, wenn man sie über medium hinaus brät.
+Flank- und Skirt-Steak haben dieselben Zahlen für rare, medium rare und medium. Es sind dünne, magere Stücke, die zäh werden, wenn man sie über medium hinaus gart.
 
-## Braten und dicke Stücke
+## Garpunkt für Braten und dicke Stücke
 
-Große Stücke speichern mehr Wärme und steigen beim Ruhen weiter. Nimm sie früher heraus und lass sie länger ruhen.
+Große Stücke speichern mehr Wärme und steigen beim Ruhen weiter. Nimm sie früher von der Hitze und lass sie länger ruhen.
 
-| Stück und Garstufe | Herausnahme | Endtemperatur | Ruhezeit |
+| Stück und Garstufe | Entnahmetemperatur | Endtemperatur | Ruhezeit |
 |---|---|---|---|
-| Prime Rib (Hochrippe), rare | 46 °C / 115 °F | 52 °C / 125 °F | 20 Min. |
-| Prime Rib (Hochrippe), medium rare | 52 °C / 125 °F | 57 °C / 135 °F | 20 Min. |
-| Prime Rib (Hochrippe), medium | 57 °C / 135 °F | 63 °C / 145 °F | 20 Min. |
-| Brisket (Rinderbrust), zart zum Aufschneiden | 93 °C / 200 °F | 95 °C / 203 °F | 60 Min. |
+| Rinderrippenbraten, rare | 46 °C | 52 °C | 20 Min. |
+| Rinderrippenbraten, medium rare | 52 °C | 57 °C | 20 Min. |
+| Rinderrippenbraten, medium | 57 °C | 63 °C | 20 Min. |
+| Brisket, zart und geschnitten | 93 °C | 95 °C | 60 Min. |
 
-Brisket gart man weit über "durch" hinaus, damit das Bindegewebe zerfällt. Rare oder medium gibt es bei ihr nicht.
+Brisket wird weit über "gar" hinaus gegart, damit sich das Bindegewebe auflöst. Es gibt kein rare und kein medium.
 
 ## So misst du
 
-1. Nimm ein Thermometer, das du in Eiswasser geprüft hast (es sollte 0 °C / 32 °F anzeigen).
-2. Stich die Spitze in den dicksten Teil, weg von Knochen und Fett.
-3. Schieb die Sonde bei einem dünnen Steak von der Seite ein, damit die Spitze in der Mitte sitzt.
-4. Miss früh und oft. Auf einem heißen Grill steigen 8 °C (15 °F) schnell.
-5. Nimm das Steak bei der Herausnahme-Temperatur heraus, nicht bei der Endtemperatur.
+1. Nimm ein Thermometer, das du in Eiswasser geprüft hast (es sollte 0 °C anzeigen).
+2. Steche die Spitze in den dicksten Teil, weg von Knochen und Fett.
+3. Schiebe den Fühler bei einem dünnen Steak von der Seite hinein, sodass die Spitze in der Mitte sitzt.
+4. Miss früh und oft. Acht Grad sind auf einem heißen Grill schnell vergangen.
+5. Nimm das Steak bei der Entnahmetemperatur vom Grill, nicht bei der Endtemperatur.
 
 ## Was das USDA sagt
 
-Der Food Safety and Inspection Service (FSIS) des USDA nennt 63 °C (145 °F) mit 3 Minuten Ruhe als sichere Mindest-Kerntemperatur für ganze Stücke von Rind, Schwein und Lamm (Quelle: USDA FSIS, "Safe Minimum Internal Temperature Chart"). Hackfleisch vom Rind braucht 71 °C (160 °F).
+Das USDA Food Safety and Inspection Service (FSIS) nennt 63 °C mit 3 Minuten Ruhezeit als sichere Mindesttemperatur für ganze Stücke von Rind, Schwein und Lamm (Quelle: USDA FSIS, "Safe Minimum Internal Temperature Chart"). Rinderhack braucht 71 °C.
 
-Vergleich mit der Tabelle:
+Vergleiche das mit der Tabelle:
 
-- Rare und medium rare enden unter 63 °C (145 °F). Sie sind in Restaurants und bei Köchen üblich, und sie liegen unter dem USDA-Minimum.
-- Medium endet bei 63 °C (145 °F) und erreicht damit das Minimum.
+- Rare und medium rare enden unter 63 °C. Sie sind in Restaurants und bei Köchen üblich und liegen unter dem USDA-Mindestwert.
+- Medium endet bei 63 °C und erreicht den Mindestwert.
 - Medium well und well done enden darüber.
 
-Gruppen mit höherem Risiko, etwa Schwangere, kleine Kinder, ältere Menschen und Menschen mit geschwächtem Immunsystem, sollten sich an die USDA-Zahl halten. Die Tabelle ist nur ein Richtwert. Dein eigenes Urteil und ein verlässliches Thermometer zählen mehr als jede Tabelle.
+Risikogruppen wie Schwangere, kleine Kinder, ältere Menschen und Menschen mit geschwächtem Immunsystem sollten sich an die USDA-Zahl halten. Die Tabelle ist nur ein Richtwert, prüfe das Steak also mit einem zuverlässigen Thermometer.
 
-## Warum die Herausnahme-Temperatur niedriger ist
+## Warum die Entnahmetemperatur unter dem Garpunkt Steak medium rare liegt, den du willst
 
-Beim Herausnehmen wandert die Wärme noch von der heißen Außenseite zum kühleren Kern. Ein normales Steak gewinnt beim Ruhen etwa 3 °C (5 °F). Ein großer Braten kann 5 bis 6 °C (10 °F) gewinnen. Nimmst du bei der Zieltemperatur heraus, schießt du darüber hinaus. Die Seite zum Nachgaren hat ein Rechenbeispiel.
+Wenn du das Steak von der Hitze nimmst, wandert die Wärme noch von der heißen Außenseite zur kühleren Mitte. Ein normales Steak gewinnt beim Ruhen etwa 3 °C (5 °F). Ein großer Braten kann 5 bis 6 °C (10 °F) gewinnen. Wer bei der Zieltemperatur entnimmt, schießt darüber hinaus. Die Seite zum [Nachgaren](../steak-carryover-cooking-when-to-pull/) enthält ein Rechenbeispiel, und die [Tabelle der Kerntemperaturen für Fleisch](../safe-internal-temperature-chart-meat/) listet die USDA-Mindestwerte für jede Fleischsorte.
 
 ## Welches Stück passt
 
-- Ribeye (Entrecôte): gut marmoriert, verzeiht Fehler, passt zu medium rare bis medium.
-- Strip Steak (Roastbeef): festerer Biss, ein guter Allrounder.
-- Filet (Filet Mignon): sehr mager und zart. Es trocknet über medium hinaus schnell aus.
-- Hüftsteak (Sirloin): mager und günstig. Lass es ruhen und schneide quer zur Faser.
+- Ribeye: gut marmoriert, verzeihend, gut von medium rare bis medium.
+- Strip: festerer Biss, ein guter Allrounder.
+- Filet mignon: sehr mager und zart. Es trocknet nach medium schnell aus.
+- Hüftsteak (Sirloin): mager und preiswert. Lass es ruhen und schneide quer zur Faser.
 
-## Auf dem Handy nachschlagen
+## Garstufen von Fleisch auf dem Handy nachschlagen
 
-Die App Steak-Garstufen & Timer hat diese Tabelle auf deinem Handy. Du wählst Fleischsorte, Stück und Gargrad. Sie zeigt Herausnahme-Temperatur, Endtemperatur und Ruhezeit in großer Schrift und startet mit einem Tipp den Ruhe-Timer. Sie deckt auch Schwein, Hähnchen, Lamm und Fisch ab.
+Die App Offline Steak Doneness Chart hat diese Tabelle auf deinem Handy. Wähle Fleisch, Stück und Garstufe. Sie zeigt Entnahmetemperatur, Endtemperatur und Ruhezeit in großer Schrift und startet mit einem Tipp den Timer für die Ruhezeit. Sie deckt auch Schwein, Hähnchen, Lamm und Fisch ab.
 
-- Du wechselst zwischen °C und °F. Die App merkt sich deine Wahl.
-- Temperaturen nach Kochstil unter dem USDA-Minimum tragen eine Warnung, mit der USDA-Zahl daneben.
-- Ändere jede Temperatur nach deinem Geschmack, lege eigene Stücke an und setze eine Änderung mit einem Tipp zurück.
-- Ein Widget für den Startbildschirm zeigt deine letzte Abfrage.
-- Die App hat keine Internetberechtigung, kein Konto und kein Tracking und läuft deshalb am Grill ohne Empfang genauso.
-- Die Oberfläche der App ist auf Englisch.
+- Wechsle zwischen °C und °F. Die App merkt sich deine Wahl.
+- Temperaturen im Stil der Köche unter dem USDA-Mindestwert tragen eine Warnung, mit der USDA-Zahl daneben.
+- Ändere jede Temperatur nach deinem Geschmack, füge eigene Stücke hinzu und setze eine Änderung mit einem Tipp zurück.
+- Ein Widget auf dem Homescreen zeigt deine letzte Abfrage.
+- Die App hat keine Internetberechtigung, kein Konto und kein Tracking und funktioniert am Grill ohne Empfang genauso.
 
 Die Temperaturen sind Richtwerte. Nutze immer ein kalibriertes Thermometer.

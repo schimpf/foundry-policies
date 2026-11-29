@@ -1,12 +1,12 @@
-# Steak Doneness Temperature Chart (°F and °C)
+# Steak Doneness Chart: Pull Temp and Final Temp
 
-> Pull and final temperatures for rare to well done steak in °F and °C, with rest times and the USDA safe minimum explained.
+> Steak temp chart with pull temp, final temp and rest time from rare to well done in °F and °C, plus the USDA safe minimum.
 
 - Web: https://apps.schimpf.es/offline-steak-doneness-chart/steak-doneness-temperature-chart/
 - App: Steak Doneness Chart & Timer, https://apps.schimpf.es/offline-steak-doneness-chart/index.md
-Use this chart to know when to take a steak off the heat. Every row gives two numbers: the pull temperature (when you remove the steak) and the final temperature (where it lands after resting). The two differ because the steak keeps cooking for a few minutes after it leaves the pan or grill.
+Use this steak doneness chart to know when to take a steak off the heat. Every row gives two numbers: the pull temp (when you remove the steak) and the final temp (where it lands after resting). The two differ because the steak keeps cooking for a few minutes after it leaves the pan or grill.
 
-## Steak doneness chart
+## Steak temp chart: rare to well done
 
 These values apply to ribeye, strip, filet mignon and sirloin. Rest each steak 5 minutes.
 
@@ -20,7 +20,7 @@ These values apply to ribeye, strip, filet mignon and sirloin. Rest each steak 5
 
 Flank and skirt steak use the same numbers for rare, medium rare and medium. They are thin, lean cuts that turn tough when cooked past medium.
 
-## Roasts and thick cuts
+## Meat cooking temps for roasts and thick cuts
 
 Large cuts hold more heat, so they climb further while resting. Pull them earlier and rest them longer.
 
@@ -51,11 +51,11 @@ Compare that with the chart:
 - Medium finishes at 145°F, which meets the minimum.
 - Medium well and well done finish above it.
 
-Higher risk groups, such as pregnant people, young children, older adults and people with weakened immune systems, should follow the USDA number. The chart is guidance only. Your own judgment and a reliable thermometer matter more than any table.
+Higher risk groups, such as pregnant people, young children, older adults and people with weakened immune systems, should follow the USDA number. The chart is guidance only, so check the steak with a reliable thermometer.
 
-## Why the pull temperature is lower
+## Why the pull temperature is lower than the medium rare temp you want
 
-Heat is still moving from the hot outside of the steak toward the cooler center when you take it off. A standard steak gains roughly 5°F (3°C) while it rests. A large roast can gain 10°F (5–6°C). If you pull at your target, you overshoot it. The page on carryover cooking has a worked example.
+Heat is still moving from the hot outside of the steak toward the cooler center when you take it off. A standard steak gains roughly 5°F (3°C) while it rests. A large roast can gain 10°F (5–6°C). If you pull at your target, you overshoot it. The page on [carryover cooking](../steak-carryover-cooking-when-to-pull/) has a worked example, and the [meat temperature guide](../safe-internal-temperature-chart-meat/) lists the USDA minimums for every meat.
 
 ## Which cut to pick
 
@@ -64,9 +64,9 @@ Heat is still moving from the hot outside of the steak toward the cooler center 
 - Filet mignon: very lean and tender. It dries out quickly past medium.
 - Sirloin: lean and budget friendly. Rest it and slice across the grain.
 
-## Look it up on your phone
+## Look up meat doneness on your phone
 
-The Offline Steak Doneness Chart app has this table on your phone. Pick the meat, the cut and the doneness. It shows the pull temp, final temp and rest time in large type, then starts a rest timer with one tap. It also covers pork, chicken, lamb and fish.
+The Offline Steak Doneness Chart app has this table on your phone. Pick the meat, the cut and the doneness. It shows the pull temp, final temp and rest time in large type, then starts a steak rest timer with one tap. It also covers pork, chicken, lamb and fish.
 
 - Switch between °F and °C. The app remembers your choice.
 - Chef-style temps below the USDA minimum carry a warning, with the USDA number next to them.
