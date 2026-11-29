@@ -1,10 +1,10 @@
-# How to Make a Blood Pressure PDF from Health Connect
+# Health Connect PDF: Export Blood Pressure Report
 
-> Step-by-step: turn blood pressure, heart rate and sleep stored in Android Health Connect into a PDF report you can share or print for your doctor.
+> Export Health Connect to PDF: make a blood pressure report, heart rate report and sleep report PDF to share or print for your doctor.
 
 - Web: https://apps.schimpf.es/health-connect-pdf-reports/health-connect-blood-pressure-pdf/
-- App: Health Reports: BP & Sleep PDF, https://apps.schimpf.es/health-connect-pdf-reports/index.md
-Many blood pressure cuffs, watches and apps write their readings to Health Connect, the data store built into Android. Health Connect stores the data and builds no report you can hand to a doctor. This page shows what you need and how to turn the data into a clean PDF.
+- App: BP: Blood Pressure Report, https://apps.schimpf.es/health-connect-pdf-reports/index.md
+Many blood pressure cuffs, watches and apps write their readings to Health Connect, the data store built into Android. Health Connect stores the data and builds no report you can hand to a doctor. This page shows how to export Health Connect data to a PDF: a blood pressure report, a heart rate report and a sleep report PDF in one file.
 
 ## What you need
 
@@ -12,7 +12,7 @@ Many blood pressure cuffs, watches and apps write their readings to Health Conne
 - Readings in Health Connect. They can come from a connected cuff, a watch or a health app that supports Health Connect. You can also add blood pressure readings by hand.
 - The app Health Connect PDF Reports.
 
-## Step by step
+## How to export Health Connect to PDF, step by step
 
 1. Open the app and connect. On first launch, tap Connect Health Connect and allow the permissions. The app reads heart rate, blood pressure and sleep. It writes blood pressure only, for readings you add by hand.
 2. Choose the date range. Pick 7, 30 or 90 days, or set your own dates. Presets end yesterday, so the report holds complete days only.
@@ -22,7 +22,7 @@ Many blood pressure cuffs, watches and apps write their readings to Health Conne
 6. Preview. Page through the report before you send it.
 7. Share or print. Use the normal Android share sheet to send the PDF by email or message, or use the print dialog.
 
-## What is in the report
+## What is in the Health Connect PDF
 
 The report begins with a summary page, then has one section per metric.
 
@@ -33,15 +33,15 @@ The report begins with a summary page, then has one section per metric.
 - Sleep: average, shortest and longest night.
 - Blood pressure readings counted by AHA category.
 
-### Blood pressure pages
+### Blood pressure report pages
 
-A table of every reading with time, source app and AHA category. Categories use neutral wording, such as Normal, Elevated, Stage 1, Stage 2 and Above 180/120. The limits are in the [blood pressure categories chart](blood-pressure-categories-chart).
+A table of every reading with time, source app and AHA category. Categories use neutral wording, such as Normal, Elevated, Stage 1, Stage 2 and Above 180/120. The limits are in the [blood pressure categories chart](../blood-pressure-categories-chart/).
 
-### Heart rate pages
+### Heart rate report pages
 
 A daily table with resting, lowest, highest and average values, plus a trend chart of the resting heart rate.
 
-### Sleep pages
+### Sleep report PDF pages
 
 A nightly table with total time and sleep stages, plus a stage summary averaged per night. The summary page's sleep average counts time in bed minus the awake stage.
 
@@ -71,10 +71,10 @@ Health Connect only gives an app the last 30 days of data unless you allow acces
 - The app shows recorded values only. It gives no diagnosis and no medical advice.
 - Units are mmHg for blood pressure and the date format follows your system.
 
-## Tips before the appointment
+## Tips for a health report for your doctor
 
 - Preview the PDF and make sure the date range matches what your doctor asked for.
 - Add a few manual readings if your cuff does not sync, so the log has no gaps.
 - Bring the report as a printout or have it ready on your phone.
 
-If you want to check numbers on your own first, try the [average blood pressure calculator](average-blood-pressure-calculator).
+If you want to check numbers on your own first, try the [average blood pressure calculator](../average-blood-pressure-calculator/).

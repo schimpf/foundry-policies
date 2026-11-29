@@ -1,9 +1,9 @@
-# Blood Pressure Categories Chart (AHA, mmHg)
+# Blood Pressure Report Chart: AHA Categories (mmHg)
 
-> AHA blood pressure chart with the five categories, the exact mmHg limits, how "or" rules work, and worked examples for home readings.
+> AHA blood pressure chart for your blood pressure report: five categories, exact mmHg limits, how "or" rules work, and worked examples.
 
 - Web: https://apps.schimpf.es/health-connect-pdf-reports/blood-pressure-categories-chart/
-- App: Health Reports: BP & Sleep PDF, https://apps.schimpf.es/health-connect-pdf-reports/index.md
+- App: BP: Blood Pressure Report, https://apps.schimpf.es/health-connect-pdf-reports/index.md
 A blood pressure reading has two numbers. The top number is systolic pressure, when the heart beats. The bottom number is diastolic pressure, when the heart rests between beats. Both are written in millimeters of mercury (mmHg), for example 124/78.
 
 This page shows the American Heart Association (AHA) categories for adults, explains how to place a reading when the two numbers fall in different rows, and walks through examples.
@@ -77,10 +77,10 @@ Good habits when you log readings:
 
 The chart sorts numbers into groups. What a group means for you depends on age, other conditions, medicines and symptoms, and only a doctor can weigh them. If a reading is above 180/120, or you feel unwell with a high reading, contact a doctor or emergency service according to local guidance.
 
-## Put your readings into one report
+## Put your readings into one Health Connect blood pressure report
 
-Health Connect on Android can collect blood pressure from cuffs and apps. Health Connect PDF Reports reads those readings and builds a PDF for your doctor. It lists every reading with its time and source app and shows the AHA category next to it, using the limits in the table above. The summary page shows the average, lowest and highest blood pressure and how many readings fall in each category.
+Health Connect on Android can collect blood pressure from cuffs and apps. Health Connect PDF Reports reads those readings and builds a blood pressure PDF for your doctor. It lists every reading with its time and source app and shows the AHA category next to it, using the limits in the table above. The summary page shows the average, lowest and highest blood pressure and how many readings fall in each category.
 
 The app only displays recorded values. It gives no diagnosis and no advice. You can choose 7, 30 or 90 days, or your own dates, preview the pages, and share or print the report through the normal Android menus.
 
-See also: [Average blood pressure calculator](average-blood-pressure-calculator) and [How to make a blood pressure PDF from Health Connect](health-connect-blood-pressure-pdf).
+See also: [Average blood pressure calculator](../average-blood-pressure-calculator/) and [Health Connect PDF: export a blood pressure report](../health-connect-blood-pressure-pdf/).

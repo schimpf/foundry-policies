@@ -1,10 +1,10 @@
-# Average Blood Pressure Calculator for Home Readings
+# Average Blood Pressure Calculator for Your Report
 
-> Average your home blood pressure readings, see the lowest, highest and AHA category, and learn the formula with a worked example.
+> Average home readings for a blood pressure report: lowest, highest and AHA category, with the formula and a worked example.
 
 - Web: https://apps.schimpf.es/health-connect-pdf-reports/average-blood-pressure-calculator/
-- App: Health Reports: BP & Sleep PDF, https://apps.schimpf.es/health-connect-pdf-reports/index.md
-A doctor usually wants the average of several home readings. This page gives you a small calculator for a list of readings, then explains the formula and a worked example so you can check it by hand.
+- App: BP: Blood Pressure Report, https://apps.schimpf.es/health-connect-pdf-reports/index.md
+A doctor usually wants the average of several home readings in a blood pressure report. This page gives you a small calculator for a list of readings, then explains the formula and a worked example so you can check it by hand.
 
 ## Calculator
 
@@ -92,10 +92,10 @@ The category of the average and the counts per category can differ. Both are use
 
 A calculator cannot judge whether a number is a problem for you. Take the list and the average to your doctor.
 
-## Skip the arithmetic with the app
+## Export Health Connect blood pressure to a report
 
-Health Connect PDF Reports for Android does this work for the readings stored in Health Connect. Its summary page shows average, lowest and highest blood pressure, the resting heart rate trend, average sleep length and how many readings fall in each AHA category. The detail pages list every reading with its time and source app. The average uses the same method as above: systolic and diastolic averaged separately and rounded to whole numbers. Readings that two apps recorded for the same event are merged first, so they count once.
+Health Connect PDF Reports for Android does this work for the blood pressure readings stored in Health Connect. Its summary page shows average, lowest and highest blood pressure, the resting heart rate trend, average sleep length and how many readings fall in each AHA category. The detail pages list every reading with its time and source app. The average uses the same method as above: systolic and diastolic averaged separately and rounded to whole numbers. Readings that two apps recorded for the same event are merged first, so they count once.
 
 You can also add a reading by hand in the app. It is saved to Health Connect. The app shows recorded values only and gives no diagnosis or medical advice.
 
-See also: [Blood pressure categories chart](blood-pressure-categories-chart) and [How to make a blood pressure PDF from Health Connect](health-connect-blood-pressure-pdf).
+See also: [Blood pressure categories chart](../blood-pressure-categories-chart/) and [Health Connect PDF: export a blood pressure report](../health-connect-blood-pressure-pdf/).

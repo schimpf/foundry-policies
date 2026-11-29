@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy – Health Reports</title>
+<title>Privacy Policy: Health Connect PDF Reports</title>
 <style>
   body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; color: #1b1c1f; background: #f8f9ff; margin: 0; padding: 24px 16px; }
   main { max-width: 720px; margin: 0 auto; background: #fff; padding: 24px 28px; border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
@@ -16,15 +16,16 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">App: Health Reports (Health Connect PDF Reports), package es.schimpf.healthconnectpdfreports<br>
+<p class="meta">App: Health Connect PDF Reports (package es.schimpf.healthconnectpdfreports)<br>
 Developer: Gerrit Schimpf<br>
 Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
-Effective: 2026-11-18</p>
+Effective: 2026-11-29</p>
 
 <p><strong>Short version:</strong> the app works on your phone only. It has no internet permission, no account, no ads, no analytics and no crash reporting. The developer receives none of your data.</p>
 
 <h2>What the app reads</h2>
-<p>With your permission in Health Connect, the app reads heart rate, resting heart rate, blood pressure and sleep records. It reads only the date range you choose for a report, plus the last days shown on the home screen and the widget. Reading data older than 30 days needs the optional history permission. Reading in the background for the home screen widget needs the optional background permission. You can refuse both and still use the app.</p>
+<p>With your permission in Health Connect, the app reads heart rate, resting heart rate, blood pressure and sleep records. It reads the date range you choose for a report, plus the recent days shown on the home screen and the widget. Reading data older than 30 days needs the optional history permission. Reading in the background for the home screen widget needs the optional background permission. You can refuse both and still use the app.</p>
+<p>The app uses this data only to show it on screen, to build the PDF report you ask for and to fill the widget. It does not use it for advertising, profiling or any other purpose, and it does not sell it.</p>
 
 <h2>What the app writes</h2>
 <p>If you add a blood pressure reading by hand, the app saves it to Health Connect, with a pulse value if you enter one and allow it. Other apps that you allowed to read blood pressure in Health Connect can see it. You can edit or delete it in Health Connect. The app writes nothing else.</p>
@@ -33,29 +34,30 @@ Effective: 2026-11-18</p>
 <ul>
   <li>Your preferred data source for each metric.</li>
   <li>Your name, only if you tick "Remember on this device". It is encrypted with a key in the Android Keystore. You can clear it in Settings.</li>
-  <li>Whether the free export was used, and whether the unlock is owned (by purchase or by an unlock code).</li>
+  <li>Whether the free export was used, and whether the unlimited-exports purchase is owned (by purchase or by an unlock code).</li>
   <li>The last values the widget shows (latest blood pressure and 7-day average resting heart rate).</li>
+  <li>How many reports you exported, the last 5 days on which you exported, and when the app last asked for a Play rating. This is used only to decide when to ask for a rating. It holds no health values.</li>
   <li>A temporary PDF file in the app's cache. It is deleted when you leave the preview and when the app starts.</li>
 </ul>
-<p>The app keeps no other copy of your health data. Health Connect remains the only store. Android backup and device transfer are switched off for the app.</p>
+<p>The app keeps no other copy of your health data. Health Connect remains the only store. Android backup and device transfer are switched off for the app. The app hides its screen from the recent-apps thumbnail on Android 13 and later.</p>
 
 <h2>Sharing</h2>
 <p>The app shares a report only when you tap Share or Print. The PDF then goes to the app or printer that you pick in the Android share sheet or print dialog. The developer does not receive it. What the receiving app or service does with the PDF is governed by its own policy. The PDF contains your health values and, if you typed one, your name.</p>
 
-<h2>Network use</h2>
-<p>The app does not request the INTERNET permission and cannot send data over the network itself. The only outside contact is the Google Play Billing library, which talks to the Google Play app on your phone for the unlock purchase.</p>
+<h2>Network use and Google Play</h2>
+<p>The app does not request the INTERNET permission and cannot send data over the network itself. It uses two Google libraries that talk to the Google Play app on your phone: Play Billing for the purchase, and Play In-App Review for the occasional rating request. Google handles that contact under its own privacy policy. The app sends no health data to Google through either library.</p>
 
 <h2>Purchases</h2>
-<p>Unlimited exports are a one-time purchase through Google Play. Google handles payment and its own records under its own privacy policy. The app only learns whether you own the unlock. The developer does not see your payment details.</p>
+<p>Unlimited exports are a one-time purchase through Google Play. Google handles payment and keeps its own records. The app only learns whether you own the purchase. The developer does not see your payment details.</p>
 
 <h2>Analytics, ads and third parties</h2>
-<p>None. The app has no ad, analytics, tracking or crash reporting code. It does not sell or share data with third parties.</p>
+<p>None. The app has no ad, analytics, tracking or crash reporting code. It does not sell data or share it with third parties.</p>
 
 <h2>Retention and deletion</h2>
-<p>The app keeps what is listed above until you remove it. Clear your saved name in Settings, remove the app's access in Health Connect settings, or uninstall the app to delete everything it stored. Readings you saved to Health Connect stay there until you delete them in Health Connect. Reports you already shared stay with whoever received them.</p>
+<p>The app keeps what is listed above until you remove it. Clear your saved name in Settings, remove the app's access in Health Connect settings, or uninstall the app to delete everything it stored. Readings you saved to Health Connect stay there until you delete them in Health Connect. Reports you already shared stay with whoever received them. The developer holds no data about you, so there is nothing to delete on a server.</p>
 
 <h2>Not medical advice</h2>
-<p>The app shows recorded values only. It gives no diagnosis and no medical advice.</p>
+<p>The app shows recorded values only. It gives no diagnosis and no medical advice. Talk to your doctor about your readings.</p>
 
 <h2>Children</h2>
 <p>The app is not directed at children. It collects no personal data from anyone.</p>

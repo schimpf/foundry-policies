@@ -1,78 +1,115 @@
-# Health Reports: Werte als PDF
+# BP: Blutdruck PDF Bericht
 
-> Blutdruck, Puls und Schlaf aus Health Connect als PDF-Bericht für den Arzt.
+> Blutdruck PDF Bericht und Health Connect Bericht für den Arzt erstellen
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/health-connect-pdf-reports/de/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.healthconnectpdfreports&hl=de
 - Datenschutz: https://apps.schimpf.es/health-connect-pdf-reports/privacy/
-- Health & Fitness
+- Health &Amp; Fitness
 - Kontakt: apps@schimpf.es
 - EN: https://apps.schimpf.es/health-connect-pdf-reports/index.md
 - ES: https://apps.schimpf.es/health-connect-pdf-reports/es/index.md
 
 ## Über die App
 
-Health Reports macht aus den Blutdruck-, Puls- und Schlafdaten in Health Connect ein übersichtliches PDF, das Sie zum Arzttermin mitnehmen können.
+Erstelle einen Blutdruck PDF Bericht aus den Werten, die schon in Health Connect gespeichert sind. Wähle den Zeitraum, prüfe die Vorschau und teile oder drucke das PDF vor dem nächsten Arztbesuch.
 
-Wählen Sie einen Zeitraum von 7, 30 oder 90 Tagen oder legen Sie eigene Daten fest. Der Bericht beginnt mit einer Zusammenfassung, danach folgen die Details:
+Derselbe Gesundheitsbericht PDF enthält auch den Ruhepuls Verlauf und einen Schlafbericht mit den Phasen jeder Nacht. Die App zeigt nur aufgezeichnete Werte. Sie stellt keine Diagnose und gibt keine medizinischen Ratschläge. Du brauchst Health Connect. Es ist ab Android 14 eingebaut und für Android 9 bis 13 bei Google Play erhältlich. Die Oberfläche der App ist auf Englisch.
 
-- Zusammenfassung: Durchschnitt, niedrigster und höchster Blutdruck und Puls, Verlauf des Ruhepulses, durchschnittliche Schlafdauer und Anzahl der Messungen je Blutdruckkategorie. - Blutdruck: Tabelle aller Messungen mit Uhrzeit, Quell-App und AHA-Kategorie in neutraler Formulierung. - Puls: tägliche Ruhe-, Mindest- und Höchstwerte mit Verlaufsdiagramm. - Schlaf: Tabelle je Nacht mit Gesamtdauer und Schlafphasen sowie eine Übersicht der Phasen.
+## Funktionen
 
-Weitere Funktionen:
+### Blutdruck bericht für den arzt
 
-- Vorschau jeder Seite, bevor Sie den Bericht teilen. - PDF per E-Mail oder Nachricht teilen oder drucken, über das normale Android-Menü zum Teilen und Drucken. - Blutdruckwerte von Hand eintragen, auf Wunsch mit Puls. Sie werden in Health Connect gespeichert. - Doppelte Messungen aus verschiedenen Apps werden zusammengeführt. Für jede Messgröße können Sie eine bevorzugte Quelle wählen. - Auf Wunsch steht Ihr Name im Bericht. Ein Geburtsdatum ist nicht nötig. Der Name wird nur auf Wunsch gespeichert und ist auf Ihrem Handy verschlüsselt. - Ein Widget auf dem Startbildschirm zeigt die letzte Blutdruckmessung und den 7-Tage-Durchschnitt des Ruhepulses. - Helles und dunkles Design folgen dem System. Für Smartphones und Tablets.
+- Die Übersicht zeigt Durchschnitt, niedrigsten und höchsten Blutdruck.
+- Eine Tabelle listet jeden Wert mit Uhrzeit, Puls und Quell-App.
+- Die Werte sind nach AHA-Kategorie gezählt, mit neutralen Bezeichnungen und ohne Rat.
+- Auf Wunsch steht dein Name auf dem Bericht. Ein Geburtsdatum ist nicht nötig.
 
-Datenschutz:
+### Health connect daten exportieren
 
-Die App hat keine Internetberechtigung, kein Konto und keine Analyse. Sie speichert keine Kopie Ihrer Gesundheitsdaten. Health Connect bleibt der einzige Ort der Daten. Das temporäre PDF wird gelöscht, sobald Sie die Vorschau verlassen. Der Bericht geht nur dorthin, wohin Sie ihn senden.
+- Wähle 7, 30 oder 90 Tage oder einen eigenen Zeitraum.
+- Das Health Connect PDF beginnt mit einer Übersicht, danach folgt ein Abschnitt pro Messwert.
+- Für Zeiträume über 30 Tage fragt die App nach der Verlaufsberechtigung von Health Connect.
+- Teile das PDF per E-Mail oder Nachricht oder drucke es auf jedem Drucker.
 
-Kauf:
+### Ruhepuls verlauf
 
-Ihr erster Export ist ohne Zahlung möglich. Danach brauchen Sie für weiteres Teilen und Drucken einen einmaligen In-App-Kauf namens Unbegrenzte Berichte. Daten ansehen, Vorschau, Messwerte eintragen und das Widget brauchen keinen Kauf. Den Kauf können Sie in den Einstellungen wiederherstellen.
+- Ruhepuls pro Tag mit niedrigstem und höchstem Wert.
+- Ein Diagramm und die Veränderung zwischen den ersten und den letzten 7 Tagen.
+- Der durchschnittliche Puls steht in der Übersicht.
 
-Voraussetzungen:
+### Schlafbericht
 
-Android 9 oder neuer. Ab Android 14 ist Health Connect enthalten. Auf Android 9 bis 13 installieren Sie die App Health Connect aus Google Play. Außerdem brauchen Sie eine App oder ein Gerät, das Blutdruck, Puls oder Schlaf in Health Connect schreibt, oder Sie tragen Blutdruckwerte von Hand ein.
+- Tabelle pro Nacht mit Gesamtzeit sowie Tief-, Leicht-, REM- und Wachphasen.
+- Phasenübersicht und durchschnittliche Schlafdauer im Zeitraum.
 
-Wichtig: Health Reports zeigt nur aufgezeichnete Werte. Es stellt keine Diagnose und gibt keine medizinischen Ratschläge. Fragen Sie Ihre Ärztin oder Ihren Arzt, was Ihre Werte bedeuten.
+### Funktioniert mit deinen gesundheits-apps
+
+- Liest Daten, die OMRON connect, Withings, Samsung Health, Fitbit und andere Apps mit Health Connect abgleichen.
+- Doppelte Werte aus zwei Apps werden zu einem zusammengeführt.
+- Wähle pro Messwert eine bevorzugte App oder lass es auf Auto.
+
+### Werte eintragen und widget
+
+- Trage Systolisch, Diastolisch und Puls von Hand ein. Die App prüft die Bereiche.
+- Die Werte landen in Health Connect und sind sofort im nächsten Bericht.
+- Das Widget zeigt den letzten Blutdruck und den 7-Tage-Ruhepuls.
+
+### Deine daten bleiben auf dem handy
+
+- Die App hat keine Internetberechtigung und kein Konto.
+- Sie speichert keine Kopie deiner Gesundheitsdaten. Das PDF ist eine temporäre Datei und wird beim Verlassen der Vorschau gelöscht.
+- Dein Name wird nur gespeichert, wenn du Remember ankreuzt, und er ist verschlüsselt.
+
+### Exporte und kauf
+
+- Der erste Export ist inklusive.
+- Weitere Exporte brauchen einen Kauf über Google Play.
+- Ansehen, Vorschau, Werte eintragen und Widget brauchen keinen Kauf.
 
 ## Screenshots
 
-- [Onboarding](https://apps.schimpf.es/health-connect-pdf-reports/screen-1.png)
-- [Privacy statement](https://apps.schimpf.es/health-connect-pdf-reports/screen-2.png)
-- [Home](https://apps.schimpf.es/health-connect-pdf-reports/screen-3.png)
-- [Add blood pressure](https://apps.schimpf.es/health-connect-pdf-reports/screen-4.png)
-- [New report](https://apps.schimpf.es/health-connect-pdf-reports/screen-5.png)
+- [Home with readings](https://apps.schimpf.es/health-connect-pdf-reports/screen-1.png)
+- [PDF preview](https://apps.schimpf.es/health-connect-pdf-reports/screen-2.png)
+- [Add blood pressure](https://apps.schimpf.es/health-connect-pdf-reports/screen-3.png)
+- [Report setup](https://apps.schimpf.es/health-connect-pdf-reports/screen-4.png)
+- [Privacy statement](https://apps.schimpf.es/health-connect-pdf-reports/screen-5.png)
+
+## Rechner
+
+- [Kann ich meine Health Connect Daten für diesen Zeitraum exportieren?](https://apps.schimpf.es/health-connect-pdf-reports/de/health-connect-export-date-range-calculator/index.md): Health Connect Export: Zeitraum und 30-Tage-Grenze prüfen
+- [Steigt oder sinkt mein Ruhepuls im Berichtszeitraum?](https://apps.schimpf.es/health-connect-pdf-reports/de/resting-heart-rate-trend-calculator/index.md): Ruhepuls Verlauf berechnen für deinen Pulsbericht
+- [Wie lange habe ich geschlafen, wenn ich die Wachzeit abziehe?](https://apps.schimpf.es/health-connect-pdf-reports/de/sleep-time-asleep-calculator/index.md): Schlafbericht Rechner: Schlafzeit und Zeit im Bett
 
 ## Ratgeber
 
-- [Blutdruck-Durchschnitt berechnen, Rechner für Messwerte](https://apps.schimpf.es/health-connect-pdf-reports/de/average-blood-pressure-calculator/index.md): Blutdruck-Durchschnitt aus Ihren Messwerten berechnen, mit niedrigstem und höchstem Wert, AHA-Kategorie, Formel und Rechenbeispiel.
-- [Blutdruck-Tabelle für Erwachsene (AHA, mmHg)](https://apps.schimpf.es/health-connect-pdf-reports/de/blood-pressure-categories-chart/index.md): Blutdruck-Tabelle nach AHA mit fünf Kategorien, den genauen mmHg-Grenzen, der Regel bei „oder“ und Rechenbeispielen für Messwerte zu Hause.
-- [Blutdruck-PDF aus Health Connect erstellen](https://apps.schimpf.es/health-connect-pdf-reports/de/health-connect-blood-pressure-pdf/index.md): So machen Sie aus Blutdruck, Puls und Schlaf in Android Health Connect ein PDF für den Arzt, zum Teilen oder Drucken. Schritt für Schritt.
+- [Blutdruck Durchschnitt berechnen für deinen Bericht](https://apps.schimpf.es/health-connect-pdf-reports/de/average-blood-pressure-calculator/index.md): Blutdruck Durchschnitt aus Messwerten berechnen: niedrigster, höchster Wert und AHA-Kategorie, mit Formel und Rechenbeispiel für den Arzt.
+- [Blutdruck Tabelle: AHA-Kategorien für deinen Bericht (mmHg)](https://apps.schimpf.es/health-connect-pdf-reports/de/blood-pressure-categories-chart/index.md): Blutdruck Tabelle nach AHA für den Blutdruck Bericht: fünf Kategorien mit mmHg-Grenzen, wie „oder“ zählt, und Beispiele.
+- [Health Connect PDF: Blutdruck Bericht exportieren](https://apps.schimpf.es/health-connect-pdf-reports/de/health-connect-blood-pressure-pdf/index.md): Health Connect Daten exportieren: Blutdruck PDF Bericht, Ruhepuls Verlauf und Schlafbericht zum Teilen oder Drucken für den Arzt.
 
 ## Häufige Fragen
 
-### Was macht die App und was macht sie nicht?
+### Was macht die App?
 
-Sie liest Blutdruck, Puls und Schlaf aus Health Connect und erstellt daraus einen PDF-Bericht mit Zusammenfassung und Detailseiten. Sie zeigt nur aufgezeichnete Werte und stellt keine Diagnose und gibt keine medizinischen Ratschläge.
+Sie liest Blutdruck, Puls und Schlaf aus Health Connect und erstellt daraus einen Blutdruck PDF Bericht für deinen Arzt. Du wählst 7, 30 oder 90 Tage oder einen eigenen Zeitraum, prüfst die Vorschau und teilst oder druckst das PDF. Blutdruckwerte kannst du auch von Hand eintragen.
 
-### Wo bleiben meine Daten?
+### Stellt die App eine Diagnose oder gibt sie medizinischen Rat?
 
-Die App hat keine Internetberechtigung, kein Konto und keine Analyse. Sie speichert keine Kopie Ihrer Gesundheitsdaten, Health Connect bleibt also der einzige Ort der Daten. Das temporäre PDF wird gelöscht, sobald Sie die Vorschau verlassen, und geht nur dorthin, wohin Sie es senden.
+Nein. Sie zeigt nur aufgezeichnete Werte. Die Blutdruckwerte werden nach AHA-Kategorie gezählt, mit neutralen Bezeichnungen und ohne Rat.
 
-### Muss ich etwas bezahlen?
+### Wo bleiben meine Gesundheitsdaten?
 
-Der erste Export ist kostenlos. Weitere Exporte brauchen einen einmaligen In-App-Kauf namens Unbegrenzte Berichte, den Sie in den Einstellungen wiederherstellen können. Daten ansehen, Vorschau, Werte von Hand eintragen und das Widget brauchen keinen Kauf.
+Auf deinem Handy. Die App hat keine Internetberechtigung und kein Konto und speichert keine Kopie deiner Gesundheitsdaten. Das PDF ist eine temporäre Datei und wird gelöscht, wenn du die Vorschau verlässt.
 
-### Welche Android-Versionen funktionieren?
+### Muss ich zahlen, um Health Connect Daten als PDF zu exportieren?
 
-Android 9 und neuer. Ab Android 14 ist Health Connect enthalten. Auf Android 9 bis 13 installieren Sie die App Health Connect aus Google Play.
+Der erste Export ist inklusive. Weitere Exporte brauchen einen einmaligen Kauf über Google Play. Daten ansehen, Vorschau, Werte eintragen und Widget brauchen keinen Kauf.
 
-### Brauche ich ein Blutdruckmessgerät oder eine Uhr?
+### Welche Android-Versionen und Gesundheits-Apps funktionieren?
 
-Sie brauchen eine App oder ein Gerät, das Blutdruck, Puls oder Schlaf in Health Connect schreibt. Blutdruckwerte können Sie auch in der App von Hand eintragen, sie werden in Health Connect gespeichert.
+Health Connect ist ab Android 14 eingebaut. Unter Android 9 bis 13 installierst du die App Health Connect aus Google Play. Die App liest Daten, die OMRON connect, Withings, Samsung Health, Fitbit und andere Apps mit Health Connect abgleichen.
 
-### Wie weit kann ein Bericht zurückreichen?
+### Kann ich mehr als 30 Tage exportieren?
 
-Wählen Sie 7, 30 oder 90 Tage oder eigene Daten. Für Zeiträume über 30 Tage bittet Health Connect Sie, den Zugriff auf den Verlauf zu erlauben.
+Ja. Bei Zeiträumen über 30 Tage fragt die App nach der Verlaufsberechtigung von Health Connect. Erlaubst du sie nicht, wähle 30 Tage oder weniger.

@@ -1,78 +1,115 @@
-# Health Reports: PDF de salud
+# BP: Informe tensión arterial
 
-> Convierte la presión arterial, el pulso y el sueño de Health Connect en un PDF.
+> Informe tensión arterial, exportar tensión arterial y Health Connect PDF
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/health-connect-pdf-reports/es/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.healthconnectpdfreports&hl=es
 - Privacidad: https://apps.schimpf.es/health-connect-pdf-reports/privacy/
-- Health & Fitness
+- Health &Amp; Fitness
 - Contacto: apps@schimpf.es
 - EN: https://apps.schimpf.es/health-connect-pdf-reports/index.md
 - DE: https://apps.schimpf.es/health-connect-pdf-reports/de/index.md
 
 ## Acerca de la app
 
-Health Reports convierte los datos de presión arterial, pulso y sueño de Health Connect en un PDF claro que puedes llevar a la consulta del médico.
+Crea un informe de tensión arterial con las mediciones que ya están en Health Connect. Elige el periodo, revisa la vista previa y comparte o imprime el PDF antes de tu próxima cita.
 
-Elige un periodo de 7, 30 o 90 días, o fija tus propias fechas. El informe empieza con una página de resumen y sigue con el detalle:
+El mismo PDF de Health Connect incluye la frecuencia cardíaca en reposo y un informe de sueño con las fases de cada noche. La app muestra solo valores registrados. No da diagnósticos ni consejos médicos. Necesita Health Connect, que viene incluido desde Android 14 y está en Google Play para Android 9 a 13. La interfaz de la app está en inglés.
 
-- Resumen: media, mínimo y máximo de presión arterial y pulso, tendencia del pulso en reposo, duración media del sueño y número de mediciones en cada categoría de presión arterial. - Presión arterial: tabla con todas las mediciones, con hora, aplicación de origen y categoría AHA en un lenguaje neutro. - Pulso: valores diarios en reposo, mínimos y máximos, con un gráfico de tendencia. - Sueño: tabla por noche con el tiempo total y las fases del sueño, y un resumen de las fases.
+## Funciones
 
-Otras funciones:
+### Informe de tensión arterial
 
-- Vista previa de cada página antes de compartir el informe. - Comparte el PDF por correo o mensaje, o imprímelo, con el menú normal de Android para compartir e imprimir. - Añade una medición de presión arterial a mano, con pulso si quieres. Se guarda en Health Connect. - Las mediciones duplicadas de distintas aplicaciones se unen. Puedes elegir una fuente preferida para cada medida. - Si quieres, añade tu nombre al informe. No hace falta la fecha de nacimiento. El nombre solo se guarda si lo pides y está cifrado en tu teléfono. - Un widget en la pantalla de inicio muestra la última medición de presión arterial y la media de 7 días del pulso en reposo. - El tema claro u oscuro sigue al sistema. Funciona en teléfonos y tabletas.
+- La página de resumen muestra la tensión arterial media, mínima y máxima.
+- Una tabla lista cada medición con hora, pulso y app de origen.
+- Las mediciones se cuentan por categoría AHA, con etiquetas neutras y sin consejos.
+- Puedes añadir tu nombre al informe. No hace falta la fecha de nacimiento.
 
-Privacidad:
+### Exportar datos de health connect a pdf
 
-La aplicación no tiene permiso de internet, ni cuenta, ni analíticas. No guarda una copia de tus datos de salud. Health Connect sigue siendo el único lugar donde viven los datos. El PDF temporal se borra al salir de la vista previa. El informe solo va adonde tú decidas enviarlo.
+- Elige 7, 30 o 90 días, o un periodo propio.
+- El PDF empieza con un resumen y sigue con una sección por medida.
+- Para periodos de más de 30 días la app pide el permiso de historial de Health Connect.
+- Envía el informe para el médico por correo o mensaje, o imprímelo en cualquier impresora.
 
-Compra:
+### Frecuencia cardíaca en reposo
 
-Tu primera exportación se puede hacer sin pagar. Después, compartir e imprimir más informes requiere una compra única dentro de la aplicación llamada Informes ilimitados. Ver tus datos, la vista previa, añadir mediciones y el widget no requieren compra. Puedes restaurar la compra en Ajustes.
+- Frecuencia cardíaca en reposo por día, con el valor mínimo y máximo.
+- Gráfico de tendencia y el cambio entre tus primeros y tus últimos 7 días.
+- La frecuencia media aparece en el resumen.
 
-Requisitos:
+### Informe de sueño
 
-Android 9 o superior. Android 14 y posteriores incluyen Health Connect. En Android 9 a 13, instala la aplicación Health Connect desde Google Play. También necesitas una aplicación o un dispositivo que escriba presión arterial, pulso o sueño en Health Connect, o puedes añadir las mediciones de presión arterial a mano.
+- Tabla por noche con tiempo total y fases profunda, ligera, REM y despierto.
+- Resumen de fases y duración media del sueño del periodo.
 
-Importante: Health Reports solo muestra valores registrados. No da diagnósticos ni consejos médicos. Habla con tu médico sobre lo que significan tus mediciones.
+### Funciona con tus apps de salud
+
+- Lee los datos que OMRON connect, Withings, Samsung Health, Fitbit y otras apps sincronizan con Health Connect.
+- Las mediciones duplicadas de dos apps se unen en una sola.
+- Elige una app preferida por medida o déjalo en Auto.
+
+### Añadir mediciones y widget
+
+- Introduce sistólica, diastólica y pulso a mano. La app comprueba los rangos.
+- Se guardan en Health Connect y entran en tu próximo informe de tensión arterial.
+- El widget muestra la última medición y la media de 7 días de la frecuencia en reposo.
+
+### Tus datos se quedan en el móvil
+
+- La app no tiene permiso de internet ni cuenta.
+- No guarda copia de tus datos de salud. El PDF es un archivo temporal que se borra al salir de la vista previa.
+- Tu nombre se guarda solo si marcas Remember, y va cifrado.
+
+### Exportaciones y compra
+
+- La primera exportación está incluida.
+- Para exportar más veces hace falta una compra en Google Play.
+- Ver datos, la vista previa, añadir mediciones y el widget no requieren compra.
 
 ## Capturas
 
-- [Onboarding](https://apps.schimpf.es/health-connect-pdf-reports/screen-1.png)
-- [Privacy statement](https://apps.schimpf.es/health-connect-pdf-reports/screen-2.png)
-- [Home](https://apps.schimpf.es/health-connect-pdf-reports/screen-3.png)
-- [Add blood pressure](https://apps.schimpf.es/health-connect-pdf-reports/screen-4.png)
-- [New report](https://apps.schimpf.es/health-connect-pdf-reports/screen-5.png)
+- [Home with readings](https://apps.schimpf.es/health-connect-pdf-reports/screen-1.png)
+- [PDF preview](https://apps.schimpf.es/health-connect-pdf-reports/screen-2.png)
+- [Add blood pressure](https://apps.schimpf.es/health-connect-pdf-reports/screen-3.png)
+- [Report setup](https://apps.schimpf.es/health-connect-pdf-reports/screen-4.png)
+- [Privacy statement](https://apps.schimpf.es/health-connect-pdf-reports/screen-5.png)
+
+## Calculadoras
+
+- [¿Puedo exportar mis datos de Health Connect de este periodo?](https://apps.schimpf.es/health-connect-pdf-reports/es/health-connect-export-date-range-calculator/index.md): Health Connect: periodo de exportación y límite de 30 días
+- [¿Mi frecuencia cardíaca en reposo sube o baja durante el periodo del informe?](https://apps.schimpf.es/health-connect-pdf-reports/es/resting-heart-rate-trend-calculator/index.md): Calculadora de frecuencia cardíaca en reposo y tendencia
+- [¿Cuánto dormí de verdad al restar el tiempo despierto?](https://apps.schimpf.es/health-connect-pdf-reports/es/sleep-time-asleep-calculator/index.md): Calculadora de sueño: tiempo dormido y tiempo en la cama
 
 ## Guías
 
-- [Calculadora de la media de tensión arterial en casa](https://apps.schimpf.es/health-connect-pdf-reports/es/average-blood-pressure-calculator/index.md): Calcula la media de tus tomas de tensión arterial en casa, con la mínima, la máxima y la categoría AHA. Incluye la fórmula y un ejemplo resuelto.
-- [Tabla de tensión arterial para adultos (AHA, mmHg)](https://apps.schimpf.es/health-connect-pdf-reports/es/blood-pressure-categories-chart/index.md): Tabla de tensión arterial según la AHA con las cinco categorías, los límites exactos en mmHg, la regla del "o" y ejemplos con tomas hechas en casa.
-- [Cómo crear un PDF de tensión arterial desde Health Connect](https://apps.schimpf.es/health-connect-pdf-reports/es/health-connect-blood-pressure-pdf/index.md): Convierte la tensión arterial, el pulso y el sueño de Android Health Connect en un PDF para tu médico. Compártelo o imprímelo, paso a paso.
+- [Calculadora de tensión arterial media para tu informe](https://apps.schimpf.es/health-connect-pdf-reports/es/average-blood-pressure-calculator/index.md): Calcula la media de tus mediciones de tensión arterial para el informe: mínima, máxima y categoría AHA, con la fórmula y un ejemplo resuelto.
+- [Tabla de tensión arterial: categorías AHA en mmHg](https://apps.schimpf.es/health-connect-pdf-reports/es/blood-pressure-categories-chart/index.md): Tabla de tensión arterial AHA para tu informe: cinco categorías, límites exactos en mmHg, cómo funciona la «o» y ejemplos resueltos.
+- [Health Connect PDF: exportar informe de tensión arterial](https://apps.schimpf.es/health-connect-pdf-reports/es/health-connect-blood-pressure-pdf/index.md): Exportar datos de Health Connect a PDF: informe de tensión arterial, frecuencia cardíaca y sueño para compartir o imprimir y llevar al médico.
 
 ## Preguntas frecuentes
 
-### ¿Qué hace la app y qué no hace?
+### ¿Qué hace la app?
 
-Lee la tensión arterial, el pulso y el sueño de Health Connect y crea un informe en PDF con una página de resumen y páginas de detalle. Solo muestra valores registrados y no da diagnósticos ni consejos médicos.
+Lee tensión arterial, frecuencia cardíaca y sueño de Health Connect y crea con ellos un informe de tensión arterial en PDF para tu médico. Eliges 7, 30 o 90 días, o un periodo propio, revisas la vista previa y compartes o imprimes. También puedes añadir mediciones de tensión arterial a mano.
 
-### ¿Dónde se quedan mis datos?
+### ¿Da diagnósticos o consejos médicos?
 
-La app no tiene permiso de internet, ni cuenta, ni analíticas. No guarda una copia de tus datos de salud, así que Health Connect sigue siendo el único lugar donde viven. El PDF temporal se borra al salir de la vista previa y solo va adonde tú lo envíes.
+No. Solo muestra valores registrados. Las mediciones de tensión arterial se cuentan por categoría AHA, con etiquetas neutras y sin consejos.
 
-### ¿Tengo que pagar?
+### ¿Dónde se quedan mis datos de salud?
 
-La primera exportación es gratis. Las demás necesitan una compra única dentro de la app llamada Informes ilimitados, que puedes restaurar en Ajustes. Ver los datos, la vista previa, añadir tomas a mano y el widget no necesitan compra.
+En tu móvil. La app no tiene permiso de internet ni cuenta y no guarda copia de tus datos de salud. El PDF es un archivo temporal que se borra al salir de la vista previa.
 
-### ¿Qué versiones de Android funcionan?
+### ¿Tengo que pagar para exportar datos de Health Connect a PDF?
 
-Android 9 y posteriores. Android 14 y posteriores incluyen Health Connect. En Android 9 a 13, instala la app Health Connect desde Google Play.
+La primera exportación está incluida. Para exportar más veces hace falta una compra única en Google Play. Ver datos, la vista previa, añadir mediciones y el widget no requieren compra.
 
-### ¿Necesito un tensiómetro o un reloj?
+### ¿Qué versiones de Android y apps de salud son compatibles?
 
-Necesitas una app o un dispositivo que escriba tensión arterial, pulso o sueño en Health Connect. También puedes añadir tomas de tensión arterial a mano en la app, y se guardan en Health Connect.
+Health Connect viene incluido desde Android 14. En Android 9 a 13, instala la app Health Connect desde Google Play. La app lee los datos que OMRON connect, Withings, Samsung Health, Fitbit y otras apps sincronizan con Health Connect.
 
-### ¿Cuánto tiempo atrás puede abarcar un informe?
+### ¿Puedo exportar más de 30 días?
 
-Elige 7, 30 o 90 días, o tus propias fechas. Para periodos de más de 30 días, Health Connect te pide permitir el acceso al historial.
+Sí. Para periodos de más de 30 días la app pide el permiso de historial de Health Connect. Si no lo permites, elige 30 días o menos.

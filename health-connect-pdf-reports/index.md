@@ -1,78 +1,115 @@
-# Health Reports: BP & Sleep PDF
+# BP: Blood Pressure Report
 
-> Turn Health Connect blood pressure, heart rate and sleep into a PDF report.
+> Blood pressure report, Health Connect PDF and heart rate report for your doctor
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/health-connect-pdf-reports/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.healthconnectpdfreports&hl=en
 - Privacy policy: https://apps.schimpf.es/health-connect-pdf-reports/privacy/
-- Health & Fitness
+- Health &Amp; Fitness
 - Contact: apps@schimpf.es
 - DE: https://apps.schimpf.es/health-connect-pdf-reports/de/index.md
 - ES: https://apps.schimpf.es/health-connect-pdf-reports/es/index.md
 
 ## About
 
-Health Reports turns the blood pressure, heart rate and sleep data in Health Connect into one clean PDF that you can bring to a doctor's visit.
+Create a blood pressure report from the readings already stored in Health Connect. Pick a date range, check the preview, then share or print the PDF before your next appointment.
 
-Pick a date range of 7, 30 or 90 days, or choose your own dates. The report starts with a summary page, then lists the details:
+The same Health Connect PDF also holds a heart rate report with daily resting values and a sleep report PDF with the stages of each night. The app shows recorded values only. It gives no diagnosis and no medical advice. It needs Health Connect, which is built into Android 14 and later and available from Google Play for Android 9 to 13.
 
-- Summary: average, lowest and highest blood pressure and heart rate, resting heart rate trend, average sleep length and how many readings fall in each blood pressure category. - Blood pressure: a table of every reading with time, source app and its AHA category in neutral wording. - Heart rate: daily resting, lowest and highest values with a trend chart. - Sleep: a nightly table with total time and sleep stages, plus a stage summary.
+## Features
 
-Other features:
+### Blood pressure report
 
-- Preview every page before you share it. - Share the PDF by email or message, or print it, through the normal Android share sheet and print dialog. - Add a blood pressure reading by hand, with pulse if you like. It is saved to Health Connect. - Duplicate readings from different apps are merged. You can choose a preferred source app for each metric. - Add your name to the report if you want. No date of birth is needed. The name is only saved if you ask for it, and it is encrypted on your phone. - A home screen widget shows your last blood pressure reading and your 7-day average resting heart rate. - Light and dark theme follow your system. Works on phones and tablets.
+- The summary page shows your average, lowest and highest blood pressure.
+- A table lists every reading with time, pulse and the app it came from.
+- Readings are counted by AHA category, with neutral labels and no advice.
+- Add your name if you want it on the report. No date of birth is needed.
 
-Privacy:
+### Export health connect to pdf
 
-The app has no internet permission, no account and no analytics. It does not keep a copy of your health data. Health Connect stays the only place where the data lives. The temporary PDF is deleted when you leave the preview. The report goes only where you choose to send it.
+- Choose 7, 30 or 90 days, or set your own range.
+- The Health Connect PDF starts with a summary page, then one section per metric.
+- Ranges over 30 days ask for the Health Connect history permission.
+- Share the PDF by email or messages, or print it on any printer.
 
-Purchase:
+### Heart rate report
 
-Your first export is available without payment. After that, sharing and printing more reports needs a one-time in-app purchase called Unlimited reports. Viewing your data, previewing reports, adding readings and the widget do not need a purchase. You can restore the purchase in Settings.
+- Daily resting heart rate with the lowest and highest value of each day.
+- A trend chart and the change between your first and last 7 days.
+- The average heart rate appears on the summary page.
 
-Requirements:
+### Sleep report pdf
 
-Android 9 or newer. Android 14 and newer include Health Connect. On Android 9 to 13, install the Health Connect app from Google Play. You also need an app or device that writes blood pressure, heart rate or sleep to Health Connect, or you can add blood pressure readings by hand.
+- A nightly table with total time and deep, light, REM and awake time.
+- A stage summary and your average sleep length for the range.
 
-Important: Health Reports shows recorded values only. It gives no diagnosis and no medical advice. Talk to your doctor about what your readings mean.
+### Works with your health apps
+
+- Reads data that OMRON connect, Withings, Samsung Health, Fitbit and other apps sync to Health Connect.
+- Duplicate readings recorded by two apps are merged into one.
+- Choose a preferred app for blood pressure, heart rate and sleep, or leave it on Auto.
+
+### Add readings and widget
+
+- Enter systolic, diastolic and pulse by hand. The app checks the ranges.
+- Readings are saved to Health Connect and appear in your next blood pressure report.
+- The home screen widget shows the last reading and your 7-day average resting heart rate.
+
+### Your data stays on your phone
+
+- The app has no internet permission and no account.
+- It keeps no copy of your health data. The PDF is a temporary file, deleted when you leave the preview.
+- Your name is saved only if you tick Remember, and it is encrypted.
+
+### Exports and purchase
+
+- The first export is included.
+- More exports need a purchase through Google Play.
+- Viewing data, the preview, adding readings and the widget need no purchase.
 
 ## Screenshots
 
-- [Onboarding](https://apps.schimpf.es/health-connect-pdf-reports/screen-1.png)
-- [Privacy statement](https://apps.schimpf.es/health-connect-pdf-reports/screen-2.png)
-- [Home](https://apps.schimpf.es/health-connect-pdf-reports/screen-3.png)
-- [Add blood pressure](https://apps.schimpf.es/health-connect-pdf-reports/screen-4.png)
-- [New report](https://apps.schimpf.es/health-connect-pdf-reports/screen-5.png)
+- [Home with readings](https://apps.schimpf.es/health-connect-pdf-reports/screen-1.png)
+- [PDF preview](https://apps.schimpf.es/health-connect-pdf-reports/screen-2.png)
+- [Add blood pressure](https://apps.schimpf.es/health-connect-pdf-reports/screen-3.png)
+- [Report setup](https://apps.schimpf.es/health-connect-pdf-reports/screen-4.png)
+- [Privacy statement](https://apps.schimpf.es/health-connect-pdf-reports/screen-5.png)
+
+## Calculators
+
+- [Can I export my Health Connect data for this date range?](https://apps.schimpf.es/health-connect-pdf-reports/health-connect-export-date-range-calculator/index.md): Health Connect Export Date Range: How Far Back Can I Go?
+- [Is my resting heart rate going up or down over the report period?](https://apps.schimpf.es/health-connect-pdf-reports/resting-heart-rate-trend-calculator/index.md): Resting Heart Rate Trend Calculator for a Heart Rate Report
+- [How long did I sleep once the awake time is subtracted?](https://apps.schimpf.es/health-connect-pdf-reports/sleep-time-asleep-calculator/index.md): Sleep Report Calculator: Time Asleep vs Time in Bed
 
 ## Guides
 
-- [Average Blood Pressure Calculator for Home Readings](https://apps.schimpf.es/health-connect-pdf-reports/average-blood-pressure-calculator/index.md): Average your home blood pressure readings, see the lowest, highest and AHA category, and learn the formula with a worked example.
-- [Blood Pressure Categories Chart (AHA, mmHg)](https://apps.schimpf.es/health-connect-pdf-reports/blood-pressure-categories-chart/index.md): AHA blood pressure chart with the five categories, the exact mmHg limits, how "or" rules work, and worked examples for home readings.
-- [How to Make a Blood Pressure PDF from Health Connect](https://apps.schimpf.es/health-connect-pdf-reports/health-connect-blood-pressure-pdf/index.md): Step-by-step: turn blood pressure, heart rate and sleep stored in Android Health Connect into a PDF report you can share or print for your doctor.
+- [Average Blood Pressure Calculator for Your Report](https://apps.schimpf.es/health-connect-pdf-reports/average-blood-pressure-calculator/index.md): Average home readings for a blood pressure report: lowest, highest and AHA category, with the formula and a worked example.
+- [Blood Pressure Report Chart: AHA Categories (mmHg)](https://apps.schimpf.es/health-connect-pdf-reports/blood-pressure-categories-chart/index.md): AHA blood pressure chart for your blood pressure report: five categories, exact mmHg limits, how "or" rules work, and worked examples.
+- [Health Connect PDF: Export Blood Pressure Report](https://apps.schimpf.es/health-connect-pdf-reports/health-connect-blood-pressure-pdf/index.md): Export Health Connect to PDF: make a blood pressure report, heart rate report and sleep report PDF to share or print for your doctor.
 
 ## Questions and answers
 
-### What does the app do, and what does it not do?
+### What does the app do?
 
-It reads blood pressure, heart rate and sleep from Health Connect and builds a PDF report with a summary page and detail pages. It shows recorded values only and gives no diagnosis and no medical advice.
+It reads blood pressure, heart rate and sleep from Health Connect and builds one PDF blood pressure report for your doctor. You pick 7, 30 or 90 days or your own range, check the preview, then share or print. You can also add blood pressure readings by hand.
 
-### Where does my data stay?
+### Does it give a diagnosis or medical advice?
 
-The app has no internet permission, no account and no analytics. It keeps no copy of your health data, so Health Connect stays the only place the data lives. The temporary PDF is deleted when you leave the preview and goes only where you send it.
+No. It shows recorded values only. Blood pressure readings are counted by AHA category with neutral labels and no advice.
 
-### Do I have to pay?
+### Where does my health data stay?
 
-The first export is free. More exports need a one-time in-app purchase called Unlimited reports, which you can restore in Settings. Viewing data, previews, adding readings by hand and the widget need no purchase.
+On your phone. The app has no internet permission and no account, and it keeps no copy of your health data. The PDF is a temporary file that is deleted when you leave the preview.
 
-### Which Android versions work?
+### Do I have to pay to export Health Connect data to PDF?
 
-Android 9 and newer. Android 14 and newer include Health Connect. On Android 9 to 13, install the Health Connect app from Google Play.
+The first export is included. More exports need a one-time purchase through Google Play. Viewing data, the preview, adding readings and the widget need no purchase.
 
-### Do I need a blood pressure cuff or a watch?
+### Which Android versions and health apps work?
 
-You need an app or device that writes blood pressure, heart rate or sleep to Health Connect. You can also add blood pressure readings by hand in the app, and they are saved to Health Connect.
+Health Connect is built into Android 14 and later. On Android 9 to 13, install the Health Connect app from Google Play. The app reads data that OMRON connect, Withings, Samsung Health, Fitbit and other apps sync to Health Connect.
 
-### How far back can a report go?
+### Can I export more than 30 days?
 
-Choose 7, 30 or 90 days, or your own dates. For ranges longer than 30 days, Health Connect asks you to allow access to history.
+Yes. Ranges over 30 days ask for the Health Connect history permission. If you do not allow it, pick 30 days or less.
