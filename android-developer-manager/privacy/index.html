@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Developer Manager</title>
+<style>
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; color: #1b1b1f; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e3e2e6; background: #121316; } a { color: #a8c7fa; } }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  li { margin: 0.3rem 0; }
+</style>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://apps.schimpf.es/android-developer-manager/privacy/"></head>
+<body>
+<h1>Privacy Policy</h1>
+<p>App: Developer Manager (es.schimpf.androiddevelopermanager)<br>
+Developer: Gerrit Schimpf<br>
+Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
+Effective: 2026-11-29</p>
+
+<h2>Summary</h2>
+<ul>
+  <li>The developer runs no server for this app and receives none of your data.</li>
+  <li>The app has no analytics, no advertising and no crash-reporting service.</li>
+  <li>Your reports, settings and sign-in tokens stay on your device.</li>
+</ul>
+
+<h2>What the app does with your data</h2>
+<p>You sign in with your Google account. The app then reads your Google Play Console reports (installs, sales, revenue) from the Google Cloud Storage bucket Google provides for your developer account. It also reads your crash and ANR rates from the Google Play Developer Reporting API. It requests two read-only permissions: <code>devstorage.read_only</code> and <code>playdeveloperreporting</code>. It cannot change anything in your account.</p>
+<p>The app stores this on your device:</p>
+<ul>
+  <li>Daily installs, sales, revenue and crash and ANR rates per app, in a local database. Daily detail is kept for 2 years. Older data is summed into monthly totals.</li>
+  <li>Exchange rates, cached per sale date.</li>
+  <li>Your settings (currency, digest schedule, alert limits) and the state of the rating request.</li>
+  <li>The email address of the signed-in Google account, shown in setup.</li>
+  <li>Your Google sign-in tokens, encrypted with a key held in the Android Keystore.</li>
+  <li>A flag that records whether a reviewer code was accepted. The code itself is not stored.</li>
+</ul>
+<p>The local database is encrypted with SQLCipher. Its passphrase is wrapped by a key in the Android Keystore.</p>
+<p>Backups are turned off (<code>allowBackup</code> is false), and the app excludes its data from cloud backup and device transfer.</p>
+
+<h2>Network connections</h2>
+<p>The app uses HTTPS only. It contacts these hosts:</p>
+<ul>
+  <li>Google (Google sign-in services, <code>storage.googleapis.com</code>, <code>playdeveloperreporting.googleapis.com</code>, <code>oauth2.googleapis.com</code>): sign-in, reading your reports and vitals, and revoking access when you sign out. Google's privacy policy applies to these requests.</li>
+  <li>Frankfurter (<code>api.frankfurter.app</code>): European Central Bank exchange rates. A request contains a date range and two currency codes. It contains no token, no account detail and no device identifier. As with any web request, the host can see your IP address.</li>
+  <li>Google Play: the in-app rating dialog, which Google Play handles. The license check reads which app store installed the app on your device and sends nothing.</li>
+</ul>
+<p>The "More apps" entry in Settings opens the developer's website (apps.schimpf.es) in your browser. The app sends no data with it beyond the link itself.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li>Internet and network state: to sync reports and check whether a connection exists.</li>
+  <li>Notifications: to show your digest and alerts. The lock screen hides amounts.</li>
+  <li>Billing: declared for Google Play purchase handling. The app sells no in-app products.</li>
+</ul>
+<p>The app does not use your location, contacts, camera, microphone or files.</p>
+
+<h2>Notifications and widget</h2>
+<p>The home-screen widget shows today's net revenue and installs. Anyone who can see your home screen can see them.</p>
+
+<h2>Sharing</h2>
+<p>The developer does not sell, share or pass on your data. The only recipients are the services named above, and only for the purpose described.</p>
+
+<h2>Deletion</h2>
+<p>Settings, then "Sign out and delete local data" revokes the Google access and deletes all reports, settings and tokens on the device. Uninstalling the app also removes its data. You can remove the app's access at any time in your Google Account under Security, Third-party access.</p>
+
+<h2>Children</h2>
+<p>The app is for developers who manage Google Play apps and is not directed at children.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version appears on this page with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Questions or deletion requests: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>
+</body>
+</html>
