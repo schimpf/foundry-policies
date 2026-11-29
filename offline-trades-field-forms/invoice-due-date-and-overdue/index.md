@@ -1,12 +1,12 @@
-# Invoice Due Date and Overdue: How to Work It Out
+# Invoice Due Date and Overdue: Quote to Invoice
 
-> How to set invoice payment terms, calculate the due date and tell when an invoice is overdue, with a worked example and a simple routine.
+> Set payment terms, work out the invoice due date and tell when it is overdue, with a worked example and a routine from quote to invoice.
 
 - Web: https://apps.schimpf.es/offline-trades-field-forms/invoice-due-date-and-overdue/
-- App: Field Forms: Job Sheets & PDFs, https://apps.schimpf.es/offline-trades-field-forms/index.md
+- App: Field Forms: Job Sheet App, https://apps.schimpf.es/offline-trades-field-forms/index.md
 "Payment within 14 days" sounds clear until someone asks when day 14 is, or when the invoice becomes late. This page shows how to count it, what overdue means and how to keep track without a spreadsheet.
 
-## The formula
+## Invoice due date formula
 
 - **Due date** = invoice date + payment terms (in days).
 - **Overdue** = the invoice is unpaid and today is after the due date.
@@ -42,7 +42,7 @@ Crossing a month end works the same way. With 30-day terms from 20 June, the due
 
 1. **Send the invoice the same day** as the work, as a PDF, to the client's own email.
 2. **Check unpaid invoices once a week.** A fixed day works well.
-3. **On the due date,** do nothing. It is not late yet.
+3. **On the due date,** do nothing, because the invoice is not late yet.
 4. **One day overdue,** send a short, friendly reminder with the invoice number and amount.
 5. **A week overdue,** call the client.
 6. **Mark it paid** the day money arrives, with the paid date.
@@ -63,9 +63,9 @@ Writing the actual date removes any doubt about when counting starts. If the cli
 
 A deposit you already received reduces what is due. Enter it on the invoice as a negative line, so the total shows only the balance. Discounts work the same way. See the worked example in the invoice total page for how this affects tax.
 
-## Track it in Offline Trades Field Forms
+## Quote and invoice tracking in a job sheet app
 
-The Android app **Offline Trades Field Forms** does the date math for you.
+The Android app **Offline Trades Field Forms**, a paperwork app for tradespeople, does the date math for you.
 
 - Payment terms are set once in settings. The default is 14 days, and you can change the due date on each invoice.
 - A paid/unpaid toggle records the paid date.

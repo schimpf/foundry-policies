@@ -22,40 +22,45 @@
 <p>App: Field Forms (Offline Trades Field Forms), package <code>es.schimpf.offlinetradesfieldforms</code><br>
 Developer: Gerrit Schimpf<br>
 Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
-Effective: 13 November 2026</p>
+Effective: 29 November 2026</p>
 
 <h2>Short version</h2>
-<p>The app keeps your data on your phone. It has no account, no server of ours, no analytics, no advertising and no crash reporting. I do not receive any of your data.</p>
+<p>The app keeps your data on your phone. It has no account, no server of mine, no analytics, no advertising and no crash reporting. I do not receive any of your data.</p>
 
 <h2>What the app stores</h2>
 <p>Everything you enter is stored on your device only, in the app's private storage:</p>
 <ul>
   <li>Clients (name, address, phone, email), jobs, forms, checklists, quotes and invoices.</li>
-  <li>Photos you add to a job and their captions. Photos are resized and re-saved without location and camera data. Only the time the photo was taken is kept.</li>
-  <li>Signatures you draw, and the settings you choose (business details, tax rate, currency, number prefixes, page size).</li>
+  <li>Photos you add to a job and their captions. Photos are resized and saved again without location and camera data. Only the time the photo was taken is kept.</li>
+  <li>Signatures you draw, your business details and the settings you choose (tax rate, currency, number prefixes, page size).</li>
   <li>If you turn on the app lock: a salted hash of your PIN. The PIN itself is not stored.</li>
+  <li>Whether Pro is active, and a few counters used to decide when to ask for a Play rating (finished documents, days, time of the last request). These stay on the device and are not part of backups.</li>
 </ul>
 <p>Android's own device encryption protects this storage. Automatic Android and Google cloud backup of the app is switched off.</p>
 
 <h2>Network use</h2>
-<p>The app does not request the Internet permission and its own code makes no network connections. Nothing is uploaded by the app.</p>
+<p>The app does not request the Internet permission, and its own code makes no network connections. Nothing is uploaded by the app. Two features hand work to other apps on your phone, described below: Google Play (purchase and rating) and your browser (More apps link).</p>
 
 <h2>Permissions</h2>
 <ul>
-  <li><strong>Biometric (USE_BIOMETRIC):</strong> only for the optional app lock. The fingerprint or face check is done by Android. The app never sees your biometric data.</li>
+  <li><strong>Biometric (USE_BIOMETRIC):</strong> only for the optional app lock. Android does the fingerprint or face check. The app never sees your biometric data.</li>
   <li><strong>Google Play Billing:</strong> for the optional Pro purchase.</li>
-  <li><strong>No camera, storage, location, contacts or microphone permission.</strong> To take a photo the app opens your phone's camera app, and to choose a photo it opens the system photo picker. The app only receives the picture you select.</li>
+  <li><strong>No camera, storage, location, contacts or microphone permission.</strong> To take a photo, the app opens your phone's camera app. To choose a photo, it opens the system photo picker. The app only receives the picture you select.</li>
 </ul>
 
-<h2>Google Play purchases</h2>
-<p>The Pro purchase is handled by Google Play. Google processes your payment and purchase details under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. The app only learns whether Pro is active and stores that status on the device. I do not see your payment details.</p>
+<h2>Google Play: purchase and rating</h2>
+<ul>
+  <li><strong>Pro purchase:</strong> Google Play handles the payment and purchase details under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. The app only learns whether Pro is active and stores that status on the device. I do not see your payment details.</li>
+  <li><strong>Rating request:</strong> after you have finished a few documents on at least two different days, the app may ask once, at most every 60 days, for a rating through Google's In-App Review. The sheet is shown and handled by the Play Store app. The app does not learn whether you rated or what you wrote.</li>
+</ul>
 
 <h2>When data leaves your phone</h2>
 <p>Only when you start it:</p>
 <ul>
-  <li><strong>Sharing a PDF:</strong> the app opens the Android share sheet. The PDF goes to the app you pick (email, WhatsApp, SMS and so on) and is then handled by that app under its own policy. The client's email is pre-filled if you saved one.</li>
-  <li><strong>Backup:</strong> you choose where the backup file is saved (for example Files or Google Drive). You can protect it with a password (AES-256). Without a password the file is not encrypted.</li>
+  <li><strong>Sharing a PDF:</strong> the app opens the Android share sheet. The PDF goes to the app you pick (email, WhatsApp, SMS and so on) and is then handled by that app under its own policy. The client's email address is pre-filled if you saved one.</li>
+  <li><strong>Backup:</strong> you choose where the backup file is saved (for example Files or Google Drive). You can protect it with a password (AES-256). Without a password, the file is not encrypted.</li>
   <li><strong>Calling, emailing or opening a map</strong> from a client's details opens the matching app on your phone.</li>
+  <li><strong>More apps</strong> in Settings opens my website (apps.schimpf.es) in your browser. The link carries the tags utm_source=offline-trades-field-forms, utm_medium=app and utm_campaign=more_apps, so I can see that a visit came from this app. It contains none of your data. Your browser and my website's host handle the visit, for example your IP address in their server logs.</li>
 </ul>
 
 <h2>Home screen widget</h2>
@@ -64,8 +69,9 @@ Effective: 13 November 2026</p>
 <h2>Deleting your data</h2>
 <ul>
   <li>In the app, you can erase a client together with all their jobs, documents and photos.</li>
+  <li>Restoring a backup replaces all data in the app with the backup's content.</li>
   <li>Uninstalling the app removes all its data from the device.</li>
-  <li>Backup files you saved and PDFs you shared are outside the app, so delete those yourself where you stored or sent them.</li>
+  <li>Backup files you saved and PDFs you shared are outside the app. Delete those yourself where you stored or sent them.</li>
 </ul>
 
 <h2>Your data and others' data</h2>
@@ -75,7 +81,7 @@ Effective: 13 November 2026</p>
 <p>The app is a business tool and is not directed at children.</p>
 
 <h2>Changes</h2>
-<p>If this policy changes, the new version will be published at this address with a new effective date.</p>
+<p>If this policy changes, I will publish the new version at this address with a new effective date.</p>
 
 <h2>Contact</h2>
 <p>Questions: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>

@@ -1,6 +1,6 @@
-# Field Forms: Job Sheets & PDFs
+# Field Forms: Job Sheet App
 
-> Job sheets, checklists, quotes and invoices with photos and signatures as PDFs
+> Job sheet app: inspection checklist, photos, signatures and quote to invoice
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-trades-field-forms/
@@ -13,101 +13,95 @@
 
 ## About
 
-Field Forms is the paperwork app for solo tradespeople and small crews: electricians, plumbers, heating engineers and general builders. Fill in job forms, take photos, get the client's signature and send a clean PDF from your phone. It works without signal and without an account.
+Field Forms is a paperwork app for tradespeople and a job sheet app for electricians, plumbers, heating engineers and general builders. Fill in job sheets on site, add photos, collect the client's signature and send a PDF from your phone. It works without signal and without an account.
 
 ## Features
 
-### Jobs and forms
+### Job sheets and reports
 
-- Jobs with a client, a site address, and as many documents and photos as you need
-- Job sheets, service reports and inspection checklists (pass, fail or N/A, plus your own items)
-- A job can hold several forms of the same kind
-- Mark a job done to move it to the archive, and search by title, client, address or document number
+- Job sheets with arrival and departure time, work carried out, materials and labour hours
+- Service report for equipment, make and model, serial number, fault, parts replaced, readings and next service date
+- Inspection checklist with eight base items (pass, fail or N/A, with a note) plus items you add yourself
+- Several job forms of the same kind in one job
+- Search by title, client, site address or document number. Done jobs move to the archive.
 
-### Quotes and invoices
+### Quote and invoice
 
-- Line items with quantity and unit price, tax rate and totals
+- Line items with quantity and unit price, one tax rate per document and a total
 - Discounts and deposits as negative lines
-- Automatic numbering such as QUO-0001 and INV-0001, with prefixes you choose
-- A quote signed by the client counts as accepted and converts to an invoice in one tap
-- Due dates, paid and unpaid tracking, and an overdue marker
+- Numbers such as QUO-0001 and INV-0001, with prefixes you choose
+- A quote signed by the client counts as accepted and turns into an invoice in one tap
+- Due date (14 days by default), paid or unpaid status and an overdue marker
 
-### Photos and signatures
+### Photos and client signature
 
-- Add photos from your camera app or gallery, with captions
-- Photos are resized, and location and camera details are removed
-- The client signs on the screen
-- Save your own signature once and reuse it
+- Photos from your camera app or gallery, with captions, added to the PDF
+- Photos are resized to 2048 pixels, and location and camera details are removed
+- Client signature app: the client signs on your screen
+- Save your own signature once and add it to any document with one switch
 
 ### Pdf and sharing
 
-- Your business name, address, phone, email and tax ID on every document
-- Photos with captions and times added to job sheets, reports and checklists
+- Your business name, address, phone, email and tax ID on every PDF
 - A4 or Letter page size
-- Share by email, WhatsApp or SMS from the share sheet. The client's email is filled in for you.
-- Signed or shared documents become read-only. Duplicate one to make changes.
+- Share by email, WhatsApp or SMS. The client's email address is filled in for you.
+- Signed or shared documents become read only. Duplicate one to change it.
 
-### Clients
+### Clients, backup and lock
 
-- A reusable client list with call, email and map shortcuts
-- Erase a client together with all their jobs, documents and photos in one step
-
-### Privacy and backup
-
-- No account, no server and no analytics. Your data stays on your phone.
+- Client list with call, email and map shortcuts
+- Erase a client with all their jobs, documents and photos in one step
+- Backup to Files or Google Drive with an optional AES-256 password, and restore
 - Optional PIN or fingerprint lock
-- Export a backup to Files or Google Drive, with optional AES-256 password protection, and restore it later
+- Home screen widget with unpaid and overdue invoice totals and an Add job button
 
-### Home screen widget
+### Privacy
 
-Shows your unpaid and overdue invoice totals and a button to start a new job. Amounts are hidden while the app lock is on.
+The app has no account, no analytics and no internet permission. Jobs, clients, photos and signatures stay on your phone.
 
-### Phones and tablets
+### Pro
 
-Large buttons for use on site. On a tablet, the job list and job details sit side by side. Light and dark themes follow your phone's setting. The app is in English.
+Everything above works without paying, except two things. PDFs made without Pro carry a small watermark, and adding your logo to PDFs needs Pro. Pro is a single in-app purchase through Google Play and can be restored with the same Google account.
 
-### Pro upgrade
-
-All features work without paying, except two. PDFs made without Pro carry a small watermark, and adding your logo to PDFs needs Pro. Pro is a one-time in-app purchase through Google Play and can be restored on the same Google account.
-
-The forms are general-purpose job records. They are not certified forms such as gas safety records or electrical installation condition reports.
+The forms are general-purpose records and are not certified forms such as gas safety records or electrical installation condition reports. The app is in English.
 
 ## Screenshots
 
-- [Onboarding business details](https://apps.schimpf.es/offline-trades-field-forms/screen-1.png)
-- [Clients list](https://apps.schimpf.es/offline-trades-field-forms/screen-2.png)
-- [Jobs list](https://apps.schimpf.es/offline-trades-field-forms/screen-3.png)
-- [Job detail with documents](https://apps.schimpf.es/offline-trades-field-forms/screen-4.png)
-- [Invoice editor](https://apps.schimpf.es/offline-trades-field-forms/screen-5.png)
+- [Quote editor](https://apps.schimpf.es/offline-trades-field-forms/screen-1.png)
+- [Job detail with documents](https://apps.schimpf.es/offline-trades-field-forms/screen-2.png)
+- [PDF preview](https://apps.schimpf.es/offline-trades-field-forms/screen-3.png)
+- [Inspection checklist](https://apps.schimpf.es/offline-trades-field-forms/screen-4.png)
+- [Jobs list](https://apps.schimpf.es/offline-trades-field-forms/screen-5.png)
+- [Clients list](https://apps.schimpf.es/offline-trades-field-forms/screen-6.png)
 
 ## Guides
 
-- [Invoice Due Date and Overdue: How to Work It Out](https://apps.schimpf.es/offline-trades-field-forms/invoice-due-date-and-overdue/index.md): How to set invoice payment terms, calculate the due date and tell when an invoice is overdue, with a worked example and a simple routine.
-- [Invoice Total With Tax: Formula and Calculator](https://apps.schimpf.es/offline-trades-field-forms/invoice-total-with-tax-calculator/index.md): How to work out an invoice subtotal, tax and total from line items, with a worked example, rounding rules and a small calculator.
-- [Job Sheet Template: What to Include and Why](https://apps.schimpf.es/offline-trades-field-forms/job-sheet-template/index.md): The fields a tradesperson's job sheet needs, what to write in each one, and how to get it signed and sent to the client the same day.
+- [Invoice Due Date and Overdue: Quote to Invoice](https://apps.schimpf.es/offline-trades-field-forms/invoice-due-date-and-overdue/index.md): Set payment terms, work out the invoice due date and tell when it is overdue, with a worked example and a routine from quote to invoice.
+- [Quote and Invoice Total With Tax: Calculator](https://apps.schimpf.es/offline-trades-field-forms/invoice-total-with-tax-calculator/index.md): Work out a quote and invoice total from line items: subtotal, tax, discounts and rounding, with a worked example and a small calculator.
+- [Job Sheet Template: Fields for a Job Sheet App](https://apps.schimpf.es/offline-trades-field-forms/job-sheet-template/index.md): Job sheet template for tradespeople: the fields to include, what to write in each, and how to get a client signature and send it the same day.
 
 ## Questions and answers
 
-### What does the app do?
+### What does the job sheet app do?
 
-It handles the paperwork for a job: job sheets, service reports, inspection checklists, quotes and invoices, with photos and client signatures, shared as PDF. It also tracks due dates and shows an overdue marker on unpaid invoices.
+You fill in job sheets, service reports and inspection checklists on site, add photos, let the client sign on your screen and send a PDF. You can also make quotes and invoices, and a signed quote turns into an invoice in one tap.
 
 ### What does it not do?
 
-It has no certified forms such as gas safety records or electrical installation condition reports, no cloud sync, no payment processing and no scheduling. The app is in English only.
+It has no accounts, cloud sync, crew sharing, payment processing or accounting links. The forms are general-purpose records, not certified forms such as gas safety records, and the app is in English.
 
-### Where is my data stored?
+### Where does my data stay?
 
-On your phone only. There is no account, no server and no analytics. You can export a backup through the Android file picker (for example to Google Drive), with an optional AES-256 password.
+Jobs, clients, photos and signatures stay on your phone. The app has no analytics and no internet permission. You can save a backup file to Files or Google Drive, with an optional AES-256 password.
 
-### Does it work without internet?
+### Does it work without signal or an account?
 
-Yes. Creating jobs, forms, photos, signatures and PDFs works without signal. You only need a connection to send a PDF by email or WhatsApp, or to buy Pro.
+Yes. There is no login, and everything works offline from the first launch.
 
-### Do I have to pay for anything?
+### What do I have to pay for?
 
-Every feature works for free. PDFs made without Pro carry a watermark, and adding your logo to PDFs needs Pro. Pro is a one-time in-app purchase through Google Play and can be restored on the same Google account.
+Everything works without paying. PDFs made without Pro carry a small watermark, and adding your logo to PDFs needs Pro. Pro is a one-time purchase through Google Play that you can restore with the same Google account.
 
 ### Which Android versions are supported?
 
-Android 8.0 (API level 26) and newer, on phones and tablets.
+Android 8.0 or newer, on phones and tablets.

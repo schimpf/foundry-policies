@@ -1,6 +1,6 @@
-# Field Forms: Partes de obra
+# Partes de trabajo con fotos
 
-> Partes de trabajo, listas, presupuestos y facturas con fotos y firmas en PDF
+> Partes de trabajo con fotos, parte de trabajo con firma y presupuesto a factura
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-trades-field-forms/es/
@@ -13,101 +13,95 @@
 
 ## Acerca de la app
 
-Field Forms es la app de papeleo para autónomos y pequeños equipos del oficio: electricistas, fontaneros, técnicos de calefacción y albañiles. Rellena los formularios del trabajo, haz fotos, consigue la firma del cliente y envía un PDF limpio desde el móvil. Funciona sin cobertura y sin cuenta.
+Field Forms es una app para hacer partes de trabajo con fotos, firma del cliente y facturas. Está pensada para electricistas, fontaneros, técnicos de calefacción y albañiles autónomos o en equipos pequeños. Rellenas el parte en la obra, añades fotos, el cliente firma en tu móvil y envías un PDF. Funciona sin cobertura y sin cuenta.
 
 ## Funciones
 
-### Trabajos y formularios
+### Partes de trabajo e informes
 
-- Trabajos con cliente, dirección de la obra y todos los documentos y fotos que necesites
-- Partes de trabajo, informes de servicio y listas de inspección (correcto, fallo o no aplica, más tus propios puntos)
-- Un trabajo puede tener varios formularios del mismo tipo
-- Marca un trabajo como terminado para archivarlo. La búsqueda encuentra título, cliente, dirección y número de documento.
+- Partes de trabajo con hora de llegada y de salida, trabajo realizado, materiales y horas de mano de obra
+- Informe de servicio con equipo, marca y modelo, número de serie, avería, piezas cambiadas, lecturas y fecha del próximo servicio
+- Lista de inspección con ocho puntos base (correcto, fallo o no aplica, con nota) y los puntos que añadas tú
+- Varios partes de trabajo del mismo tipo en un solo trabajo
+- La búsqueda encuentra título, cliente, dirección y número de documento. Los trabajos terminados pasan al archivo.
 
 ### Presupuestos y facturas
 
-- Líneas con cantidad y precio unitario, tipo de impuesto y totales
+- Líneas con cantidad y precio unitario, un tipo de impuesto por documento y el total
 - Descuentos y anticipos como líneas negativas
-- Numeración automática como QUO-0001 e INV-0001, con los prefijos que elijas
-- Un presupuesto firmado por el cliente se marca como aceptado y se convierte en factura con un toque
-- Fecha de vencimiento, seguimiento de pagado o pendiente y aviso de factura vencida
+- Numeración como QUO-0001 e INV-0001, con los prefijos que elijas
+- Los presupuestos firmados por el cliente se marcan como aceptados y pasan a factura con un toque
+- Fecha de vencimiento (14 días por defecto), estado pagada o pendiente y aviso de factura vencida
 
-### Fotos y firmas
+### Fotos y firma del cliente
 
-- Añade fotos desde la app de cámara o la galería, con pie de foto
-- Las fotos se reducen de tamaño y se eliminan la ubicación y los datos de la cámara
-- El cliente firma en la pantalla
-- Guarda tu firma una vez y reutilízala
+- Partes de trabajo con fotos de la cámara o la galería, con pie de foto, dentro del PDF
+- Las fotos se reducen a 2048 píxeles y se eliminan la ubicación y los datos de la cámara
+- Parte de trabajo con firma: el cliente firma en la pantalla
+- Guarda tu firma una vez y añádela a cualquier documento con un interruptor
 
 ### Pdf y envío
 
-- Nombre, dirección, teléfono, correo y número fiscal de tu negocio en cada documento
-- Fotos con pie y hora en partes de trabajo, informes y listas de inspección
+- Nombre, dirección, teléfono, correo y número fiscal de tu negocio en cada PDF
 - Tamaño de página A4 o Letter
-- Envía por correo, WhatsApp o SMS desde el menú de compartir. El correo del cliente se rellena solo.
+- Envío por correo, WhatsApp o SMS. El correo del cliente se rellena solo.
 - Los documentos firmados o enviados pasan a solo lectura. Duplícalos para modificarlos.
 
-### Clientes
+### Clientes, copia de seguridad y bloqueo
 
-- Lista de clientes reutilizable con accesos directos para llamar, escribir y abrir el mapa
+- Lista de clientes con accesos directos para llamar, escribir y abrir el mapa
 - Borra un cliente con todos sus trabajos, documentos y fotos en un solo paso
-
-### Privacidad y copia de seguridad
-
-- Sin cuenta, sin servidor y sin analíticas. Tus datos se quedan en tu móvil.
+- Copia de seguridad en Archivos o Google Drive, con contraseña AES-256 opcional, y restauración
 - Bloqueo opcional con PIN o huella
-- Exporta una copia de seguridad a Archivos o Google Drive, con protección opcional por contraseña AES-256, y restáurala más adelante
+- Widget de pantalla de inicio con el total de facturas pendientes y vencidas y un botón para crear un trabajo
 
-### Widget de pantalla de inicio
+### Privacidad
 
-Muestra el total de facturas pendientes y vencidas y un botón para empezar un trabajo nuevo. Con el bloqueo de la app activado, los importes se ocultan.
+La app no tiene cuenta, analíticas ni permiso de Internet. Trabajos, clientes, fotos y firmas se quedan en tu móvil.
 
-### Móviles y tablets
+### Pro
 
-Botones grandes para usar en la obra. En una tablet, la lista de trabajos y el detalle aparecen lado a lado. Los temas claro y oscuro siguen el ajuste del móvil. La app está en inglés.
+Todo lo anterior funciona sin pagar, salvo dos cosas. Los PDF sin Pro llevan una pequeña marca de agua, y poner tu logotipo en los PDF requiere Pro. Pro es una compra dentro de la app a través de Google Play y se puede restaurar con la misma cuenta de Google.
 
-### Mejora pro
-
-Todas las funciones se pueden usar sin pagar, salvo dos. Los PDF sin Pro llevan una pequeña marca de agua, y añadir tu logotipo a los PDF requiere Pro. Pro es una compra única dentro de la app a través de Google Play y se puede restaurar con la misma cuenta de Google.
-
-Los formularios son registros de trabajo de uso general. No son formularios certificados, como los certificados de seguridad de gas o los informes de instalaciones eléctricas.
+Los formularios son registros de uso general y no son formularios certificados, como los certificados de seguridad de gas o los informes de instalaciones eléctricas. La app está en inglés.
 
 ## Capturas
 
-- [Onboarding business details](https://apps.schimpf.es/offline-trades-field-forms/screen-1.png)
-- [Clients list](https://apps.schimpf.es/offline-trades-field-forms/screen-2.png)
-- [Jobs list](https://apps.schimpf.es/offline-trades-field-forms/screen-3.png)
-- [Job detail with documents](https://apps.schimpf.es/offline-trades-field-forms/screen-4.png)
-- [Invoice editor](https://apps.schimpf.es/offline-trades-field-forms/screen-5.png)
+- [Quote editor](https://apps.schimpf.es/offline-trades-field-forms/screen-1.png)
+- [Job detail with documents](https://apps.schimpf.es/offline-trades-field-forms/screen-2.png)
+- [PDF preview](https://apps.schimpf.es/offline-trades-field-forms/screen-3.png)
+- [Inspection checklist](https://apps.schimpf.es/offline-trades-field-forms/screen-4.png)
+- [Jobs list](https://apps.schimpf.es/offline-trades-field-forms/screen-5.png)
+- [Clients list](https://apps.schimpf.es/offline-trades-field-forms/screen-6.png)
 
 ## Guías
 
-- [Factura: fecha de vencimiento y facturas vencidas](https://apps.schimpf.es/offline-trades-field-forms/es/invoice-due-date-and-overdue/index.md): Fija el plazo de pago, calcula la fecha de vencimiento y sabe cuándo una factura está vencida, con un ejemplo y una rutina de cobro.
-- [Total de factura con IVA: fórmula y calculadora](https://apps.schimpf.es/offline-trades-field-forms/es/invoice-total-with-tax-calculator/index.md): Calcula el subtotal, el IVA y el total de una factura a partir de las líneas, con un ejemplo, reglas de redondeo y una calculadora sencilla.
-- [Plantilla de parte de trabajo: qué debe incluir](https://apps.schimpf.es/offline-trades-field-forms/es/job-sheet-template/index.md): Los campos que necesita un parte de trabajo de oficios, qué escribir en cada uno y cómo conseguir la firma y enviarlo al cliente el mismo día.
+- [Fecha de vencimiento de una factura y factura vencida](https://apps.schimpf.es/offline-trades-field-forms/es/invoice-due-date-and-overdue/index.md): Calcula la fecha de vencimiento de una factura, cuándo está vencida y cómo pasar de presupuesto a factura, con un ejemplo y una rutina de cobro.
+- [Calculadora de presupuestos y facturas con IVA](https://apps.schimpf.es/offline-trades-field-forms/es/invoice-total-with-tax-calculator/index.md): Calcula el total de un presupuesto o factura con IVA a partir de las líneas, con subtotal, descuentos, redondeo, un ejemplo y una calculadora.
+- [Partes de trabajo con fotos: plantilla y campos](https://apps.schimpf.es/offline-trades-field-forms/es/job-sheet-template/index.md): Plantilla de parte de trabajo con firma y fotos para autónomos, con los campos a incluir, qué escribir en cada uno y cómo enviarlo el mismo día.
 
 ## Preguntas frecuentes
 
-### ¿Qué hace la app?
+### ¿Qué hace la app de partes de trabajo con fotos?
 
-Se encarga del papeleo de un trabajo: partes de trabajo, informes de servicio, listas de inspección, presupuestos y facturas, con fotos y firma del cliente, para enviar en PDF. También controla las fechas de vencimiento y marca como vencidas las facturas sin pagar.
+Rellenas partes de trabajo, informes de servicio y listas de inspección en la obra, añades fotos, el cliente firma en tu pantalla y envías un PDF. También haces presupuestos y facturas, y un presupuesto firmado pasa a factura con un toque.
 
-### ¿Qué no hace la app?
+### ¿Qué no hace?
 
-No incluye formularios certificados, como los certificados de seguridad de gas o los informes de instalaciones eléctricas, ni sincronización en la nube, cobro de pagos o agenda. La app solo está en inglés.
+No tiene cuentas, sincronización en la nube, trabajo en equipo, cobros ni conexión con programas de contabilidad. Los formularios son registros de uso general y no son formularios certificados, como los de gas, y la app está en inglés.
 
 ### ¿Dónde se guardan mis datos?
 
-Solo en tu móvil. No hay cuenta, servidor ni analíticas. Puedes exportar una copia de seguridad con el selector de archivos de Android (por ejemplo a Google Drive), con contraseña AES-256 opcional.
+Los trabajos, clientes, fotos y firmas se quedan en tu móvil. La app no tiene analíticas ni permiso de Internet. Puedes guardar una copia de seguridad en Archivos o Google Drive, con contraseña AES-256 opcional.
 
-### ¿Funciona sin internet?
+### ¿Funciona sin cobertura y sin cuenta?
 
-Sí. Crear trabajos, formularios, fotos, firmas y PDF funciona sin cobertura. Solo necesitas conexión para enviar un PDF por correo o WhatsApp, o para comprar Pro.
+Sí. No hay inicio de sesión y todo funciona sin conexión desde el primer arranque.
 
-### ¿Tengo que pagar algo?
+### ¿Qué hay que pagar?
 
-Todas las funciones se pueden usar gratis. Los PDF sin Pro llevan marca de agua, y añadir tu logotipo a los PDF requiere Pro. Pro es una compra única dentro de la app a través de Google Play y se puede restaurar con la misma cuenta de Google.
+Todo funciona sin pagar. Los PDF sin Pro llevan una pequeña marca de agua, y poner tu logotipo en los PDF requiere Pro. Pro es una compra única en Google Play que puedes restaurar con la misma cuenta de Google.
 
 ### ¿Qué versiones de Android admite?
 
-Android 8.0 (nivel de API 26) y posteriores, en móviles y tablets.
+Android 8.0 o superior, en móviles y tablets.

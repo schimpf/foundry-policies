@@ -1,14 +1,14 @@
-# Invoice Total With Tax: Formula and Calculator
+# Quote and Invoice Total With Tax: Calculator
 
-> How to work out an invoice subtotal, tax and total from line items, with a worked example, rounding rules and a small calculator.
+> Work out a quote and invoice total from line items: subtotal, tax, discounts and rounding, with a worked example and a small calculator.
 
 - Web: https://apps.schimpf.es/offline-trades-field-forms/invoice-total-with-tax-calculator/
-- App: Field Forms: Job Sheets & PDFs, https://apps.schimpf.es/offline-trades-field-forms/index.md
-Invoices go wrong in small ways: tax added to the wrong figure, a discount applied twice, or a rounding penny that makes the total differ from the client's own sum. This page shows the exact steps, a worked example and a calculator you can use right here.
+- App: Field Forms: Job Sheet App, https://apps.schimpf.es/offline-trades-field-forms/index.md
+Invoices go wrong in small ways, such as tax added to the wrong figure, a discount applied twice, or a rounding penny that makes the total differ from the client's own sum. This page shows the exact steps, a worked example and a calculator you can use right here.
 
-## The formula
+## Quote and invoice total formula
 
-An invoice with one tax rate follows three steps:
+A quote or invoice with one tax rate follows three steps:
 
 1. **Line total** = quantity × unit price, for each line.
 2. **Subtotal** = the sum of all line totals.
@@ -59,9 +59,9 @@ Some currencies, such as the Japanese yen, have no minor unit. The app reads the
 
 The rate depends on where you work and what you sell. Look it up with your tax authority, for example HMRC in the UK or your state revenue department in the US. This page does not state a rate for any country. The 20% above is an example only.
 
-## Do it on site with Offline Trades Field Forms
+## Quote to invoice on site with a job sheet app
 
-In the Android app **Offline Trades Field Forms**, you add line items with description, quantity and unit price. The app does the sums above, adds tax at the rate you set once in settings, and numbers the document automatically (INV-0001, INV-0002 and so on, with a prefix you can change).
+In the Android app **Offline Trades Field Forms**, a paperwork app for tradespeople, you add line items with description, quantity and unit price. The app does the sums above, adds tax at the rate you set once in settings, and numbers the document automatically (INV-0001, INV-0002 and so on, with a prefix you can change).
 
 - Set a default tax rate once and change it per document if needed.
 - Enter discounts and deposits as negative lines.
