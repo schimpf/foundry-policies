@@ -1,6 +1,6 @@
-# GLP Mate: diario de GLP-1
+# GLP Mate: diario GLP-1
 
-> Diario privado de GLP-1: dosis, efectos secundarios, peso, comida, reservas.
+> Diario GLP-1 con registro de inyecciones y seguimiento del ruido de comida
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/glp1/es/
@@ -13,53 +13,60 @@
 
 ## Acerca de la app
 
-GLP Mate es un diario privado para personas en tratamiento con GLP-1, como semaglutida, tirzepatida o liraglutida, ya sea con plumas, pastillas o viales de fórmula magistral. Todo lo que anotas se queda en tu móvil, en una base de datos cifrada. Sin cuenta, sin anuncios y sin rastreo.
+GLP Mate es un diario GLP-1 para personas que usan semaglutida, tirzepatida o liraglutida, ya sea con plumas, pastillas o viales de fórmula magistral. Inyecciones, efectos secundarios, peso, comidas y reservas están en un solo sitio. Todo lo que anotas se queda en tu móvil, en una base de datos cifrada. No hay cuenta ni analítica.
 
 ## Funciones
 
-### Inyecciones y dosis
+### Diario de inyecciones y rotación de zonas de inyección
 
-Añade uno o varios medicamentos, cada uno con su propia pauta: semanal, diaria o cada pocos días, a la hora que elijas. Registra cada dosis con hora, cantidad en mg, zona de inyección, dolor, número de lote y una nota. La app te sugiere la siguiente zona según tu propio orden de rotación. El plan de dosis puede rellenarse a partir de la ficha técnica, y tú lo confirmas o lo cambias. GLP Mate nunca recomienda una dosis.
+GLP Mate nunca recomienda una dosis.
 
-### Recordatorios
+- Añade varios medicamentos, cada uno con su pauta: semanal, diaria o cada pocos días
+- Registra cada dosis con hora, cantidad en mg, zona de inyección, dolor, número de lote y una nota
+- La rotación de zonas de inyección sigue el orden que elijas, y la app te sugiere la siguiente zona
+- El plan de dosis puede rellenarse a partir de la ficha técnica; tú lo confirmas o lo cambias
+- Plantillas para Ozempic, Wegovy, Mounjaro, Zepbound, Saxenda y más, o un producto propio
 
-Recibe un aviso cuando toca la inyección, con botones para registrarla o posponerla. Opcionales: registro diario por la tarde, agua y reservas. Los textos son discretos y nunca aparecen en la pantalla de bloqueo.
+### Recordatorio de inyección semanal
 
-### Registro diario
+- Un aviso cuando toca la inyección, con botones para registrarla o posponerla
+- Opcionales: registro diario por la tarde, agua y reservas
+- Los textos son discretos y nunca aparecen en la pantalla de bloqueo
 
-Puntúa el ruido mental sobre la comida de 0 a 10 y, si quieres, hambre, saciedad, ánimo, energía, sueño y tránsito intestinal. Anota 13 efectos secundarios habituales o los tuyos propios, como leves, moderados o graves. Si registras vómitos fuertes o dolor abdominal fuerte, la app te muestra un aviso claro para que contactes con un médico.
+### Ruido de comida y efectos secundarios
 
-### Cuerpo
+Puntúa el ruido de comida de 0 a 10 cada día. Si quieres, añade hambre, saciedad, ánimo, energía, sueño y tránsito intestinal.
 
-Peso con media de 7 días, medidas corporales, IMC y un rango objetivo.
+- El registro de efectos secundarios incluye 13 habituales, o los tuyos, como leves, moderados o graves
+- Con vómitos fuertes o dolor abdominal fuerte, la app muestra un aviso claro para que contactes con un médico
 
-### Comida y agua
+### Peso, comida y reservas
 
-Anota comidas con proteína, fibra y calorías opcionales, repite tus comidas favoritas con un toque y fija objetivos diarios de proteína, fibra, agua y pasos.
-
-### Reservas
-
-Controla cada pluma, vial o caja. Las dosis registradas se descuentan del que estás usando, y recibes un único aviso cuando te queda poco o algo está a punto de caducar.
+- Peso con media de 7 días, medidas corporales, IMC y un rango objetivo
+- Comidas con proteína, fibra y calorías opcionales, y tus favoritas con un toque
+- Objetivos diarios de proteína, fibra, agua y pasos
+- Seguimiento GLP-1 de plumas, viales y cajas: las dosis se descuentan y recibes un aviso cuando queda poco o está por caducar
 
 ### Hoy y estadísticas
 
-Hoy muestra tu próxima inyección, una lista diaria y lo que viene. Estadísticas muestra tu peso de hasta los últimos 3 meses con los cambios de dosis. Cada gráfico puede verse también como tabla. Las insignias premian registrar con constancia, nunca los kilos perdidos.
-
-### Health connect
-
-Si quieres, lee peso, grasa corporal, masa magra y pasos de Health Connect, y guarda allí el peso y el agua que anotas en la app.
+Hoy muestra tu próxima inyección, una lista diaria y lo que viene. Estadísticas muestra tu peso de hasta 3 meses con los cambios de dosis marcados. Cada gráfico puede verse también como tabla.
 
 ### Para tu médico
 
-Crea un informe PDF claro para cualquier periodo y compártelo como quieras, o exporta todos los registros en CSV.
+- Informe PDF de cualquier periodo, que compartes como quieras
+- Exportación CSV de todos los registros
+- Health Connect opcional: lee peso, grasa corporal, masa magra y pasos, y guarda allí el peso y el agua que anotas
 
 ### Privacidad y copias de seguridad
 
-La clave de la base de datos está protegida por el Android Keystore. Un bloqueo opcional usa tu huella, tu cara o el bloqueo de pantalla. Crea una copia cifrada con tu propia contraseña, activa una copia semanal en la carpeta que elijas o una copia nocturna en una carpeta oculta de tu propio Google Drive, cifrada antes en el móvil. Sin analítica, nada se envía al desarrollador, y un botón borra todos los datos.
+- La clave de la base de datos está protegida por el Android Keystore
+- Bloqueo opcional con huella, cara o bloqueo de pantalla
+- Copia cifrada con tu propia contraseña, semanal en la carpeta que elijas o nocturna en una carpeta oculta de tu propio Google Drive, cifrada antes en el móvil
+- Nada se envía al desarrollador, y un botón borra todos los datos
 
-### Premium (OPCIONAL, PAGO ÚNICO)
+### Premium
 
-Todos los registros, recordatorios, copias de seguridad y el informe médico básico son gratis. Una única compra dentro de la app, sin suscripción, añade: nivel estimado del medicamento por principio activo, ruido mental y hambre por días desde la inyección, un mapa de efectos secundarios, gráficos de peso de 6 meses y de todo el historial, fotos de progreso cifradas con comparación lado a lado y páginas extra en el informe.
+Los registros, recordatorios, copias de seguridad y el informe médico básico funcionan sin compra. Una compra dentro de la app añade: nivel estimado del medicamento por principio activo, ruido de comida y hambre por días desde la inyección, un mapa de efectos secundarios, gráficos de peso de 6 meses y de todo el historial, fotos de progreso cifradas con comparación lado a lado y páginas extra en el informe.
 
 Disponible en español, inglés y alemán, con unidades métricas o imperiales.
 
@@ -67,42 +74,37 @@ GLP Mate es un diario personal, no un producto sanitario. No da consejos médico
 
 ## Capturas
 
-- [Onboarding to Today](https://apps.schimpf.es/glp1/screen-1.png)
+- [Today](https://apps.schimpf.es/glp1/screen-1.png)
 - [Dose log](https://apps.schimpf.es/glp1/screen-2.png)
 - [Daily check-in](https://apps.schimpf.es/glp1/screen-3.png)
 - [Weight log](https://apps.schimpf.es/glp1/screen-4.png)
 - [Food log](https://apps.schimpf.es/glp1/screen-5.png)
-- [Today dashboard](https://apps.schimpf.es/glp1/screen-6.png)
+- [Today with data](https://apps.schimpf.es/glp1/screen-6.png)
 - [Insights](https://apps.schimpf.es/glp1/screen-7.png)
-- [More menu](https://apps.schimpf.es/glp1/screen-8.png)
 
 ## Guías
 
-- [Calculadora de IMC y tabla con fórmula en kg/cm y lb/in](https://apps.schimpf.es/glp1/es/bmi-calculator-kg-cm-lb-in/index.md): Calcula el IMC con kg y cm o con libras y pulgadas. Incluye la tabla de la OMS, un ejemplo resuelto y una calculadora. Solo para adultos.
-- [Vida media de semaglutida, tirzepatida y liraglutida](https://apps.schimpf.es/glp1/es/semaglutide-tirzepatide-half-life-chart/index.md): Vida media de semaglutida, tirzepatida y liraglutida con tabla de eliminación, fórmula y un ejemplo de cuánto queda días después de una dosis.
+- [Calculadora de IMC en kg/cm y lb/pulgadas con tabla OMS](https://apps.schimpf.es/glp1/es/bmi-calculator-kg-cm-lb-in/index.md): Calcula el IMC con kg y cm o libras y pulgadas, con la tabla de la OMS y un ejemplo. Anota después tu peso en un diario GLP-1. Solo adultos.
+- [Vida media semaglutida y tirzepatida: tabla y calculadora](https://apps.schimpf.es/glp1/es/semaglutide-tirzepatide-half-life-chart/index.md): Vida media de semaglutida, tirzepatida y liraglutida con tabla de eliminación, fórmula y ejemplo. Útil para tu diario GLP-1 y el registro de inyecciones.
 
 ## Preguntas frecuentes
 
 ### ¿Qué hace GLP Mate?
 
-Es un diario para medicamentos GLP-1. Registras dosis con zona de inyección y dolor, el registro diario con ruido mental sobre la comida y efectos secundarios, peso, comidas y tus reservas de plumas o viales. Cuando toca una inyección, recibes un recordatorio discreto.
+GLP Mate es un diario GLP-1. Registras inyecciones con rotación de zonas de inyección, una puntuación diaria del ruido de comida de 0 a 10, efectos secundarios, peso, comidas y reservas, y recibes un recordatorio de inyección cuando toca una dosis.
 
-### ¿La app me dice qué dosis debo tomar?
+### ¿Me dice qué dosis debo usar?
 
-No. La app nunca recomienda una dosis, no da consejos médicos ni hace diagnósticos. El plan de dosis puede rellenarse a partir de la ficha técnica, y tú lo confirmas o lo cambias. El gráfico del nivel del medicamento está marcado como estimación.
+No. GLP Mate nunca recomienda una dosis, da consejos médicos ni hace diagnósticos. El plan de dosis puede rellenarse a partir de la ficha técnica, y tú lo confirmas o lo cambias.
 
 ### ¿Dónde se guardan mis datos?
 
-En tu móvil, en una base de datos cifrada. No hay analítica y nada se envía al desarrollador. La red solo se usa para la copia opcional en una carpeta oculta de tu propio Google Drive, cifrada antes en el móvil.
+En tu móvil, en una base de datos cifrada. No hay cuenta ni analítica y no se envía nada al desarrollador. Las copias opcionales van a una carpeta que elijas o a una carpeta oculta de tu propio Google Drive, cifradas antes con tu contraseña.
 
-### ¿Necesito una cuenta y tiene anuncios?
+### ¿Qué hay que pagar?
 
-No necesitas cuenta y la app no tiene anuncios. También puedes hacer la copia en un archivo o en una carpeta de tu móvil, protegida con tu propia contraseña.
+Los registros, recordatorios, registros diarios, copias de seguridad y el informe PDF básico para tu médico son gratis. Una compra dentro de la app añade el nivel estimado del medicamento, el ruido de comida por días desde la inyección, el mapa de efectos secundarios, gráficos de peso de más de 3 meses, fotos de progreso y páginas extra en el informe.
 
-### ¿Qué es gratis y qué requiere una compra?
+### ¿En qué versiones de Android funciona?
 
-Los registros, recordatorios, registros diarios, reservas, gráficos de peso de hasta 3 meses, el informe PDF básico para tu médico, la exportación CSV y las copias de seguridad son gratis. Una compra única, sin suscripción, añade el nivel estimado del medicamento, más tarjetas de estadísticas, gráficos de peso de periodos más largos, fotos de progreso y páginas extra en el informe.
-
-### ¿Qué versiones de Android admite?
-
-Android 9 o posterior. La app está en español, inglés y alemán, con unidades métricas o imperiales.
+En Android 9 y posteriores.

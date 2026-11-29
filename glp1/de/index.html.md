@@ -1,6 +1,6 @@
-# GLP Mate: GLP-1-Tagebuch
+# GLP Mate: GLP-1 Tagebuch
 
-> Privates GLP-1-Tagebuch: Spritzen, Nebenwirkungen, Gewicht, Essen, Vorrat.
+> GLP-1 Tagebuch mit Abnehmspritze Erinnerung und Food Noise Tracker
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/glp1/de/
@@ -13,96 +13,96 @@
 
 ## Über die App
 
-GLP Mate ist ein privates Tagebuch für Menschen, die GLP-1-Medikamente wie Semaglutid, Tirzepatid oder Liraglutid nehmen, ob als Pen, Tablette oder Vial aus der Apotheke. Alles, was du einträgst, bleibt verschlüsselt auf deinem Handy. Kein Konto, keine Werbung, kein Tracking.
+GLP Mate ist ein GLP-1 Tagebuch für alle, die Semaglutid, Tirzepatid oder Liraglutid nehmen, als Pen, Tablette oder Vial aus der Apotheke. Spritzen, Nebenwirkungen, Gewicht, Mahlzeiten und Vorrat stehen an einem Ort. Alles, was du einträgst, bleibt verschlüsselt auf deinem Handy. Es gibt kein Konto und keine Analyse.
 
 ## Funktionen
 
-### Spritzen und dosen
+### Spritzen tagebuch und injektionsstellen rotation
 
-Lege ein oder mehrere Medikamente an, jedes mit eigenem Rhythmus: wöchentlich, täglich oder alle paar Tage, zur Uhrzeit deiner Wahl. Trage jede Dosis mit Zeit, Menge in mg, Einstichstelle, Schmerz, Chargennummer und Notiz ein. Die App schlägt die nächste Einstichstelle nach deiner eigenen Reihenfolge vor. Ein Dosisplan kann aus der Fachinformation vorbefüllt werden; du bestätigst oder änderst ihn. GLP Mate empfiehlt nie eine Dosis.
+GLP Mate empfiehlt nie eine Dosis.
 
-### Erinnerungen
+- Lege mehrere Medikamente an, jedes mit eigenem Rhythmus: wöchentlich, täglich oder alle paar Tage
+- Trage jede Dosis mit Zeit, Menge in mg, Einstichstelle, Schmerz, Chargennummer und Notiz ein
+- Die Injektionsstellen Rotation folgt deiner Reihenfolge, die App schlägt die nächste Stelle vor
+- Den Dosisplan kannst du aus der Fachinformation vorbefüllen; du bestätigst oder änderst ihn
+- Vorlagen für Mounjaro, Wegovy, Ozempic, Saxenda und mehr, auch als Mounjaro Tagebuch oder Wegovy Tagebuch nutzbar
 
-Eine Erinnerung, wenn eine Spritze fällig ist, mit Knöpfen zum Eintragen oder Verschieben. Optional: abendlicher Check-in, Wasser und Vorrat. Die Texte sind diskret und erscheinen nie auf dem Sperrbildschirm.
+### Erinnerung an die abnehmspritze
 
-### Täglicher check-in
+- Eine Erinnerung, wenn die Abnehmspritze fällig ist, mit Knöpfen zum Eintragen oder Verschieben
+- Optional: abendlicher Check-in, Wasser und Vorrat
+- Die Texte sind diskret und erscheinen nie auf dem Sperrbildschirm
 
-Bewerte Food Noise von 0 bis 10, dazu nach Wunsch Hunger, Sättigung, Stimmung, Energie, Schlaf und Stuhlgang. Erfasse 13 häufige Nebenwirkungen oder eigene, jeweils leicht, mittel oder stark. Bei starkem Erbrechen oder starken Bauchschmerzen zeigt die App einen deutlichen Hinweis, ärztliche Hilfe zu suchen.
+### Food noise und nebenwirkungen tagebuch
 
-### Körper
+Bewerte Food Noise jeden Tag von 0 bis 10. Dazu auf Wunsch Hunger, Sättigung, Stimmung, Energie, Schlaf und Stuhlgang.
 
-Gewicht mit 7-Tage-Durchschnitt, Körpermaße, BMI und ein Zielbereich.
+- Im Nebenwirkungen Tagebuch wählst du aus 13 häufigen Nebenwirkungen oder legst eigene an, jeweils leicht, mittel oder stark
+- Bei starkem Erbrechen oder starken Bauchschmerzen zeigt die App einen deutlichen Hinweis, ärztliche Hilfe zu suchen
 
-### Essen und wasser
+### Gewicht, essen und vorrat
 
-Trage Mahlzeiten mit optionalem Eiweiß, Ballaststoffen und Kalorien ein, wiederhole Lieblingsmahlzeiten mit einem Tipp und setze Tagesziele für Eiweiß, Ballaststoffe, Wasser und Schritte.
-
-### Vorrat
-
-Verwalte jeden Pen, jedes Vial und jede Packung. Eingetragene Dosen werden vom aktuellen Vorrat abgezogen, und du bekommst einen Hinweis, wenn der Vorrat knapp wird oder etwas bald abläuft.
+- Gewicht mit 7-Tage-Durchschnitt, Körpermaße, BMI und Zielbereich
+- Mahlzeiten mit optionalem Eiweiß, Ballaststoffen und Kalorien, Lieblingsmahlzeiten mit einem Tipp erneut eintragen
+- Tagesziele für Eiweiß, Ballaststoffe, Wasser und Schritte
+- Pens, Vials und Packungen verwalten: Eingetragene Dosen werden abgezogen, ein Hinweis kommt, wenn der Vorrat knapp wird oder bald abläuft
 
 ### Heute und auswertung
 
-Heute zeigt deine nächste Spritze, eine Tagesliste und was demnächst ansteht. Die Auswertung zeigt dein Gewicht der letzten bis zu 3 Monate mit Dosiswechseln. Jedes Diagramm gibt es auch als Tabelle. Abzeichen gibt es für regelmäßiges Eintragen, nie für verlorene Kilos.
-
-### Health connect
-
-Lies auf Wunsch Gewicht, Körperfett, Magermasse und Schritte aus Health Connect und speichere dort die Gewichte und das Wasser, die du in der App einträgst.
+Heute zeigt deine nächste Spritze, eine Tagesliste und was ansteht. Die Auswertung zeigt dein Gewicht bis zu 3 Monate mit markierten Dosiswechseln. Jedes Diagramm gibt es auch als Tabelle.
 
 ### Für die arztpraxis
 
-Erstelle einen übersichtlichen PDF-Bericht für einen beliebigen Zeitraum und teile ihn, wie du willst, oder exportiere alle Einträge als CSV.
+- PDF-Bericht für einen beliebigen Zeitraum, den du teilst, wie du willst
+- CSV-Export aller Einträge
+- Optional Health Connect: Gewicht, Körperfett, Magermasse und Schritte lesen, eingetragenes Gewicht und Wasser dort speichern
 
 ### Datenschutz und backup
 
-Der Datenbankschlüssel ist durch den Android Keystore geschützt. Eine optionale App-Sperre nutzt Fingerabdruck, Gesicht oder Displaysperre. Erstelle eine verschlüsselte Sicherungsdatei mit deinem eigenen Passwort, sichere wöchentlich in einen Ordner deiner Wahl oder nachts in einen versteckten App-Ordner in deinem eigenen Google Drive, vorher auf dem Handy verschlüsselt. Keine Analyse, nichts geht an den Entwickler, und ein Knopf löscht alle Daten.
+- Der Datenbankschlüssel ist durch den Android Keystore geschützt
+- Optionale App-Sperre mit Fingerabdruck, Gesicht oder Displaysperre
+- Verschlüsseltes Backup mit eigenem Passwort: wöchentlich in einen Ordner deiner Wahl oder nachts in einen versteckten Ordner in deinem Google Drive, vorher auf dem Handy verschlüsselt
+- Nichts geht an den Entwickler, und ein Knopf löscht alle Daten
 
-### Premium (OPTIONAL, EINMALKAUF)
+### Premium
 
-Alles Eintragen, Erinnerungen, Backups und der Basis-Arztbericht sind kostenlos. Ein einmaliger In-App-Kauf ohne Abo schaltet frei: geschätzter Wirkstoffspiegel je Wirkstoff, Food Noise und Hunger nach Tagen seit der Spritze, eine Übersicht der Nebenwirkungen, Gewichtsdiagramme über 6 Monate und gesamt, verschlüsselte Fortschrittsfotos mit Vergleich nebeneinander und zusätzliche Berichtsseiten.
-
-Auf Deutsch, Englisch und Spanisch, mit metrischen oder imperialen Einheiten.
+Eintragen, Erinnerungen, Backups und der einfache Arztbericht funktionieren ohne Kauf. Ein In-App-Kauf ergänzt: geschätzten Wirkstoffspiegel, Food Noise und Hunger nach Tagen seit der Spritze, eine Nebenwirkungen-Übersicht, Gewichtsdiagramme über 6 Monate und gesamt, verschlüsselte Fortschrittsfotos mit Vergleich und zusätzliche Berichtsseiten.
 
 GLP Mate ist ein persönliches Tagebuch und kein Medizinprodukt. Die App gibt keinen medizinischen Rat, stellt keine Diagnosen und empfiehlt keine Dosen. Schätzungen und Diagramme dienen nur zur Information. Halte dich immer an deine Ärztin oder deinen Arzt und an die Packungsbeilage.
 
 ## Screenshots
 
-- [Onboarding to Today](https://apps.schimpf.es/glp1/screen-1.png)
+- [Today](https://apps.schimpf.es/glp1/screen-1.png)
 - [Dose log](https://apps.schimpf.es/glp1/screen-2.png)
 - [Daily check-in](https://apps.schimpf.es/glp1/screen-3.png)
 - [Weight log](https://apps.schimpf.es/glp1/screen-4.png)
 - [Food log](https://apps.schimpf.es/glp1/screen-5.png)
-- [Today dashboard](https://apps.schimpf.es/glp1/screen-6.png)
+- [Today with data](https://apps.schimpf.es/glp1/screen-6.png)
 - [Insights](https://apps.schimpf.es/glp1/screen-7.png)
-- [More menu](https://apps.schimpf.es/glp1/screen-8.png)
 
 ## Ratgeber
 
-- [BMI-Rechner und Tabelle mit Formel für kg/cm und lb/Zoll](https://apps.schimpf.es/glp1/de/bmi-calculator-kg-cm-lb-in/index.md): BMI berechnen mit kg und cm oder lb und Zoll. Mit Formel, WHO-Tabelle, Rechenbeispiel und Rechner. Nur für Erwachsene.
-- [Halbwertszeit von Semaglutid, Tirzepatid und Liraglutid](https://apps.schimpf.es/glp1/de/semaglutide-tirzepatide-half-life-chart/index.md): Halbwertszeit von Semaglutid, Tirzepatid und Liraglutid mit Abbau-Tabelle, Formel und Beispiel dafür, wie viel nach einer Dosis übrig bleibt.
+- [BMI Rechner: kg/cm und lb/Zoll mit WHO Tabelle](https://apps.schimpf.es/glp1/de/bmi-calculator-kg-cm-lb-in/index.md): BMI berechnen in kg und cm oder lb und Zoll, mit WHO Tabelle und Rechenbeispiel. Danach Gewicht im GLP-1 Tagebuch festhalten. Nur für Erwachsene.
+- [Halbwertszeit Semaglutid, Tirzepatid: Tabelle und Rechner](https://apps.schimpf.es/glp1/de/semaglutide-tirzepatide-half-life-chart/index.md): Halbwertszeit von Semaglutid, Tirzepatid und Liraglutid mit Abbautabelle, Formel und Beispiel. Für dein GLP-1 Tagebuch und die Abnehmspritze.
 
 ## Häufige Fragen
 
 ### Was kann GLP Mate?
 
-Die App ist ein Tagebuch für GLP-1-Medikamente. Du trägst Dosen mit Einstichstelle und Schmerz ein, tägliche Check-ins mit Food Noise und Nebenwirkungen, Gewicht, Mahlzeiten und deinen Vorrat an Pens oder Vials. Wenn eine Spritze fällig ist, erinnert dich die App diskret.
+GLP Mate ist ein GLP-1 Tagebuch. Du trägst Spritzen mit Injektionsstellen Rotation, eine tägliche Food Noise Bewertung von 0 bis 10, Nebenwirkungen, Gewicht, Mahlzeiten und Vorrat ein und bekommst eine Erinnerung, wenn die Abnehmspritze fällig ist.
 
 ### Sagt mir die App, welche Dosis ich nehmen soll?
 
-Nein. Die App empfiehlt nie eine Dosis, gibt keinen medizinischen Rat und stellt keine Diagnosen. Ein Dosisplan kann aus der Fachinformation vorbefüllt werden, und du bestätigst oder änderst ihn. Das Diagramm zum Wirkstoffspiegel ist als Schätzung gekennzeichnet.
+Nein. GLP Mate empfiehlt nie eine Dosis, gibt keinen medizinischen Rat und stellt keine Diagnose. Den Dosisplan kannst du aus der Fachinformation vorbefüllen, und du bestätigst oder änderst ihn.
 
 ### Wo werden meine Daten gespeichert?
 
-Auf deinem Handy, in einer verschlüsselten Datenbank. Es gibt keine Analyse, und nichts geht an den Entwickler. Das Netz nutzt nur die optionale Sicherung in einen versteckten Ordner in deinem eigenen Google Drive, vorher auf dem Handy verschlüsselt.
+Auf deinem Handy, in einer verschlüsselten Datenbank. Es gibt kein Konto und keine Analyse, und nichts geht an den Entwickler. Optionale Backups gehen in einen Ordner deiner Wahl oder in einen versteckten Ordner in deinem eigenen Google Drive, vorher mit deinem Passwort verschlüsselt.
 
-### Brauche ich ein Konto, und gibt es Werbung?
+### Was kostet etwas?
 
-Du brauchst kein Konto, und die App enthält keine Werbung. Du kannst auch in eine Datei oder einen Ordner auf deinem Handy sichern, geschützt mit deinem eigenen Passwort.
+Eintragen, Erinnerungen, Check-ins, Backups und der einfache Arztbericht als PDF sind kostenlos. Ein In-App-Kauf ergänzt den geschätzten Wirkstoffspiegel, Food Noise nach Tagen seit der Spritze, die Nebenwirkungen-Übersicht, Gewichtsdiagramme über 3 Monate, Fortschrittsfotos und zusätzliche Berichtsseiten.
 
-### Was ist kostenlos und was kostet etwas?
+### Auf welchen Android Versionen läuft die App?
 
-Eintragen, Erinnerungen, Check-ins, Vorrat, Gewichtsdiagramme bis 3 Monate, der Basis-PDF-Bericht für die Arztpraxis, CSV-Export und Backups sind kostenlos. Ein einmaliger Kauf ohne Abo ergänzt den geschätzten Wirkstoffspiegel, weitere Auswertungen, Gewichtsdiagramme über längere Zeiträume, Fortschrittsfotos und zusätzliche Berichtsseiten.
-
-### Welche Android-Versionen werden unterstützt?
-
-Android 9 oder neuer. Die App gibt es auf Deutsch, Englisch und Spanisch, mit metrischen oder imperialen Einheiten.
+Ab Android 9.

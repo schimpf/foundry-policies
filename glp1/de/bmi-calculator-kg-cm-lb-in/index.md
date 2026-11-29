@@ -1,12 +1,12 @@
-# BMI-Rechner und Tabelle mit Formel für kg/cm und lb/Zoll
+# BMI Rechner: kg/cm und lb/Zoll mit WHO Tabelle
 
-> BMI berechnen mit kg und cm oder lb und Zoll. Mit Formel, WHO-Tabelle, Rechenbeispiel und Rechner. Nur für Erwachsene.
+> BMI berechnen in kg und cm oder lb und Zoll, mit WHO Tabelle und Rechenbeispiel. Danach Gewicht im GLP-1 Tagebuch festhalten. Nur für Erwachsene.
 
 - Web: https://apps.schimpf.es/glp1/de/bmi-calculator-kg-cm-lb-in/
-- App: GLP Mate: GLP-1-Tagebuch, https://apps.schimpf.es/glp1/de/index.md
-Der Body-Mass-Index (BMI) setzt dein Gewicht ins Verhältnis zu deiner Körpergröße. Diese Seite zeigt die Formel in metrischen und imperialen Einheiten, die WHO-Kategorien, ein Rechenbeispiel und einen kleinen Rechner.
+- App: GLP Mate: GLP-1 Tagebuch, https://apps.schimpf.es/glp1/de/index.md
+Der Body-Mass-Index (BMI) setzt dein Gewicht ins Verhältnis zu deiner Größe. Diese Seite zeigt die Formel in metrischen und imperialen Einheiten, die WHO Kategorien, ein Rechenbeispiel und einen kleinen Rechner.
 
-Der BMI ist ein Orientierungswert. Er stellt keine Diagnose und misst weder Körperfett noch Muskeln. Sprich mit deiner Ärztin oder deinem Arzt darüber, was er für dich bedeutet.
+Der BMI ist ein Orientierungswert. Er stellt keine Diagnose und misst weder Körperfett noch Muskeln. Besprich mit deiner Ärztin oder deinem Arzt, was er für dich bedeutet.
 
 ## Die Formel
 
@@ -14,7 +14,7 @@ Der BMI ist ein Orientierungswert. Er stellt keine Diagnose und misst weder Kör
 
 **Imperial:** BMI = 703 × Gewicht in lb ÷ (Größe in Zoll × Größe in Zoll)
 
-Die Größe in Metern ist deine Größe in Zentimetern geteilt durch 100.
+Die Größe in Metern ist deine Größe in Zentimetern geteilt durch 100. Die imperiale Formel brauchst du nur für Quellen aus den USA.
 
 ## Rechenbeispiel
 
@@ -27,13 +27,13 @@ Du wiegst 92 kg und bist 175 cm groß.
 
 Dieselbe Person in imperialen Einheiten: 202,8 lb und 68,9 Zoll. 703 × 202,8 ÷ (68,9 × 68,9) = 142.568 ÷ 4.747 ≈ 30,0, also dasselbe Ergebnis.
 
-Noch ein Beispiel: 70 kg und 170 cm. 1,70 × 1,70 = 2,89. 70 ÷ 2,89 = 24,2.
+Ein weiteres Beispiel: 70 kg und 170 cm. 1,70 × 1,70 = 2,89. 70 ÷ 2,89 = 24,2.
 
-## BMI-Tabelle für Erwachsene
+## BMI Tabelle für Erwachsene
 
-Quelle: Weltgesundheitsorganisation (WHO), "Obesity: preventing and managing the global epidemic", WHO Technical Report Series 894 (2000). Dieselben Grenzwerte gelten in der WHO-Klassifikation des BMI für Erwachsene ab 18 Jahren.
+Quelle: Weltgesundheitsorganisation (WHO), "Obesity: preventing and managing the global epidemic", WHO Technical Report Series 894 (2000). Dieselben Grenzen stehen in der WHO Klassifikation des BMI für Erwachsene ab 18 Jahren.
 
-| BMI (kg/m²) | WHO-Kategorie |
+| BMI (kg/m²) | WHO Kategorie |
 |---|---|
 | unter 18,5 | Untergewicht |
 | 18,5 bis 24,9 | Normalgewicht |
@@ -42,15 +42,15 @@ Quelle: Weltgesundheitsorganisation (WHO), "Obesity: preventing and managing the
 | 35,0 bis 39,9 | Adipositas Grad II |
 | 40,0 und mehr | Adipositas Grad III |
 
-Das gilt es zu beachten:
+Diese Grenzen gelten mit Einschränkungen:
 
-- Die Tabelle gilt für Erwachsene. Für Kinder und Jugendliche gibt es Perzentilkurven, getrennt nach Alter und Geschlecht.
-- Eine WHO-Expertengruppe (veröffentlicht in The Lancet, 2004, "Appropriate body-mass index for Asian populations and its implications for policy and intervention strategies") stellte fest, dass die Gesundheitsrisiken in vielen asiatischen Bevölkerungsgruppen schon bei niedrigeren BMI-Werten steigen. Manche Länder verwenden niedrigere Grenzwerte.
-- Sehr muskulöse Menschen können einen hohen BMI bei wenig Körperfett haben. Auch Schwangerschaft und manche Erkrankungen verändern das Bild.
+- Die Tabelle gilt für Erwachsene. Für Kinder und Jugendliche gibt es Perzentilkurven nach Alter und Geschlecht.
+- Eine WHO Expertengruppe (veröffentlicht in The Lancet, 2004, "Appropriate body-mass index for Asian populations and its implications for policy and intervention strategies") fand, dass bei vielen asiatischen Bevölkerungsgruppen die Gesundheitsrisiken schon bei niedrigerem BMI steigen. Manche Länder nutzen niedrigere Grenzen.
+- Sehr muskulöse Menschen können einen hohen BMI mit wenig Körperfett haben. Auch eine Schwangerschaft und manche Krankheiten verändern das Bild.
 
 ## Gewicht für einen bestimmten BMI
 
-Stelle die Formel um, um das Gewicht für deine Größe zu berechnen:
+Stelle die Formel um, um das Gewicht für deine Größe zu finden:
 
 **Gewicht (kg) = BMI × Größe in m × Größe in m**
 
@@ -62,18 +62,27 @@ Für eine Größe von 1,75 m (3,0625 m²):
 | 25 | 76,6 kg |
 | 30 | 91,9 kg |
 
-## Rechner
+## Ausprobieren
 
 An interactive calculator is on the web page: https://apps.schimpf.es/glp1/de/bmi-calculator-kg-cm-lb-in/
 
-## Der Verlauf zählt mehr als eine einzelne Wägung
+## Gewichtsverlauf im GLP-1 Tagebuch mit 7-Tage-Durchschnitt
 
-Dein Körpergewicht schwankt von Tag zu Tag um ein Kilogramm oder mehr, durch Wasser, Salz, Essen und die Tageszeit. Ein BMI aus einer einzelnen Wägung kann dich in die Irre führen.
+Dein Körpergewicht schwankt von Tag zu Tag um ein Kilogramm oder mehr, durch Wasser, Salz, Essen und die Tageszeit. Ein einzelner BMI aus einer Wägung kann dich in die Irre führen.
 
-Ein 7-Tage-Durchschnitt hilft. Addiere die Gewichte der letzten 7 Tage und teile durch die Zahl der Tage mit einem Messwert. Das glättet die täglichen Schwankungen, und du siehst die Richtung über die Zeit.
+Ein 7-Tage-Durchschnitt hilft. Addiere die Gewichte der letzten 7 Tage und teile die Summe durch die Zahl der Tage mit Messwert. Das glättet die Tagesschwankungen, und du siehst die Richtung über die Zeit.
 
-## Mit GLP Mate verfolgen
+## BMI und Gewicht im GLP-1 Tagebuch festhalten
 
-GLP Mate ist ein privates Tagebuch für Menschen, die GLP-1-Medikamente nehmen, für Android. Gib deine Größe einmal ein, und die App berechnet den BMI aus deinem letzten Gewicht. Sie zeigt außerdem den gleitenden 7-Tage-Durchschnitt, den Gesamtverlust, einen Zielbereich und den Fortschritt zu deinem Ziel. Du kannst zwischen kg, lb und Stone sowie zwischen cm und Zoll wechseln.
+GLP Mate ist ein GLP-1 Tagebuch für Android, für alle, die Semaglutid, Tirzepatid oder Liraglutid nehmen. Gib deine Größe einmal ein, und die App berechnet den BMI aus deinem letzten Gewicht. Sie zeigt auch einen gleitenden 7-Tage-Durchschnitt, den Gesamtverlust, einen Zielbereich und den Fortschritt zum Ziel. Du kannst zwischen kg, lb und Stone sowie zwischen cm und Zoll wechseln.
 
-Die App berechnet nur die Zahl. Sie bewertet sie nicht und gibt keinen medizinischen Rat. Deine Einträge bleiben verschlüsselt auf deinem Handy, und du kannst einen PDF-Bericht für deine Arztpraxis erstellen.
+Neben dem Gewicht enthält die App den Rest deines Tagebuchs:
+
+- Ein wöchentliches Spritzen Tagebuch mit Injektionsstellen Rotation und Erinnerung an die Abnehmspritze
+- Einen Food Noise Tracker, jeden Tag von 0 bis 10 bewertet
+- Ein Nebenwirkungen Tagebuch mit 13 häufigen GLP-1 Nebenwirkungen oder deinen eigenen
+- Einen GLP-1 Tracker für jeden Pen und jedes Vial, ob als Mounjaro Tagebuch oder Wegovy Tagebuch
+
+Die Halbwertszeit hinter dem geschätzten Wirkstoffspiegel steht in der [Halbwertszeit Tabelle für Semaglutid und Tirzepatid](../semaglutide-tirzepatide-half-life-chart/).
+
+Die App berechnet nur die Zahl. Sie gibt kein Urteil und keinen medizinischen Rat. Deine Einträge bleiben verschlüsselt auf deinem Handy, und du kannst einen PDF-Bericht für die Arztpraxis erstellen.

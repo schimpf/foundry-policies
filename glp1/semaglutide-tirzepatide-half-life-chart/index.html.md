@@ -1,9 +1,9 @@
-# Semaglutide, Tirzepatide and Liraglutide Half-Life Chart
+# Semaglutide Tirzepatide Half-Life Chart and Tracker
 
-> Half-life of semaglutide, tirzepatide and liraglutide, with a decay table, the formula and a worked example of how much is left days after a dose.
+> Half-life of semaglutide, tirzepatide and liraglutide with a decay table, formula and worked example. Use it in a GLP-1 diary or shot tracker.
 
 - Web: https://apps.schimpf.es/glp1/semaglutide-tirzepatide-half-life-chart/
-- App: GLP Mate: GLP-1 Shot Tracker, https://apps.schimpf.es/glp1/index.md
+- App: GLP Mate: GLP-1 Diary, https://apps.schimpf.es/glp1/index.md
 This page gives the half-life of three common GLP-1 ingredients, a table of how much remains after a given time, and the formula behind it. A small calculator is included.
 
 This is general information and gives no medical advice. Do not change your dose or schedule because of a number on this page. Follow your prescriber and the leaflet that comes with your medication.
@@ -69,15 +69,17 @@ For tirzepatide, one week is 7 / 5 = 1.4 half-lives. Each week 0.5 ^ 1.4 = 37.9 
 
 An interactive calculator is on the web page: https://apps.schimpf.es/glp1/semaglutide-tirzepatide-half-life-chart/
 
-## What this does not tell you
+## What this does not tell you about side effects or food noise
 
 - It shows the amount relative to the dose and gives no concentration in your blood.
 - It does not predict how you feel, how much weight you lose or when side effects start or stop.
 - Compounded products can differ from branded pens. Ask your pharmacist.
 - The half-life is the same whatever your dose is. A higher dose lasts longer in absolute terms, but the share that remains after a week is the same.
 
-## Track it in GLP Mate
+## Semaglutide tracker and tirzepatide tracker in a GLP-1 diary
 
-GLP Mate is a private diary for GLP-1 medication on Android. You log each dose with time, amount in mg, injection site, pain and lot number. The app adds up your logged doses with the formula above and draws an estimated level per ingredient, shown as a percentage of its own peak. Premium shows this chart. It is clearly marked as an estimate, and it never recommends a dose.
+GLP Mate is a GLP-1 diary for Android. You log each dose with time, amount in mg, injection site, pain and lot number. Injection site rotation follows the order you choose, and the app suggests the next site. A shot reminder tells you when a dose is due, with buttons to log it or snooze.
 
-Your data stays encrypted on your phone. You can also add daily check-ins for food noise and side effects, and share a PDF report with your doctor.
+The app adds up your logged doses with the formula above and draws an estimated level per ingredient, shown as a percentage of its own peak. Premium shows this chart. It is clearly marked as an estimate, and it never recommends a dose.
+
+Your data stays encrypted on your phone. The same diary has a food noise tracker (a daily rating from 0 to 10) and a log for GLP-1 side effects. You can share a PDF report with your doctor. To log your weight and BMI too, see the [BMI calculator and chart](../bmi-calculator-kg-cm-lb-in/).
