@@ -1,21 +1,21 @@
-# Zuckerlösung 1:1 und 2:1 für Bienen: Tabelle und Rechner
+# Zuckerlösung für Bienen 1:1 und 2:1, Tabelle und Rechner
 
-> Zucker und Wasser für Zuckerlösung 1:1 und 2:1 beim Füttern von Bienen: Tabelle, Rechner, Rechenbeispiele und Umrechnung in Liter, kg und fl oz.
+> Zucker und Wasser für Zuckerlösung 1:1 und 2:1 mit Tabelle, Rechenbeispielen und Umrechnung zwischen metrisch und imperial.
 
 - Web: https://apps.schimpf.es/beekeeping-hive-log/de/bee-syrup-ratio-1-1-and-2-1/
-- App: Hive Log: Bienenstock-Logbuch, https://apps.schimpf.es/beekeeping-hive-log/de/index.md
-Futtersirup für Bienen ist Zucker, der in Wasser gelöst wird. Das Verhältnis sagt, wie viel Zucker auf einen Teil Wasser kommt. Diese Seite zeigt die Mengen für 1:1 und 2:1, Rechenbeispiele und die Umrechnung zwischen metrischen und imperialen Einheiten.
+- App: Hive Log: Digitale Stockkarte, https://apps.schimpf.es/beekeeping-hive-log/de/index.md
+Bienensirup (Zuckerlösung) ist Zucker, der in Wasser gelöst wird. Das Verhältnis sagt, wie viel Zucker auf einen Teil Wasser kommt. Diese Seite zeigt die Mengen für Sirup 1:1 und 2:1, Rechenbeispiele und die Umrechnung zwischen metrischen und imperialen Einheiten.
 
 ## Was das Verhältnis bedeutet
 
 Das Verhältnis gilt nach Gewicht. Die erste Zahl ist der Zucker, die zweite das Wasser.
 
-- 1:1 bedeutet 1 Teil Zucker auf 1 Teil Wasser, also 50 % Zucker nach Gewicht.
-- 2:1 bedeutet 2 Teile Zucker auf 1 Teil Wasser, also etwa 66,7 % Zucker nach Gewicht.
+- Sirup 1:1 sind 1 Teil Zucker auf 1 Teil Wasser, also 50 % Zucker nach Gewicht.
+- Sirup 2:1 sind 2 Teile Zucker auf 1 Teil Wasser, also etwa 66,7 % Zucker nach Gewicht.
 
-Wasser wiegt etwa 1 g pro ml, 1 Liter Wasser wiegt also etwa 1 kg. Das Wasser lässt sich deshalb gut mit einem Messbecher abmessen.
+Wasser wiegt etwa 1 g pro ml, also wiegt 1 Liter Wasser etwa 1 kg. Das Wasser lässt sich deshalb gut mit einem Messbecher abmessen.
 
-Viele Imker füttern im Frühjahr die dünnere 1:1-Lösung und im Herbst die dickere 2:1-Lösung. Den passenden Zeitpunkt für deine Region erfährst du aus einem Imkerbuch oder von deinem Imkerverein.
+Viele Imker nehmen im Frühjahr die dünnere Mischung 1:1 und im Herbst die dickere Mischung 2:1. Zeitpunkt und Mengen für deine Region erfährst du in einem Imkerbuch oder bei deinem Imkerverein.
 
 ## Tabelle: Zucker und Wasser nach Gewicht
 
@@ -32,19 +32,19 @@ An interactive calculator is on the web page: https://apps.schimpf.es/beekeeping
 
 ## Rechenbeispiele
 
-### Beispiel 1: 2:1-Lösung aus 5 kg Zucker
+### Beispiel 1: Sirup 2:1 aus 5 kg Zucker
 
-- Wasser = Zucker ÷ 2 = 5 kg ÷ 2 = 2,5 kg, also etwa 2,5 L
+- Wasser = Zucker ÷ 2 = 5 kg ÷ 2 = 2,5 kg, etwa 2,5 L
 - Gesamtmenge nach Gewicht: 5 + 2,5 = 7,5 kg
 
-### Beispiel 2: 1:1-Lösung aus 10 kg Zucker
+### Beispiel 2: Sirup 1:1 aus 3 kg Zucker
 
-- Wasser = gleiches Gewicht = 10 kg, also etwa 10 L
-- Gesamtmenge nach Gewicht: 10 + 10 = 20 kg
+- Wasser = gleiches Gewicht = 3 kg, etwa 3 L
+- Gesamtmenge nach Gewicht: 3 + 3 = 6 kg
 
 ## Umrechnungsfaktoren
 
-Diese Faktoren nutzt Beekeeping Hive Log für Fütterungsmengen.
+Diese Faktoren nutzt Hive Log für Fütterungsmengen. Sie gelten, wenn du in den Einstellungen imperiale Einheiten wählst.
 
 | Einheit | Entspricht |
 |---|---|
@@ -57,31 +57,31 @@ Faustregel: ml ÷ 29,5735 ergibt Flüssigunzen, g ÷ 28,3495 ergibt Unzen.
 
 Beispiel: 2 Liter = 2.000 ml ÷ 29,5735 = 67,6 fl oz.
 
-## Warum wiegen und nicht mit Tassen messen
+## Warum wiegen und nicht mit Bechern messen
 
-Zucker setzt sich von Packung zu Packung unterschiedlich, und eine Tasse Zucker kann sehr verschieden viel enthalten. Wasser lässt sich leicht messen, weil 1 ml etwa 1 g wiegt. Wiege den Zucker und miss das Wasser nach Volumen oder Gewicht. Wer den Zucker nur nach Volumen misst, bekommt ein schwankendes Verhältnis, und die Lösung wird dünner oder dicker als geplant.
+Zucker lagert in jeder Packung anders, und ein Becher Zucker kann sehr unterschiedlich viel enthalten. Wasser lässt sich leicht messen, weil 1 ml etwa 1 g wiegt. Wiege den Zucker und miss das Wasser nach Volumen oder Gewicht. Wenn du den Zucker nur nach Volumen misst, stimmt das Verhältnis nicht mehr, und der Sirup wird dünner oder dicker als geplant.
 
-Dünne Lösung (1:1) besteht etwa zur Hälfte aus Zucker. Dicke Lösung (2:1) besteht etwa zu zwei Dritteln aus Zucker. Sie rührt sich schwerer und löst sich langsamer. Warmes Wasser hilft bei 2:1.
+Dünner Sirup (1:1) besteht etwa zur Hälfte aus Zucker. Dicker Sirup (2:1) besteht zu etwa zwei Dritteln aus Zucker, deshalb rührt er sich schwerer und löst sich langsamer. Warmes Wasser hilft bei 2:1.
 
 ## Tipps zum Anrühren
 
-1. Nimm normalen weißen Haushaltszucker. Verwende keinen braunen Zucker und keine Süßstoffe.
-2. Erwärme das Wasser, aber lass es nicht kochen, und rühre, bis die Lösung klar ist.
-3. Lass sie abkühlen, bevor sie in den Futtertrog oder die Futtertasche kommt.
-4. Wiege den Zucker. Tassenmaße unterscheiden sich von Person zu Person und von Zuckersorte zu Zuckersorte.
+1. Nimm weißen Haushaltszucker. Verwende keinen braunen Zucker und keine Süßstoffe.
+2. Erwärme das Wasser (nicht kochen) und rühre, bis die Lösung klar ist.
+3. Lass den Sirup abkühlen, bevor er in den Futtertrog kommt.
+4. Wiege den Zucker. Becher fassen je nach Person und Zuckersorte unterschiedlich viel.
 
-## Fütterungen eintragen
+## Fütterung im Stockkarten-Protokoll festhalten
 
-Beekeeping Hive Log, bei Google Play als "Hive Log: Bienenstock-Logbuch", hat für jedes Volk ein Fütterungsprotokoll:
+Beekeeping Hive Log, bei Google Play als "Hive Log: Digitale Stockkarte", ist eine digitale Stockkarte und ein Imker Logbuch mit einem Fütterungsprotokoll für jedes Volk:
 
 - Wähle die Art: Sirup 1:1, Sirup 2:1, Futterteig oder Pollenteig.
-- Gib die Menge ein. Sirup ist flüssig und wird in Litern oder Flüssigunzen erfasst. Futterteig und Pollenteig sind fest und werden in Kilogramm oder Unzen erfasst.
+- Gib die Menge ein. Sirup ist flüssig und nutzt Liter oder Flüssigunzen. Futterteig und Pollenteig sind fest und nutzen Kilogramm oder Unzen.
 - Die App speichert jede Menge in ml oder g und rechnet für die Anzeige in dein gewähltes Einheitensystem um, mit einer Nachkommastelle.
-- Fütterungen erscheinen in der Zeitleiste des Volkes neben Durchsichten und Behandlungen.
-- Die Daten bleiben auf deinem Gerät. Es gibt kein Konto.
+- Fütterungen erscheinen auf der Zeitleiste des Volkes neben Durchsichten, Varroa-Zählungen und Behandlungen, so zeigt die Stockkarte die ganze Geschichte eines Volkes.
+- Die Daten bleiben auf deinem Handy. Ein Konto gibt es nicht.
 
-Du kannst in den Einstellungen jederzeit zwischen metrisch und imperial wechseln. Die gespeicherten Mengen ändern sich dabei nicht.
+In den Einstellungen wechselst du jederzeit zwischen metrisch und imperial. Die gespeicherten Mengen ändern sich nicht.
 
 ## Hinweis
 
-Die Mengen auf dieser Seite gelten nur für das Anrühren von Zucker und Wasser. Zeitpunkt und Menge der Fütterung hängen von Klima, Volk und dem Rat vor Ort ab.
+Die Mengen auf dieser Seite gelten nur für das Mischen von Zucker und Wasser. Zeitpunkt und Menge der Fütterung hängen von Klima, Volk und dem Rat vor Ort ab.

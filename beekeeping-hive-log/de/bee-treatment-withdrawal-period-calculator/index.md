@@ -1,10 +1,10 @@
-# Wartezeit Bienen Behandlung: Rechner für das Enddatum
+# Wartezeit Bienen berechnen, Rechner für Varroa-Behandlung
 
-> Berechne, wann die Wartezeit nach einer Behandlung deiner Bienen endet. Mit Formel, drei Rechenbeispielen, Tabelle und Rechner für das Enddatum.
+> Rechner für die Wartezeit nach einer Varroa-Behandlung mit Formel fürs Enddatum, drei Beispielen, Tabelle und Ablauf fürs Behandlungsprotokoll.
 
 - Web: https://apps.schimpf.es/beekeeping-hive-log/de/bee-treatment-withdrawal-period-calculator/
-- App: Hive Log: Bienenstock-Logbuch, https://apps.schimpf.es/beekeeping-hive-log/de/index.md
-Die Wartezeit ist die Zeit, die du nach einer Behandlung abwarten musst, bevor du Honig aus diesem Volk verwenden darfst. Diese Seite zeigt, wie du das Enddatum berechnest, mit Beispielen und einem kleinen Rechner.
+- App: Hive Log: Digitale Stockkarte, https://apps.schimpf.es/beekeeping-hive-log/de/index.md
+Die Wartezeit ist die Zeit, die du nach einer Behandlung abwarten musst, bevor du Honig aus diesem Volk verwenden darfst. Diese Seite zeigt, wie du das Enddatum ausrechnest, mit Beispielen und einem kleinen Rechner, und wie du es in einem Behandlungsprotokoll für Varroa festhältst.
 
 ## So berechnest du das Enddatum
 
@@ -14,7 +14,7 @@ Enddatum = Behandlungsdatum + Tage der Wartezeit
 
 Beekeeping Hive Log nutzt genau diese Regel. Bei 0 Tagen hat die Behandlung keine Wartezeit, und es wird kein Enddatum angezeigt.
 
-Die Anzahl der Tage steht in der Packungsbeilage des Präparats oder kommt von deiner zuständigen Behörde. Verschiedene Präparate und Länder nennen unterschiedliche Zahlen, und manche Präparate haben keine Wartezeit. Lies immer die Angaben zu dem Präparat, das du tatsächlich eingesetzt hast.
+Die Zahl der Tage steht auf dem Beipackzettel des Mittels oder kommt von deiner nationalen Behörde. Mittel und Länder nennen unterschiedliche Zahlen, und manche Mittel haben keine Wartezeit. Lies immer den Beipackzettel des Mittels, das du verwendet hast.
 
 ## Rechner
 
@@ -30,22 +30,22 @@ An interactive calculator is on the web page: https://apps.schimpf.es/beekeeping
 
 Bis zum 24. Juni gilt der Honig aus diesem Volk als nicht verwendbar.
 
-### Beispiel 2: Über das Monatsende hinaus
+### Beispiel 2: Wechsel über das Monatsende
 
 - Behandlungsdatum: 25. August
 - Wartezeit: 21 Tage
 - Der August hat 31 Tage, also 25. August + 6 Tage = 31. August
 - 21 − 6 = 15 Tage bleiben, das Enddatum ist also der 15. September
 
-### Beispiel 3: Keine Wartezeit
+### Beispiel 3: keine Wartezeit
 
 - Behandlungsdatum: 3. Oktober
 - Wartezeit: 0 Tage
-- Es gibt kein Enddatum. Die Behandlung schränkt die Honigverwendung nicht ein.
+- Kein Enddatum. Die Behandlung schränkt die Honignutzung nicht ein.
 
 ## Kurztabelle: Enddaten für übliche Längen
 
-Die Tabelle geht von einem Behandlungsdatum am 1. Juli aus.
+Die Tabelle geht vom Behandlungsdatum 1. Juli aus.
 
 | Tage der Wartezeit | Enddatum |
 |---|---|
@@ -56,39 +56,40 @@ Die Tabelle geht von einem Behandlungsdatum am 1. Juli aus.
 | 42 | 12. August |
 | 60 | 30. August |
 
-## Zwei typische Fehler
+## Zwei Fehler, die oft passieren
 
-1. Den Behandlungstag als Tag 1 zählen. Die Regel oben beginnt am Tag nach der Behandlung zu zählen. Zählt deine Packungsbeilage anders, richte dich nach ihr und addiere im Zweifel einen Tag.
-2. Mehrere Behandlungen an einem Volk. Das Volk ist bis zum spätesten Enddatum in der Wartezeit. Eine ältere Behandlung, die früher endet, hebt die Wartezeit nicht auf.
+1. Den Behandlungstag als Tag 1 zählen. Die Regel oben beginnt am Tag nach der Behandlung zu zählen. Wenn dein Beipackzettel anders zählt, halte dich daran und addiere im Zweifel einen Tag.
+2. Mehrere Behandlungen an einem Volk. Das Volk ist bis zum spätesten Enddatum in der Wartezeit. Eine ältere Behandlung, die früher endet, hebt sie nicht auf.
 
 ## Warum das Enddatum wichtig ist
 
-Honig, der während einer Wartezeit geerntet wird, kann Rückstände des Präparats enthalten. Wer Honig verkauft oder verschenkt, muss meist nachweisen, wann jedes Volk behandelt wurde und wann es wieder frei war. Eine schriftliche Aufzeichnung mit Daten beantwortet diese Frage in Sekunden. Sie hilft auch bei der Planung: Du siehst, welche Völker frei sind, bevor du Honigräume aufsetzt oder Honig erntest.
+Honig, der während der Wartezeit entnommen wird, kann Rückstände des Mittels enthalten. Imker, die Honig verkaufen oder verschenken, müssen meist nachweisen, wann jedes Volk behandelt wurde und ab wann es wieder frei war. Ein schriftlicher Eintrag mit Datum beantwortet diese Frage in Sekunden. Er hilft auch bei der Planung, weil du siehst, welche Völker frei sind, bevor du Honigräume aufsetzt oder Honig erntest.
 
-## Eine einfache Routine
+## Ein einfacher Ablauf fürs Behandlungsprotokoll
 
-1. Notiere Präparat und Datum, sobald du behandelst.
-2. Übertrage die Tage der Wartezeit aus der Packungsbeilage in denselben Eintrag.
-3. Notiere das Enddatum oder lass es die App berechnen.
+1. Schreibe den Namen des Mittels und das Datum auf, sobald du behandelst.
+2. Übernimm die Tage der Wartezeit vom Beipackzettel in denselben Eintrag.
+3. Notiere das Enddatum oder lass es die App ausrechnen.
 4. Lege eine Erinnerung für das Enddatum an, damit du weißt, wann das Volk frei ist.
 5. Prüfe das Datum vor der Ernte noch einmal.
 
-## Warnen, nie blockieren
+## Warnen, nie sperren
 
-Ein Enddatum der Wartezeit ist ein Hinweis. Vielleicht musst du eine verspätete Behandlung nachtragen oder ein Datum korrigieren. Die App warnt dich deshalb, solange die Wartezeit läuft, und lässt dich trotzdem speichern.
+Das Datum der Wartezeit ist eine Warnung. Vielleicht musst du eine späte Behandlung nachtragen oder ein Datum korrigieren. Deshalb warnt dich die App, solange die Wartezeit läuft, und lässt dich trotzdem speichern.
 
-## In der App festhalten
+## Stockkarte und Behandlungsprotokoll in der App
 
-Beekeeping Hive Log, bei Google Play als "Hive Log: Bienenstock-Logbuch", macht das für jedes Volk:
+Beekeeping Hive Log, bei Google Play als "Hive Log: Digitale Stockkarte", ist eine digitale Stockkarte und ein Imker Logbuch. Für die Wartezeit der Behandlung macht die App für jedes Volk Folgendes:
 
-- Du erfasst eine Behandlung mit Präparat, Datum und Tagen der Wartezeit.
-- Das Volk zeigt den Status "in der Wartezeit" bis zum Enddatum. Braucht das Volk außerdem Aufmerksamkeit, zum Beispiel wegen einer überfälligen Erinnerung, hat dieser Status Vorrang.
-- Die App kann eine Erinnerung zum Enddatum anbieten, solange dieses Datum noch in der Zukunft liegt.
-- Sie warnt, hindert dich aber nie am Speichern.
-- Alles bleibt auf deinem Gerät. Es gibt kein Konto.
+- Du trägst eine Behandlung mit Mittel, Datum und Tagen der Wartezeit ein.
+- Du kannst bei einer Völkerdurchsicht eine Varroa-Zählung (Milben in 24 Stunden) eintragen. Die App zeigt die Zählungen als Varroa-Diagramm mit einer gestrichelten Linie bei 3 Milben pro Tag. Die Linie ist nur ein Anhaltspunkt.
+- Das Volk zeigt bis zum Enddatum den Status Wartezeit. Braucht das Volk zusätzlich Aufmerksamkeit, zum Beispiel wegen einer überfälligen Erinnerung, hat dieser Status Vorrang.
+- Die App kann eine Erinnerung für den Tag des Enddatums vorschlagen, solange das Datum noch in der Zukunft liegt.
+- Sie warnt dich, hindert dich aber nie am Speichern.
+- Alles bleibt auf deinem Handy. Ein Konto gibt es nicht.
 
 Die Datumsregel in der App ist dieselbe wie im Rechner oben, die Daten stimmen also überein.
 
 ## Wichtiger Hinweis
 
-Diese Seite erklärt nur die Datumsrechnung. Sie ist keine Behandlungsempfehlung. Beachte die örtlichen Vorschriften und die Packungsbeilage für Behandlungen und Wartezeiten, und frage im Zweifel deinen Tierarzt oder das Veterinäramt.
+Diese Seite erklärt nur die Datumsrechnung. Sie ist keine Behandlungsempfehlung. Halte dich bei Behandlung und Wartezeit an die örtlichen Vorschriften und den Beipackzettel, und frage den Bienensachverständigen oder deinen Tierarzt, wenn du unsicher bist.

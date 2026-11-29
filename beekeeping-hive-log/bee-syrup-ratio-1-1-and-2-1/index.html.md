@@ -3,7 +3,7 @@
 > Sugar and water amounts for 1:1 and 2:1 bee syrup, with a chart, worked examples and metric to imperial conversions.
 
 - Web: https://apps.schimpf.es/beekeeping-hive-log/bee-syrup-ratio-1-1-and-2-1/
-- App: Hive Log: Beekeeping Journal, https://apps.schimpf.es/beekeeping-hive-log/index.md
+- App: Hive Log: Hive Inspection Log, https://apps.schimpf.es/beekeeping-hive-log/index.md
 Bee syrup is sugar dissolved in water. The ratio tells you how much sugar to use for each part of water. This page gives the amounts for 1:1 and 2:1 syrup, worked examples, and the metric and imperial conversions.
 
 ## What the ratio means
@@ -67,18 +67,18 @@ Thin syrup (1:1) is about half sugar. Thick syrup (2:1) is about two thirds suga
 ## Mixing tips
 
 1. Use plain white sugar. Do not use brown sugar or sweeteners.
-2. Warm the water, not boiling hot, and stir until clear.
+2. Warm the water (do not boil it) and stir until clear.
 3. Let it cool before it goes in the feeder.
 4. Weigh the sugar. Cup measures vary between people and sugar types.
 
-## Logging feedings
+## Logging feedings in your hive log
 
-Beekeeping Hive Log, on Google Play as "Hive Log: Beekeeping Journal", has a feeding log for each hive:
+Beekeeping Hive Log, on Google Play as "Hive Log: Hive Inspection Log", is a hive inspection log and beekeeping logbook with a feeding log for each hive:
 
 - Pick the type: syrup 1:1, syrup 2:1, fondant or pollen patty.
 - Enter the amount. Syrups are liquids, so they use liters or fluid ounces. Fondant and pollen patty are solids, so they use kilograms or ounces.
 - The app stores every amount in ml or g, and converts to your chosen unit system for display, with one decimal.
-- Feedings appear on the hive timeline next to inspections and treatments.
+- Feedings appear on the hive timeline next to inspections, varroa counts and treatments, so the bee hive tracker shows the whole history of a hive.
 - Data stays on your device. There is no account.
 
 Switch between metric and imperial in Settings at any time. Stored amounts do not change.

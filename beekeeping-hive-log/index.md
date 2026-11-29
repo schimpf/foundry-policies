@@ -1,100 +1,113 @@
-# Hive Log: Beekeeping Journal
+# Hive Log: Hive Inspection Log
 
-> Log hive inspections, treatments and feedings, track varroa, set reminders.
+> Hive inspection log, varroa tracker and beekeeping logbook for every hive
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/beekeeping-hive-log/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.beekeepinghivelog&hl=en
 - Privacy policy: https://apps.schimpf.es/beekeeping-hive-log/privacy/
-- Productivity
+- Lifestyle
 - Contact: apps@schimpf.es
 - DE: https://apps.schimpf.es/beekeeping-hive-log/de/index.md
 - ES: https://apps.schimpf.es/beekeeping-hive-log/es/index.md
 
 ## About
 
-Beekeeping Hive Log is a simple inspection log for backyard beekeepers. It works without an account and keeps all your data on your device.
+Hive Log is a hive inspection log and bee hive tracker for backyard beekeepers with 1 to 10 hives. You record each inspection in a few taps, keep a varroa treatment log and see the history of every hive in one timeline.
+
+The big buttons work with gloves on. Your records stay on your phone, and the app needs no account.
 
 ## Features
 
-### Fast inspections, even with gloves
+### Fast hive inspection log
 
-- Large buttons for queen seen, eggs, brood pattern and temperament
-- Optional varroa count with a minus and plus stepper
-- Answers from the last inspection are filled in, so a routine check takes a few taps
+- Big buttons for queen seen, eggs, brood pattern (solid, spotty, poor) and temperament (calm, nervous, angry)
+- Add a varroa count (mites in 24 hours) with a plus and minus stepper
+- The answers from your last inspection are filled in, so a routine check takes a few taps
+- Add notes, or change the date to log a hive inspection afterwards
 
-### Everything per hive
+### Varroa count and trend chart
 
-- One timeline per hive with inspections, treatments and feedings
-- Varroa trend chart with a guideline line at 3 mites per day, plus a text summary and a table view
-- Hive status at a glance: OK, needs attention, or in a withdrawal period
-- Archive hives you no longer keep without losing their history
+- Every varroa count appears in a line chart for that hive, with a dashed guideline at 3 mites per day
+- A text summary such as "Latest 7, up from 3" and a table view show the same numbers
+- Use it as a varroa tracker across the season
+- The guideline is a display hint only. Follow local rules and the product label.
 
-### Treatments and feeding
+### Varroa treatment log with withdrawal period
 
-- Log treatments with a withdrawal period. The app shows a warning until it ends and can remind you on the end date. It never blocks you.
-- Log feedings: syrup 1:1, syrup 2:1, fondant or pollen patty
-- Metric or imperial units
+- Log the product, the date and the withdrawal period in days
+- The hive shows its withdrawal end date until the period is over
+- A warning appears when you save, and the app never blocks you
+- Add a reminder for the end date with one tap
 
-### Reminders
+### Feeding log
 
-- One-off reminders or repeats every N days
-- Notifications at a time you choose, 08:00 by default
-- Home screen widget with your next reminders and the hives that need attention
+- Syrup 1:1, syrup 2:1, fondant and pollen patty
+- Amounts in litres and kilograms, or in fluid ounces and ounces
 
-### Your data stays on your device
+### Hive reminders
 
-- The app has no internet permission and sends nothing anywhere
-- No account, no analytics
-- Backup and restore to a file you pick. The backup is plain JSON and not encrypted, so keep it somewhere private.
+- Set one-off hive reminders, or repeat them every 1 to 365 days
+- Notifications come from your phone at a time you choose, 08:00 by default
+- The home screen widget lists your next 3 reminders and the number of hives that need attention
 
-### For every screen
+### Beekeeping logbook backup and export
 
-- Phones and tablets, with a list and detail view side by side on larger screens
+- Save a backup of your beekeeping logbook to a file in a place you pick, and restore it later
+- The backup is plain JSON and not encrypted, so keep it somewhere private
+- Restoring replaces all data on the phone
+
+### Hive limit and pro
+
+- Without Pro: up to 3 active hives, all logging, reminders, the widget and backup. Archived hives do not count toward the 3.
+- Pro adds unlimited hives and CSV and PDF export.
+
+### Private and easy to read
+
+- No account, no internet permission, no analytics
 - Light and dark theme follow your system setting
-- Screen reader labels, large touch targets and high-contrast support
-
-### Free and pro
-
-Included without purchase: up to 3 active hives, all logging, reminders, the widget and backup. Archived hives do not count towards the 3. Pro is a single purchase through Google Play, not a subscription. It unlocks unlimited hives and CSV and PDF export that you can share with a vet or inspector.
-
-The varroa guideline line is a display hint, not treatment advice. Follow local regulations and product labels for treatments and withdrawal periods.
+- Large touch targets, screen reader labels and high contrast support
+- On tablets, the hive list and the hive detail sit side by side
 
 ## Screenshots
 
-- [New hive](https://apps.schimpf.es/beekeeping-hive-log/screen-1.png)
-- [Inspection log](https://apps.schimpf.es/beekeeping-hive-log/screen-2.png)
-- [Hive list](https://apps.schimpf.es/beekeeping-hive-log/screen-3.png)
-- [Reminders](https://apps.schimpf.es/beekeeping-hive-log/screen-4.png)
-- [Settings](https://apps.schimpf.es/beekeeping-hive-log/screen-5.png)
+- [hive-detail](https://apps.schimpf.es/beekeeping-hive-log/screen-1.png)
+- [hive-list](https://apps.schimpf.es/beekeeping-hive-log/screen-2.png)
+- [add-treatment](https://apps.schimpf.es/beekeeping-hive-log/screen-3.png)
+- [reminders](https://apps.schimpf.es/beekeeping-hive-log/screen-4.png)
+- [inspection-form](https://apps.schimpf.es/beekeeping-hive-log/screen-5.png)
+- [settings](https://apps.schimpf.es/beekeeping-hive-log/screen-6.png)
+
+## Calculators
+
+- [How many fluid ounces is 2 liters of bee syrup?](https://apps.schimpf.es/beekeeping-hive-log/feeding-amount-converter-liters-to-fluid-ounces/index.md): Bee Feeding Converter: Liters to Fluid Ounces
+- [Is my hive due for an inspection?](https://apps.schimpf.es/beekeeping-hive-log/hive-inspection-interval-calculator/index.md): Hive Inspection Interval Calculator
+- [Can I harvest honey after several varroa treatments?](https://apps.schimpf.es/beekeeping-hive-log/honey-harvest-after-treatment-calculator/index.md): Honey Harvest After Treatment Calculator
+- [Is my varroa count above 3 mites per day?](https://apps.schimpf.es/beekeeping-hive-log/varroa-mites-per-day-calculator/index.md): Varroa Mites Per Day Calculator for Your Hive
 
 ## Guides
 
 - [Bee Syrup Ratio 1:1 and 2:1 Chart and Converter](https://apps.schimpf.es/beekeeping-hive-log/bee-syrup-ratio-1-1-and-2-1/index.md): Sugar and water amounts for 1:1 and 2:1 bee syrup, with a chart, worked examples and metric to imperial conversions.
-- [Bee Treatment Withdrawal Period Calculator](https://apps.schimpf.es/beekeeping-hive-log/bee-treatment-withdrawal-period-calculator/index.md): Work out when a hive treatment withdrawal period ends. Formula, three worked examples, a quick table and a calculator.
+- [Varroa Treatment Withdrawal Period Calculator](https://apps.schimpf.es/beekeeping-hive-log/bee-treatment-withdrawal-period-calculator/index.md): Treatment withdrawal period calculator for bees: end date formula, three worked examples, a table and a varroa treatment log routine.
 
 ## Questions and answers
 
-### What does the app do?
+### What does Hive Log do?
 
-It logs inspections, treatments and feedings for each hive on one timeline, and charts varroa counts. It also sets one-off or repeating reminders and has a home screen widget.
+Hive Log is a hive inspection log. You record queen seen, eggs, brood pattern, temperament, an optional varroa count and notes, and you log varroa treatments with a withdrawal period and feedings. Each hive gets a timeline and a varroa chart, and you can set reminders and add a home screen widget.
 
-### What does it not do?
+### Does it tell me when and how to treat my bees?
 
-It has no accounts, cloud sync, photos, harvest logging or multiple apiaries. It does not give treatment advice, and the varroa line at 3 mites per day is only a display hint.
+No. It records what you did and warns you while a withdrawal period is running, but it never blocks you from saving. The dashed line at 3 mites per day in the varroa chart is a display hint only, so follow local rules and the product label.
 
-### Where is my data stored?
+### Where is my data stored, and do I need an account?
 
-Only on your device. The app has no internet permission, no account and no analytics. Backup and restore use a plain JSON file you pick, which is not encrypted, so keep it somewhere private.
+Your records stay on your phone. There is no account, no internet permission and no analytics. You can save a backup to a file and restore it later, but the file is plain JSON and not encrypted, so keep it somewhere private.
 
 ### What is free and what needs a purchase?
 
-Up to 3 active hives, all logging, reminders, the widget and backup are free, and archived hives do not count. Pro is a single purchase through Google Play, not a subscription, and adds unlimited hives and CSV and PDF export.
+Up to 3 active hives, all logging, reminders, the widget and backup are free. Archived hives do not count toward the 3. A one-time Pro purchase removes the hive limit and adds CSV and PDF export.
 
-### Does it block me during a withdrawal period?
+### Which Android versions does it run on?
 
-No. It shows a warning until the withdrawal ends and can offer a reminder for the end date, but you can always save.
-
-### Which Android versions are supported?
-
-Android 8.0 (API 26) and newer, on phones and tablets.
+Hive Log runs on Android 8.0 and newer. On tablets, the hive list and the hive detail sit side by side.

@@ -1,10 +1,10 @@
-# Calculadora del periodo de espera de tratamientos apícolas
+# Calculadora de periodo de espera de tratamiento en abejas
 
-> Calcula cuándo termina el periodo de espera tras tratar una colmena. Con fórmula, tres ejemplos resueltos, tabla y calculadora de la fecha final.
+> Calcula la fecha final del periodo de espera tras un tratamiento de varroa, con fórmula, tres ejemplos, tabla y rutina de registro de tratamientos.
 
 - Web: https://apps.schimpf.es/beekeeping-hive-log/es/bee-treatment-withdrawal-period-calculator/
-- App: Hive Log: Diario apícola, https://apps.schimpf.es/beekeeping-hive-log/es/index.md
-El periodo de espera es el tiempo que debes esperar después de un tratamiento antes de poder usar la miel de esa colmena. Esta página muestra cómo calcular la fecha final, con ejemplos y una calculadora sencilla.
+- App: Hive Log: Diario de Colmenas, https://apps.schimpf.es/beekeeping-hive-log/es/index.md
+El periodo de espera es el tiempo que debes esperar después de un tratamiento antes de poder usar la miel de esa colmena. Esta página muestra cómo calcular la fecha final, con ejemplos y una calculadora pequeña, y cómo anotarla en un registro de tratamientos de varroa.
 
 ## Cómo calcular la fecha final
 
@@ -14,7 +14,7 @@ Fecha final = fecha del tratamiento + días de espera
 
 Beekeeping Hive Log usa exactamente esta regla. Si la espera es de 0 días, el tratamiento no tiene periodo de espera y no se muestra fecha final.
 
-El número de días lo indica el prospecto o la etiqueta del producto, o la autoridad de tu país. Cada producto y cada país dan cifras distintas, y algunos productos no tienen ninguna. Lee siempre la etiqueta del producto que has usado.
+El número de días figura en la etiqueta del producto o lo fija tu autoridad nacional. Cada producto y cada país dan números distintos, y algunos productos no tienen ninguno. Lee siempre la etiqueta del producto que usaste.
 
 ## Calculadora
 
@@ -30,12 +30,12 @@ An interactive calculator is on the web page: https://apps.schimpf.es/beekeeping
 
 Hasta el 24 de junio, considera que la miel de esa colmena no se puede usar.
 
-### Ejemplo 2: cruzar el fin de mes
+### Ejemplo 2: cambio de mes
 
 - Fecha del tratamiento: 25 de agosto
 - Espera: 21 días
 - Agosto tiene 31 días, así que 25 de agosto + 6 días = 31 de agosto
-- 21 − 6 = 15 días restantes, por lo que la fecha final es el 15 de septiembre
+- 21 − 6 = 15 días restantes, así que la fecha final es el 15 de septiembre
 
 ### Ejemplo 3: sin espera
 
@@ -45,7 +45,7 @@ Hasta el 24 de junio, considera que la miel de esa colmena no se puede usar.
 
 ## Tabla rápida: fechas finales para duraciones habituales
 
-La tabla parte de un tratamiento el 1 de julio.
+La tabla parte de una fecha de tratamiento del 1 de julio.
 
 | Días de espera | Fecha final |
 |---|---|
@@ -58,37 +58,38 @@ La tabla parte de un tratamiento el 1 de julio.
 
 ## Dos errores frecuentes
 
-1. Contar el día del tratamiento como día 1. La regla de arriba empieza a contar el día siguiente al tratamiento. Si tu etiqueta cuenta de otra forma, sigue la etiqueta y suma un día en caso de duda.
-2. Varios tratamientos en una misma colmena. La colmena está en periodo de espera hasta la fecha final más tardía. Un tratamiento anterior que termina antes no lo da por terminado.
+1. Contar el día del tratamiento como día 1. La regla de arriba empieza a contar el día siguiente al tratamiento. Si tu etiqueta cuenta de otra forma, sigue la etiqueta y suma un día si tienes dudas.
+2. Varios tratamientos en una colmena. La colmena está en periodo de espera hasta la fecha final más tardía. Un tratamiento anterior que termina antes no lo anula.
 
 ## Por qué importa la fecha final
 
-La miel recogida durante un periodo de espera puede contener residuos del producto. Quien vende o regala miel suele tener que demostrar cuándo se trató cada colmena y cuándo quedó libre. Un registro escrito con fechas responde a eso en segundos, y también ayuda a planificar: ves qué colmenas están libres antes de poner alzas o retirar miel.
+La miel que se extrae durante el periodo de espera puede contener residuos del producto. Los apicultores que venden o regalan miel suelen tener que demostrar cuándo se trató cada colmena y desde cuándo estuvo libre. Un registro escrito con fechas responde a esa pregunta en segundos, y además ayuda a planificar, porque ves qué colmenas están libres antes de poner alzas o retirar miel.
 
-## Una rutina sencilla
+## Una rutina sencilla de registro de tratamientos
 
 1. Anota el nombre del producto y la fecha en cuanto trates.
-2. Copia los días de espera de la etiqueta en el mismo registro.
-3. Anota la fecha final o deja que la app la calcule.
-4. Crea un recordatorio para la fecha final y sabrás cuándo queda libre la colmena.
+2. Copia los días de espera de la etiqueta en la misma entrada.
+3. Apunta la fecha final o deja que la app la calcule.
+4. Crea un recordatorio para la fecha final y sabrás cuándo la colmena está libre.
 5. Vuelve a comprobar la fecha antes de cosechar.
 
 ## Avisar, nunca bloquear
 
-Una fecha de espera es un aviso. Puede que tengas que registrar un tratamiento tardío o corregir una fecha, así que la app te avisa mientras el periodo está en marcha y aun así te deja guardar.
+La fecha de espera es un aviso. Puede que necesites anotar un tratamiento tardío o corregir una fecha, así que la app te avisa mientras el periodo está en curso y aun así te deja guardar.
 
-## Llevar el control en la app
+## Diario de colmenas y registro de tratamientos en la app
 
-Beekeeping Hive Log, en Google Play como "Hive Log: Diario apícola", hace esto para cada colmena:
+Beekeeping Hive Log, en Google Play como "Hive Log: Diario de Colmenas", es un diario de colmenas y cuaderno del apicultor. Para el periodo de espera de un tratamiento hace esto con cada colmena:
 
-- Registras un tratamiento con el producto, la fecha y los días de espera.
-- La colmena muestra el estado "en periodo de espera" hasta la fecha final. Si la colmena además necesita atención, por ejemplo por un recordatorio vencido, ese estado tiene prioridad.
-- La app puede ofrecer un recordatorio en la fecha final, siempre que esa fecha todavía esté por llegar.
+- Anotas un tratamiento con el producto, la fecha y los días de espera.
+- Puedes añadir un conteo de varroa (ácaros en 24 horas) a una revisión de colmenas. La app muestra los conteos en un gráfico de varroa con una línea discontinua en 3 ácaros por día. La línea es solo una referencia.
+- La colmena muestra el estado de espera hasta la fecha final. Si la colmena además necesita atención, por ejemplo por un recordatorio vencido, ese estado tiene prioridad.
+- La app puede ofrecer un recordatorio para la fecha final, siempre que esa fecha aún no haya llegado.
 - Te avisa, pero nunca te impide guardar.
-- Todo se guarda en tu dispositivo. No hay cuenta.
+- Todo se guarda en tu móvil. No hay cuenta.
 
 La regla de fechas de la app es la misma que la de la calculadora de arriba, así que las fechas coinciden.
 
 ## Nota importante
 
-Esta página solo explica el cálculo de fechas. No es un consejo de tratamiento. Sigue la normativa local y la etiqueta del producto para los tratamientos y los periodos de espera, y consulta a tu veterinario si tienes dudas.
+Esta página explica solo el cálculo de fechas. No es un consejo de tratamiento. Sigue la normativa local y la etiqueta del producto para los tratamientos y los periodos de espera, y consulta a tu veterinario o a tu asociación de apicultores si tienes dudas.
