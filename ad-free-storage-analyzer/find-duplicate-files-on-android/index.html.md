@@ -1,16 +1,16 @@
-# How to Find Duplicate Files on Android
+# Find Duplicate Files on Android: Storage Analyzer
 
-> How to find exact duplicate files on an Android phone, how checksums prove two files are the same, and which copy to keep when you delete.
+> Find duplicate files on Android with a storage analyzer. See how SHA-256 checksums prove two files match, a worked example and which copy to keep.
 
 - Web: https://apps.schimpf.es/ad-free-storage-analyzer/find-duplicate-files-on-android/
-- App: Storage Analyzer: Big Files, https://apps.schimpf.es/ad-free-storage-analyzer/index.md
-Duplicate files quietly fill a phone. The same video is saved twice, a download is repeated, or a photo is copied into two folders. This page shows how to find exact duplicates, how to be sure they are real copies, and how to delete them without losing anything.
+- App: Storage Analyzer: Large Files, https://apps.schimpf.es/ad-free-storage-analyzer/index.md
+Duplicate files quietly fill a phone. The same video is saved twice, a download is repeated, or a photo is copied into two folders. If you wonder what is taking up space on your phone, duplicates are one answer. This page shows how to find duplicate files, how to be sure they are exact copies, and how to delete them without losing anything. For files you have not touched in months, see [find old files on Android](../find-old-files-on-android/).
 
 ## What counts as a duplicate
 
 An exact duplicate has the same content, byte for byte. It can have a different name, a different folder, or a different date. Two photos that only look alike are not exact duplicates, because their bytes differ.
 
-Matching by name is unreliable. Two files named `IMG_0042.jpg` can be different photos, and one video saved as `clip.mp4` and `clip (1).mp4` is the same file under two names. Content is what counts.
+Matching by name is unreliable. Two files named `IMG_0042.jpg` can be different photos, and one video saved as `clip.mp4` and `clip (1).mp4` is the same file under two names.
 
 ## Step by step: find duplicates by hand
 
@@ -57,9 +57,9 @@ Keep the newest copy. It is the one you most likely edited or moved on purpose, 
 
 Always keep at least one copy of each group. If you delete all of them, the file is gone.
 
-## Find duplicates with Storage Analyzer
+## Find duplicate files with Storage Analyzer
 
-Storage Analyzer finds exact duplicates after you tap Scan. It follows the two steps above:
+Storage Analyzer is a storage space analyzer that also lists your largest files, sorted by size, and finds exact duplicates after you tap Scan. It follows the two steps above:
 
 - Only files of 1 MB (1,000,000 bytes) or more are checked. Small files add little space.
 - Files with the same size are compared with SHA-256 over the full file. Only true copies are shown.
@@ -68,7 +68,7 @@ Storage Analyzer finds exact duplicates after you tap Scan. It follows the two s
 - At least one copy is always kept.
 - A file the app cannot read is left out of the results. It is not counted as a copy.
 
-Deleted files move to the app's Trash. You can undo right after deleting, or restore them from Trash for 7 days. After that they are deleted for good. Files are moved on the same storage volume, not copied, so it is fast even for large videos. Uninstalling the app empties its Trash, so restore anything you want first.
+Deleted files move to the app's Trash. You can undo right after deleting, or restore them from Trash for 7 days. After that they are deleted for good. Files are moved on the same storage volume without copying, so it is fast even for large videos. Uninstalling the app empties its Trash, so restore anything you want first.
 
 The app finds exact duplicates only. Similar photos are not matched.
 

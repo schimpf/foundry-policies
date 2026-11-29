@@ -1,10 +1,10 @@
-# How to Find Old Unused Files on Android
+# Find Old Files on Android: What Is Taking Up Space
 
-> Find files you have not changed for more than 90 days: old downloads, screenshots, WhatsApp media and APK installers. See the rules and a worked example.
+> Find old files on Android that take up space: files unchanged for more than 90 days, with groups for Downloads, WhatsApp and APKs.
 
 - Web: https://apps.schimpf.es/ad-free-storage-analyzer/find-old-files-on-android/
-- App: Storage Analyzer: Big Files, https://apps.schimpf.es/ad-free-storage-analyzer/index.md
-Old files pile up in a few predictable places. Downloads you opened once, screenshots you no longer need, chat media, and installer files for apps that are already installed. This page explains where to look, what "old" can mean, and how to clear them safely.
+- App: Storage Analyzer: Large Files, https://apps.schimpf.es/ad-free-storage-analyzer/index.md
+Old files pile up in a few predictable places. Downloads you opened once, screenshots you no longer need, chat media, and installer files for apps that are already installed. If your phone says storage is full and you want to know what is using your storage, check these first. This page explains where to look, what "old" means, and how to clear them safely. For exact copies, see [find duplicate files on Android](../find-duplicate-files-on-android/).
 
 ## What "old" means
 
@@ -24,7 +24,7 @@ Today is 1 November. Check three files:
 
 "Last modified" is not "last opened". A file you open often is still old if you never change it.
 
-## Where old files hide
+## Where old files hide: what is taking up space
 
 ### Downloads
 
@@ -52,7 +52,7 @@ An APK is an app installer file. After the app is installed, the file is usually
 
 ## Find old files with Storage Analyzer
 
-After you tap Scan, the app groups old files for you:
+Storage Analyzer is a disk usage analyzer for your phone and SD card. After you tap Scan, it groups old files for you:
 
 - **Downloads:** old files in the top-level Download or Downloads folder.
 - **Screenshots:** old files in any folder named Screenshots.
@@ -60,7 +60,7 @@ After you tap Scan, the app groups old files for you:
 - **APK installers:** old installer files (APK, APKS, XAPK and APKM), unless they sit in Downloads, Screenshots or WhatsApp folders, where they go to that group.
 - **Other old files:** everything else that is old.
 
-"Other old files" leaves out your own photos, videos and music folders: DCIM, Pictures, Movies, Music, Recordings, Podcasts and Audiobooks. An old holiday photo is not junk. If you want to review those, use the large files list instead.
+"Other old files" leaves out your own photos, videos and music folders: DCIM, Pictures, Movies, Music, Recordings, Podcasts and Audiobooks. An old holiday photo is not junk. If you want to review those, use the find large files list instead, a large files finder sorted by size.
 
 The home screen shows a reclaimable size. It adds old files, APK installers and every duplicate copy except the newest. Large files do not count, because a large file is not junk by itself.
 
@@ -68,7 +68,7 @@ The home screen shows a reclaimable size. It adds old files, APK installers and 
 
 - Deleted files go to the app's Trash. Use the undo option right away, or restore from Trash within 7 days.
 - After 7 days the files are deleted for good. The check runs when the app starts and once a day.
-- Files are moved, not copied, so deleting is fast.
+- Files are moved without copying, so deleting is fast.
 - Folders are never deleted. Only files are.
 - Uninstalling the app also empties its Trash, so restore what you want to keep first.
 

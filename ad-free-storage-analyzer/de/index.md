@@ -1,6 +1,6 @@
-# Speicheranalyse: Große Dateien
+# Analyzer: Speicher analysieren
 
-> Große Dateien, Duplikate und alten Kram finden und sicher Platz schaffen.
+> Speicher analysieren, doppelte und große Dateien finden, Platz schaffen
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/ad-free-storage-analyzer/de/
@@ -13,78 +13,95 @@
 
 ## Über die App
 
-Sieh, was dein Handy füllt, und schaffe Platz – komplett offline.
+Storage Analyzer zeigt dir, was auf deinem Handy und deiner SD-Karte Platz belegt. Starte einen Scan und du bekommst eine Liste deiner größten Dateien, exakter Duplikate und Dateien, die du seit Monaten nicht angefasst hast.
 
-Speicheranalyse fragt nicht nach der Internet-Berechtigung. Android lässt die App also gar nicht online gehen. Keine Werbung, keine Analyse, keine Absturzberichte, kein Konto, keine Cloud. Alles, was die App findet, bleibt auf deinem Handy. Du kannst das selbst prüfen: Die App zeigt ihre Netzwerk-Berechtigungen, live von Android ausgelesen, auf ihrer Datenschutz-Seite.
+Nutze die App zur Speicheranalyse, wenn dein Handy "Speicher voll" meldet und du wissen willst, was die Platzfresser sind. Jede gelöschte Datei landet zuerst im Papierkorb, ein falscher Tipp lässt sich also rückgängig machen.
 
 ## Funktionen
 
-### Was die app findet
+### Speicherbelegung anzeigen
 
-- Große Dateien, nach Größe sortiert, mit Filtern für Bilder, Videos, Audio, Dokumente, APKs und Archive.
-- Exakte Duplikate: Dateien über 1 MB mit gleicher Größe werden per SHA-256-Prüfsumme verglichen. So erscheinen nur echte Kopien. Die neueste Kopie ist vorausgewählt zum Behalten, und mindestens eine Kopie bleibt immer erhalten.
-- Alte Dateien, die seit über 90 Tagen nicht geändert wurden, sortiert nach Downloads, Screenshots, WhatsApp-Medien, APK-Installern und sonstigen Dateien.
-- Ordnergrößen als Karte zum Durchtippen, mit Listenansicht und Pfadleiste zum Zurückgehen.
-- Speicher pro App (App, Daten und Cache), mit Abkürzung zu den Systemeinstellungen der App, um den Cache zu leeren.
+- Treemap: Ordnergrößen als Karte. Tippe einen Ordner an, um ihn zu öffnen, und den Pfad oben, um zurückzugehen.
+- Dieselben Ordnergrößen als Liste, für TalkBack und alle, die Zeilen lieber lesen.
+- Speicher pro App, aufgeteilt in App, Daten und Cache.
+
+### Grosse dateien finden
+
+- Liste nach Größe sortiert, die größte Datei zuerst.
+- Filter für Bilder, Videos, Audio, Dokumente, APKs, Archive und Sonstiges.
+- Mehrere Dateien auswählen und in einem Schritt in den Papierkorb verschieben.
+
+### Doppelte dateien finden
+
+- Dateien über 1 MB mit gleicher Größe werden per SHA-256-Prüfsumme verglichen. Die Liste zeigt nur exakte Kopien.
+- Die neueste Kopie bleibt standardmäßig erhalten. Mindestens eine Kopie jeder Datei bleibt immer.
+- Du siehst vor dem Löschen, wie viel Platz jede Gruppe freigibt.
+
+### Alte dateien löschen
+
+- Dateien, die seit über 90 Tagen nicht geändert wurden.
+- Schnellgruppen für Downloads, Screenshots, WhatsApp-Medien und APK-Installer.
 
 ### Sicher löschen
 
-Gelöschte Dateien landen zuerst im Papierkorb der App. Sofort rückgängig machen oder 7 Tage lang wiederherstellen. Danach werden sie endgültig gelöscht. Dateien werden verschoben, nicht kopiert, das geht auch bei großen Videos schnell. Ordner werden nie gelöscht.
+- Gelöschte Dateien bleiben 7 Tage im Papierkorb. Stelle sie dort wieder her oder tippe sofort auf Rückgängig.
+- Dateien werden verschoben statt kopiert, daher sind auch große Videos schnell im Papierkorb.
+- Gelöscht werden nur die Dateien, die du auswählst. Ordner bleiben immer erhalten.
+- Beim Deinstallieren wird der Papierkorb der App geleert. Stelle vorher wieder her, was du behalten willst.
 
-### Du behältst die kontrolle
+### Berechtigungen und datenschutz
 
-- Scans laufen nur, wenn du auf Scannen tippst, nie im Hintergrund.
-- Der volle Modus nutzt den Zugriff auf alle Dateien und prüft jeden Ordner im internen Speicher und auf der SD-Karte.
-- Lieber nicht? Der eingeschränkte Modus sieht nur Fotos, Videos und Musik, die Android mit Apps teilt.
-- Der Nutzungsdatenzugriff wird nur auf der Apps-Seite abgefragt, und es werden nur App-Größen gelesen.
+Die App ist auf Englisch verfügbar.
 
-### Ausserdem
-
-Hinweis: Die App ist nur auf Englisch verfügbar. Beim Deinstallieren wird auch ihr Papierkorb geleert. Stelle Dateien, die du behalten willst, vorher wieder her.
-
-- Widget für den Startbildschirm mit belegtem Speicher, freizugebendem Platz und letztem Scan.
-- Helles und dunkles Design nach deiner Systemeinstellung.
-- Layouts für Handy und Tablet.
-- Funktioniert mit Screenreadern.
+- Mit dem Zugriff auf alle Dateien misst die App jeden Ordner im internen Speicher und auf der SD-Karte. Alternativ nutzt du den eingeschränkten Modus, der nur Fotos, Videos und Musik zählt, die Android mit Apps teilt.
+- Der Nutzungszugriff wird nur auf der Apps-Seite abgefragt und dient nur dazu, App-Größen zu lesen.
+- Die App fordert keine Internet-Berechtigung an. Sie hat keine Analyse, keine Absturzberichte und kein Konto.
+- Scans laufen nur, wenn du auf Scan now tippst. Ein tägliches Programm löscht Papierkorb-Einträge, die älter als 7 Tage sind.
+- Ein Widget für den Startbildschirm zeigt den belegten Speicher, den freizugebenden Platz und den Zeitpunkt des letzten Scans.
 
 ## Screenshots
 
-- [Onboarding](https://apps.schimpf.es/ad-free-storage-analyzer/screen-1.png)
-- [Home after scan](https://apps.schimpf.es/ad-free-storage-analyzer/screen-2.png)
-- [Home overview](https://apps.schimpf.es/ad-free-storage-analyzer/screen-3.png)
-- [Large files](https://apps.schimpf.es/ad-free-storage-analyzer/screen-4.png)
-- [Explore](https://apps.schimpf.es/ad-free-storage-analyzer/screen-5.png)
+- [Scan result on Home](https://apps.schimpf.es/ad-free-storage-analyzer/screen-1.png)
+- [Large files](https://apps.schimpf.es/ad-free-storage-analyzer/screen-2.png)
+- [Duplicates](https://apps.schimpf.es/ad-free-storage-analyzer/screen-3.png)
+- [Folder map](https://apps.schimpf.es/ad-free-storage-analyzer/screen-4.png)
+- [Old files](https://apps.schimpf.es/ad-free-storage-analyzer/screen-5.png)
 - [Trash](https://apps.schimpf.es/ad-free-storage-analyzer/screen-6.png)
-- [Settings](https://apps.schimpf.es/ad-free-storage-analyzer/screen-7.png)
+
+## Rechner
+
+- [Wie viel Platz belegen doppelte Dateien auf meinem Handy?](https://apps.schimpf.es/ad-free-storage-analyzer/de/duplicate-file-space-calculator/index.md): Rechner: Platz durch doppelte Dateien auf Android
+- [Ist meine Datei alt genug, um als alte Datei zu zählen?](https://apps.schimpf.es/ad-free-storage-analyzer/de/old-file-age-calculator/index.md): Alte Dateien finden: Rechner für das Alter einer Datei
+- [Wie viel Speicherplatz hat mein Handy nach dem Aufräumen noch frei?](https://apps.schimpf.es/ad-free-storage-analyzer/de/storage-space-after-cleanup-calculator/index.md): Speicherplatz nach dem Aufräumen berechnen: Android
 
 ## Ratgeber
 
-- [Doppelte Dateien auf Android finden und löschen](https://apps.schimpf.es/ad-free-storage-analyzer/de/find-duplicate-files-on-android/index.md): Doppelte Dateien auf dem Android-Handy finden: wie eine SHA-256-Prüfsumme echte Kopien beweist und welche Kopie du beim Löschen behältst.
-- [Alte Dateien auf Android finden und aufräumen](https://apps.schimpf.es/ad-free-storage-analyzer/de/find-old-files-on-android/index.md): Dateien finden, die seit über 90 Tagen unverändert sind: alte Downloads, Screenshots, WhatsApp-Medien und APK-Installer. Mit Regeln und Beispiel.
-- [MB in GB umrechnen: Tabelle und Rechner für Handyspeicher](https://apps.schimpf.es/ad-free-storage-analyzer/de/mb-to-gb-conversion-chart/index.md): MB in GB umrechnen mit Tabelle und Rechner. Warum ein 128-GB-Handy weniger Platz zeigt, mit Rechenbeispielen zu GB und GiB.
+- [Doppelte Dateien finden auf Android: Speicher analysieren](https://apps.schimpf.es/ad-free-storage-analyzer/de/find-duplicate-files-on-android/index.md): Doppelte Dateien finden auf Android: So beweisen SHA-256-Prüfsummen exakte Kopien, mit Rechenbeispiel und Tipp, welche Kopie du behältst.
+- [Alte Dateien finden auf Android: Was belegt Speicher](https://apps.schimpf.es/ad-free-storage-analyzer/de/find-old-files-on-android/index.md): Alte Dateien auf Android finden und löschen: Dateien ohne Änderung seit über 90 Tagen, mit Gruppen für Downloads, WhatsApp und APKs.
+- [MB in GB umrechnen: Tabelle und Rechner für Handyspeicher](https://apps.schimpf.es/ad-free-storage-analyzer/de/mb-to-gb-conversion-chart/index.md): MB in GB umrechnen mit Tabelle und Rechner. Warum ein 128-GB-Handy weniger Speicher zeigt und was deinen Speicher belegt.
 
 ## Häufige Fragen
 
-### Geht die App online oder gibt sie meine Daten weiter?
+### Was kann die App zum Speicher analysieren, und was nicht?
 
-Nein. Die App fragt nicht nach der Internet-Berechtigung, Android lässt sie also gar nicht online gehen. Sie hat keine Werbung, keine Analyse, keine Absturzberichte und kein Konto, und ihre Datenschutz-Seite zeigt die Netzwerk-Berechtigungen live aus Android.
+Sie scannt den internen Speicher und die SD-Karte, wenn du auf Scan tippst, und zeigt eine Treemap der Ordnergrößen, die größten Dateien, exakte doppelte Dateien, Dateien ohne Änderung seit über 90 Tagen und den Speicher jeder App. Sie scannt nicht im Hintergrund, ordnet keine ähnlichen Fotos zu, liest keine USB-Sticks und leert nicht für dich den Cache anderer Apps.
 
-### Was findet die App, und was macht sie nicht?
+### Braucht die App Internet, und wo bleiben meine Daten?
 
-Sie findet große Dateien, exakte Duplikate (gleiche SHA-256-Prüfsumme), Dateien, die seit über 90 Tagen unverändert sind, Ordnergrößen und den Speicher jeder App. Sie scannt nur, wenn du auf Scan tippst, nie im Hintergrund, und sie erkennt keine ähnlichen Fotos und leert nicht den Cache anderer Apps für dich.
+Die App fordert keine Internet-Berechtigung an. Sie hat keine Werbung, keine Analyse, keine Absturzberichte und kein Konto, und die Scan-Ergebnisse bleiben in einer Datenbank auf deinem Handy.
 
-### Sind gelöschte Dateien sofort weg?
+### Kann ich damit gefahrlos Dateien löschen?
 
-Nein. Gelöschte Dateien landen im Papierkorb der App, wo du sie 7 Tage lang rückgängig machen oder wiederherstellen kannst, bevor sie endgültig gelöscht werden. Ordner werden nie gelöscht, und beim Deinstallieren der App wird ihr Papierkorb geleert.
+Gelöschte Dateien liegen 7 Tage im Papierkorb der App, du kannst auf Rückgängig tippen oder sie dort wiederherstellen. Gelöscht werden nur die Dateien, die du auswählst, Ordner bleiben, und von jedem Duplikat bleibt immer mindestens eine Kopie.
 
-### Muss ich Zugriff auf alle Dateien geben?
+### Warum fragt die App nach dem Zugriff auf alle Dateien?
 
-Nein. Der volle Modus nutzt den Zugriff auf alle Dateien und prüft jeden Ordner im internen Speicher und auf der SD-Karte. Der eingeschränkte Modus sieht nur Fotos, Videos und Musik, die Android mit Apps teilt.
+Mit diesem Zugriff misst sie jeden Ordner im internen Speicher und auf der SD-Karte. Wenn du ablehnst, zählt der eingeschränkte Modus nur die Fotos, Videos und Musik, die Android mit Apps teilt.
 
-### Auf welchen Android-Versionen läuft die App?
+### Welche Android-Versionen werden unterstützt?
 
-Ab Android 10. Dazu gehören Layouts für Handy und Tablet, ein helles und dunkles Design und ein Widget für den Startbildschirm.
+Android 10 und neuer. Die App ist auf Englisch verfügbar.
 
-### Muss ich außer der App noch etwas bezahlen?
+### Muss ich in der App etwas dazukaufen?
 
-Nein. Die App ist ein Einmalkauf bei Google Play, ohne Abo, ohne In-App-Käufe und ohne Werbung. Sie ist nur auf Englisch verfügbar.
+Nein. Die App ist ein kostenpflichtiger Download und hat keine In-App-Käufe, keine Abos und keine kostenlose Stufe mit gesperrten Funktionen.

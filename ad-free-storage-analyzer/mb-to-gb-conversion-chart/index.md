@@ -1,10 +1,10 @@
-# MB to GB Conversion Chart for Phone Storage
+# MB to GB Chart: What Is Using My Storage
 
-> Convert MB to GB and back with a chart and a calculator. Learn why a 128 GB phone shows less space, with worked examples for GB and GiB.
+> MB to GB conversion chart and calculator for phone storage. Learn why a 128 GB phone shows less space and what is using your storage.
 
 - Web: https://apps.schimpf.es/ad-free-storage-analyzer/mb-to-gb-conversion-chart/
-- App: Storage Analyzer: Big Files, https://apps.schimpf.es/ad-free-storage-analyzer/index.md
-Phone storage is sold in gigabytes, but files are often listed in megabytes. This page gives you a chart, the formula, and a calculator to convert between them. It also explains why the numbers on your phone never seem to add up.
+- App: Storage Analyzer: Large Files, https://apps.schimpf.es/ad-free-storage-analyzer/index.md
+Phone storage is sold in gigabytes, but files are often listed in megabytes. This page gives you a chart, the formula, and a calculator to convert between them. It also explains why the numbers on your phone never seem to add up, so you can tell what is using your storage and what is only a unit difference.
 
 ## MB to GB chart
 
@@ -78,12 +78,12 @@ An interactive calculator is on the web page: https://apps.schimpf.es/ad-free-st
 
 The calculator rounds the way the app does: whole numbers from 100 and up, one decimal below that, and a trailing ".0" removed.
 
-## Find out what takes up the space
+## Find out what is taking up space
 
-Storage Analyzer scans internal storage and the SD card when you tap Scan. It then shows:
+Storage Analyzer is a storage analyzer and disk usage analyzer. It scans internal storage and the SD card when you tap Scan. It then shows:
 
-- A list of large files, sorted by size, with filters for images, videos, audio, documents, APKs and archives.
-- A map of folder sizes you can tap through.
+- A list to find large files, sorted by size, with filters for images, videos, audio, documents, APKs and archives.
+- A storage treemap, a map of folder sizes you can tap through.
 - Space used by each app, split into app, data and cache.
 
 Files you delete go to the app's Trash first and stay there for 7 days, so a wrong tap can be undone.

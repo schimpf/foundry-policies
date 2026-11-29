@@ -1,6 +1,6 @@
 # Analizador de almacenamiento
 
-> Encuentra archivos grandes, duplicados y antiguos y libera espacio.
+> Analizador de almacenamiento: archivos duplicados y grandes, libera espacio
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/ad-free-storage-analyzer/es/
@@ -13,80 +13,95 @@
 
 ## Acerca de la app
 
-Descubre qué llena tu móvil y libera espacio, sin conectarte a internet.
+Storage Analyzer te muestra qué ocupa espacio en tu móvil y en la tarjeta SD. Inicia un análisis y obtienes una lista de tus archivos más grandes, de los duplicados exactos y de los archivos que llevas meses sin tocar.
 
-Analizador de almacenamiento no pide el permiso de internet, así que Android no le deja conectarse en absoluto. Sin anuncios, sin analíticas, sin informes de errores, sin cuenta, sin nube. Todo lo que encuentra se queda en tu móvil. Puedes comprobarlo tú mismo: la app muestra sus permisos de red, leídos en directo de Android, en su pantalla de privacidad.
+Usa este analizador de almacenamiento cuando el móvil avise de que el almacenamiento está lleno y quieras saber qué ocupa espacio. Cada archivo borrado va primero a la papelera, así que puedes deshacer un toque equivocado.
 
 ## Funciones
 
-### Qué encuentra
+### Qué ocupa espacio en el móvil
 
-- Archivos grandes, ordenados por tamaño, con filtros para imágenes, vídeos, audio, documentos, APK y archivos comprimidos.
-- Duplicados exactos: los archivos de más de 1 MB con el mismo tamaño se comparan con una suma SHA-256, así que solo aparecen copias reales. La copia más reciente se conserva por defecto y siempre se conserva al menos una.
-- Archivos antiguos sin cambios desde hace más de 90 días, agrupados en Descargas, Capturas de pantalla, archivos de WhatsApp, instaladores APK y otros.
-- Tamaño de las carpetas en un mapa que puedes recorrer tocando, con vista de lista y ruta para volver atrás.
-- Espacio que ocupa cada app (app, datos y caché), con acceso directo a sus ajustes del sistema para borrar la caché.
+- Mapa de carpetas por tamaño. Toca una carpeta para abrirla y la ruta de arriba para volver.
+- Las mismas carpetas en vista de lista, para TalkBack y para quien prefiere filas.
+- Espacio por aplicación, dividido en app, datos y caché.
+
+### Buscar archivos grandes
+
+- Lista ordenada por tamaño, con el archivo más grande primero.
+- Filtros para imágenes, vídeos, audio, documentos, APK, archivos comprimidos y otros.
+- Selecciona varios archivos y muévelos a la papelera de una vez.
+
+### Buscar archivos duplicados
+
+- Los archivos de más de 1 MB con el mismo tamaño se comparan con una suma SHA-256, así que la lista solo muestra copias exactas.
+- La copia más reciente se conserva por defecto. Siempre queda al menos una copia de cada archivo.
+- Antes de borrar ves cuánto espacio libera cada grupo.
+
+### Archivos antiguos
+
+- Archivos sin cambios desde hace más de 90 días.
+- Grupos rápidos para Descargas, Capturas de pantalla, archivos de WhatsApp e instaladores APK.
 
 ### Borrado seguro
 
-Los archivos borrados van primero a la papelera de la app. Deshaz al momento o restáuralos durante 7 días. Después se eliminan definitivamente. Los archivos se mueven, no se copian, así que es rápido incluso con vídeos grandes. Nunca se borran carpetas.
+- Los archivos borrados permanecen 7 días en la papelera. Restáuralos desde ahí o toca Deshacer al momento.
+- Los archivos se mueven en lugar de copiarse, así que los vídeos grandes llegan rápido a la papelera.
+- Solo se borran los archivos que seleccionas. Las carpetas siempre se quedan.
+- Al desinstalar la app se vacía su papelera. Restaura antes lo que quieras conservar.
 
-### Tú tienes el control
+### Permisos y privacidad
 
-- Los análisis solo se hacen cuando tocas Analizar, nunca en segundo plano.
-- El modo completo usa el acceso a todos los archivos para revisar cada carpeta del almacenamiento interno y de la tarjeta SD.
-- ¿Prefieres no darlo? El modo limitado solo ve las fotos, vídeos y música que Android comparte con las apps.
-- El acceso a datos de uso solo se pide en la pantalla de Apps y solo se leen los tamaños de las apps.
+La app está disponible en inglés.
 
-### Además
-
-Un solo pago, sin suscripciones ni compras dentro de la app.
-
-Nota: la app solo está disponible en inglés. Al desinstalarla también se vacía su papelera. Restaura antes los archivos que quieras conservar.
-
-- Widget para la pantalla de inicio con el almacenamiento usado, el espacio que puedes liberar y el último análisis.
-- Tema claro y oscuro según los ajustes del sistema.
-- Diseños para móvil y tablet.
-- Compatible con lectores de pantalla.
+- Con el acceso a todos los archivos, la app mide cada carpeta del almacenamiento interno y de la tarjeta SD. También puedes usar el modo limitado, que cuenta solo las fotos, vídeos y música que Android comparte con las apps.
+- El acceso a datos de uso se pide solo en la pantalla de Apps y solo sirve para leer el tamaño de las apps.
+- La app no solicita el permiso de internet. No tiene analíticas, informes de errores ni cuenta.
+- Los análisis se hacen solo cuando tocas Scan now. Una tarea diaria elimina los elementos de la papelera con más de 7 días.
+- Un widget para la pantalla de inicio muestra el almacenamiento usado, el espacio que puedes liberar y la hora del último análisis.
 
 ## Capturas
 
-- [Onboarding](https://apps.schimpf.es/ad-free-storage-analyzer/screen-1.png)
-- [Home after scan](https://apps.schimpf.es/ad-free-storage-analyzer/screen-2.png)
-- [Home overview](https://apps.schimpf.es/ad-free-storage-analyzer/screen-3.png)
-- [Large files](https://apps.schimpf.es/ad-free-storage-analyzer/screen-4.png)
-- [Explore](https://apps.schimpf.es/ad-free-storage-analyzer/screen-5.png)
+- [Scan result on Home](https://apps.schimpf.es/ad-free-storage-analyzer/screen-1.png)
+- [Large files](https://apps.schimpf.es/ad-free-storage-analyzer/screen-2.png)
+- [Duplicates](https://apps.schimpf.es/ad-free-storage-analyzer/screen-3.png)
+- [Folder map](https://apps.schimpf.es/ad-free-storage-analyzer/screen-4.png)
+- [Old files](https://apps.schimpf.es/ad-free-storage-analyzer/screen-5.png)
 - [Trash](https://apps.schimpf.es/ad-free-storage-analyzer/screen-6.png)
-- [Settings](https://apps.schimpf.es/ad-free-storage-analyzer/screen-7.png)
+
+## Calculadoras
+
+- [¿Cuánto espacio ocupan los archivos duplicados en mi móvil?](https://apps.schimpf.es/ad-free-storage-analyzer/es/duplicate-file-space-calculator/index.md): Calculadora de espacio de archivos duplicados Android
+- [¿Mi archivo es lo bastante antiguo para contar como archivo antiguo?](https://apps.schimpf.es/ad-free-storage-analyzer/es/old-file-age-calculator/index.md): Calculadora de antigüedad de archivos: archivos antiguos
+- [¿Cuánto espacio libre tendrá mi móvil después de limpiar?](https://apps.schimpf.es/ad-free-storage-analyzer/es/storage-space-after-cleanup-calculator/index.md): Espacio libre tras limpiar el móvil: calculadora
 
 ## Guías
 
-- [Cómo encontrar archivos duplicados en Android](https://apps.schimpf.es/ad-free-storage-analyzer/es/find-duplicate-files-on-android/index.md): Encuentra archivos duplicados en el móvil Android: cómo una suma SHA-256 demuestra que son copias exactas y qué copia conservar al borrar.
-- [Cómo encontrar archivos antiguos sin usar en Android](https://apps.schimpf.es/ad-free-storage-analyzer/es/find-old-files-on-android/index.md): Encuentra archivos sin cambios desde hace más de 90 días: descargas, capturas, archivos de WhatsApp e instaladores APK. Con reglas y un ejemplo.
-- [Conversor de MB a GB: tabla y calculadora para el móvil](https://apps.schimpf.es/ad-free-storage-analyzer/es/mb-to-gb-conversion-chart/index.md): Convierte MB a GB y al revés con una tabla y una calculadora. Por qué un móvil de 128 GB muestra menos espacio, con ejemplos de GB y GiB.
+- [Buscar archivos duplicados en Android: analizador](https://apps.schimpf.es/ad-free-storage-analyzer/es/find-duplicate-files-on-android/index.md): Busca archivos duplicados en Android con un analizador de almacenamiento. Cómo prueba SHA-256 que dos archivos son iguales, un ejemplo y qué copia dejar.
+- [Buscar archivos antiguos en Android: qué ocupa espacio](https://apps.schimpf.es/ad-free-storage-analyzer/es/find-old-files-on-android/index.md): Busca archivos antiguos en Android que ocupan espacio: sin cambios en más de 90 días, con grupos para Descargas, WhatsApp y APK.
+- [Tabla de MB a GB: qué ocupa espacio en el móvil](https://apps.schimpf.es/ad-free-storage-analyzer/es/mb-to-gb-conversion-chart/index.md): Tabla de conversión de MB a GB y calculadora. Por qué un móvil de 128 GB muestra menos espacio y qué ocupa espacio en el móvil.
 
 ## Preguntas frecuentes
 
-### ¿La app se conecta a internet o comparte mis datos?
+### ¿Qué hace el analizador de almacenamiento y qué no hace?
 
-No. La app no pide el permiso de internet, así que Android no le deja conectarse en absoluto. No tiene anuncios, analíticas, informes de errores ni cuenta, y su pantalla de privacidad muestra los permisos de red leídos en directo de Android.
+Analiza el almacenamiento interno y la tarjeta SD cuando tocas Scan, y muestra un mapa de carpetas, los archivos más grandes, los archivos duplicados exactos, los archivos sin cambios desde hace más de 90 días y el espacio de cada app. No analiza en segundo plano, no empareja fotos parecidas, no lee unidades USB ni limpia por ti la caché de otras apps.
 
-### ¿Qué encuentra la app y qué no hace?
+### ¿La app necesita internet y dónde se quedan mis datos?
 
-Encuentra archivos grandes, duplicados exactos (misma suma SHA-256), archivos sin cambios desde hace más de 90 días, el tamaño de las carpetas y el espacio de cada app. Solo analiza cuando tocas Scan, nunca en segundo plano, y no detecta fotos parecidas ni borra por ti la caché de otras apps.
+La app no solicita el permiso de internet. No tiene anuncios, analíticas, informes de errores ni cuenta, y los resultados del análisis se quedan en una base de datos de tu móvil.
 
-### ¿Los archivos borrados desaparecen al instante?
+### ¿Es seguro borrar archivos con la app?
 
-No. Los archivos borrados van a la papelera de la app, donde puedes deshacer o restaurarlos durante 7 días antes de que se eliminen definitivamente. Las carpetas nunca se borran, y al desinstalar la app se vacía su papelera.
+Los archivos borrados pasan 7 días en la papelera de la app, y puedes tocar Deshacer o restaurarlos desde ahí. Solo se borran los archivos que seleccionas, las carpetas se quedan y de cada duplicado siempre se conserva al menos una copia.
 
-### ¿Tengo que dar acceso a todos los archivos?
+### ¿Por qué pide acceso a todos los archivos?
 
-No. El modo completo usa el acceso a todos los archivos para revisar cada carpeta del almacenamiento interno y de la tarjeta SD. El modo limitado solo ve las fotos, vídeos y música que Android comparte con las apps.
+Con ese acceso mide cada carpeta del almacenamiento interno y de la tarjeta SD. Si lo rechazas, el modo limitado cuenta solo las fotos, los vídeos y la música que Android comparte con las apps.
 
-### ¿En qué versiones de Android funciona?
+### ¿Con qué versiones de Android funciona?
 
-En Android 10 y posteriores. Incluye diseños para móvil y tablet, tema claro y oscuro y un widget para la pantalla de inicio.
+Con Android 10 y posteriores. La app está disponible en inglés.
 
-### ¿Tengo que pagar algo aparte de la app?
+### ¿Tengo que pagar algo más dentro de la app?
 
-No. La app es un pago único en Google Play, sin suscripción, sin compras dentro de la app y sin anuncios. Solo está disponible en inglés.
+No. La app es de pago al descargarla y no tiene compras dentro de la app, suscripciones ni una versión gratuita con funciones bloqueadas.

@@ -1,14 +1,14 @@
 # MB in GB umrechnen: Tabelle und Rechner für Handyspeicher
 
-> MB in GB umrechnen mit Tabelle und Rechner. Warum ein 128-GB-Handy weniger Platz zeigt, mit Rechenbeispielen zu GB und GiB.
+> MB in GB umrechnen mit Tabelle und Rechner. Warum ein 128-GB-Handy weniger Speicher zeigt und was deinen Speicher belegt.
 
 - Web: https://apps.schimpf.es/ad-free-storage-analyzer/de/mb-to-gb-conversion-chart/
-- App: Speicheranalyse: Große Dateien, https://apps.schimpf.es/ad-free-storage-analyzer/de/index.md
-Handyspeicher wird in Gigabyte verkauft, Dateien werden aber oft in Megabyte angezeigt. Diese Seite gibt dir eine Tabelle, die Formel und einen Rechner für die Umrechnung. Sie erklärt auch, warum die Zahlen auf deinem Handy nie ganz zusammenpassen.
+- App: Analyzer: Speicher analysieren, https://apps.schimpf.es/ad-free-storage-analyzer/de/index.md
+Handyspeicher wird in Gigabyte verkauft, Dateien werden aber oft in Megabyte angezeigt. Diese Seite gibt dir eine Tabelle, die Formel und einen Rechner zum Umrechnen. Sie erklärt auch, warum die Zahlen auf deinem Handy nie ganz aufgehen. So erkennst du, was deinen Speicher belegt und was nur ein Unterschied der Einheit ist.
 
 ## MB-in-GB-Tabelle
 
-In dezimalen Einheiten ist 1 GB gleich 1.000 MB. Teile Megabyte durch 1.000, um Gigabyte zu erhalten.
+In dezimalen Einheiten sind 1 GB gleich 1.000 MB. Teile Megabyte durch 1.000, um Gigabyte zu erhalten.
 
 | Megabyte (MB) | Gigabyte (GB) |
 |---|---|
@@ -25,7 +25,7 @@ In dezimalen Einheiten ist 1 GB gleich 1.000 MB. Teile Megabyte durch 1.000, um 
 
 ## Speichereinheiten und Bytes
 
-Jede Stufe ist ein Faktor von 1.000.
+Jede Stufe ist der Faktor 1.000.
 
 | Einheit | Kürzel | Bytes |
 |---|---|---|
@@ -49,7 +49,7 @@ Das sind die SI-Präfixe. Kilo, Mega, Giga und Tera stehen für Zehnerpotenzen (
 1. **Ein Video mit 2.500 MB.** 2.500 ÷ 1.000 = 2,5 GB.
 2. **Ein Download mit 4,7 GB.** 4,7 × 1.000 = 4.700 MB.
 3. **Drei Dateien mit je 850 MB.** 3 × 850 = 2.550 MB. 2.550 ÷ 1.000 = 2,55 GB.
-4. **Passt es noch?** Du hast noch 1,8 GB frei und willst ein Update mit 1.400 MB installieren. 1.400 ÷ 1.000 = 1,4 GB. 1,8 − 1,4 = 0,4 GB bleiben übrig, es passt also.
+4. **Passt das noch?** Du hast noch 1,8 GB frei und willst ein Update mit 1.400 MB installieren. 1.400 ÷ 1.000 = 1,4 GB. 1,8 − 1,4 = 0,4 GB bleiben, es passt also.
 
 ## GB oder GiB: warum dein Handy Speicher zu verlieren scheint
 
@@ -59,15 +59,15 @@ Als Beispiel ein Handy mit 128 GB:
 
 1. Der Hersteller zählt dezimal: 128 GB = 128.000.000.000 Bytes.
 2. Teile durch 1.073.741.824, um GiB zu erhalten: 128.000.000.000 ÷ 1.073.741.824 ≈ 119,2 GiB.
-3. Ein Programm, das in GiB zählt, aber „GB“ daneben schreibt, zeigt etwa 119 GB.
+3. Ein Programm, das in GiB zählt, aber "GB" daneben schreibt, zeigt etwa 119 GB.
 
-Es fehlt nichts, denn dieselben Bytes stehen in einer anderen Einheit. Android und seine Systemdateien belegen außerdem einen Teil des Speichers, das ist ein echter Verlust und hat mit dem Einheitenunterschied nichts zu tun.
+Es fehlt nichts, denn dieselben Bytes sind in einer anderen Einheit geschrieben. Android und seine Systemdateien belegen außerdem einen Teil des Speichers. Das ist ein echter Verlust und hat nichts mit dem Unterschied der Einheit zu tun.
 
-Wenn du zwei Zahlen vergleichst, achte darauf, dass beide dieselbe Einheit nutzen. Storage Analyzer rechnet mit dezimalen Einheiten, bei denen 1 GB gleich 1.000 MB ist. Seine Größen passen deshalb zu den Angaben auf der Verpackung und zu den Größen in den Speichereinstellungen von Android.
+Wenn du zwei Zahlen vergleichst, achte darauf, dass beide dieselbe Einheit nutzen. Storage Analyzer rechnet dezimal, 1 GB sind dort 1.000 MB. Die Größen stimmen also mit den Angaben auf der Verpackung und in den Speichereinstellungen von Android überein.
 
 ## Häufige Fehler
 
-- **Einheiten in einer Summe mischen.** Addiere 800 MB und 1,2 GB erst nach dem Umrechnen: 800 MB = 0,8 GB, und 0,8 + 1,2 = 2 GB.
+- **Einheiten in einer Rechnung mischen.** Addiere 800 MB und 1,2 GB erst nach dem Umrechnen: 800 MB = 0,8 GB, und 0,8 + 1,2 = 2 GB.
 - **Durch 1.024 teilen und das Ergebnis GB nennen.** Das ergibt GiB, eine etwas größere Einheit. 1 GiB sind etwa 1,074 GB.
 - **Bits und Bytes verwechseln.** Eine Download-Geschwindigkeit in Megabit pro Sekunde (Mbit/s) ist achtmal kleiner als dieselbe Zahl in Megabyte pro Sekunde (MB/s). Dateigrößen werden in Bytes angegeben.
 - **B mit b verwechseln.** Ein großes B steht für Byte. Ein kleines b steht für Bit.
@@ -76,14 +76,14 @@ Wenn du zwei Zahlen vergleichst, achte darauf, dass beide dieselbe Einheit nutze
 
 An interactive calculator is on the web page: https://apps.schimpf.es/ad-free-storage-analyzer/de/mb-to-gb-conversion-chart/
 
-Der Rechner rundet wie die App: ganze Zahlen ab 100, darunter eine Nachkommastelle, und ein „,0“ am Ende entfällt.
+Der Rechner rundet wie die App: ganze Zahlen ab 100, darunter eine Nachkommastelle, und ein abschließendes ",0" entfällt.
 
-## Herausfinden, was den Speicher belegt
+## Herausfinden, was Speicher belegt
 
-Storage Analyzer scannt den internen Speicher und die SD-Karte, wenn du auf Scan tippst. Die App ist nur auf Englisch verfügbar. Danach zeigt sie:
+Storage Analyzer analysiert den Speicher und zeigt die Speicherbelegung. Die App scannt den internen Speicher und die SD-Karte, wenn du auf Scan tippst. Danach zeigt sie:
 
-- Eine Liste großer Dateien, nach Größe sortiert, mit Filtern für Bilder, Videos, Audio, Dokumente, APKs und Archive.
-- Eine Karte der Ordnergrößen zum Durchtippen.
-- Den Speicher jeder App, aufgeteilt in App, Daten und Cache.
+- Eine Liste, um große Dateien zu finden, nach Größe sortiert, mit Filtern für Bilder, Videos, Audio, Dokumente, APKs und Archive.
+- Eine Treemap, eine Karte der Ordnergrößen, durch die du dich antippen kannst.
+- Den Speicher pro App, aufgeteilt in App, Daten und Cache.
 
-Gelöschte Dateien landen zuerst im Papierkorb (Trash) der App und bleiben dort 7 Tage, ein falscher Tipp lässt sich also rückgängig machen.
+Gelöschte Dateien landen zuerst im Papierkorb der App und bleiben dort 7 Tage, ein falscher Tipp lässt sich also rückgängig machen.

@@ -1,6 +1,6 @@
-# Storage Analyzer: Big Files
+# Storage Analyzer: Large Files
 
-> Find large files, duplicates and old junk, then clear space safely.
+> Storage analyzer: find large files, find duplicate files and clear space
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/ad-free-storage-analyzer/
@@ -13,78 +13,95 @@
 
 ## About
 
-See what fills your phone and free up space, fully offline.
+Storage Analyzer shows what is taking up space on your phone and SD card. Start a scan and you get a list of your biggest files, exact duplicates and files you have not touched in months.
 
-Storage Analyzer does not ask for the internet permission, so Android does not let it go online at all. No ads, no analytics, no crash reports, no account, no cloud. Everything it finds stays on your phone. You can check this yourself: the app shows its network permissions, read live from Android, on its privacy screen.
+Use it as a storage analyzer when the phone says "storage full" and you want to know what is using your storage. Every deleted file goes to Trash first, so you can undo a wrong tap.
 
 ## Features
 
-### What it finds
+### What takes up space
 
-- Large files, sorted by size, with filters for images, videos, audio, documents, APKs and archives.
-- Exact duplicates: files over 1 MB with the same size are compared by SHA-256 checksum, so only true copies are shown. The newest copy is kept by default, and at least one copy is always kept.
-- Old files not changed for more than 90 days, grouped into Downloads, Screenshots, WhatsApp media, APK installers and other files.
-- Folder sizes as a map you can tap through, with a list view and breadcrumb to go back.
-- Space used by each app (app, data and cache), with a shortcut to the app's system settings to clear its cache.
+- Storage treemap: folders drawn by size. Tap a folder to open it, tap the path at the top to go back.
+- A list view of the same folders for TalkBack and for readers who prefer rows.
+- Space used by each app, split into app, data and cache.
+
+### Find large files
+
+- Large files finder with a list sorted by size, largest first.
+- Filter by images, videos, audio, documents, APKs, archives or other.
+- Select several files and move them to Trash in one step.
+
+### Find duplicate files
+
+- Files over 1 MB with the same size are compared by SHA-256 checksum, so only exact copies are listed.
+- The newest copy is kept by default. At least one copy of every file always stays.
+- See how much space each group frees before you delete.
+
+### Old files
+
+- Files not changed for more than 90 days.
+- Quick groups for Downloads, Screenshots, WhatsApp media and APK installers.
 
 ### Safe delete
 
-Deleted files go to the app's Trash first. Undo right away, or restore them from Trash for 7 days. After that they are deleted for good. Files are moved, not copied, so it is fast even for big videos. Folders are never deleted.
+- Deleted files stay in Trash for 7 days. Restore them from the Trash screen or tap Undo right away.
+- Files are moved instead of copied, so large videos go to Trash quickly.
+- Only the files you select are deleted. Folders always stay.
+- Uninstalling the app empties its Trash. Restore what you want to keep first.
 
-### You stay in control
+### Permissions and privacy
 
-- Scans run only when you tap Scan, never in the background.
-- Full mode uses All files access to check every folder on internal storage and SD card.
-- Prefer not to grant that? Limited mode only looks at the photos, videos and music Android shares with apps.
-- Usage access is only asked for on the Apps screen, and only app sizes are read.
+The app is available in English.
 
-### Also
-
-Note: uninstalling the app also empties its Trash. Restore files you want to keep first.
-
-- Home screen widget with used storage, space you can free and last scan time.
-- Light and dark theme from your system setting.
-- Phone and tablet layouts.
-- Works with screen readers.
+- All files access lets the storage analyzer measure every folder on internal storage and SD card. You can choose limited mode instead, which counts only the photos, videos and music Android shares with apps.
+- Usage access is asked only on the Apps screen and is used only to read app sizes.
+- The app does not request the internet permission. It has no analytics, crash reporting or account.
+- Scans run only when you tap Scan now. A daily job deletes Trash items older than 7 days.
+- A home screen widget shows used storage, space you can free and the time of the last scan.
 
 ## Screenshots
 
-- [Onboarding](https://apps.schimpf.es/ad-free-storage-analyzer/screen-1.png)
-- [Home after scan](https://apps.schimpf.es/ad-free-storage-analyzer/screen-2.png)
-- [Home overview](https://apps.schimpf.es/ad-free-storage-analyzer/screen-3.png)
-- [Large files](https://apps.schimpf.es/ad-free-storage-analyzer/screen-4.png)
-- [Explore](https://apps.schimpf.es/ad-free-storage-analyzer/screen-5.png)
+- [Scan result on Home](https://apps.schimpf.es/ad-free-storage-analyzer/screen-1.png)
+- [Large files](https://apps.schimpf.es/ad-free-storage-analyzer/screen-2.png)
+- [Duplicates](https://apps.schimpf.es/ad-free-storage-analyzer/screen-3.png)
+- [Folder map](https://apps.schimpf.es/ad-free-storage-analyzer/screen-4.png)
+- [Old files](https://apps.schimpf.es/ad-free-storage-analyzer/screen-5.png)
 - [Trash](https://apps.schimpf.es/ad-free-storage-analyzer/screen-6.png)
-- [Settings](https://apps.schimpf.es/ad-free-storage-analyzer/screen-7.png)
+
+## Calculators
+
+- [How much space do duplicate files take on my phone?](https://apps.schimpf.es/ad-free-storage-analyzer/duplicate-file-space-calculator/index.md): Duplicate File Space Calculator for Android
+- [Is my file old enough to count as an old file?](https://apps.schimpf.es/ad-free-storage-analyzer/old-file-age-calculator/index.md): Old File Age Calculator: Find Old Files on Android
+- [How much space will my phone have left after a cleanup?](https://apps.schimpf.es/ad-free-storage-analyzer/storage-space-after-cleanup-calculator/index.md): Storage Space After Cleanup Calculator for Android
 
 ## Guides
 
-- [How to Find Duplicate Files on Android](https://apps.schimpf.es/ad-free-storage-analyzer/find-duplicate-files-on-android/index.md): How to find exact duplicate files on an Android phone, how checksums prove two files are the same, and which copy to keep when you delete.
-- [How to Find Old Unused Files on Android](https://apps.schimpf.es/ad-free-storage-analyzer/find-old-files-on-android/index.md): Find files you have not changed for more than 90 days: old downloads, screenshots, WhatsApp media and APK installers. See the rules and a worked example.
-- [MB to GB Conversion Chart for Phone Storage](https://apps.schimpf.es/ad-free-storage-analyzer/mb-to-gb-conversion-chart/index.md): Convert MB to GB and back with a chart and a calculator. Learn why a 128 GB phone shows less space, with worked examples for GB and GiB.
+- [Find Duplicate Files on Android: Storage Analyzer](https://apps.schimpf.es/ad-free-storage-analyzer/find-duplicate-files-on-android/index.md): Find duplicate files on Android with a storage analyzer. See how SHA-256 checksums prove two files match, a worked example and which copy to keep.
+- [Find Old Files on Android: What Is Taking Up Space](https://apps.schimpf.es/ad-free-storage-analyzer/find-old-files-on-android/index.md): Find old files on Android that take up space: files unchanged for more than 90 days, with groups for Downloads, WhatsApp and APKs.
+- [MB to GB Chart: What Is Using My Storage](https://apps.schimpf.es/ad-free-storage-analyzer/mb-to-gb-conversion-chart/index.md): MB to GB conversion chart and calculator for phone storage. Learn why a 128 GB phone shows less space and what is using your storage.
 
 ## Questions and answers
 
-### Does the app go online or share my data?
+### What does the storage analyzer do, and what does it not do?
 
-No. The app does not request the internet permission, so Android does not let it connect at all. It has no ads, analytics, crash reports or account, and its privacy screen shows the network permissions read live from Android.
+It scans internal storage and the SD card when you tap Scan, then shows a folder treemap, the largest files, exact duplicate files, files unchanged for more than 90 days and the space each app uses. It does not scan in the background, match similar photos, read USB drives or clear other apps' cache for you.
 
-### What does the app find, and what does it not do?
+### Does the app need internet, and where does my data stay?
 
-It finds large files, exact duplicates (same SHA-256 checksum), files not changed for more than 90 days, folder sizes and the space each app uses. It scans only when you tap Scan, never in the background, and it does not match similar photos or clear the cache of other apps for you.
+The app does not request the internet permission. It has no ads, analytics, crash reporting or account, and scan results stay in a database on your phone.
 
-### Are deleted files gone right away?
+### Is it safe to delete files with it?
 
-No. Deleted files go to the app's Trash, where you can undo or restore them for 7 days before they are deleted for good. Folders are never deleted, and uninstalling the app empties its Trash.
+Deleted files move to the app's Trash for 7 days, and you can tap Undo or restore them from the Trash screen. Only the files you select are deleted, folders stay, and at least one copy of every duplicate is always kept.
 
-### Do I have to give access to all files?
+### Why does it ask for All files access?
 
-No. Full mode uses All files access to check every folder on internal storage and the SD card. Limited mode only looks at the photos, videos and music that Android shares with apps.
+All files access lets it measure every folder on internal storage and the SD card. If you say no, limited mode counts only the photos, videos and music that Android shares with apps.
 
-### Which Android versions does it run on?
+### Which Android versions does it support?
 
-Android 10 and newer. Phone and tablet layouts, a light and dark theme and a home screen widget are included.
+Android 10 and newer. The app is available in English.
 
-### Do I have to pay for anything besides the app?
+### Do I need to buy anything inside the app?
 
-No. The app is a one-time purchase on Google Play, with no subscription, no in-app purchases and no ads. The app is available in English only.
+No. The app is a paid download and has no in-app purchases, subscriptions or free tier with locked features.
