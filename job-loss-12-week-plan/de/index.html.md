@@ -1,6 +1,6 @@
-# Jobverlust-Plan: 12 Wochen
+# Jobverlust Plan: Checkliste
 
-> Entlassen? 12-Wochen-Checkliste mit Fristen, Budget und Reichweiten-Rechner.
+> Jobverlust Plan: Kündigung Checkliste und Rücklagen Reichweite in Wochen
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/job-loss-12-week-plan/de/
@@ -13,82 +13,101 @@
 
 ## Über die App
 
-Job verloren? Gehen Sie es Woche für Woche an.
+Der Jobverlust Plan zerlegt die ersten 12 Wochen nach einer Kündigung in eine kurze Checkliste pro Woche. Die Aufgaben sind für Menschen in den USA geschrieben und betreffen Abfindung, Versicherung, Budget, Bewerbungen und Erholung.
 
-Job Loss Plan gibt Ihnen einen klaren 12-Wochen-Plan für die Zeit nach einer Entlassung in den USA. Jede Woche hat eine kurze Checkliste zu Abfindung, Leistungen, Budget, Bewerbungen und Erholung. Ein kurzer wöchentlicher Check-in zeigt, wie es Ihnen geht.
-
-Es ist kein Konto nötig. Alles, was Sie eingeben, bleibt auf Ihrem Handy.
+Du gibst dein Kündigungsdatum einmal ein. Die App berechnet deine Fristen, darunter die 60 Tage für die COBRA-Entscheidung, und zeigt dir die Rücklagen Reichweite in Wochen. Alle Daten bleiben auf deinem Handy, ein Konto brauchst du nicht.
 
 ## Funktionen
 
-### Das bietet die app
+### Jobverlust checkliste für jede woche
 
-- Ein Plan für jede Woche. "Diese Woche" zeigt, was jetzt wichtig ist. Die Übersicht zeigt alle 12 Wochen und Ihren Fortschritt.
-- Aufgaben nach Ihren Wünschen. Aufgaben bearbeiten, hinzufügen, löschen und sortieren oder die Standardaufgaben einer Woche wiederherstellen.
-- Wichtige Fristen, berechnet aus Ihrem Entlassungsdatum: Antrag auf Arbeitslosengeld, letzte Gehaltszahlung, Prüfung der 401(k)-Übertragung, Ende des Krankenversicherungsschutzes und die COBRA-Frist. Jedes Datum lässt sich an Ihre Unterlagen anpassen.
-- Erinnerungen vor jeder Frist und eine wöchentliche Erinnerung an Ihren Rückblick. Benachrichtigungen zeigen nie Beträge.
-- Ein einfaches Monatsbudget. Markieren Sie jede Ausgabe als notwendig oder kürzbar und sehen Sie Ideen zum Sparen.
-- Reichweiten-Rechner. Sehen Sie, wie viele Wochen Ihre Ersparnisse, Ihre Abfindung und das Arbeitslosengeld reichen, und wie viel länger, wenn Sie kürzen.
-- Wochenrückblick. Bewerten Sie Erholung und Stimmung von 1 bis 5, schreiben Sie eine Notiz und beobachten Sie den Verlauf.
-- Bewerbungszähler mit optionalem Wochenziel. Ein einfacher Zähler, kein Bewerbungs-Tracker.
-- Nach Woche 12 können Sie 4 Wochen anhängen oder einen neuen Plan starten. Alte Pläne bleiben schreibgeschützt erhalten.
-- Widget für den Startbildschirm mit aktueller Woche, offenen Aufgaben, nächster Frist und Reichweite.
-- Sicherung und Wiederherstellung. Exportieren Sie Ihre Daten in eine Datei Ihrer Wahl und importieren Sie sie später wieder.
+- Diese Woche zeigt, was jetzt zählt. Die Übersicht zeigt alle 12 Wochen mit dem Fortschritt je Woche.
+- Jede Standardaufgabe gehört zu Abfindung, Versicherung, Budget, Bewerbungen oder Erholung.
+- Du kannst Aufgaben ändern, hinzufügen, löschen und sortieren oder die Standardaufgaben einer Woche zurückholen.
+- Nach Woche 12 hängst du 4 Wochen an oder startest einen weiteren Plan. Der alte Plan bleibt schreibgeschützt.
 
-### Datenschutz
+### Kündigung checkliste mit fristen
 
-- Die App nutzt kein Internet. Sie enthält keine Analyse- und Tracking-Dienste.
-- Optionale App-Sperre mit Fingerabdruck oder Bildschirmsperre. Solange sie aktiv ist, sind Screenshots der Geldseiten blockiert und das Widget blendet Ihre Reichweite aus.
-- Ihre Daten sind nicht in Cloud-Backups enthalten. Sicherungsdateien sind Klartext, bewahren Sie sie daher an einem privaten Ort auf.
+- Fünf Fristen ergeben sich aus deinem Kündigungsdatum: Arbeitslosmeldung, letzte Gehaltszahlung, Prüfung der 401(k)-Übertragung, Ende der Krankenversicherung und die COBRA-Entscheidung.
+- Du kannst jedes Datum an deine Unterlagen anpassen. Geänderte Daten sind markiert.
+- Vor jeder Frist erinnert dich die App. Die Benachrichtigungen zeigen nie Beträge.
 
-### Für handy und tablet
+### Rücklagen reichweite
 
-Helles und dunkles Design folgen Ihrem System. Die Touch-Flächen sind groß und Beschriftungen für Screenreader sind enthalten. Auf Tablets zeigen Plan und Budget zwei Spalten nebeneinander.
+- Trage Ersparnisse, Abfindung, Enddatum der Abfindung und wöchentliches Arbeitslosengeld ein.
+- Du siehst, wie viele Wochen dein Geld reicht und an welchem Datum es aufgebraucht ist.
+- Du siehst auch, wie viel länger es reicht, wenn du alle Ausgaben streichst, die du als kürzbar markiert hast.
+- Arbeitslosengeld endet in den USA meist nach etwa 26 Wochen. Prüfe die Schätzung deshalb mit den Regeln deines Bundesstaats.
+
+### Budget nach jobverlust
+
+- Trage deine monatlichen Kosten ein und markiere jede als notwendig oder kürzbar.
+- Ein Balken zeigt das Verhältnis von notwendigen zu kürzbaren Ausgaben.
+- Zu jeder kürzbaren Kategorie gibt es Sparideen.
+
+### Wochenrückblick und bewerbungszähler
+
+- Bewerte Erholung und Stimmung von 1 bis 5 und schreibe eine Notiz.
+- Ein Diagramm zeigt den Verlauf über die Wochen, auf Wunsch auch als Tabelle.
+- Zähle deine Bewerbungen pro Woche und setze optional ein Wochenziel. Der Zähler zählt nur Bewerbungen.
+
+### Privat und ohne internet
+
+- Kein Konto, keine Analyse. Die App hat keine Internetberechtigung.
+- Optionale App-Sperre per Fingerabdruck oder Bildschirmsperre. Solange sie aktiv ist, blendet das Widget die Reichweite aus.
+- Die Cloud-Sicherung ist abgeschaltet. Du kannst jederzeit eine Sicherungsdatei exportieren und importieren.
+- Ein Widget zeigt Woche, offene Aufgaben, nächste Frist und Reichweite.
 
 ### Plan pro
 
-Plan Pro ist ein einmaliger Kauf in der App. Er bringt einen PDF-Export von Plan, Budget und Rückblicken sowie drei weitere Plan-Vorlagen: Karrierewechsel, Freelance-Übergang und Umzug. Plan, Fristen, Budget, Reichweite, Rückblicke, Erinnerungen, Widget und Sicherung brauchen keinen Kauf.
+Der Jobverlust Plan liefert allgemeine Informationen zu den USA. Er ist keine Rechts- oder Finanzberatung. Die Regeln unterscheiden sich je nach Bundesstaat. Prüfe deshalb offizielle Quellen wie das U.S. Department of Labor und HealthCare.gov.
 
-### Wichtig
-
-Job Loss Plan bietet nur allgemeine Informationen zu den USA. Die App ist keine Rechts- oder Finanzberatung. Die Regeln unterscheiden sich je nach Bundesstaat. Prüfen Sie Ihre Situation bei offiziellen Stellen wie dem U.S. Department of Labor und HealthCare.gov.
+- Pro enthält einen PDF-Export von Plan, Budget und Rückblicken.
+- Pro enthält drei Plan-Arten: Berufswechsel, Freelance-Brücke und Umzug.
+- Der 12 Wochen Plan, die Fristen, das Budget, die Reichweite, die Rückblicke, die Erinnerungen, das Widget und die Sicherung funktionieren ohne Pro.
 
 ## Screenshots
 
-- [Onboarding and setup](https://apps.schimpf.es/job-loss-12-week-plan/screen-1.png)
-- [This week](https://apps.schimpf.es/job-loss-12-week-plan/screen-2.png)
-- [Money budget](https://apps.schimpf.es/job-loss-12-week-plan/screen-3.png)
-- [Plan](https://apps.schimpf.es/job-loss-12-week-plan/screen-4.png)
-- [Deadlines](https://apps.schimpf.es/job-loss-12-week-plan/screen-5.png)
-- [Weekly review](https://apps.schimpf.es/job-loss-12-week-plan/screen-6.png)
+- [home](https://apps.schimpf.es/job-loss-12-week-plan/screen-1.png)
+- [runway](https://apps.schimpf.es/job-loss-12-week-plan/screen-2.png)
+- [budget](https://apps.schimpf.es/job-loss-12-week-plan/screen-3.png)
+- [deadlines](https://apps.schimpf.es/job-loss-12-week-plan/screen-4.png)
+- [plan](https://apps.schimpf.es/job-loss-12-week-plan/screen-5.png)
+- [review](https://apps.schimpf.es/job-loss-12-week-plan/screen-6.png)
+
+## Rechner
+
+- [Wie viele Wochen gewinne ich, wenn ich mein Budget kürze?](https://apps.schimpf.es/job-loss-12-week-plan/de/budget-cut-runway-calculator/index.md): Budget nach Jobverlust: So viele Wochen gewinnst du
+- [Welche Fristen laufen ab meinem Kündigungsdatum?](https://apps.schimpf.es/job-loss-12-week-plan/de/deadlines-after-layoff-calculator/index.md): Kündigung Checkliste: Fristen und COBRA-Datum berechnen
+- [Wie viel Abfindung kommt noch, und wie viele Wochen bringt sie?](https://apps.schimpf.es/job-loss-12-week-plan/de/severance-runway-calculator/index.md): Abfindung Checkliste: Rechner für den offenen Betrag
 
 ## Ratgeber
 
-- [COBRA-Frist: So funktionieren die 60 Tage nach Entlassung](https://apps.schimpf.es/job-loss-12-week-plan/de/cobra-election-deadline-60-days/index.md): Wie lange Sie nach einer Entlassung in den USA Zeit haben, COBRA zu wählen, wann die 60 Tage beginnen und wie Sie sie zählen. Mit Datumsbeispielen.
-- [Reichweiten-Rechner: Wie viele Wochen reicht Ihr Geld?](https://apps.schimpf.es/job-loss-12-week-plan/de/layoff-runway-calculator/index.md): Berechnen Sie, wie viele Wochen Ersparnisse, Abfindung und Arbeitslosengeld nach einer Entlassung reichen. Formel, Rechenbeispiel und kleiner Rechner.
+- [COBRA Frist: 60 Tage Entscheidung nach der Kündigung](https://apps.schimpf.es/job-loss-12-week-plan/de/cobra-election-deadline-60-days/index.md): COBRA-Entscheidung nach der Kündigung: Wann die 60 Tage beginnen, wie du sie zählst und welche Fristen auf deine Kündigung Checkliste gehören.
+- [Rücklagen Reichweite nach Jobverlust berechnen](https://apps.schimpf.es/job-loss-12-week-plan/de/layoff-runway-calculator/index.md): Rücklagen Reichweite nach dem Jobverlust: Wie viele Wochen Ersparnisse, Abfindung und Arbeitslosengeld reichen. Formel und Rechenbeispiel.
 
 ## Häufige Fragen
 
-### Was macht die App?
+### Was kann die App?
 
-Sie gibt Ihnen einen 12-Wochen-Plan für die Zeit nach einer Entlassung in den USA, mit Wochen-Checkliste, Fristen aus Ihrem Entlassungsdatum, Monatsbudget, Reichweiten-Rechner und Wochenrückblick. Aufgaben lassen sich bearbeiten, hinzufügen, löschen und sortieren.
+Der Jobverlust Plan ist eine Kündigung Checkliste, die die ersten 12 Wochen in eine kurze Liste pro Woche teilt und deine Fristen aus dem Kündigungsdatum berechnet, auch die 60 Tage für die COBRA-Entscheidung. Der Rechner für die Rücklagen Reichweite zeigt, wie viele Wochen Ersparnisse, Abfindung und Arbeitslosengeld reichen, und vor jeder Frist erinnert dich die App.
 
-### Was macht die App nicht?
+### Was kann die App nicht?
 
-Sie ist kein Bewerbungs-Tracker, bietet keine Jobsuche und gibt keine Rechts- oder Finanzberatung. Sie enthält nur allgemeine US-Regeln und keine Regeln einzelner Bundesstaaten.
+Sie ist kein Bewerbungstracker, keine Jobbörse und kein Lebenslauf-Tool. Sie gibt nur allgemeine Informationen zu den USA und keine Rechts- oder Finanzberatung. Die Regeln unterscheiden sich je nach Bundesstaat, prüfe also offizielle Quellen wie das U.S. Department of Labor und HealthCare.gov.
 
-### Wo werden meine Daten gespeichert?
+### Brauche ich ein Konto, und wo bleiben meine Daten?
 
-Nur auf Ihrem Handy. Es gibt kein Konto, keine Werbung, keine Analyse-Dienste und keinen Internetzugriff. Ihre Daten sind nicht in Cloud-Backups enthalten, und Sie können sie in eine Datei Ihrer Wahl exportieren.
+Ein Konto gibt es nicht. Alle Daten bleiben auf deinem Handy, es gibt keine Analyse, und die App hat keine Internetberechtigung. Die Cloud-Sicherung ist abgeschaltet, du kannst aber selbst eine Sicherungsdatei exportieren und importieren.
 
-### Brauche ich einen Kauf?
+### Was kostet etwas?
 
-Plan, Fristen, Budget, Reichweite, Rückblicke, Erinnerungen, Widget und Sicherung sind kostenlos. Plan Pro ist ein einmaliger Kauf in der App und bringt einen PDF-Export sowie drei weitere Plan-Vorlagen: Karrierewechsel, Freelance-Übergang und Umzug.
+Plan Pro ist ein einmaliger Kauf. Er enthält einen PDF-Export von Plan, Budget und Rückblicken sowie die Plan-Arten Berufswechsel, Freelance-Brücke und Umzug. Der 12 Wochen Plan, die Fristen, das Budget, die Reichweite, die Rückblicke, die Erinnerungen, das Widget und die Sicherung funktionieren ohne Pro, und es gibt keine Werbung.
 
-### Welche Android-Versionen werden unterstützt?
+### Auf welchen Android-Versionen läuft die App?
 
-Android 8.0 (API 26) und neuer, auf Handys und Tablets.
+Auf Android 8.0 (API 26) und neuer, auf Handys und Tablets. Sie folgt dem hellen oder dunklen Modus des Systems.
 
-### Kann ich meine Zahlen schützen?
+### Kann ich die App mit einer Sperre schützen?
 
-Ja, mit einer optionalen App-Sperre per Fingerabdruck oder Bildschirmsperre. Solange sie aktiv ist, sind Screenshots der Geldseiten blockiert und das Widget blendet Ihre Reichweite aus. Benachrichtigungen zeigen nie Beträge.
+Ja. Eine optionale Sperre nutzt Fingerabdruck oder Bildschirmsperre. Solange sie aktiv ist, blendet das Widget die Reichweite aus, und Benachrichtigungen zeigen nie Beträge.

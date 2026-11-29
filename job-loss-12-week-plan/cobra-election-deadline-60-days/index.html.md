@@ -1,9 +1,9 @@
-# COBRA Election Deadline: How the 60 Days Work
+# COBRA Deadline Reminder: 60-Day Election Window
 
-> How long you have to elect COBRA after a layoff, when the 60 days start, how to count them and which other health coverage dates to check.
+> COBRA election deadline after a layoff: when the 60 days start, how to count them and which dates go on your layoff checklist.
 
 - Web: https://apps.schimpf.es/job-loss-12-week-plan/cobra-election-deadline-60-days/
-- App: Job Loss Plan: 12-Week Guide, https://apps.schimpf.es/job-loss-12-week-plan/index.md
+- App: Job Loss Plan Layoff Checklist, https://apps.schimpf.es/job-loss-12-week-plan/index.md
 If your employer health plan ends with your job, COBRA lets you keep it, usually at your own cost. You have to choose within a set window. This page explains how the 60-day window works, how to count it and what else to check.
 
 ## The short answer
@@ -33,7 +33,7 @@ Keep the envelope or email the notice came in. The date you received it can matt
 
 ## How to count 60 days
 
-Count the day after the start date as day 1. A simple way: add 60 days to the start date.
+Count the day after the start date as day 1. Add 60 days to the start date.
 
 | Coverage ended or notice received | Election deadline |
 |---|---|
@@ -68,9 +68,9 @@ Compare:
 
 Use your expected income, which is likely lower than last year, when you check subsidies.
 
-## Other dates to write down
+## Layoff checklist: other dates to write down
 
-COBRA is one of several dates that come after a layoff. In the Job Loss 12-Week Plan app, the defaults, counted from your layoff date, are:
+COBRA is one of several dates on a job loss checklist. In the Job Loss 12-Week Plan app, the defaults, counted from your layoff date, are:
 
 | Deadline | Default |
 |---|---|
@@ -82,7 +82,7 @@ COBRA is one of several dates that come after a layoff. In the Job Loss 12-Week 
 
 These are generic starting points. State law sets final pay timing, and your plan sets when coverage ends. Change each date to match your paperwork.
 
-## Using the 60-day count
+## How to set a COBRA deadline reminder
 
 1. Find your coverage end date. Ask HR, or look at your last pay stub or benefits portal.
 2. Ask HR for your COBRA notice and when it was sent.
@@ -92,10 +92,10 @@ These are generic starting points. State law sets final pay timing, and your pla
 
 This page gives general US information. It is not legal or financial advice.
 
-## Keep the dates in one place
+## Keep your layoff checklist and dates in one place
 
-The Job Loss 12-Week Plan app for Android works out these deadlines from your layoff date, lets you change any of them to match your paperwork and sends a reminder before each one. Notifications never show amounts. The app also gives you a weekly checklist for the 12 weeks after a layoff, a budget and a runway calculator. There is no account, and your data stays on your phone.
+The Job Loss 12-Week Plan app for Android works out these deadlines from your layoff date, lets you change any of them to match your paperwork and sends a COBRA deadline reminder and a reminder for each other date. Notifications never show amounts. The app also gives you a weekly layoff checklist for the 12 weeks after a layoff, a layoff budget and a runway calculator. There is no account, and your data stays on your phone.
 
 The app counts the COBRA window from your layoff date. If your notice came later, edit the date to match your notice.
 
-Search for "Job Loss Plan: 12-Week Guide" on Google Play.
+Search for "Job Loss Plan Layoff Checklist" on Google Play.

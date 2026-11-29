@@ -1,10 +1,10 @@
 # Layoff Runway Calculator: How Many Weeks Will Savings Last
 
-> Work out how many weeks your savings, severance and unemployment benefit last after a layoff. Formula, worked example and a small calculator.
+> Runway calculator for your layoff budget: how many weeks savings, severance and unemployment last after a layoff. Formula and worked example.
 
 - Web: https://apps.schimpf.es/job-loss-12-week-plan/layoff-runway-calculator/
-- App: Job Loss Plan: 12-Week Guide, https://apps.schimpf.es/job-loss-12-week-plan/index.md
-After a layoff, one number matters more than most: how many weeks your money lasts. This page shows the formula, a worked example with real numbers, and a calculator you can use right here.
+- App: Job Loss Plan Layoff Checklist, https://apps.schimpf.es/job-loss-12-week-plan/index.md
+After a layoff, you need to know how many weeks your money lasts. This page shows the formula, a worked example with real numbers, and a calculator you can use right here.
 
 ## What "runway" means
 
@@ -89,7 +89,7 @@ To test the worst case, set the weekly benefit to $0. In the example above, that
 
 Run both versions to see your range.
 
-## How to get your inputs right
+## Build your layoff budget: how to get your inputs right
 
 1. **Savings:** count only money you can reach quickly. Leave out retirement accounts. Early withdrawals can trigger taxes and penalties.
 2. **Severance:** use the amount after tax if you can. If you only know the gross amount, your result will be a little high.
@@ -97,18 +97,18 @@ Run both versions to see your range.
 4. **Monthly spending:** add up rent or mortgage, food, utilities, insurance, debt payments and everything else you pay each month. Health insurance may cost much more after your employer stops paying its share.
 5. **Cuttable spending:** only count costs you could stop within a month.
 
-## Using the numbers
+## After layoff: what your weeks left mean
 
 - **Under 12 weeks:** cut spending first and file for unemployment now if you have not yet.
 - **12 to 26 weeks:** you have time, but start applications early. Job searches often take months.
-- **Over 26 weeks:** the benefit is not the main risk. Watch your spending and recheck monthly.
+- **Over 26 weeks:** watch your spending and recheck monthly.
 
 These ranges are rules of thumb. This page gives general information for the US. It is not legal or financial advice.
 
-## Keep the number up to date
+## Keep your runway and layoff checklist up to date
 
 A runway number goes stale fast. Spending changes, severance gets paid out and benefits start or stop.
 
-The Job Loss 12-Week Plan app for Android keeps this calculation live. It takes your monthly budget from a list of costs marked essential or cuttable, shows the breakdown line by line, and shows how many weeks you would gain by cutting. It also puts the runway on your home screen widget and gives you a weekly checklist, deadline reminders and a weekly check-in for the 12 weeks after a layoff. There is no account, and your data stays on your phone.
+The Job Loss 12-Week Plan app for Android keeps this calculation live. It takes your monthly budget from a list of costs marked essential or cuttable, shows the breakdown line by line, and shows how many weeks you would gain by cutting. It also puts the runway on your home screen widget and gives you a weekly layoff checklist, COBRA and other deadline reminders and a weekly check-in for the 12 weeks after a layoff. See the [COBRA deadline guide](../cobra-election-deadline-60-days/) for the 60-day election window. There is no account, and your data stays on your phone.
 
-Search for "Job Loss Plan: 12-Week Guide" on Google Play.
+Search for "Job Loss Plan Layoff Checklist" on Google Play.

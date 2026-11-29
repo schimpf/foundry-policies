@@ -20,7 +20,7 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Grief Letter Journal](https://apps.schimpf.es/grief-letter-journal/index.md): Write unsent letters to someone you lost. Private and encrypted on your phone.
 - [Hive Log: Hive Inspection Log](https://apps.schimpf.es/beekeeping-hive-log/index.md): Hive inspection log, varroa tracker and beekeeping logbook for every hive
 - [Horse Care Log: Health Record](https://apps.schimpf.es/horse-care-log/index.md): Horse care log: farrier reminder and horse vaccine tracker for all horses
-- [Job Loss Plan: 12-Week Guide](https://apps.schimpf.es/job-loss-12-week-plan/index.md): Laid off? A calm 12-week checklist with deadlines, budget and runway math.
+- [Job Loss Plan Layoff Checklist](https://apps.schimpf.es/job-loss-12-week-plan/index.md): Layoff checklist, runway calculator and COBRA deadline reminder for 12 weeks
 - [Metronome & Practice Log](https://apps.schimpf.es/metronome-and-practice-log/index.md): Metronome that logs your practice time automatically and tracks your streak
 - [Minijob Calculator: Hours Log](https://apps.schimpf.es/offline-german-minijob-calculator/index.md): Minijob Calculator with a minijob hours log and minijob employer cost
 - [Monarch: Economic Strategy](https://apps.schimpf.es/der-monarch/index.md): Turn based economic strategy with hotseat multiplayer. Rise to emperor by 1760.
@@ -109,8 +109,11 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Varroa Mites Per Day Calculator for Your Hive](https://apps.schimpf.es/beekeeping-hive-log/varroa-mites-per-day-calculator/index.md): Hive Log: Hive Inspection Log, Turn a varroa board count into mites per day and compare it with the 3 mites per day guideline. Works for a varroa tracker or a hive inspection log.
 - [Horse Farrier Schedule Calculator and Reminder](https://apps.schimpf.es/horse-care-log/horse-farrier-schedule-calculator/index.md): Horse Care Log: Health Record, Calculate your horse's farrier schedule, worming schedule and vaccine dates from the last visit and the interval, with a worked example and a table.
 - [Horse Vaccination Record Template and Vaccine Tracker](https://apps.schimpf.es/horse-care-log/horse-vaccination-record-template/index.md): Horse Care Log: Health Record, Horse vaccination record template: what to write down (product, batch number, vet, next due date), with a worked example and a horse vaccine tracker.
-- [COBRA Election Deadline: How the 60 Days Work](https://apps.schimpf.es/job-loss-12-week-plan/cobra-election-deadline-60-days/index.md): Job Loss Plan: 12-Week Guide, How long you have to elect COBRA after a layoff, when the 60 days start, how to count them and which other health coverage dates to check.
-- [Layoff Runway Calculator: How Many Weeks Will Savings Last](https://apps.schimpf.es/job-loss-12-week-plan/layoff-runway-calculator/index.md): Job Loss Plan: 12-Week Guide, Work out how many weeks your savings, severance and unemployment benefit last after a layoff. Formula, worked example and a small calculator.
+- [Layoff Budget Cut Calculator: Weeks You Gain](https://apps.schimpf.es/job-loss-12-week-plan/budget-cut-runway-calculator/index.md): Job Loss Plan Layoff Checklist, Layoff budget calculator: see how many extra weeks of runway you gain by cutting dining out, subscriptions and other costs after a layoff.
+- [COBRA Deadline Reminder: 60-Day Election Window](https://apps.schimpf.es/job-loss-12-week-plan/cobra-election-deadline-60-days/index.md): Job Loss Plan Layoff Checklist, COBRA election deadline after a layoff: when the 60 days start, how to count them and which dates go on your layoff checklist.
+- [Layoff Checklist Deadlines: COBRA Date Calculator](https://apps.schimpf.es/job-loss-12-week-plan/deadlines-after-layoff-calculator/index.md): Job Loss Plan Layoff Checklist, Layoff checklist deadlines from your last day: unemployment filing, final pay, 401k rollover review, health coverage end and COBRA election date.
+- [Layoff Runway Calculator: How Many Weeks Will Savings Last](https://apps.schimpf.es/job-loss-12-week-plan/layoff-runway-calculator/index.md): Job Loss Plan Layoff Checklist, Runway calculator for your layoff budget: how many weeks savings, severance and unemployment last after a layoff. Formula and worked example.
+- [Severance Checklist Calculator: What Is Still to Come](https://apps.schimpf.es/job-loss-12-week-plan/severance-runway-calculator/index.md): Job Loss Plan Layoff Checklist, Severance checklist calculator for your layoff budget: how much severance is still to come and how many weeks it adds to your runway.
 - [How to Calculate Average BPM of a Practice Session](https://apps.schimpf.es/metronome-and-practice-log/average-bpm-practice-session/index.md): Metronome & Practice Log, Work out the time-weighted average tempo of a practice session when you change BPM along the way, with a worked example and common mistakes.
 - [BPM to Milliseconds Calculator and Formula](https://apps.schimpf.es/metronome-and-practice-log/bpm-to-milliseconds-calculator/index.md): Metronome & Practice Log, Convert BPM to milliseconds per beat with one formula, worked examples, and a table of note lengths from whole notes to sixteenths.
 - [Tempo Markings BPM Chart: Largo to Prestissimo](https://apps.schimpf.es/metronome-and-practice-log/tempo-markings-bpm-chart/index.md): Metronome & Practice Log, A chart of Italian tempo markings with BPM ranges, what each one feels like, and how to find the right marking for your piece.
@@ -1646,9 +1649,9 @@ Yes, with Pro. Backup saves everything to one file you choose, with optional pas
 
 ---
 
-# Job Loss Plan: 12-Week Guide
+# Job Loss Plan Layoff Checklist
 
-> Laid off? A calm 12-week checklist with deadlines, budget and runway math.
+> Layoff checklist, runway calculator and COBRA deadline reminder for 12 weeks
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/job-loss-12-week-plan/
@@ -1661,85 +1664,104 @@ Yes, with Pro. Backup saves everything to one file you choose, with optional pas
 
 ## About
 
-Just lost your job? Take it one week at a time.
+Job Loss Plan is a layoff checklist that turns the first 12 weeks after a job loss into one short list per week. It is written for people in the US and covers severance, benefits, your budget, job applications and rest.
 
-Job Loss Plan gives you a clear 12-week plan for the weeks after a layoff in the US. Each week has a short checklist that covers severance, benefits, your budget, job applications and rest. A quick weekly check-in helps you see how you are doing.
-
-There is no account to create. Everything you enter stays on your phone.
+Enter your layoff date once. The app works out your deadlines, including the 60-day COBRA election window, and shows how many weeks your savings can cover. Everything stays on your phone, and there is no account.
 
 ## Features
 
-### What you get
+### Layoff checklist for every week
 
-- A plan for every week. "This week" shows what matters now. The overview shows all 12 weeks and your progress.
-- Tasks you control. Edit, add, delete and reorder tasks, or restore the default tasks for a week.
-- Key deadlines worked out from your layoff date: unemployment filing, final pay, 401(k) rollover review, end of health coverage and the COBRA election window. You can change any date to match your paperwork.
-- Reminders before each deadline and a weekly review reminder. Notifications never show amounts.
-- A simple monthly budget. Mark each cost as essential or cuttable and see ideas for what to trim.
-- Runway calculator. See how many weeks your savings, severance and unemployment benefit can cover, and how much longer if you cut back.
-- Weekly review. Rate your rest and mood from 1 to 5, add a note and watch the trend.
-- Application counter with an optional weekly target. It is a simple count, not a job tracker.
-- After week 12, add 4 more weeks or start a new plan. Old plans are kept read-only.
-- Home screen widget with the current week, open tasks, next deadline and runway.
-- Backup and restore. Export your data to a file you choose and import it again later.
+- This week shows the tasks that matter now. The overview shows all 12 weeks with progress for each.
+- Each default task falls under severance, benefits, budget, applications or rest.
+- Edit, add, delete and reorder tasks, or restore a week's defaults.
+- After week 12, add 4 more weeks or start another plan. The old plan stays read-only.
 
-### Privacy
+### Cobra deadline reminder and key dates
 
-- The app does not use the internet. It has no analytics and no tracking.
-- Optional app lock with your fingerprint or screen lock. While it is on, screenshots of money screens are blocked and the widget hides your runway.
-- Your data is not included in cloud backups. Backup files are plain text, so keep them somewhere private.
+- Five deadlines come from your layoff date: unemployment filing, final pay, 401(k) rollover review, end of health coverage and the COBRA election.
+- Change any date to match your paperwork. Edited dates are marked.
+- A reminder arrives before each deadline. Notifications never show amounts.
 
-### Phones and tablets
+### Runway calculator
 
-Light and dark mode follow your system. Touch targets are large and screen reader labels are included. On tablets, the plan and the budget use side-by-side views.
+- Enter savings, severance, a severance end date and weekly unemployment benefit.
+- See how many weeks your money lasts and the date it runs out.
+- See how much longer it lasts if you cut all spending you marked as cuttable.
+- Unemployment benefits usually stop after about 26 weeks, so check the estimate against your state's rules.
+
+### Layoff budget
+
+- Add your monthly costs and mark each one as essential or cuttable.
+- A bar shows the split between essential and cuttable spending.
+- Ideas to cut appear next to each cuttable category.
+
+### Weekly review and application counter
+
+- Rate your rest and mood from 1 to 5 and add a note.
+- A trend chart shows how you feel across the weeks, with a table view.
+- Count your applications per week and set an optional weekly target. The counter only counts applications.
+
+### Private and offline
+
+- No account and no analytics. The app has no internet permission.
+- Optional app lock with fingerprint or screen lock. While it is on, the widget hides your runway.
+- Cloud backup is off. Export and import a backup file whenever you want.
+- A home screen widget shows the week, open tasks, next deadline and runway.
 
 ### Plan pro
 
-Plan Pro is a one-time purchase in the app. It adds a PDF export of your plan, budget and reviews, and three extra plan templates: Career switch, Freelance bridge and Relocation. The plan, deadlines, budget, runway, reviews, reminders, widget and backup do not need a purchase.
+Job Loss Plan gives general US information only. It is not legal or financial advice. Rules differ by state, so check official sources such as the U.S. Department of Labor and HealthCare.gov.
 
-### Important
-
-Job Loss Plan offers general US information only. It is not legal or financial advice. Rules differ by state, so check official sources such as the U.S. Department of Labor and HealthCare.gov for your situation.
+- Pro adds a PDF export of your plan, budget and reviews.
+- Pro adds three plan types: career switch, freelance bridge and relocation.
+- The 12 week plan, deadlines, budget, runway calculator, reviews, reminders, widget and backup work without Pro.
 
 ## Screenshots
 
-- [Onboarding and setup](https://apps.schimpf.es/job-loss-12-week-plan/screen-1.png)
-- [This week](https://apps.schimpf.es/job-loss-12-week-plan/screen-2.png)
-- [Money budget](https://apps.schimpf.es/job-loss-12-week-plan/screen-3.png)
-- [Plan](https://apps.schimpf.es/job-loss-12-week-plan/screen-4.png)
-- [Deadlines](https://apps.schimpf.es/job-loss-12-week-plan/screen-5.png)
-- [Weekly review](https://apps.schimpf.es/job-loss-12-week-plan/screen-6.png)
+- [home](https://apps.schimpf.es/job-loss-12-week-plan/screen-1.png)
+- [runway](https://apps.schimpf.es/job-loss-12-week-plan/screen-2.png)
+- [budget](https://apps.schimpf.es/job-loss-12-week-plan/screen-3.png)
+- [deadlines](https://apps.schimpf.es/job-loss-12-week-plan/screen-4.png)
+- [plan](https://apps.schimpf.es/job-loss-12-week-plan/screen-5.png)
+- [review](https://apps.schimpf.es/job-loss-12-week-plan/screen-6.png)
+
+## Calculators
+
+- [How many extra weeks do I gain by cutting my budget?](https://apps.schimpf.es/job-loss-12-week-plan/budget-cut-runway-calculator/index.md): Layoff Budget Cut Calculator: Weeks You Gain
+- [Which deadlines start counting on my layoff date?](https://apps.schimpf.es/job-loss-12-week-plan/deadlines-after-layoff-calculator/index.md): Layoff Checklist Deadlines: COBRA Date Calculator
+- [How much severance is still to come, and how many weeks does it add?](https://apps.schimpf.es/job-loss-12-week-plan/severance-runway-calculator/index.md): Severance Checklist Calculator: What Is Still to Come
 
 ## Guides
 
-- [COBRA Election Deadline: How the 60 Days Work](https://apps.schimpf.es/job-loss-12-week-plan/cobra-election-deadline-60-days/index.md): How long you have to elect COBRA after a layoff, when the 60 days start, how to count them and which other health coverage dates to check.
-- [Layoff Runway Calculator: How Many Weeks Will Savings Last](https://apps.schimpf.es/job-loss-12-week-plan/layoff-runway-calculator/index.md): Work out how many weeks your savings, severance and unemployment benefit last after a layoff. Formula, worked example and a small calculator.
+- [COBRA Deadline Reminder: 60-Day Election Window](https://apps.schimpf.es/job-loss-12-week-plan/cobra-election-deadline-60-days/index.md): COBRA election deadline after a layoff: when the 60 days start, how to count them and which dates go on your layoff checklist.
+- [Layoff Runway Calculator: How Many Weeks Will Savings Last](https://apps.schimpf.es/job-loss-12-week-plan/layoff-runway-calculator/index.md): Runway calculator for your layoff budget: how many weeks savings, severance and unemployment last after a layoff. Formula and worked example.
 
 ## Questions and answers
 
 ### What does the app do?
 
-It gives you a 12-week plan for the weeks after a layoff in the US, with a weekly checklist, deadlines worked out from your layoff date, a monthly budget, a runway calculator and a weekly review. You can edit, add, delete and reorder tasks.
+It is a layoff checklist that splits the first 12 weeks after a job loss into one short list per week, and it works out your deadlines from your layoff date, including the 60-day COBRA election. The runway calculator shows how many weeks your savings, severance and unemployment benefit last, and a reminder arrives before each deadline.
 
 ### What does it not do?
 
-It is not a job tracker, it has no job search and it gives no legal or financial advice. It covers general US rules only and has no state-specific rules.
+It is not a job tracker, a job board or a resume tool, and it gives general US information only, not legal or financial advice. Rules differ by state, so check official sources such as the U.S. Department of Labor and HealthCare.gov.
 
-### Where is my data stored?
+### Do I need an account, and where does my data stay?
 
-On your phone only. There is no account, no ads, no analytics and no internet access. Your data is not included in cloud backups, and you can export it to a file you choose.
+No account exists. Everything stays on your phone, there is no analytics, and the app has no internet permission. Cloud backup is off, so you can export and import a backup file yourself.
 
-### Does it need a purchase?
+### What needs a purchase?
 
-The plan, deadlines, budget, runway, reviews, reminders, widget and backup are free. Plan Pro is a one-time purchase in the app that adds a PDF export and three extra plan templates: Career switch, Freelance bridge and Relocation.
+Plan Pro is a one-time purchase that adds a PDF export of your plan, budget and reviews, plus the career switch, freelance bridge and relocation plan types. The 12 week plan, deadlines, budget, runway calculator, reviews, reminders, widget and backup work without it, and there are no ads.
 
-### Which Android versions does it support?
+### Which Android versions does it run on?
 
-Android 8.0 (API 26) and newer, on phones and tablets.
+Android 8.0 (API 26) and newer, on phones and tablets. It follows the system light and dark mode.
 
-### Can I protect my numbers?
+### Can I protect the app with a lock?
 
-Yes, with an optional app lock using your fingerprint or screen lock. While it is on, screenshots of money screens are blocked and the widget hides your runway. Notifications never show amounts.
+Yes. An optional lock uses your fingerprint or screen lock. While it is on, the widget hides your runway and notifications never show amounts.
 
 ---
 
