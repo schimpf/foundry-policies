@@ -1,112 +1,85 @@
-# Numeric IBS: diario de SII
+# IBS: Diario colon irritable
 
-> Puntúa síntomas del SII de 0 a 10 y registra deposiciones y comidas.
+> Diario colon irritable: puntuación de síntomas 0-10 y registro de deposiciones
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/numeric-ibs-symptom-scorer/es/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.numericibssymptomscorer&hl=es
 - Privacidad: https://apps.schimpf.es/numeric-ibs-symptom-scorer/privacy/
-- Medical
+- Health & Fitness
 - Contacto: apps@schimpf.es
 - EN: https://apps.schimpf.es/numeric-ibs-symptom-scorer/index.md
 - DE: https://apps.schimpf.es/numeric-ibs-symptom-scorer/de/index.md
 
 ## Acerca de la app
 
-Numeric IBS Symptom Scorer es un diario privado para personas con síndrome del intestino irritable (SII), o sospecha de tenerlo, que quieren seguir sus síntomas con números claros, para sí mismas o para su médico.
+Numeric IBS es un diario del colon irritable en el que das a cada síntoma una puntuación exacta del 0 al 10. Tocas un número o lo escribes. No hay deslizadores en los que acertar a ojo.
+
+También es un registro de deposiciones con la escala de Bristol y un diario de comidas, para que busques posibles desencadenantes alimentarios en tus propios datos.
 
 ## Funciones
 
-### Números exactos, sin deslizadores
+### Síntomas del 0 al 10
 
-- Puntúa dolor abdominal, hinchazón, gases, retortijones y náuseas de 0 a 10 tocando un número o escribiéndolo.
-- Añade hasta cinco síntomas propios.
-- Registra tantas entradas al día como quieras, cada una con una nota opcional.
-- Si no has notado un síntoma, déjalo sin puntuar.
+- Puntúa dolor abdominal, hinchazón, gases, calambres y náuseas, y hasta 5 síntomas con el nombre que tú elijas.
+- Toca un número del 0 al 10 o escríbelo. Si no notaste un síntoma, déjalo sin puntuar.
+- Guarda tantos registros al día como necesites, cada uno con una nota opcional.
 
-### Un registro de deposiciones de verdad
+### Registro de deposiciones con escala de bristol
 
-- Anota cada deposición con el tipo de heces de Bristol (iconos dibujados y texto).
-- Puntúa la urgencia de 0 a 10 e indica si la evacuación fue completa o incompleta.
-- Añade un aviso opcional de sangre o moco y una nota.
+- Elige el tipo de Bristol del 1 al 7 con dibujos y descripciones claras.
+- Anota urgencia del 0 al 10, evacuación completa o incompleta, sangre o moco y una nota.
+- Cada registro lleva su hora, así tienes tu diario intestinal listo para la próxima consulta.
 
-### Registro de comidas con etiquetas
+### Diario de comidas con etiquetas
 
-- Apunta lo que has comido.
-- Añade tus propias etiquetas reutilizables, como lácteos, cebolla o café.
+- Escribe lo que comiste y añade etiquetas propias, como trigo, cebolla o lactosa.
+- La app te sugiere las etiquetas que ya creaste.
+- En Ajustes puedes renombrar o borrar etiquetas.
 
-### Vista del día y gráficos
+### Vista diaria y gráficos
 
-- Consulta todo el día en orden cronológico y edita o borra cualquier entrada.
-- Los gráficos muestran la media y el máximo diarios de cada síntoma, las deposiciones por día y la distribución de tipos de Bristol.
-- Elige 7, 30 o 90 días o todo el historial, sin límite.
-- Cada gráfico incluye además un resumen escrito.
+- Hoy muestra todos los registros por orden de hora. Puedes editar o borrar cualquiera y deshacer el borrado.
+- Los gráficos muestran la media diaria y la puntuación más alta por síntoma, las deposiciones por día y el reparto de tipos de Bristol.
+- Elige 7, 30 o 90 días, o todo el historial. Tu diario del colon irritable no tiene límite de historial.
 
 ### Widget y recordatorio
 
-- El widget de la pantalla de inicio muestra las últimas puntuaciones del día y el número de deposiciones.
-- Incluye botones para añadir entradas rápidamente.
-- Un recordatorio diario opcional te ayuda a mantener el hábito.
+- El widget de la pantalla de inicio muestra tus últimas puntuaciones y las deposiciones de hoy, con botones para añadir síntomas, deposiciones y comidas.
+- El recordatorio diario suena a la hora que elijas y viene desactivado.
+- Diseño para móvil y tableta, tema claro y oscuro, compatible con TalkBack.
 
-### Privacidad desde el diseño
+### Informe de desencadenantes y exportación (PRO)
 
-- Sin cuenta, sin nube, sin anuncios y sin analíticas.
-- La app no tiene permiso de acceso a internet.
-- Tu diario se guarda en una base de datos cifrada en tu teléfono.
-- Un bloqueo opcional usa tu huella, tu cara, el bloqueo de pantalla o un PIN propio de la app.
-- Mientras el bloqueo está activo, la app queda oculta en la vista de aplicaciones recientes.
+- Pro es una compra aparte en Google Play. Registro, gráficos, widget, recordatorio y bloqueo de la app funcionan sin comprarlo.
+- El informe de desencadenantes alimentarios muestra tu puntuación media de 2 a 6 horas después de cada etiqueta de comida (ajustable) junto a tu nivel habitual, con el número de comidas detrás de cada resultado.
+- Exporta un informe PDF para tu médico y archivos CSV de cualquier rango de fechas.
+- Copia de seguridad cifrada y restauración con tu propia contraseña.
 
-### Pro, con un único pago
+### Privado en tu móvil
 
-- Informe de desencadenantes con tu puntuación media unas horas después de cada etiqueta de comida, comparada con tu nivel habitual, y el número de comidas en que se basa.
-- Exporta un informe en PDF para tu médico o archivos CSV de cualquier periodo.
-- Copia de seguridad cifrada y protegida con contraseña, y su restauración, guardada donde tú elijas.
-- El registro, los gráficos, el widget, el recordatorio y el bloqueo siguen siendo gratuitos.
+- Sin cuenta y sin nube. La app no tiene permiso de internet.
+- Tu diario se guarda en una base de datos cifrada en tu móvil. La copia de seguridad de Android está desactivada.
+- Bloqueo opcional con huella, rostro, bloqueo de pantalla o PIN de la app.
+- Con el bloqueo activo, el widget no muestra datos y la vista previa en aplicaciones recientes se oculta desde Android 13.
 
-### Conviene saber
+### No es asesoramiento médico
 
-- Tema claro y oscuro.
-- Diseño para móvil y tableta.
-- Compatibilidad total con lectores de pantalla.
-- Por ahora la app solo está disponible en inglés.
-- Esta app no es consejo médico ni diagnostica nada.
-- Las relaciones con alimentos que muestra son solo posibles relaciones. Habla con tu médico sobre tus síntomas.
+- La app no diagnostica nada.
+- El informe muestra posibles relaciones, y en el síndrome del intestino irritable influyen muchos factores. Habla con tu médico o dietista antes de cambiar tu dieta.
 
 ## Capturas
 
-- [Onboarding then first symptom entry](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-1.png)
-- [Today with bowel and food entries](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-2.png)
-- [Charts](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-3.png)
-- [Triggers](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-4.png)
-- [Settings](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-5.png)
+- [today](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-1.png)
+- [charts](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-2.png)
+- [symptom-editor](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-3.png)
+- [bowel-editor](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-4.png)
+- [food-editor](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-5.png)
+
+## Calculadoras
+
+- [¿Cuántas deposiciones al día tengo de media?](https://apps.schimpf.es/numeric-ibs-symptom-scorer/es/bowel-movements-per-day-calculator/index.md): Deposiciones por día: calculadora para tu registro
 
 ## Guías
 
-- [Escala de Bristol: tipos 1 a 7 explicados para el SII](https://apps.schimpf.es/numeric-ibs-symptom-scorer/es/bristol-stool-chart/index.md): Los 7 tipos de heces de Bristol en una tabla, qué indican y cómo se usa la escala para clasificar el SII en estreñimiento, diarrea o mixto.
-- [Calculadora de desencadenantes del SII en tu diario](https://apps.schimpf.es/numeric-ibs-symptom-scorer/es/ibs-food-trigger-calculator/index.md): Averigua si tras comer un alimento empeoran los síntomas del SII. Fórmula paso a paso, un ejemplo resuelto y una calculadora pequeña para usar aquí.
-
-## Preguntas frecuentes
-
-### ¿Qué hace la app?
-
-Es un diario donde puntúas dolor abdominal, hinchazón, gases, retortijones y náuseas de 0 a 10 tocando o escribiendo un número, más hasta cinco síntomas propios. También registras deposiciones (tipo de Bristol de 1 a 7, urgencia de 0 a 10) y comidas con etiquetas, y ves gráficos de 7, 30 o 90 días o de todo el historial.
-
-### ¿Diagnostica el SII o me dice qué alimentos evitar?
-
-No. No es consejo médico ni diagnostica nada. El informe de desencadenantes muestra tu puntuación media tras cada etiqueta de comida frente a tu nivel habitual y presenta los resultados solo como posibles relaciones.
-
-### ¿Dónde se guardan mis datos?
-
-En tu teléfono, en una base de datos cifrada. No hay cuenta, nube, anuncios ni analíticas, y la app no tiene permiso de acceso a internet. La copia automática de Android está desactivada, así que tu diario solo sale del teléfono si lo exportas o guardas una copia cifrada.
-
-### ¿Qué requiere Pro?
-
-Pro es un único pago a través de Google Play. Añade el informe de desencadenantes, la exportación en PDF y CSV y la copia de seguridad con contraseña y su restauración. El registro, la vista del día, todos los gráficos, el widget, el recordatorio y el bloqueo de la app son gratuitos.
-
-### ¿Qué versiones de Android admite?
-
-Android 11 o posterior. Tiene diseño para móvil y tableta, tema claro y oscuro y compatibilidad con lectores de pantalla.
-
-### ¿Está la app en español?
-
-Todavía no. La app solo está en inglés, y la ficha de Google Play también está disponible en alemán y español.
+- [Escala de Bristol: tipos 1-7 para tu diario del colon irritable](https://apps.schimpf.es/numeric-ibs-symptom-scorer/es/bristol-stool-chart/index.md): Los siete tipos de la escala de Bristol en una tabla y cómo Roma IV los usa para separar el colon irritable en estreñimiento, diarrea o mixto. Con ejemplo.

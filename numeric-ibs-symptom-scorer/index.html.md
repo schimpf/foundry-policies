@@ -1,111 +1,88 @@
-# Numeric IBS Symptom Scorer
+# Numeric IBS: IBS Symptom Score
 
-> Rate IBS symptoms 0-10, log bowel movements and food, spot possible triggers.
+> IBS symptom score 0-10, IBS symptom diary, Bristol stool tracker
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/numeric-ibs-symptom-scorer/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.numericibssymptomscorer&hl=en
 - Privacy policy: https://apps.schimpf.es/numeric-ibs-symptom-scorer/privacy/
-- Medical
+- Health & Fitness
 - Contact: apps@schimpf.es
 - DE: https://apps.schimpf.es/numeric-ibs-symptom-scorer/de/index.md
 - ES: https://apps.schimpf.es/numeric-ibs-symptom-scorer/es/index.md
 
 ## About
 
-Numeric IBS Symptom Scorer is a private diary for people with irritable bowel syndrome, or suspected IBS, who want clear numbers to track their symptoms for themselves or for their doctor.
+Numeric IBS is an IBS symptom diary where you enter an exact IBS symptom score from 0 to 10 for each symptom. Tap a number or type it. There are no sliders to guess with.
+
+The app is also a bowel log and Bristol stool tracker, and it keeps a food log so you can look for IBS food trigger patterns in your own entries.
 
 ## Features
 
-### Exact numbers, no sliders
+### Symptom score from 0 to 10
 
-- Rate abdominal pain, bloating, gas, cramping and nausea from 0 to 10 by tapping a number or typing it.
-- Add up to five symptoms of your own.
-- Log as many entries per day as you like, each with an optional note.
-- Leave a symptom unrated if you did not notice it.
+- Rate abdominal pain, bloating, gas, cramping and nausea, plus up to 5 symptoms you name yourself.
+- Tap a number from 0 to 10 or type it. Leave a symptom unrated if you did not notice it.
+- Save as many entries a day as you need, each with an optional note.
 
-### A proper bowel log
+### Bowel log with bristol stool scale
 
-- Record each bowel movement with the Bristol stool type (drawn icons plus text).
-- Rate urgency from 0 to 10 and mark complete or incomplete emptying.
-- Add an optional blood or mucus flag and a note.
+- Pick Bristol type 1 to 7 from drawings with plain descriptions.
+- Add urgency from 0 to 10, complete or incomplete emptying, a blood or mucus flag and a note.
+- Every bowel movement has a time, so the bowel diary is ready for your next doctor visit.
 
-### Food log with tags
+### Food log and tags
 
-- Write down what you ate.
-- Add your own reusable tags, such as dairy, onion or coffee.
+- Write what you ate and add reusable tags such as wheat, onion or lactose.
+- Tags you created once are suggested the next time you type.
+- Rename or delete tags in Settings.
 
-### Today view and charts
+### Daily view and charts
 
-- See the whole day in time order and edit or delete any entry.
-- Charts show the daily average and maximum per symptom, bowel movements per day and your Bristol type distribution.
-- Choose 7, 30 or 90 days or all time, with no history limit.
-- Every chart also has a written summary.
+- Today lists every entry in time order. Edit or delete anything, and undo a deletion.
+- Charts show the daily average and highest score per symptom, bowel movements per day and your spread of Bristol types.
+- Choose 7, 30 or 90 days, or all time. Your IBS symptom diary has no history limit.
 
 ### Widget and reminder
 
-- The home screen widget shows today's latest scores and bowel count.
-- Quick-add buttons sit on the widget.
-- An optional daily reminder helps you keep the habit.
+- The home screen widget shows your latest scores and today's bowel count, with quick-add buttons for symptoms, bowel movements and food.
+- The daily reminder rings at a time you choose and stays off until you turn it on.
+- Phone and tablet layouts, light and dark theme, TalkBack support.
 
-### Private by design
+### Ibs food trigger report and export (PRO)
 
-- No account, no cloud, no ads, no analytics.
-- The app has no internet permission.
-- Your diary is stored in an encrypted database on your phone.
-- An optional app lock uses your fingerprint, face, screen lock or an app PIN.
-- While the lock is on, the app is hidden in the recent apps view.
+- Pro is a separate purchase in Google Play. Logging, charts, widget, reminder and app lock work without it.
+- The trigger report shows your average score 2 to 6 hours after each food tag (adjustable) next to your usual level, with the number of meals behind each result.
+- Export a PDF report for your doctor and CSV files for any date range.
+- Encrypted backup and restore with your own password.
 
-### Pro, a one-time purchase
+### Private on your phone
 
-- Trigger report with your average score a few hours after each food tag, compared with your usual level, plus the number of meals behind it.
-- Export a PDF report for your doctor or CSV files for any date range.
-- Encrypted, password-protected backup and restore, saved wherever you choose.
-- Logging, charts, the widget, the reminder and the app lock stay free.
+- No account and no cloud. The app has no internet permission.
+- Your diary is stored in an encrypted database on your phone. Android backup is off.
+- Optional app lock with fingerprint, face, screen lock or an app PIN.
+- With the app lock on, the widget shows no data and the recent apps preview is hidden on Android 13 and newer.
 
-### Good to know
+### Not medical advice
 
-- Light and dark theme.
-- Phone and tablet layouts.
-- Full screen reader support.
-- This app is not medical advice and does not diagnose anything.
-- Food links it shows are possible links only. Talk to your doctor about your symptoms.
+- The app does not diagnose anything.
+- The trigger report shows possible links only, and many things affect IBS. Talk to your doctor or dietitian before changing your diet.
 
 ## Screenshots
 
-- [Onboarding then first symptom entry](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-1.png)
-- [Today with bowel and food entries](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-2.png)
-- [Charts](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-3.png)
-- [Triggers](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-4.png)
-- [Settings](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-5.png)
+- [today](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-1.png)
+- [charts](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-2.png)
+- [symptom-editor](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-3.png)
+- [bowel-editor](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-4.png)
+- [food-editor](https://apps.schimpf.es/numeric-ibs-symptom-scorer/screen-5.png)
+
+## Calculators
+
+- [How many bowel movements per day do I average?](https://apps.schimpf.es/numeric-ibs-symptom-scorer/bowel-movements-per-day-calculator/index.md): Bowel Movements Per Day Calculator for Your Bowel Log
+- [Which IBS subtype does my bowel log fit?](https://apps.schimpf.es/numeric-ibs-symptom-scorer/bristol-stool-subtype-calculator/index.md): Bristol Stool Subtype Calculator: IBS-C, IBS-D or IBS-M
+- [What is my IBS symptom score today?](https://apps.schimpf.es/numeric-ibs-symptom-scorer/ibs-symptom-score-calculator/index.md): IBS Symptom Score Calculator: Daily Average and Peak
 
 ## Guides
 
-- [Bristol Stool Chart: Types 1 to 7 Explained for IBS](https://apps.schimpf.es/numeric-ibs-symptom-scorer/bristol-stool-chart/index.md): The seven Bristol stool types in a table, what each can mean, and how doctors use the chart to sort IBS into constipation, diarrhea or mixed.
-- [IBS Food Trigger Calculator: Score Your Food Diary](https://apps.schimpf.es/numeric-ibs-symptom-scorer/ibs-food-trigger-calculator/index.md): Work out whether a food is followed by worse IBS symptoms. Step-by-step formula, a worked example and a small calculator you can use here.
-
-## Questions and answers
-
-### What does the app do?
-
-It is a diary where you rate abdominal pain, bloating, gas, cramping and nausea from 0 to 10 by tapping or typing a number, plus up to five symptoms of your own. You also log bowel movements (Bristol type 1 to 7, urgency 0 to 10) and food with tags, and see charts over 7, 30 or 90 days or all time.
-
-### Does it diagnose IBS or tell me which foods to avoid?
-
-No. It is not medical advice and does not diagnose anything. The trigger report shows your average score after each food tag compared with your usual level, and labels results as possible links only.
-
-### Where is my data stored?
-
-On your phone, in an encrypted database. There is no account, no cloud, no ads and no analytics, and the app has no internet permission. Android auto-backup is turned off, so your diary only leaves the phone if you export it or save an encrypted backup.
-
-### What needs Pro?
-
-Pro is a one-time purchase through Google Play. It adds the trigger report, PDF and CSV export and password-protected backup and restore. Logging, the timeline, all charts, the widget, the reminder and the app lock are free.
-
-### Which Android versions does it support?
-
-Android 11 or newer. It has phone and tablet layouts, a light and dark theme and screen reader support.
-
-### Is the app available in my language?
-
-Not yet. The app itself is English only, and the Play Store page is also available in German and Spanish.
+- [Bristol Stool Chart: Types 1-7 for Your IBS Bowel Log](https://apps.schimpf.es/numeric-ibs-symptom-scorer/bristol-stool-chart/index.md): The seven Bristol stool types in a table, and how Rome IV uses them to sort IBS into constipation, diarrhea or mixed. Worked example for a bowel log.
+- [IBS Food Trigger Calculator for Your Symptom Diary](https://apps.schimpf.es/numeric-ibs-symptom-scorer/ibs-food-trigger-calculator/index.md): Find out if a food is followed by a higher IBS symptom score. Formula, worked example and a small calculator for your IBS symptom diary.

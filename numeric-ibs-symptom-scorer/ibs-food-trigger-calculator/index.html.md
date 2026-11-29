@@ -1,12 +1,12 @@
-# IBS Food Trigger Calculator: Score Your Food Diary
+# IBS Food Trigger Calculator for Your Symptom Diary
 
-> Work out whether a food is followed by worse IBS symptoms. Step-by-step formula, a worked example and a small calculator you can use here.
+> Find out if a food is followed by a higher IBS symptom score. Formula, worked example and a small calculator for your IBS symptom diary.
 
 - Web: https://apps.schimpf.es/numeric-ibs-symptom-scorer/ibs-food-trigger-calculator/
-- App: Numeric IBS Symptom Scorer, https://apps.schimpf.es/numeric-ibs-symptom-scorer/index.md
-An IBS food diary is only useful if you can read it. The simple question is whether your symptoms run higher than usual after you eat a certain food. This page shows a plain way to answer it with arithmetic, with a worked example and a calculator.
+- App: Numeric IBS: IBS Symptom Score, https://apps.schimpf.es/numeric-ibs-symptom-scorer/index.md
+An IBS symptom diary is only useful if you can read it. The simple question is whether your ibs symptom score runs higher than usual after you eat a certain food. This page shows a plain way to find an ibs food trigger with arithmetic, with a worked example and a calculator.
 
-## The method in four steps
+## How to find an IBS food trigger in four steps
 
 You need symptom scores on a 0 to 10 scale (0 none, 10 worst), logged several times a day, and a note of what you ate and when.
 
@@ -17,7 +17,7 @@ You need symptom scores on a 0 to 10 scale (0 none, 10 worst), logged several ti
 
 Each meal is averaged first so that a meal followed by five quick entries does not count five times. Each meal counts once.
 
-## Worked example
+## Worked example: IBS symptom score after onion
 
 Baseline from all entries in the last month: 3.2.
 
@@ -37,13 +37,13 @@ Scores after onion ran 2.3 points above your usual level, across 4 meals. This i
 
 A second tag, "dairy", appears on only two meals with scores in the window. Two meals are too few to say anything, so a tag needs at least 3 meals before it is shown.
 
-## Try it
+## Try the IBS food trigger calculator
 
 An interactive calculator is on the web page: https://apps.schimpf.es/numeric-ibs-symptom-scorer/ibs-food-trigger-calculator/
 
 ## How much to trust the result
 
-- Sample size matters most. Three meals is the minimum. Ten or more is better.
+- Sample size matters most. Three meals is the minimum, and ten or more is better.
 - IBS symptoms change from day to day for many reasons. A gap of 0.5 points can be noise.
 - Meals contain many foods. A tag that always appears with another food cannot be separated from it.
 - The right window differs by person and by food. Try a different window and see whether the picture holds.
@@ -51,9 +51,9 @@ An interactive calculator is on the web page: https://apps.schimpf.es/numeric-ib
 
 A high result is a question to test. A dietitian can help you test it safely, for example with a structured low FODMAP reintroduction. Do not cut out whole food groups on the basis of a few meals.
 
-## Do this automatically in Numeric IBS Symptom Scorer
+## IBS symptom log and food trigger report in Numeric IBS Symptom Scorer
 
-Numeric IBS Symptom Scorer is an Android diary for IBS that applies this same method for you.
+Numeric IBS Symptom Scorer is an Android IBS symptom diary and symptom log that applies this same method for you.
 
 - Rate abdominal pain, bloating, gas, cramping and nausea from 0 to 10, by tapping or typing an exact number. Add up to five symptoms of your own.
 - Log food as text with reusable tags such as dairy, onion or coffee.

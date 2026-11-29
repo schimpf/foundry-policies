@@ -1,12 +1,12 @@
-# Bristol Stool Chart: Types 1 to 7 Explained for IBS
+# Bristol Stool Chart: Types 1-7 for Your IBS Bowel Log
 
-> The seven Bristol stool types in a table, what each can mean, and how doctors use the chart to sort IBS into constipation, diarrhea or mixed.
+> The seven Bristol stool types in a table, and how Rome IV uses them to sort IBS into constipation, diarrhea or mixed. Worked example for a bowel log.
 
 - Web: https://apps.schimpf.es/numeric-ibs-symptom-scorer/bristol-stool-chart/
-- App: Numeric IBS Symptom Scorer, https://apps.schimpf.es/numeric-ibs-symptom-scorer/index.md
-The Bristol stool chart sorts stool into seven types by shape and consistency. People with irritable bowel syndrome (IBS) use it because "loose" or "hard" means different things to different people. A type number is a shared, exact word you can give your doctor.
+- App: Numeric IBS: IBS Symptom Score, https://apps.schimpf.es/numeric-ibs-symptom-scorer/index.md
+The Bristol stool chart sorts stool into seven types by shape and consistency. People with irritable bowel syndrome (IBS) use it in a bowel log or bristol stool scale log because "loose" or "hard" means different things to different people. A type number is a shared, exact word you can give your doctor.
 
-## The seven types
+## The seven Bristol stool types
 
 | Type | Shape | What it usually points to |
 |------|-------|---------------------------|
@@ -28,9 +28,9 @@ The scale was published by Lewis and Heaton in 1997 ("Stool form scale as a usef
 
 One odd bowel movement means little. The pattern over days and weeks matters more. Many people with IBS see a mix, for example type 1 on one day and type 6 two days later.
 
-## How the chart is used for IBS
+## How the chart sorts irritable bowel syndrome into IBS-C, IBS-D and IBS-M
 
-The Rome IV criteria are the current diagnostic standard for IBS. They use the Bristol chart to name the IBS subtype (Lacy et al., "Bowel Disorders", Gastroenterology 2016;150(6):1393-1407).
+The Rome IV criteria are a widely used diagnostic standard for IBS. They use the Bristol chart to name the IBS subtype (Lacy et al., "Bowel Disorders", Gastroenterology 2016;150(6):1393-1407).
 
 | Subtype | Rule |
 |---------|------|
@@ -40,7 +40,7 @@ The Rome IV criteria are the current diagnostic standard for IBS. They use the B
 
 These rules are for sorting a diagnosis your doctor has already made or is considering. They do not diagnose anything by themselves. Blood in the stool, weight loss without trying, fever or waking at night with symptoms need a doctor's attention, whatever the type.
 
-## Worked example: counting your own percentages
+## Worked example: counting your own bowel movement log
 
 Say you logged 20 bowel movements over two weeks:
 
@@ -55,17 +55,17 @@ Say you logged 20 bowel movements over two weeks:
 
 Counting by hand over weeks is tedious, and paper logs get lost.
 
-## Tips for using the chart well
+## Tips for keeping a bowel diary with the chart
 
 1. Pick the closest type. If a stool sits between two types, choose the nearer one and be consistent.
 2. Log each movement. Type, urgency and whether you felt empty afterward all matter.
 3. Note blood or mucus. Flag it each time and tell your doctor.
 4. Add the time. Timing against meals and symptoms shows patterns.
-5. Keep it up for at least two weeks. Short logs mislead.
+5. Keep it up for at least two weeks. A short log can mislead.
 
-## Log Bristol types in Numeric IBS Symptom Scorer
+## Bristol stool tracker and IBS symptom diary: Numeric IBS Symptom Scorer
 
-Numeric IBS Symptom Scorer is an Android diary for IBS. Its bowel log records each movement with:
+Numeric IBS Symptom Scorer is an Android IBS symptom diary and bristol stool tracker. Its bowel log records each movement with:
 
 - a Bristol type from 1 to 7, shown as a drawn icon plus text
 - urgency from 0 to 10, typed or tapped as an exact number

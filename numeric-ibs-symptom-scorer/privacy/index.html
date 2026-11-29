@@ -25,7 +25,7 @@
 <h1>Privacy Policy</h1>
 <p class="meta">Numeric IBS Symptom Scorer (Android, package es.schimpf.numericibssymptomscorer)<br>
 Developer: Gerrit Schimpf · Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
-Effective date: 9 November 2026</p>
+Effective date: 2026-11-29</p>
 
 <div class="box">
 <p><strong>In short:</strong> your diary stays on your phone, in an encrypted database. The app has no account, no cloud, no server, no ads and no analytics. It does not even have permission to use the internet. We, the developer, never receive any of your data.</p>
@@ -37,7 +37,7 @@ Effective date: 9 November 2026</p>
   <li>Symptom entries: time, scores from 0 to 10 for symptoms (fixed ones and up to 5 you name yourself), and an optional note.</li>
   <li>Bowel movement entries: time, Bristol stool type, urgency, complete or incomplete, an optional blood or mucus flag, and an optional note.</li>
   <li>Food entries: time, what you ate, and food tags you create.</li>
-  <li>Settings: for example the trigger time window, reminder time, whether the app lock is on, a salted hash of your app PIN (never the PIN itself), and whether Pro is unlocked.</li>
+  <li>Settings: for example the trigger time window, reminder time, whether the app lock is on, a salted hash of your app PIN (never the PIN itself), whether Pro is unlocked, and a few counters that decide when the app may ask for a Play rating (see section 3).</li>
 </ul>
 <p>The diary is kept in a database encrypted with SQLCipher. Its key is protected by the Android Keystore. Settings are encrypted too.</p>
 
@@ -47,10 +47,12 @@ Effective date: 9 November 2026</p>
   <li><strong>No internet access.</strong> The app does not request the Android internet permission, so it cannot upload anything.</li>
   <li><strong>No analytics, crash reporting, advertising or tracking.</strong> No such libraries are included.</li>
   <li><strong>No cloud backup.</strong> Android automatic backup is turned off for this app.</li>
+  <li><strong>One link.</strong> The "More apps" row in Settings opens the developer page (apps.schimpf.es) in your browser when you tap it. The app sends no diary data with it. The link carries a campaign tag (utm_source=numeric-ibs-symptom-scorer) so the developer can see that a visit came from this app. What your browser and that website do is outside the app.</li>
 </ul>
 
 <h2>3. Purchases (Google Play)</h2>
-<p>Pro is a one-time in-app purchase handled by Google Play. The app talks to the Google Play Store app on your phone to show the price, start the purchase and check whether you own Pro. Payment details are handled by Google and never reach the app or the developer. Google's own privacy policy applies to the purchase: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. As the developer, Google Play shows me ordinary order records (such as an order number and the country), as for any Play purchase. They are not linked to your diary.</p>
+<p>Pro is a one-time in-app purchase handled by Google Play. The app talks to the Google Play Store app on your phone to show the price, start the purchase and check whether you own Pro. Payment details are handled by Google and never reach the app or the developer. Google's own privacy policy applies to the purchase: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Google Play shows the developer ordinary order records (such as an order number and the country), as for any Play purchase. They are not linked to your diary.</p>
+<p><strong>Rating request.</strong> After you have saved a few symptom entries on at least two different days, the app may ask for a rating, at most once every 60 days. It uses the Google Play In-App Review API: the Play Store app shows the rating sheet and handles it. The app sends no diary data to Google for this.</p>
 
 <h2>4. Files you create yourself</h2>
 <ul>
@@ -67,7 +69,7 @@ Effective date: 9 November 2026</p>
 </ul>
 
 <h2>6. Screen and widget</h2>
-<p>When the app lock is on, the app hides its content in the recent apps view. The optional home screen widget shows your latest scores and today's bowel count to anyone who can see your screen, unless the app lock is on; then it shows no data.</p>
+<p>When the app lock is on, the app hides its preview in the recent apps view on Android 13 and newer. On Android 11 and 12, Android does not offer this, so the preview can still show. Screenshots are not blocked. The optional home screen widget shows your latest scores and today's bowel count to anyone who can see your screen, unless the app lock is on; then it shows no data.</p>
 
 <h2>7. Keeping and deleting your data</h2>
 <p>Your data stays on your phone until you delete it. You can delete single entries in the app. Uninstalling the app, or clearing its storage in Android settings, deletes all of it for good. Because the developer never receives your data, there is nothing for us to delete on our side. Backup and export files you saved elsewhere are under your control and must be deleted by you.</p>
