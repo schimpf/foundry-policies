@@ -1,12 +1,12 @@
-# Plumbing Quote: Sales Tax and Deposit Math
+# Plumbing Quote: Sales Tax and Deposit Calculator
 
-> How to add sales tax to taxable lines only, set a deposit % on the total and find the balance due on a plumbing quote. Worked example and calculator.
+> How a plumber estimate adds sales tax to taxable lines, sets a deposit % and finds the balance due. Worked example and calculator.
 
 - Web: https://apps.schimpf.es/offline-plumber-invoice-app/plumbing-quote-sales-tax-and-deposit/
-- App: Plumber Invoice & Quote Maker, https://apps.schimpf.es/offline-plumber-invoice-app/index.md
-## The three numbers on a quote
+- App: Plumber Invoice: Estimate App, https://apps.schimpf.es/offline-plumber-invoice-app/index.md
+## The three numbers on a plumbing estimate
 
-A plumbing quote ends with three amounts: the tax, the total and the deposit. They depend on each other in a fixed order.
+A plumbing quote (also called a plumber estimate) ends with three amounts: the tax, the total and the deposit. They depend on each other in a fixed order.
 
 1. Add up every line. Each line is quantity × unit price, rounded to the cent. This is the subtotal.
 2. Add up only the lines marked taxable. Multiply that amount by the tax rate. This is the tax.
@@ -51,7 +51,7 @@ The deposit percentage applies to the total including tax. A 30% deposit on $745
 
 The deposit has no document of its own. When you collect it, you record it as a payment on the invoice, with the date and a method: cash, check or other. The invoice then shows the balance due. In the example, a second payment of $200.00 by check leaves $322.19.
 
-## What the app checks for you
+## Estimate to invoice in a plumbing invoice maker
 
 - A quote cannot be signed with no lines, or with a line that has no price.
 - The tax and deposit update as you type.

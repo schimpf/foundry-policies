@@ -1,37 +1,39 @@
-# Aufschlag berechnen: Rechner und Formel für Installateure
+# Aufschlag berechnen: Preisliste Sanitär mit Rechner
 
-> Verkaufspreis von Rohren, Fittings und Teilen aus Einkaufspreis und Aufschlag in % berechnen, dazu die Handelsspanne. Formel, Beispiel, Tabelle.
+> Verkaufspreis von Rohren, Fittings und Teilen aus Einkaufspreis und Aufschlag berechnen. Formel, Tabelle und Beispiel für die Preisliste Sanitär.
 
 - Web: https://apps.schimpf.es/offline-plumber-invoice-app/de/plumbing-markup-calculator/
-- App: Rechnung & Kostenvoranschlag, https://apps.schimpf.es/offline-plumber-invoice-app/de/index.md
-## Aufschlag-Formel für Installationsteile
+- App: Plumber Invoice: Installateur, https://apps.schimpf.es/offline-plumber-invoice-app/de/index.md
+## Aufschlag-Formel für Sanitärteile
 
 Der Aufschlag ist der Prozentsatz, den Sie auf den Einkaufspreis eines Teils legen. Der Verkaufspreis ist:
 
 **Verkaufspreis = Einkaufspreis × (1 + Aufschlag ÷ 100)**
 
-Ein Aufschlag von 35 % auf ein Teil, das 42,50 $ kostet, ergibt 42,50 $ × 1,35 = 57,375 $, gerundet 57,38 $. Ihr Gewinn am Teil beträgt etwa 14,88 $.
+Bei 35 % Aufschlag auf ein Teil, das Sie 42,50 $ kostet, ergibt sich 42,50 $ × 1,35 = 57,375 $, gerundet 57,38 $. Ihr Gewinn an dem Teil beträgt etwa 14,88 $.
 
-Die App rundet kaufmännisch auf den Cent. 57,375 wird 57,38, und 57,374 wird 57,37.
+Gerundet wird kaufmännisch auf den Cent. Aus 57,375 wird 57,38, aus 57,374 wird 57,37.
 
-## Rechner
+## Probieren Sie es aus
 
 An interactive calculator is on the web page: https://apps.schimpf.es/offline-plumber-invoice-app/de/plumbing-markup-calculator/
 
+Der Rechner nimmt Dezimalzahlen mit Punkt (42.50) und rechnet in US-Dollar.
+
 ## Aufschlag und Handelsspanne sind verschiedene Zahlen
 
-Der Aufschlag bezieht sich auf Ihren Einkaufspreis. Die Handelsspanne (Marge) bezieht sich auf den Verkaufspreis. Derselbe Verkauf ergibt zwei verschiedene Prozentwerte.
+Der Aufschlag bezieht sich auf Ihren Einkaufspreis. Die Handelsspanne bezieht sich auf den Verkaufspreis. Derselbe Verkauf ergibt zwei verschiedene Prozentwerte.
 
 - Aufschlag = Gewinn ÷ Einkaufspreis
 - Handelsspanne = Gewinn ÷ Verkaufspreis
 
-Bei 100 $ Einkaufspreis und 30 % Aufschlag liegt der Verkaufspreis bei 130 $ und der Gewinn bei 30 $. Der Aufschlag beträgt 30 %. Die Handelsspanne ist 30 $ ÷ 130 $ = 23,1 %.
+Bei 100 $ Einkaufspreis und 30 % Aufschlag liegt der Verkaufspreis bei 130 $ und der Gewinn bei 30 $. Der Aufschlag beträgt 30 %. Die Handelsspanne beträgt 30 $ ÷ 130 $ = 23,1 %.
 
-Das zählt, wenn Großhändler, Steuerberater oder Fachbücher von "Marge" sprechen. Wollen Sie 30 % Marge, ist ein Aufschlag von 30 % zu niedrig. Rechnen Sie so:
+Das ist wichtig, wenn Großhandel, Steuerberater oder ein Fachbuch von "Marge" sprechen. Wollen Sie 30 % Handelsspanne, sind 30 % Aufschlag zu wenig. Rechnen Sie so:
 
-**Aufschlag = Marge ÷ (1 − Marge)**
+**Aufschlag = Handelsspanne ÷ (1 − Handelsspanne)**
 
-Für 30 % Marge ergibt das 0,30 ÷ 0,70 = 42,9 % Aufschlag.
+Für 30 % Handelsspanne sind das 0,30 ÷ 0,70 = 42,9 % Aufschlag.
 
 ## Tabelle: Aufschlag und Handelsspanne
 
@@ -49,41 +51,39 @@ Alle Zeilen gehen von 100 $ Einkaufspreis aus.
 
 Die Handelsspanne erreicht nie 100 %, egal wie hoch der Aufschlag ist.
 
-## Beispiel: Warmwasserbereiter tauschen
+## Rechenbeispiel: Kostenvoranschlag für einen Warmwasserspeicher
 
-Angenommen, Sie kaufen diese Teile für einen Auftrag:
+Sie kaufen diese Teile für einen Kostenvoranschlag Sanitär ein:
 
 | Teil | Menge | Einkauf je Stück | Aufschlag | Verkauf je Stück | Positionssumme |
 |------|-------|------------------|-----------|------------------|----------------|
-| Warmwasserbereiter, 50 Gallonen (rund 190 l) | 1 | 540,00 $ | 25 % | 675,00 $ | 675,00 $ |
-| Flexanschluss | 2 | 11,40 $ | 40 % | 15,96 $ | 31,92 $ |
+| Warmwasserspeicher 150 l | 1 | 540,00 $ | 25 % | 675,00 $ | 675,00 $ |
+| Anschlussschlauch, flexibel | 2 | 11,40 $ | 40 % | 15,96 $ | 31,92 $ |
 | Ausdehnungsgefäß | 1 | 38,75 $ | 40 % | 54,25 $ | 54,25 $ |
 
-Die Positionssumme ist Menge mal Verkaufspreis, gerundet auf den Cent. Die Teile ergeben zusammen 761,17 $ vor Steuer und Arbeitszeit.
+Die Positionssumme ist die Menge mal Verkaufspreis, auf den Cent gerundet. Das Material kommt vor Steuer und Arbeitszeit auf 761,17 $.
 
-Verschiedene Teile tragen oft verschiedene Aufschläge. Große Artikel wie ein Warmwasserbereiter bekommen meist einen niedrigeren Prozentsatz als kleine Fittings, weil der Kunde den großen Artikel online nachschlagen kann.
+Verschiedene Teile tragen oft verschiedene Aufschläge. Große, leicht vergleichbare Artikel wie ein Warmwasserspeicher bekommen meist einen niedrigeren Prozentsatz als kleine Fittings, weil der Kunde den großen Artikel im Netz nachschlagen kann.
 
 ## Was in den Einkaufspreis gehört
 
-Beginnen Sie mit dem Preis, den Sie dem Großhändler zahlen. Dazu kommen die Kosten, die bei jedem Teil anfallen, sonst fressen sie Ihren Gewinn:
+Beginnen Sie mit dem Preis, den Sie dem Großhandel zahlen. Rechnen Sie dann die Kosten dazu, die bei jedem Teil anfallen, sonst fressen sie Ihren Gewinn:
 
-- Die Fahrt zum Großhandel, in Arbeitszeit oder Sprit
-- Rücksendungen, die Sie tragen, wenn ein Teil nicht passt
-- Nacharbeiten auf Gewährleistung bei Teilen, die Sie geliefert haben
+- Die Fahrt zum Großhandel, in Ihrer Zeit oder als Sprit
+- Retouren, die Sie tragen, wenn ein Teil nicht passt
+- Nacharbeit bei Teilen, die Sie geliefert haben und die unter Gewährleistung fallen
 
-Ein kleiner Aufschlag auf ein Fitting für 3 $ deckt selten eine Fahrt von 40 Minuten. Viele Installateure setzen deshalb bei Kleinteilen einen höheren Aufschlag an.
+Ein kleiner Aufschlag auf ein 3-$-Fitting deckt selten eine Fahrt von 40 Minuten. Viele Installateure setzen deshalb bei Kleinteilen einen höheren Aufschlag an.
 
-## So geht die App mit dem Aufschlag um
+## Preisliste Sanitär mit Aufschlag in der App
 
-Die Offline Plumber Invoice App hat ein Preisbuch mit rund 120 gängigen Installationsartikeln in acht Kategorien: Rohre, Fittings, Ventile, Warmwasserbereiter, Armaturen, Abflüsse, Gas und Arbeitszeit. Die Artikel haben keine Preise.
+Offline Plumber Invoice App ist eine App für Installateure, die allein arbeiten. Ihre Preisliste Sanitär enthält rund 120 gängige Artikel in acht Kategorien: Rohre, Fittings, Ventile, Warmwasserbereiter, Armaturen, Abflüsse, Gas und Arbeitszeit. Die Artikel haben keine Preise.
 
 1. Öffnen Sie einen Artikel und tragen Sie Ihren Einkaufspreis ein.
-2. Tragen Sie einen Aufschlag in % für diesen Artikel ein, oder lassen Sie das Feld leer, dann gilt der Standardaufschlag aus Ihrem Firmenprofil. Er beginnt bei 0 %.
+2. Tragen Sie einen Aufschlag in Prozent für diesen Artikel ein oder lassen Sie das Feld leer, dann gilt der Standardaufschlag aus Ihrem Firmenprofil. Er beginnt bei 0 %.
 3. Der Artikel zeigt den Verkaufspreis, zum Beispiel "Sell price $57.38 / each".
-4. Fügen Sie den Artikel einem Angebot hinzu. Die Position übernimmt den Verkaufspreis, und Sie können den Preis in der Position noch ändern.
+4. Fügen Sie den Artikel einem Kostenvoranschlag hinzu. Die Position übernimmt den Verkaufspreis, und Sie können den Preis in der Position weiter ändern.
 
-Die App rechnet mit der Formel von oben, in ganzen Cent und mit kaufmännischer Rundung. Der Aufschlag darf bis 1000 % gehen. Ein Artikel ohne Einkaufspreis hat keinen Preis, und das Angebot lässt sich erst unterschreiben, wenn jede Position einen Preis hat.
+Die App nutzt die Formel von oben mit ganzen Cent und rundet kaufmännisch. Der Aufschlag darf bis zu 1000 % betragen. Ein Artikel ohne Einkaufspreis hat keinen Preis, und der Kostenvoranschlag lässt sich erst unterschreiben, wenn jede Position einen hat.
 
-Arbeitszeit-Artikel sind als Arbeit markiert und standardmäßig nicht steuerpflichtig. Was nach dem Preis passiert, steht unter [Sales Tax und Anzahlung im Angebot](../plumbing-quote-sales-tax-and-deposit/).
-
-Die App ist für Klempner in den USA gemacht und rechnet in US-Dollar. Die Bedienung der App ist auf Englisch.
+Arbeitszeit-Artikel sind als Arbeit markiert und standardmäßig nicht steuerpflichtig. Was danach passiert, steht unter [so rechnet ein Kostenvoranschlag Sales Tax und Anzahlung](../plumbing-quote-sales-tax-and-deposit/).

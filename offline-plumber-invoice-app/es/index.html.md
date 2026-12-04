@@ -1,6 +1,6 @@
-# Facturas y Presupuestos
+# Plumber Invoice: Presupuestos
 
-> Presupuestos, firma y facturas para fontaneros, con cobros y saldo pendiente
+> Presupuestos fontanero con firma y facturas para fontaneros desde el móvil
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-plumber-invoice-app/es/
@@ -13,75 +13,107 @@
 
 ## Acerca de la app
 
-Plumber Invoice es una app de presupuestos y facturas para fontaneros autónomos. Haces el presupuesto en la obra, el cliente firma con el dedo y con un toque lo conviertes en factura. Todo funciona sin cobertura, también en sótanos y espacios de acceso difícil.
+Plumber Invoice es una app para fontaneros que trabajan solos. Haces el presupuesto en la obra, el cliente firma con el dedo y con un toque pasas del presupuesto firmado a factura.
+
+Haz presupuestos y facturas de fontanería sin cobertura, también en sótanos y espacios de acceso difícil. No hay cuenta ni servidor.
 
 ## Funciones
 
-### Presupuestos
+### Presupuestos para fontaneros
 
-Añade líneas del libro de precios incluido o escribe las tuyas. El libro de precios trae unos 120 artículos habituales de fontanería en ocho categorías: tubería, accesorios, válvulas, calentadores de agua, sanitarios, desagües, gas y mano de obra. Los artículos vienen sin precio. Introduces tu coste y tu margen una vez y la app los usa en cada presupuesto de fontanería. Fija el impuesto sobre las ventas y el porcentaje de depósito en cada presupuesto. Los botones y los selectores de cantidad son grandes, para usarlos con guantes. Cada cambio se guarda en el dispositivo mientras escribes, y cada pantalla de edición muestra "Saved on device".
+- Crea el presupuesto de fontanería con líneas de la lista de precios o escribe las tuyas
+- Fija el impuesto sobre ventas y el porcentaje de depósito en cada presupuesto
+- Botones y selectores de cantidad grandes, para usarlos con guantes
+- Cada cambio se guarda en el dispositivo mientras escribes, y cada pantalla de edición muestra "Saved on device"
 
-### Firma
+### Presupuesto con firma en la obra
 
-El cliente firma en una pantalla completa, en vertical o en horizontal. El nombre y la hora de la firma quedan en el presupuesto. Un presupuesto firmado queda bloqueado hasta que borres la firma.
+- El cliente firma en pantalla completa, en vertical o en horizontal
+- El nombre y la hora de la firma quedan en el presupuesto
+- Un presupuesto con firma queda bloqueado hasta que borres la firma
 
-### Facturas y cobros
+### Lista de precios fontanería
 
-Crea la factura desde un presupuesto firmado con un toque. Las líneas se copian. Registra cobros en efectivo, con cheque u otros, con fecha y referencia, incluido el depósito, y la factura muestra el saldo pendiente. La app no admite un cobro mayor que el saldo. Los presupuestos se numeran Q-0001 y las facturas INV-0001. Puedes cambiar los dos prefijos.
+- Unos 120 artículos habituales en ocho categorías: tubería, accesorios, válvulas, calentadores de agua, sanitarios, desagües, gas y mano de obra
+- Los artículos vienen sin precio, así que introduces tu coste y tu margen una vez
+- Tus precios y tu margen por defecto valen para cada presupuesto de fontanería
+- Añade artículos propios u oculta los que no uses
 
-### Pdf y envío
+### Del presupuesto firmado a factura
 
-La app crea el PDF en tu teléfono. Envíalo por SMS, WhatsApp, correo o cualquier app del menú de compartir de Android. Sin cobertura, el documento espera en la bandeja de salida (Outbox) y una notificación te avisa cuando vuelve la señal. El envío lo pulsas tú.
+- Un toque convierte el presupuesto firmado en factura con las mismas líneas
+- Registra cobros en efectivo, con cheque u otros, con fecha y referencia, también el depósito
+- Cada factura de fontanería muestra el saldo pendiente, y la app no admite un cobro mayor
+- Los documentos se numeran Q-0001 e INV-0001, con prefijos que puedes cambiar
 
-### Tus datos
+### Enviar factura por whatsapp, sms o correo
 
-No hay cuenta ni servidor. La app no tiene permiso de internet. La base de datos, las fotos y las firmas están cifradas en el dispositivo. Puedes activar un bloqueo de la app con huella, rostro o PIN del dispositivo. Las copias de seguridad se cifran con una contraseña que eliges tú y van a un archivo o a Google Drive. Si pierdes la contraseña, la copia no se puede abrir.
+- La app crea el PDF en tu teléfono
+- Envía facturas fontanero y presupuestos por WhatsApp, SMS, correo o el menú de compartir de Android
+- Sin cobertura, el documento espera en la bandeja de salida (Outbox) y una notificación te avisa cuando vuelve la señal
+- El envío lo pulsas tú
 
-### Móvil, tablet y widget
+### Tus datos se quedan en el dispositivo
 
-Hay diseños distintos para móvil y tablet. El tema sigue el ajuste del sistema. El widget de la pantalla de inicio muestra tu saldo pendiente y el número de facturas sin pagar, con un botón de nuevo presupuesto. Oculta los importes mientras el bloqueo de la app está activo.
+- La app no tiene permiso de internet
+- La base de datos, las fotos y las firmas están cifradas en el dispositivo
+- Bloqueo opcional de la app con huella, rostro o PIN del dispositivo
+- Las copias de seguridad se cifran con una contraseña que eliges tú y van a un archivo o a Google Drive. Si pierdes la contraseña, la copia no se puede abrir.
 
-### Gratis y pro
+### Funciones pro
 
-Gratis: trabajos, presupuestos y facturas sin límite. Los PDF llevan marca de agua. Pro es una compra única en Google Play. Añade tu logotipo, la imagen de la firma del cliente y las fotos del trabajo al PDF, y quita la marca de agua. No hay suscripción.
+HECHA PARA FONTANEROS DE EE. UU.
 
-Hecha para fontaneros de EE. UU.: dólares y un tipo de impuesto sobre ventas por documento. Consulta las normas de tu estado sobre lo que debe incluir una factura, por ejemplo el número de licencia.
+- Los trabajos, presupuestos y facturas no tienen límite, y los PDF llevan marca de agua hasta que compres Pro
+- Pro es una compra única en Google Play
+- Pro añade tu logotipo, la imagen de la firma del cliente y las fotos del trabajo al PDF, y quita la marca de agua
+- Una app para fontaneros con un solo dispositivo, sin gestión de equipos ni agenda
+- Dólares y un tipo de impuesto sobre ventas por documento
+- Diseños para móvil y tablet, y un tema que sigue el ajuste del sistema
+- El widget de la pantalla de inicio muestra tu saldo pendiente y las facturas sin pagar, con un botón para crear un presupuesto. Oculta los importes mientras el bloqueo de la app está activo.
+- Consulta las normas de tu estado sobre lo que debe incluir una factura, por ejemplo el número de licencia
 
 ## Capturas
 
-- [Quote with lines](https://apps.schimpf.es/offline-plumber-invoice-app/screen-1.png)
-- [Jobs list](https://apps.schimpf.es/offline-plumber-invoice-app/screen-2.png)
+- [Jobs with quote total](https://apps.schimpf.es/offline-plumber-invoice-app/screen-1.png)
+- [Quote with tax and deposit](https://apps.schimpf.es/offline-plumber-invoice-app/screen-2.png)
 - [Price book](https://apps.schimpf.es/offline-plumber-invoice-app/screen-3.png)
 - [Customers](https://apps.schimpf.es/offline-plumber-invoice-app/screen-4.png)
 - [Settings](https://apps.schimpf.es/offline-plumber-invoice-app/screen-5.png)
 
+## Calculadoras
+
+- [¿Mi depósito cubre el material que tengo que comprar?](https://apps.schimpf.es/offline-plumber-invoice-app/es/deposit-to-cover-plumbing-parts-calculator/index.md): Depósito del presupuesto: ¿cubre el material?
+- [¿Cuánto debe aún el cliente tras los cobros parciales?](https://apps.schimpf.es/offline-plumber-invoice-app/es/plumber-invoice-balance-due-calculator/index.md): Saldo pendiente de una factura de fontanería
+- [¿Cuánto suma mi presupuesto con impuesto y depósito?](https://apps.schimpf.es/offline-plumber-invoice-app/es/plumbing-estimate-total-calculator/index.md): Presupuesto de fontanería: total, impuesto y depósito
+
 ## Guías
 
-- [Calculadora de margen sobre coste para fontaneros](https://apps.schimpf.es/offline-plumber-invoice-app/es/plumbing-markup-calculator/index.md): Calcula el precio de venta de tuberías, accesorios y piezas con tu coste y el % de recargo, y ve el margen que te queda. Fórmula y tabla.
-- [Presupuesto de fontanería: impuesto sobre ventas y depósito](https://apps.schimpf.es/offline-plumber-invoice-app/es/plumbing-quote-sales-tax-and-deposit/index.md): Cómo sumar el impuesto sobre ventas solo a las líneas sujetas, fijar un % de depósito sobre el total y hallar el saldo pendiente. Ejemplo y calculadora.
+- [Calculadora de recargo para lista de precios fontanería](https://apps.schimpf.es/offline-plumber-invoice-app/es/plumbing-markup-calculator/index.md): Calcula el precio de venta de tubos, accesorios y piezas con el coste y el recargo %. Fórmula, tabla y ejemplo para la lista de precios fontanería.
+- [Presupuesto de fontanería: impuesto y depósito](https://apps.schimpf.es/offline-plumber-invoice-app/es/plumbing-quote-sales-tax-and-deposit/index.md): Cómo un presupuesto de fontanería aplica el impuesto sobre ventas a las líneas sujetas, fija el depósito en % y calcula el saldo. Con ejemplo.
 
 ## Preguntas frecuentes
 
-### ¿Qué hace la app?
+### ¿Qué hace la app de presupuestos y facturas para fontaneros?
 
-Crea presupuestos y facturas de fontanería en tu móvil o tablet. El cliente firma el presupuesto con el dedo, con un toque pasa a factura, y tú registras cobros y envías el PDF por SMS, WhatsApp o correo.
-
-### ¿Funciona sin cobertura?
-
-Sí. Presupuestos, firmas, facturas y PDF funcionan sin conexión. Un documento que aún no puedes enviar espera en la bandeja de salida (Outbox), y una notificación te avisa cuando vuelve la señal.
-
-### ¿Dónde se guardan mis datos?
-
-Solo en tu dispositivo, cifrados. No hay cuenta ni servidor, y la app no tiene permiso de internet. Las copias de seguridad se cifran con una contraseña que eliges tú y van a un archivo o a Google Drive. Una contraseña perdida no se puede recuperar.
+Haces el presupuesto de fontanería con tu lista de precios o con texto libre, fijas el impuesto sobre ventas y el % de depósito, y el cliente firma con el dedo. Un toque convierte el presupuesto firmado en factura, donde registras cobros y ves el saldo pendiente. El PDF lo envías por SMS, WhatsApp, correo o el menú de compartir de Android.
 
 ### ¿Qué no hace la app?
 
-No cobra con tarjeta, no sincroniza entre dispositivos y no admite equipos de trabajo. Tampoco enlaza con programas de contabilidad, no calcula IVA y solo usa dólares.
+Es para un fontanero con un solo dispositivo. No tiene gestión de equipos, agenda, cobros con tarjeta, varias monedas ni exportación a programas de contabilidad, y usa un solo tipo de impuesto sobre ventas por documento.
 
-### ¿Tengo que pagar algo?
+### ¿Funciona sin cobertura?
 
-Trabajos, presupuestos y facturas son ilimitados y gratis, pero los PDF llevan marca de agua. Una compra única de Pro en Google Play añade tu logotipo, la imagen de la firma del cliente y las fotos del trabajo al PDF, y quita la marca de agua. No hay suscripción.
+Sí. Los presupuestos, las firmas, las facturas y los PDF se hacen en el teléfono. Si envías un documento sin cobertura, espera en la bandeja de salida (Outbox) y una notificación te avisa cuando vuelve la señal.
 
-### ¿En qué versiones de Android funciona?
+### ¿Dónde se guardan mis datos?
 
-Desde Android 10, en móviles y tablets. La app está en inglés y pensada para fontaneros de EE. UU.
+Solo en tu dispositivo. La app no tiene permiso de internet, ni cuenta, ni servidor, y la base de datos, las fotos y las firmas están cifradas. Las copias de seguridad se cifran con tu contraseña y van a un archivo o a Google Drive. Si pierdes la contraseña, la copia no se puede abrir.
+
+### ¿Hay algo que requiera una compra?
+
+Los trabajos, presupuestos y facturas no tienen límite. Los PDF llevan marca de agua hasta que compres Pro, una compra única en Google Play que añade tu logotipo, la imagen de la firma del cliente y las fotos del trabajo al PDF y quita la marca de agua.
+
+### ¿Qué versiones de Android admite?
+
+Android 10 y posteriores, en móviles y tablets.

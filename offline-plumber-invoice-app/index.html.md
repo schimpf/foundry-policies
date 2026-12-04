@@ -1,6 +1,6 @@
-# Plumber Invoice & Quote Maker
+# Plumber Invoice: Estimate App
 
-> Plumbing quotes, signatures, invoices and payments for plumbers
+> Plumber invoice app: plumbing estimate with quote signature, one-tap invoice
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-plumber-invoice-app/
@@ -13,75 +13,108 @@
 
 ## About
 
-Plumber Invoice is a quote and invoice app for solo plumbers. You write the quote at the job, the customer signs with a finger, and one tap turns it into an invoice. Everything works without signal, so basements and crawlspaces are no problem.
+Plumber Invoice is a plumber invoice app and plumbing estimate app for solo plumbers. Write the plumbing quote at the job, let the customer sign with a finger, and take the estimate to invoice with one tap.
+
+As a plumber quote app and plumbing invoice maker it works in basements and crawlspaces without signal. There is no account and no server, which suits a self employed plumber invoice routine on one phone.
 
 ## Features
 
-### Quotes
+### Quotes and estimates
 
-Add lines from the built-in price book or type your own. The price book has about 120 common plumbing items in eight categories: pipe, fittings, valves, water heaters, fixtures, drains, gas and labor. Items come without prices. You enter your cost and markup once, and the app reuses them on every plumbing quote. Set the sales tax and the deposit percentage on each quote. Buttons and quantity steppers are large, so you can use them with gloves on. Every change saves on the device as you type, and each edit screen shows "Saved on device".
+- Build a plumbing quote from the plumbing price book or type your own lines
+- Set sales tax and deposit percent on each plumber estimate
+- Large buttons and quantity steppers you can press with gloves on
+- Every change saves on the device as you type, and each edit screen shows "Saved on device"
 
-### Signature
+### Plumbing price book
 
-The customer signs on a full-screen pad in portrait or landscape. The signer name and the time go on the quote. A signed quote is locked until you clear the signature.
+- About 120 common items in eight categories: pipe, fittings, valves, water heaters, fixtures, drains, gas and labor
+- Items come without prices, so you enter your cost and markup once
+- Your prices and default markup carry into every plumbing quote
+- Edit items, add your own, or hide the ones you never use
 
-### Invoices and payments
+### Quote signature on site
 
-Create the invoice from a signed quote with one tap. The quote lines are copied over. Record cash, check or other payments with date and reference, including the deposit, and the invoice shows the balance due. The app blocks a payment larger than the balance. Quotes are numbered Q-0001, invoices INV-0001. You can change both prefixes.
+- The customer signs on a full-screen pad, in portrait or landscape
+- The signer name and the time go on the quote
+- A quote signed in this plumber quote app stays locked until you clear the signature
 
-### Pdf and sending
+### Estimate to invoice
 
-The app builds the PDF on your phone. Send it by SMS, WhatsApp, email or any app in the Android share sheet. With no signal, the document waits in the Outbox, and a notification tells you when signal is back. You tap Send yourself.
+- One tap turns a signed quote into an invoice with the same lines
+- Record cash, check or other payments with date and reference, including the deposit
+- The plumbing invoice shows the balance due and blocks a payment above it
+- Numbers run Q-0001 and INV-0001, and you can change both prefixes
 
-### Your data
+### Send by sms, whatsapp or email
 
-There is no account and no server. The app has no internet permission. The database, photos and signatures are encrypted on the device. You can turn on an app lock with fingerprint, face or device PIN. Backups are encrypted with a passphrase you choose and go to a file or Google Drive. If you lose the passphrase, the backup cannot be opened.
+- The plumbing invoice maker builds the PDF on your phone
+- Send the plumbing invoice or quote with SMS, WhatsApp, email or any app in the Android share sheet
+- Without signal the document waits in the Outbox, and a notification tells you when signal is back
+- You tap Send yourself
 
-### Phone, tablet and widget
+### Your data stays on the device
 
-Phones and tablets have their own layouts. The theme follows your system setting. The home screen widget shows your open balance and the number of unpaid invoices, with a New quote button. It hides amounts while the app lock is on.
+- The app has no internet permission
+- The database, photos and signatures are encrypted on the device
+- Optional app lock with fingerprint, face or device PIN
+- Backups are encrypted with your passphrase and go to a file or Google Drive. A lost passphrase means a lost backup.
 
-### Free and pro
+### Pro features
 
-Free: unlimited jobs, quotes and invoices. PDFs carry a watermark. Pro is a one-time purchase in Google Play. It adds your logo, the customer's signature image and job photos to the PDF, and removes the watermark. There is no subscription.
+- Jobs, quotes and invoices have no limit, and PDFs carry a watermark until you buy Pro
+- Pro is a single purchase in Google Play
+- Pro adds your logo, the customer's signature image and job photos to the PDF, and removes the watermark
 
-Made for US plumbers: US dollars and one combined sales tax rate per document. Check your state's rules for what an invoice must show, such as your contractor license number. This plumber invoice app does not send anything over the internet by itself.
+### Made for us plumbers
+
+- A solo plumber app for one device, with no crew sharing and no scheduling
+- US dollars and one combined sales tax rate per document
+- The plumbing estimate app has layouts for phones and tablets, and a theme that follows your system setting
+- A home screen widget shows your open balance and unpaid invoices, with a button to start a quote. It hides amounts while the app lock is on.
+- Check your state's rules for what an invoice must show, such as your contractor license number
 
 ## Screenshots
 
-- [Quote with lines](https://apps.schimpf.es/offline-plumber-invoice-app/screen-1.png)
-- [Jobs list](https://apps.schimpf.es/offline-plumber-invoice-app/screen-2.png)
+- [Jobs with quote total](https://apps.schimpf.es/offline-plumber-invoice-app/screen-1.png)
+- [Quote with tax and deposit](https://apps.schimpf.es/offline-plumber-invoice-app/screen-2.png)
 - [Price book](https://apps.schimpf.es/offline-plumber-invoice-app/screen-3.png)
 - [Customers](https://apps.schimpf.es/offline-plumber-invoice-app/screen-4.png)
 - [Settings](https://apps.schimpf.es/offline-plumber-invoice-app/screen-5.png)
 
+## Calculators
+
+- [Does my deposit cover the parts I have to buy?](https://apps.schimpf.es/offline-plumber-invoice-app/deposit-to-cover-plumbing-parts-calculator/index.md): Plumbing Deposit Calculator: Cover Your Parts Cost
+- [How much does the customer still owe after partial payments?](https://apps.schimpf.es/offline-plumber-invoice-app/plumber-invoice-balance-due-calculator/index.md): Plumber Invoice Balance Due Calculator
+- [What does my plumbing estimate come to with tax and deposit?](https://apps.schimpf.es/offline-plumber-invoice-app/plumbing-estimate-total-calculator/index.md): Plumbing Estimate Calculator: Total, Tax and Deposit
+
 ## Guides
 
-- [Plumbing Markup Calculator and Formula](https://apps.schimpf.es/offline-plumber-invoice-app/plumbing-markup-calculator/index.md): Work out the sell price of pipe, fittings and parts from your cost and markup %, and see the margin it gives. Formula, worked example and table.
-- [Plumbing Quote: Sales Tax and Deposit Math](https://apps.schimpf.es/offline-plumber-invoice-app/plumbing-quote-sales-tax-and-deposit/index.md): How to add sales tax to taxable lines only, set a deposit % on the total and find the balance due on a plumbing quote. Worked example and calculator.
+- [Plumbing Markup Calculator for Your Price Book](https://apps.schimpf.es/offline-plumber-invoice-app/plumbing-markup-calculator/index.md): Work out the sell price of pipe, fittings and parts from cost and markup %. Formula, table and worked example for a plumbing price book and quote.
+- [Plumbing Quote: Sales Tax and Deposit Calculator](https://apps.schimpf.es/offline-plumber-invoice-app/plumbing-quote-sales-tax-and-deposit/index.md): How a plumber estimate adds sales tax to taxable lines, sets a deposit % and finds the balance due. Worked example and calculator.
 
 ## Questions and answers
 
-### What does the app do?
+### What does the plumber invoice app do?
 
-It makes plumbing quotes and invoices on your phone or tablet. The customer signs the quote with a finger, one tap turns it into an invoice, and you record payments and send the PDF by SMS, WhatsApp or email.
+You write a plumbing quote from your price book or free text, set sales tax and deposit %, and the customer signs with a finger. One tap turns the signed quote into an invoice, where you record payments and see the balance due. You send the PDF by SMS, WhatsApp, email or the Android share sheet.
+
+### What does it not do?
+
+It is for one plumber on one device. It has no crew sharing, scheduling, card payments, multi-currency or accounting export, and it uses one combined sales tax rate per document.
 
 ### Does it work without signal?
 
-Yes. Quotes, signatures, invoices and PDFs all work offline. A document you cannot send yet waits in the Outbox, and you get a notification when signal is back.
+Yes. Quotes, signatures, invoices and PDFs are made on the phone. If you send a document with no signal, it waits in the Outbox and a notification tells you when signal is back.
 
 ### Where is my data stored?
 
-Only on your device, encrypted. There is no account and no server, and the app has no internet permission. Backups are encrypted with a passphrase you choose and go to a file or Google Drive, and a lost passphrase cannot be recovered.
+Only on your device. The app has no internet permission, no account and no server, and the database, photos and signatures are encrypted. Backups are encrypted with your passphrase and go to a file or Google Drive, and a lost passphrase means a lost backup.
 
-### What does the app not do?
+### Is anything behind a purchase?
 
-It does not take card payments, sync between devices or support crews. It also has no accounting links, no VAT and no other currencies than US dollars.
+Jobs, quotes and invoices have no limit. PDFs carry a watermark until you buy Pro, a single purchase in Google Play that adds your logo, the customer's signature image and job photos to the PDF and removes the watermark.
 
-### Do I have to pay for anything?
+### Which Android versions are supported?
 
-Jobs, quotes and invoices are unlimited for free, but PDFs carry a watermark. A one-time Pro purchase in Google Play adds your logo, the customer's signature image and job photos to the PDF and removes the watermark. There is no subscription.
-
-### Which Android versions does it run on?
-
-Android 10 and newer, on phones and tablets. The app is in English and made for US plumbers.
+Android 10 and newer, on phones and tablets.

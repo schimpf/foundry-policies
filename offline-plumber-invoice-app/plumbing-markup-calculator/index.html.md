@@ -1,9 +1,9 @@
-# Plumbing Markup Calculator and Formula
+# Plumbing Markup Calculator for Your Price Book
 
-> Work out the sell price of pipe, fittings and parts from your cost and markup %, and see the margin it gives. Formula, worked example and table.
+> Work out the sell price of pipe, fittings and parts from cost and markup %. Formula, table and worked example for a plumbing price book and quote.
 
 - Web: https://apps.schimpf.es/offline-plumber-invoice-app/plumbing-markup-calculator/
-- App: Plumber Invoice & Quote Maker, https://apps.schimpf.es/offline-plumber-invoice-app/index.md
+- App: Plumber Invoice: Estimate App, https://apps.schimpf.es/offline-plumber-invoice-app/index.md
 ## Markup formula for plumbing parts
 
 Markup is the percentage you add on top of what a part costs you. The sell price is:
@@ -49,9 +49,9 @@ All rows use a $100 cost.
 
 Margin never reaches 100%, however high the markup goes.
 
-## Worked example: a water heater swap
+## Worked example: a plumber estimate for a water heater swap
 
-Say you buy these parts for one job:
+Say you buy these parts for one plumbing quote:
 
 | Part | Qty | Cost each | Markup | Sell each | Line total |
 |------|-----|-----------|--------|-----------|-----------|
@@ -73,9 +73,9 @@ Start with the price you pay the supplier. Then add the costs you carry for ever
 
 A small markup on a $3 fitting rarely covers a 40 minute trip. Many plumbers set a higher markup on small parts for that reason.
 
-## How the app handles markup
+## Plumbing price book with markup in a plumber quote app
 
-Offline Plumber Invoice App has a price book with about 120 common plumbing items in eight categories: pipe, fittings, valves, water heaters, fixtures, drains, gas and labor. The items come without prices.
+Offline Plumber Invoice App is a solo plumber app and plumbing estimate app. Its plumbing price book has about 120 common plumbing items in eight categories: pipe, fittings, valves, water heaters, fixtures, drains, gas and labor. The items come without prices.
 
 1. Open an item and enter your unit cost.
 2. Enter a markup % for that item, or leave it empty to use the default markup from your business profile. The default starts at 0%.
