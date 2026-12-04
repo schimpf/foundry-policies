@@ -1,12 +1,12 @@
-# Der Monarch feeding and harvest guide with formulas
+# Feed Your People Game: Harvest Guide for Der Monarch
 
-> How much grain your people need in Der Monarch, how crops and soil set the harvest, and how feeding changes population. With worked examples.
+> How much grain people need in Der Monarch, a harvest and taxes game: crops, soil, feeding and population change, with worked examples.
 
 - Web: https://apps.schimpf.es/der-monarch/der-monarch-feeding-and-harvest-guide/
-- App: Monarch: Economic Strategy, https://apps.schimpf.es/der-monarch/index.md
-How much grain you feed your people and what you plant decide most years in Der Monarch. This guide gives the formulas from the game and works through the starting position.
+- App: Turn Based Economic Strategy, https://apps.schimpf.es/der-monarch/index.md
+Der Monarch is a feed your people game and a turn based economic strategy game. How much grain you feed your people and what you plant decide most years, and taxes shape who stays. This guide gives the formulas from the game and works through the starting position.
 
-## How much grain people need
+## How much grain your people need
 
 The need is 7 bushels per person, counting serfs, merchants, clergy and nobles.
 
@@ -16,7 +16,7 @@ At the start you have 2,140 people, so the need is 2,140 × 7 = 14,980 bushels. 
 
 The feeding screen has a slider and quick buttons for 80 %, the need, and 125 %. Grain you set aside for feeding cannot be sold.
 
-## What feeding does to the population
+## Harvest and taxes: what feeding does to the population
 
 Let ratio = grain fed / need. The game forecasts the yearly change like this:
 
@@ -82,9 +82,9 @@ If you plant everything (0 % fallow) with potatoes at 100 %, the soil falls by 8
 
 - Oats are the safe crop. Grain yields anywhere from 1.8 to 5.2 per Morgen.
 - Keep some fallow land if you farm hard. Fallow gives back 0.6 soil points per percent.
-- Grain also sells. A good harvest turns into Taler for buildings. See the [rank requirements](der-monarch-rank-requirements).
+- Grain also sells. A good harvest turns into Taler for buildings. See the [rank requirements](../der-monarch-rank-requirements/).
 - War costs harvest. Each company you send cuts your harvest by 2 %.
 
 ## Play it
 
-Der Monarch is an Android game for one to four players on one device. All in-game text is in German. Open the Volk ernähren and Felder bestellen screens to try these numbers.
+Der Monarch is an Android game with hotseat multiplayer for one to four rulers on one device, pass and play. All in-game text is in German. Open the Volk ernähren and Felder bestellen screens to try these numbers.

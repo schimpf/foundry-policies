@@ -1,4 +1,4 @@
-# Monarch: Estrategia por turnos
+# Monarch: Estrategia económica
 
 > Estrategia económica por turnos: juego de gestión de reino, de barón a emperador
 
@@ -15,7 +15,7 @@
 
 Monarch es un juego de estrategia económica por turnos ambientado en 1720. Empiezas como Landvogt (alguacil) de un pequeño territorio alemán y tienes hasta 1760 para llegar a emperador.
 
-El texto del juego está solo en alemán. En este juego de siglo XVIII cada año tiene nueve pasos.
+El texto del juego está solo en alemán. Cada año tiene nueve pasos.
 
 ## Funciones
 
@@ -39,17 +39,17 @@ El texto del juego está solo en alemán. En este juego de siglo XVIII cada año
 
 ### Juego de gestión de reino
 
-- Comerciar grano es parte central de este juego de gestión de reino.
+- Alimentar al pueblo es la tarea principal de este juego de gestión de reino.
 - Cada persona necesita 7 fanegas de grano y cada siervo puede trabajar 6 Morgen de tierra.
 - Los cultivos agotan el suelo y el barbecho lo recupera.
 - Si conoces el juego tipo Hammurabi, aquí se suman impuestos, comercio, guerra, barcos y rangos.
 
 ### Rangos y edad
 
-- Al gobernar un reino subes de Landvogt a barón, conde, príncipe, duque, rey y emperador.
+- Sube de Landvogt a barón, conde, príncipe, duque, rey y emperador.
 - Cada rango exige suficiente población, tierras, palacio, catedral y mercados, y solo puedes ascender un rango por año.
 - Tu soberano empieza con 25 años y, a partir de los 60, la probabilidad de morir aumenta cada año.
-- El camino de barón a emperador debe estar completo antes de que acabe 1760.
+- Tienes que ser emperador antes de que acabe 1760.
 
 ### Multijugador en un dispositivo
 
@@ -60,9 +60,9 @@ El texto del juego está solo en alemán. En este juego de siglo XVIII cada año
 
 ### Guardado y dificultad
 
-- Esta estrategia económica por turnos se guarda tras cada jugada, así que puedes parar y seguir otro día.
+- El juego se guarda tras cada jugada, así que puedes parar y seguir otro día.
 - Tres niveles de dificultad cambian lo buenas que son las cosechas y cuánto grano se comen los ratones.
-- Como juego de Alemania histórica, usa Landvogt, Taler y Morgen en lugar de equivalentes modernos.
+- El juego usa Landvogt, Taler y Morgen en lugar de equivalentes modernos.
 
 ### Más funciones
 
@@ -81,36 +81,42 @@ El texto del juego está solo en alemán. En este juego de siglo XVIII cada año
 - [trade](https://apps.schimpf.es/der-monarch/screen-5.png)
 - [ships](https://apps.schimpf.es/der-monarch/screen-6.png)
 - [year_end](https://apps.schimpf.es/der-monarch/screen-7.png)
-- [Screenshot 8](https://apps.schimpf.es/der-monarch/screen-8.png)
+
+## Calculadoras
+
+- [¿Qué ruta marítima compensa más este año?](https://apps.schimpf.es/der-monarch/es/economic-strategy-game-sea-route-calculator/index.md): Calculadora de rutas: estrategia económica por turnos
+- [¿Cuánto grano debo repartir a mi pueblo este año?](https://apps.schimpf.es/der-monarch/es/feed-your-people-game-grain-calculator/index.md): Calculadora de grano: alimentar al pueblo en Der Monarch
+- [¿Debo enviar mis compañías a la guerra este año?](https://apps.schimpf.es/der-monarch/es/rise-to-emperor-war-calculator/index.md): Calculadora de guerra: de barón a emperador
+- [¿Alimenta mi plan de cultivos a mi pueblo en un mal año?](https://apps.schimpf.es/der-monarch/es/turn-based-economic-strategy-harvest-calculator/index.md): Calculadora de cosecha: estrategia económica por turnos
 
 ## Guías
 
-- [Der Monarch guía de cosecha y alimentación con fórmulas](https://apps.schimpf.es/der-monarch/es/der-monarch-feeding-and-harvest-guide/index.md): Cuánto grano necesita tu pueblo en Der Monarch, cómo cultivos y suelo fijan la cosecha y cómo la comida cambia la población. Con ejemplos.
-- [Der Monarch rangos y requisitos de Landvogt a Kaiser](https://apps.schimpf.es/der-monarch/es/der-monarch-rank-requirements/index.md): Tabla de todos los rangos de Der Monarch, de Landvogt a Kaiser, con la población, tierras, palacio, catedral y mercados que pide cada uno.
-- [Der Monarch rutas marítimas con coste, regreso y ganancia](https://apps.schimpf.es/der-monarch/es/der-monarch-sea-routes-chart/index.md): Las 10 rutas marítimas de Der Monarch con coste, años, probabilidad de regreso y botín, y la ganancia media de cada viaje.
+- [Juego tipo Hammurabi: cosecha y alimentar al pueblo](https://apps.schimpf.es/der-monarch/es/der-monarch-feeding-and-harvest-guide/index.md): Cuánto grano necesita tu pueblo en Der Monarch, un juego de gestión de reino: cultivos, suelo, alimentación y población con ejemplos.
+- [De barón a emperador: requisitos de rango en Der Monarch](https://apps.schimpf.es/der-monarch/es/der-monarch-rank-requirements/index.md): Asciende de rango en este juego de siglo XVIII: todos los rangos de Landvogt a Kaiser con población, tierra, palacio, catedral y mercados.
+- [Rutas marítimas y comercio en Der Monarch: tabla](https://apps.schimpf.es/der-monarch/es/der-monarch-sea-routes-chart/index.md): Las 10 rutas marítimas de Der Monarch, estrategia económica por turnos: coste, años, probabilidad de regreso y ganancia media.
 
 ## Preguntas frecuentes
 
 ### ¿Qué es Der Monarch?
 
-Un juego de estrategia económica por turnos ambientado entre 1720 y 1760. Alimentas a tu pueblo, siembras, cobras impuestos, comercias, construyes, haces la guerra y envías barcos para subir de Landvogt a Kaiser.
+Un juego de estrategia económica por turnos para Android, ambientado entre 1720 y 1760. Empiezas como Landvogt (alguacil) e intentas llegar a emperador alimentando al pueblo, cultivando, cobrando impuestos, comerciando, construyendo, haciendo la guerra y enviando barcos.
 
 ### ¿Está el juego en español?
 
-No. Todo el texto del juego está en alemán, también el contenido (cultivos, rangos, sucesos, rutas marítimas). Las guías de esta web explican los términos y las cifras.
+No. Todo el texto del juego está en alemán, incluidos los nombres de los rangos, los cultivos y las rutas marítimas. Las reglas y las cifras se explican en esta web.
 
-### ¿En qué versiones de Android funciona?
+### ¿Puedo jugar con amigos?
 
-En Android 8.0 y posteriores, en móviles y tablets. Sigue el ajuste de tema claro u oscuro de tu sistema.
+Sí, de 1 a 4 soberanos juegan en un mismo dispositivo, pasándolo por turnos. Una pantalla de relevo separa los turnos. No hay multijugador en línea. También puedes jugar solo.
 
-### ¿Necesita internet o una cuenta y dónde se guarda mi partida?
+### ¿Dónde se guardan mis datos?
 
-No necesita ninguna de las dos. La app no tiene acceso a la red, ni cuenta, ni analítica, y no pide permisos. Tu partida se guarda en tu dispositivo tras cada jugada y no entra en la copia de seguridad en la nube de Android, así que no pasa a un móvil nuevo.
+Solo en tu dispositivo. El juego guarda una partida después de cada jugada. No tiene cuentas, ni analítica, ni anuncios, ni permiso de internet, y la partida queda fuera de la copia de seguridad en la nube.
 
 ### ¿Tengo que comprar algo?
 
-No. El juego no tiene anuncios, ni compras dentro de la aplicación, ni código de pagos.
+No. El juego no tiene anuncios, ni compras dentro de la app, ni funciones bloqueadas.
 
-### ¿Puedo jugar con otras personas?
+### ¿En qué versiones de Android funciona?
 
-Sí, con hasta cuatro soberanos en un mismo dispositivo, pasándolo por turnos. No hay multijugador en línea y solo hay una ranura de guardado.
+En Android 8.0 y posteriores, en móviles y tablets. Sigue el ajuste claro u oscuro del sistema y tiene un widget para la pantalla de inicio.

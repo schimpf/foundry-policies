@@ -13,9 +13,9 @@
 
 ## Über die App
 
-Der Monarch ist eine Wirtschaftsstrategie als Rundenstrategie im Jahr 1720. Du beginnst als Landvogt eines kleinen deutschen Reichs und hast bis 1760 Zeit, um Kaiser zu werden.
+Der Monarch ist eine Wirtschaftsstrategie als Rundenstrategie im Jahr 1720. Du beginnst als Landvogt eines kleinen deutschen Territoriums und hast bis 1760 Zeit, um Kaiser zu werden.
 
-Das Spiel ist komplett auf Deutsch. In dieser Herrscher Simulation hat jedes Jahr neun Schritte.
+Das Spiel ist komplett auf Deutsch. Jedes Jahr hat neun Schritte.
 
 ## Funktionen
 
@@ -41,8 +41,8 @@ Das Spiel ist komplett auf Deutsch. In dieser Herrscher Simulation hat jedes Jah
 
 - Jeder Kopf braucht 7 Scheffel Korn, ein Leibeigener bestellt höchstens 6 Morgen.
 - Der Anbau laugt den Boden aus, Brache stellt ihn wieder her.
-- Diese Wirtschaftsstrategie belohnt Planung. Ernte, Steuern und Handel entscheiden, ob du den nächsten Kathedralenteil bezahlen kannst.
-- Wer das alte Hamurabi Spiel kennt, findet hier zusätzlich Steuern, Handel, Krieg, Schiffe und Ränge.
+- Ernte, Steuern und Handel entscheiden, ob du den nächsten Kathedralenteil bezahlen kannst.
+- Wer das alte Hammurabi-Spiel kennt, findet hier zusätzlich Steuern, Handel, Krieg, Schiffe und Ränge.
 
 ### Ränge und alter
 
@@ -60,9 +60,9 @@ Das Spiel ist komplett auf Deutsch. In dieser Herrscher Simulation hat jedes Jah
 
 ### Speichern und schwierigkeit
 
-- Als rundenbasiertes Strategiespiel speichert es nach jedem Zug, du kannst also jederzeit aufhören und später weiterspielen.
+- Das Spiel speichert nach jedem Zug, du kannst also jederzeit aufhören und später weiterspielen.
 - Drei Schwierigkeitsstufen bestimmen, wie gut die Ernten ausfallen und wie viel Korn die Mäuse fressen.
-- Auch als Rundenstrategie für nur einen Spieler funktioniert das Spiel.
+- Du kannst auch allein spielen.
 
 ### Weitere funktionen
 
@@ -81,36 +81,42 @@ Das Spiel ist komplett auf Deutsch. In dieser Herrscher Simulation hat jedes Jah
 - [trade](https://apps.schimpf.es/der-monarch/screen-5.png)
 - [ships](https://apps.schimpf.es/der-monarch/screen-6.png)
 - [year_end](https://apps.schimpf.es/der-monarch/screen-7.png)
-- [Screenshot 8](https://apps.schimpf.es/der-monarch/screen-8.png)
+
+## Rechner
+
+- [Welche Seeroute zahlt sich dieses Jahr am besten aus?](https://apps.schimpf.es/der-monarch/de/economic-strategy-game-sea-route-calculator/index.md): Seerouten-Rechner: Welche Fahrt lohnt sich in Der Monarch
+- [Wie viel Korn soll ich meinem Volk dieses Jahr geben?](https://apps.schimpf.es/der-monarch/de/feed-your-people-game-grain-calculator/index.md): Hamurabi Spiel: Getreide-Rechner für Der Monarch
+- [Soll ich meine Kompanien dieses Jahr in den Krieg schicken?](https://apps.schimpf.es/der-monarch/de/rise-to-emperor-war-calculator/index.md): Kriegsrechner: Angreifen in Der Monarch, Kaiser werden
+- [Ernährt mein Anbauplan das Volk auch in einem schlechten Jahr?](https://apps.schimpf.es/der-monarch/de/turn-based-economic-strategy-harvest-calculator/index.md): Ernte-Rechner: Wirtschaftsstrategie Der Monarch
 
 ## Ratgeber
 
-- [Der Monarch Anleitung zu Ernte, Boden und Volk ernähren](https://apps.schimpf.es/der-monarch/de/der-monarch-feeding-and-harvest-guide/index.md): So viel Korn braucht dein Volk in Der Monarch, wie Felder und Boden die Ernte bestimmen und was Ernähren bewirkt. Mit Formeln und Rechenbeispielen.
-- [Der Monarch Rangaufstieg von Landvogt bis Kaiser](https://apps.schimpf.es/der-monarch/de/der-monarch-rank-requirements/index.md): Alle Ränge in Der Monarch von Landvogt bis Kaiser mit den nötigen Untertanen, Morgen Land, Palastflügeln, Kathedralenteilen und Marktplätzen.
-- [Der Monarch Seerouten mit Kosten, Rückkehrchance und Gewinn](https://apps.schimpf.es/der-monarch/de/der-monarch-sea-routes-chart/index.md): Alle 10 Seerouten in Der Monarch mit Kosten, Dauer, Rückkehrchance und Beute sowie dem durchschnittlichen Gewinn jeder Fahrt.
+- [Hamurabi Spiel: Ernte und Volk ernähren in Der Monarch](https://apps.schimpf.es/der-monarch/de/der-monarch-feeding-and-harvest-guide/index.md): Wie viel Getreide braucht dein Volk in Der Monarch, einer Herrscher Simulation? Anbau, Boden, Ernährung und Bevölkerung mit Rechenbeispielen.
+- [Kaiser werden: Rangvoraussetzungen in Der Monarch](https://apps.schimpf.es/der-monarch/de/der-monarch-rank-requirements/index.md): Kaiser werden in dieser Rundenstrategie: alle Ränge vom Landvogt bis zum Kaiser mit Untertanen, Land, Palast, Kathedrale und Marktplätzen.
+- [Seewege und Handelsschiffe in Der Monarch: Tabelle](https://apps.schimpf.es/der-monarch/de/der-monarch-sea-routes-chart/index.md): Alle 10 Seerouten in Der Monarch, einer Wirtschaftsstrategie: Kosten, Jahre, Rückkehrchance, Beute und der Erwartungswert jeder Fahrt.
 
 ## Häufige Fragen
 
 ### Was ist Der Monarch?
 
-Ein rundenbasiertes Wirtschaftsstrategiespiel zwischen 1720 und 1760. Du ernährst dein Volk, bestellst Felder, erhebst Steuern, handelst, baust, führst Krieg und schickst Schiffe aus, um vom Landvogt zum Kaiser aufzusteigen.
+Eine Wirtschaftsstrategie als Rundenstrategie für Android im Zeitraum von 1720 bis 1760. Du beginnst als Landvogt und willst Kaiser werden. Dafür ernährst du dein Volk, bestellst Felder, erhebst Steuern, handelst, baust, führst Krieg und schickst Schiffe aus.
 
 ### Gibt es das Spiel auf Englisch?
 
-Nein. Alle Texte im Spiel sind Deutsch, auch die Spielinhalte (Feldfrüchte, Ränge, Ereignisse, Seerouten). Die Anleitungen auf dieser Seite erklären die Begriffe und Zahlen.
+Nein. Der gesamte Text im Spiel ist Deutsch, auch die Namen der Ränge, Früchte und Seerouten. Die Regeln und Zahlen erklärt diese Website.
 
-### Ab welcher Android-Version läuft es?
+### Kann ich mit Freunden spielen?
 
-Ab Android 8.0, auf Smartphones und Tablets. Es folgt der Hell- oder Dunkel-Einstellung deines Systems.
+Ja, 1 bis 4 Herrscher spielen auf einem Gerät (Hotseat, Mehrspieler an einem Gerät). Ein Übergabebildschirm trennt die Züge. Online-Mehrspieler gibt es nicht. Du kannst auch allein spielen.
 
-### Brauche ich Internet oder ein Konto, und wo liegt mein Spielstand?
+### Wo werden meine Daten gespeichert?
 
-Du brauchst weder noch. Die App hat keinen Netzzugriff, kein Konto, keine Analyse und fragt nach keinen Berechtigungen. Dein Spielstand wird nach jedem Zug auf dem Gerät gespeichert und gehört nicht zur Android-Cloud-Sicherung, er zieht also nicht auf ein neues Handy um.
+Nur auf deinem Gerät. Das Spiel speichert nach jedem Zug einen Spielstand. Es hat keine Konten, keine Analyse, keine Werbung und keine Internetberechtigung, und der Spielstand ist von der Cloud-Sicherung ausgenommen.
 
 ### Muss ich etwas kaufen?
 
-Nein. Das Spiel hat keine Werbung, keine In-App-Käufe und keinen Bezahlcode.
+Nein. Das Spiel hat keine Werbung, keine In-App-Käufe und keine gesperrten Funktionen.
 
-### Kann ich mit anderen zusammen spielen?
+### Ab welcher Android-Version läuft es?
 
-Ja, mit bis zu vier Herrschern auf einem Gerät, das ihr reihum weitergebt. Online-Mehrspieler gibt es nicht, und es gibt einen einzigen Speicherplatz.
+Ab Android 8.0, auf Smartphones und Tablets. Es folgt der Systemeinstellung für helles oder dunkles Design und hat ein Startbildschirm-Widget.

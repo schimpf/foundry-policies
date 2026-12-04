@@ -22,7 +22,6 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Job Loss Plan Layoff Checklist](https://apps.schimpf.es/job-loss-12-week-plan/index.md): Layoff checklist, runway calculator and COBRA deadline reminder for 12 weeks
 - [Metronome & Practice Log](https://apps.schimpf.es/metronome-and-practice-log/index.md): Metronome practice log, tap tempo metronome and practice tracker
 - [Minijob Calculator: Hours Log](https://apps.schimpf.es/offline-german-minijob-calculator/index.md): Minijob Calculator with a minijob hours log and minijob employer cost
-- [Monarch: Economic Strategy](https://apps.schimpf.es/der-monarch/index.md): Turn based economic strategy with hotseat multiplayer. Rise to emperor by 1760.
 - [MySQL Pocket: MySQL Client](https://apps.schimpf.es/mysql-pocket/index.md): MySQL client and MySQL widget with SSH tunnel to check data on your phone
 - [Numeric IBS: IBS Symptom Score](https://apps.schimpf.es/numeric-ibs-symptom-scorer/index.md): IBS symptom score 0-10, IBS symptom diary, Bristol stool tracker
 - [Okey Score Counter: 101 Okey](https://apps.schimpf.es/okey-score-counter/index.md): Okey score counter with 101 okey score, penalties and an okey scoreboard
@@ -44,6 +43,7 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Time Study Stopwatch](https://apps.schimpf.es/time-study-stopwatch/index.md): Time study stopwatch and standard time calculator for work element timing
 - [Tinag2: Icinga & Nagios Alerts](https://apps.schimpf.es/tinag2/index.md): Watch Icinga 2 and Nagios problems, acknowledge them and get alerts.
 - [Tinnitus CBT Companion](https://apps.schimpf.es/tinnitus-cbt-companion/index.md): Tinnitus CBT, tinnitus sound therapy and a tinnitus symptom log
+- [Turn Based Economic Strategy](https://apps.schimpf.es/der-monarch/index.md): Turn based economic strategy with hotseat multiplayer. Rise to emperor by 1760.
 - [Unsent: Grief Letters](https://apps.schimpf.es/grief-letter-journal/index.md): Write unsent grief letters to a loved one who died. Private and encrypted.
 - [WiFi Scanner & Network Tools](https://apps.schimpf.es/wifi-manager-and-test-tool/index.md): See who is on your WiFi. Ping, traceroute, DNS lookup and port checks.
 - [Wire Gauge Calculator: NEC](https://apps.schimpf.es/offline-wire-gauge-calculator/index.md): Size wire by NEC ampacity, voltage drop and breaker rules
@@ -120,9 +120,6 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Tempo Markings BPM Chart: Largo to Prestissimo](https://apps.schimpf.es/metronome-and-practice-log/tempo-markings-bpm-chart/index.md): Metronome & Practice Log, Tempo markings with BPM ranges from Largo to Prestissimo, plus how to set a tempo with a tap tempo metronome and log it in a practice tracker.
 - [Minijob Employer Cost 2026: Table and Calculator](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-employer-cost-table/index.md): Minijob Calculator: Hours Log, Minijob employer cost on 603 euro: pension, health, tax, U1, U2 and levies for commercial and household employers, with worked examples.
 - [Minijob Calculator: Maximum Hours 2026 and 2027](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-max-hours-per-month/index.md): Minijob Calculator: Hours Log, Minijob calculator for maximum hours per month at your wage, with formula, example and table for the 2026 limit of 603 euro and the yearly limit.
-- [Der Monarch feeding and harvest guide with formulas](https://apps.schimpf.es/der-monarch/der-monarch-feeding-and-harvest-guide/index.md): Monarch: Economic Strategy, How much grain your people need in Der Monarch, how crops and soil set the harvest, and how feeding changes population. With worked examples.
-- [Der Monarch ranks and what each rank needs](https://apps.schimpf.es/der-monarch/der-monarch-rank-requirements/index.md): Monarch: Economic Strategy, Table of every rank in Der Monarch, from Landvogt to Kaiser, with the people, land, palace, cathedral and markets each one needs.
-- [Der Monarch sea routes chart: cost, return and odds](https://apps.schimpf.es/der-monarch/der-monarch-sea-routes-chart/index.md): Monarch: Economic Strategy, All 10 sea routes in Der Monarch with cost, years, chance of return and loot, plus the expected gain of each voyage.
 - [MySQL Widget for the Android Home Screen](https://apps.schimpf.es/mysql-pocket/mysql-home-screen-widget-android/index.md): MySQL Pocket: MySQL Client, Show a MySQL query result on your Android home screen as a number, small table or sparkline. Setup steps, refresh limits and threshold alerts.
 - [MySQL SSH Tunnel on Android: Setup Guide](https://apps.schimpf.es/mysql-pocket/mysql-ssh-tunnel-android/index.md): MySQL Pocket: MySQL Client, Connect to a MySQL or MariaDB server through an SSH tunnel from an Android phone: host fields, keys, jump hosts, TLS and the errors you may see.
 - [Bowel Movements Per Day Calculator for Your Bowel Log](https://apps.schimpf.es/numeric-ibs-symptom-scorer/bowel-movements-per-day-calculator/index.md): Numeric IBS: IBS Symptom Score, Enter the number of bowel movements for each day of your bowel log. Get your average per day, per week and your busiest day.
@@ -212,6 +209,13 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Tinnitus 8 Week Program Finish Date Calculator](https://apps.schimpf.es/tinnitus-cbt-companion/tinnitus-8-week-program-finish-date-calculator/index.md): Tinnitus CBT Companion, How long does a tinnitus CBT program take? Enter your start date and sessions per week to see the finish date of the 8 week program.
 - [Tinnitus Symptom Log Template and Trend Calculator](https://apps.schimpf.es/tinnitus-cbt-companion/tinnitus-symptom-diary-template/index.md): Tinnitus CBT Companion, Tinnitus symptom log template: what to rate each day, how to read the trend, and a calculator for average and direction, with a worked example.
 - [Tinnitus Sound Therapy: White, Pink, Brown Noise](https://apps.schimpf.es/tinnitus-cbt-companion/white-pink-brown-noise-for-tinnitus/index.md): Tinnitus CBT Companion, Tinnitus relief sound therapy with white, pink or brown noise: how they differ, a comparison table and a simple way to test which one suits you.
+- [Feed Your People Game: Harvest Guide for Der Monarch](https://apps.schimpf.es/der-monarch/der-monarch-feeding-and-harvest-guide/index.md): Turn Based Economic Strategy, How much grain people need in Der Monarch, a harvest and taxes game: crops, soil, feeding and population change, with worked examples.
+- [Rise to Emperor: Der Monarch rank requirements](https://apps.schimpf.es/der-monarch/der-monarch-rank-requirements/index.md): Turn Based Economic Strategy, Rise to emperor in this 18th century strategy game. Every rank from Landvogt to Kaiser with the people, land, palace, cathedral and markets needed.
+- [Sea Routes Chart: Der Monarch Economic Strategy](https://apps.schimpf.es/der-monarch/der-monarch-sea-routes-chart/index.md): Turn Based Economic Strategy, All 10 sea routes in Der Monarch, a turn based economic strategy game: cost, years, return chance, loot and the expected gain of each voyage.
+- [Economic Strategy Game Sea Route Calculator](https://apps.schimpf.es/der-monarch/economic-strategy-game-sea-route-calculator/index.md): Turn Based Economic Strategy, Which of this year's three sea routes in Der Monarch pays best? Enter your Taler and the routes offered and compare average worth per year at sea.
+- [Feed Your People Game: Grain Calculator for Der Monarch](https://apps.schimpf.es/der-monarch/feed-your-people-game-grain-calculator/index.md): Turn Based Economic Strategy, How much grain should you feed in Der Monarch? Enter your people, taxes and justice and see births, deaths, starvation and migration for the year.
+- [Rise to Emperor War Calculator for Der Monarch](https://apps.schimpf.es/der-monarch/rise-to-emperor-war-calculator/index.md): Turn Based Economic Strategy, Should you attack in Der Monarch? Enter your companies and the defender's soldiers to see the chance to win, the land gained and the soldiers lost.
+- [Turn Based Economic Strategy Harvest Calculator](https://apps.schimpf.es/der-monarch/turn-based-economic-strategy-harvest-calculator/index.md): Turn Based Economic Strategy, Plan fields in Der Monarch, a turn based economic strategy game. See the lowest and highest harvest, the serf limit and next year's soil.
 - [Birthday or Death Anniversary: Which Comes First?](https://apps.schimpf.es/grief-letter-journal/birthday-or-death-anniversary-calculator/index.md): Unsent: Grief Letters, Compare the next birthday and death anniversary of a loved one who died, see the days left for each, and plan a grief letter.
 - [Death Anniversary Date Calculator and Leap Day Rule](https://apps.schimpf.es/grief-letter-journal/death-anniversary-date-calculator/index.md): Unsent: Grief Letters, Find the next death anniversary or birthday of a loved one who died, count the days left, and see the 29 February rule. Pairs with a grief journal.
 - [Grief Anniversary Reminder Time Calculator](https://apps.schimpf.es/grief-letter-journal/grief-anniversary-reminder-calculator/index.md): Unsent: Grief Letters, See the day and hour your grief anniversary reminder arrives, how long until it, and when a 1-day snooze comes back. For unsent letters.
@@ -1852,124 +1856,6 @@ No. The calculator, employer costs, hours log, year overview and widget work wit
 ### Which Android versions does it run on?
 
 Android 10 (API 29) or newer, on phones and tablets.
-
----
-
-# Monarch: Economic Strategy
-
-> Turn based economic strategy with hotseat multiplayer. Rise to emperor by 1760.
-
-- Android app, Gerrit Schimpf
-- Web: https://apps.schimpf.es/der-monarch/
-- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.dermonarch&hl=en
-- Privacy policy: https://apps.schimpf.es/der-monarch/privacy/
-- Game Strategy
-- Contact: apps@schimpf.es
-- DE: https://apps.schimpf.es/der-monarch/de/index.md
-- ES: https://apps.schimpf.es/der-monarch/es/index.md
-
-## About
-
-Monarch is a turn based economic strategy game set in 1720. You start as a Landvogt (reeve) of a small German territory and have until 1760 to rise to emperor.
-
-The game text is in German only. This 18th century strategy game gives every year nine steps.
-
-## Features
-
-### Year report and farming
-
-- Read the year report: harvest, money, people, events and battles.
-- Feed your people. Too little grain and they starve or leave. Plenty draws settlers from abroad.
-- Plant potatoes, grain and oats, or leave fields fallow so the soil recovers.
-
-### Taxes and trade
-
-- Set customs, sales tax and income tax, and choose how harsh your courts are.
-- Buy and sell grain and land at this year's prices.
-
-### Building, war and sea routes
-
-- Build markets, mills, palace wings and cathedral parts, or raise a company of 100 soldiers.
-- March against a neutral neighbor or a rival ruler, or keep the peace.
-- Send ships on 3 of 10 sea routes, from the North Sea to China. Some return with gold, grain or settlers. Some are lost.
-- End the year and see what your orders brought.
-
-### Feed your people
-
-- Feeding the people is the core of this feed your people game.
-- Each person needs 7 bushels of grain, and each serf can work 6 Morgen of land.
-- Crops drain soil strength, fallow land restores it.
-- If you know Hammurabi, this game adds taxes, trade, war, ships and rank.
-
-### Ranks and age
-
-- Climb from Landvogt to Baron, Graf, Fürst, Herzog, König and Kaiser.
-- Each rank needs enough people, land, palace, cathedral and markets, and you can be promoted once per year.
-- Your ruler starts at 25, and from 60 on the chance of death rises with every year.
-- Rise to emperor before 1760 ends or age catches up with you.
-
-### Hotseat multiplayer
-
-- Hotseat multiplayer for 1 to 4 rulers on one device.
-- Brandenburg, Bayern, Sachsen and Württemberg compete for the crown.
-- A handoff screen separates the turns and a standings table shows who leads.
-- It needs no accounts and no second device, so it works as a pass and play strategy game for a group around one phone.
-
-### Saving and difficulty
-
-- The game saves after every move, so you can stop and continue later.
-- Three difficulty levels change how good the harvests are and how much grain the rats eat.
-
-### More features
-
-- Hand-drawn illustrations and 8-bit sound effects, with a mute switch.
-- Light and dark design that follows the system setting.
-- Phones and tablets.
-- Home screen widget with whose turn it is, the year, rank, Taler and people.
-- No account and no internet permission. The game collects no data.
-
-## Screenshots
-
-- [report](https://apps.schimpf.es/der-monarch/screen-1.png)
-- [feed](https://apps.schimpf.es/der-monarch/screen-2.png)
-- [fields](https://apps.schimpf.es/der-monarch/screen-3.png)
-- [taxes](https://apps.schimpf.es/der-monarch/screen-4.png)
-- [trade](https://apps.schimpf.es/der-monarch/screen-5.png)
-- [ships](https://apps.schimpf.es/der-monarch/screen-6.png)
-- [year_end](https://apps.schimpf.es/der-monarch/screen-7.png)
-- [Screenshot 8](https://apps.schimpf.es/der-monarch/screen-8.png)
-
-## Guides
-
-- [Der Monarch feeding and harvest guide with formulas](https://apps.schimpf.es/der-monarch/der-monarch-feeding-and-harvest-guide/index.md): How much grain your people need in Der Monarch, how crops and soil set the harvest, and how feeding changes population. With worked examples.
-- [Der Monarch ranks and what each rank needs](https://apps.schimpf.es/der-monarch/der-monarch-rank-requirements/index.md): Table of every rank in Der Monarch, from Landvogt to Kaiser, with the people, land, palace, cathedral and markets each one needs.
-- [Der Monarch sea routes chart: cost, return and odds](https://apps.schimpf.es/der-monarch/der-monarch-sea-routes-chart/index.md): All 10 sea routes in Der Monarch with cost, years, chance of return and loot, plus the expected gain of each voyage.
-
-## Questions and answers
-
-### What is Der Monarch?
-
-A turn-based economic strategy game set between 1720 and 1760. You feed your people, farm, tax, trade, build, wage war and send ships to rise from Landvogt to Kaiser.
-
-### Is the game available in English?
-
-No. All text in the game is German, and the game content (crops, ranks, events, sea routes) is written in German too. The guides on this site explain the terms and numbers.
-
-### Which Android versions does it run on?
-
-Android 8.0 and newer, on phones and tablets. It follows the light or dark setting of your system.
-
-### Does it need internet or an account, and where is my game stored?
-
-It needs neither. The app has no network access, no account, no analytics and asks for no permissions. Your game is saved on your device after every move and is not part of Android cloud backup, so it does not move to a new phone.
-
-### Do I have to buy anything?
-
-No. The game has no ads, no in-app purchases and no billing code.
-
-### Can I play with other people?
-
-Yes, with up to four rulers on one device, passing it around in turn. There is no online multiplayer, and there is one save slot.
 
 ---
 
@@ -4295,6 +4181,130 @@ Android 8.0 (API 26) and newer, on phones and tablets.
 ### Which language are the lessons in?
 
 The app and the lessons are in English. Your phone needs an English text to speech voice to read them aloud, and if none is installed the app shows the text and a button to install voice data.
+
+---
+
+# Turn Based Economic Strategy
+
+> Turn based economic strategy with hotseat multiplayer. Rise to emperor by 1760.
+
+- Android app, Gerrit Schimpf
+- Web: https://apps.schimpf.es/der-monarch/
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.dermonarch&hl=en
+- Privacy policy: https://apps.schimpf.es/der-monarch/privacy/
+- Game Strategy
+- Contact: apps@schimpf.es
+- DE: https://apps.schimpf.es/der-monarch/de/index.md
+- ES: https://apps.schimpf.es/der-monarch/es/index.md
+
+## About
+
+Monarch is a turn based economic strategy game set in 1720. You start as a Landvogt (reeve) of a small German territory and have until 1760 to rise to emperor.
+
+This 18th century strategy game has German text only. Every year of the turn based economic strategy has nine steps.
+
+## Features
+
+### Year report and farming
+
+- Read the year report: harvest, money, people, events and battles.
+- Feed your people. Too little grain and they starve or leave. Plenty draws settlers from abroad.
+- Plant potatoes, grain and oats, or leave fields fallow so the soil recovers.
+
+### Taxes and trade
+
+- Set customs, sales tax and income tax, and choose how harsh your courts are.
+- Buy and sell grain and land at this year's prices.
+
+### Building, war and sea routes
+
+- Build markets, mills, palace wings and cathedral parts, or raise a company of 100 soldiers.
+- March against a neutral neighbor or a rival ruler, or keep the peace.
+- Send ships on 3 of 10 sea routes, from the North Sea to China. Some return with gold, grain or settlers. Some are lost.
+- End the year and see what your orders brought.
+
+### Feed your people
+
+- Feeding your people is the main job in this game.
+- Each person needs 7 bushels of grain, and each serf can work 6 Morgen of land.
+- Crops drain soil strength, fallow land restores it.
+- If you know Hammurabi, this game adds taxes, trade, war, ships and rank.
+
+### Ranks and age
+
+- Climb from Landvogt to Baron, Graf, Fürst, Herzog, König and Kaiser.
+- Each rank needs enough people, land, palace, cathedral and markets, and you can be promoted once per year.
+- Your ruler starts at 25, and from 60 on the chance of death rises with every year.
+- You must reach emperor before 1760 ends.
+
+### Hotseat multiplayer
+
+- Hotseat multiplayer for 1 to 4 rulers on one device, pass and play.
+- Brandenburg, Bayern, Sachsen and Württemberg compete for the crown.
+- A handoff screen separates the turns and a standings table shows who leads.
+- It needs no accounts and no second device. Pass one phone around the group.
+
+### Saving and difficulty
+
+- The game saves after every move, so you can stop and continue later.
+- Three difficulty levels change how good the harvests are and how much grain the mice eat.
+
+### More features
+
+- Hand-drawn illustrations and 8-bit sound effects, with a mute switch.
+- Light and dark design that follows the system setting.
+- Phones and tablets.
+- Home screen widget with whose turn it is, the year, rank, Taler and people.
+- No account and no internet permission. The game collects no data.
+
+## Screenshots
+
+- [report](https://apps.schimpf.es/der-monarch/screen-1.png)
+- [feed](https://apps.schimpf.es/der-monarch/screen-2.png)
+- [fields](https://apps.schimpf.es/der-monarch/screen-3.png)
+- [taxes](https://apps.schimpf.es/der-monarch/screen-4.png)
+- [trade](https://apps.schimpf.es/der-monarch/screen-5.png)
+- [ships](https://apps.schimpf.es/der-monarch/screen-6.png)
+- [year_end](https://apps.schimpf.es/der-monarch/screen-7.png)
+
+## Calculators
+
+- [Which sea route pays best this year?](https://apps.schimpf.es/der-monarch/economic-strategy-game-sea-route-calculator/index.md): Economic Strategy Game Sea Route Calculator
+- [How much grain should I feed my people this year?](https://apps.schimpf.es/der-monarch/feed-your-people-game-grain-calculator/index.md): Feed Your People Game: Grain Calculator for Der Monarch
+- [Should I send my companies to war this year?](https://apps.schimpf.es/der-monarch/rise-to-emperor-war-calculator/index.md): Rise to Emperor War Calculator for Der Monarch
+- [Does my crop plan feed my people in a bad year?](https://apps.schimpf.es/der-monarch/turn-based-economic-strategy-harvest-calculator/index.md): Turn Based Economic Strategy Harvest Calculator
+
+## Guides
+
+- [Feed Your People Game: Harvest Guide for Der Monarch](https://apps.schimpf.es/der-monarch/der-monarch-feeding-and-harvest-guide/index.md): How much grain people need in Der Monarch, a harvest and taxes game: crops, soil, feeding and population change, with worked examples.
+- [Rise to Emperor: Der Monarch rank requirements](https://apps.schimpf.es/der-monarch/der-monarch-rank-requirements/index.md): Rise to emperor in this 18th century strategy game. Every rank from Landvogt to Kaiser with the people, land, palace, cathedral and markets needed.
+- [Sea Routes Chart: Der Monarch Economic Strategy](https://apps.schimpf.es/der-monarch/der-monarch-sea-routes-chart/index.md): All 10 sea routes in Der Monarch, a turn based economic strategy game: cost, years, return chance, loot and the expected gain of each voyage.
+
+## Questions and answers
+
+### What is Der Monarch?
+
+A turn based economic strategy game for Android, set between 1720 and 1760. You start as a Landvogt (reeve) and try to rise to emperor by feeding your people, farming, taxing, trading, building, waging war and sending ships.
+
+### Is the game in English?
+
+No. All text in the game is German, including the names of ranks, crops and sea routes. The rules and numbers are explained on this site.
+
+### Can I play with friends?
+
+Yes, 1 to 4 rulers can play on one device (hotseat, pass and play). A handoff screen separates the turns. There is no online multiplayer. You can also play alone.
+
+### Where is my data stored?
+
+On your device only. The game saves one game after every move. It has no accounts, no analytics, no ads and no internet permission, and the save is excluded from cloud backup.
+
+### Do I have to buy anything?
+
+No. The game has no ads, no in-app purchases and no locked features.
+
+### Which Android versions does it run on?
+
+Android 8.0 and newer, on phones and tablets. It follows the system light or dark setting and has a home screen widget.
 
 ---
 

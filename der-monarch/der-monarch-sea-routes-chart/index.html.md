@@ -1,12 +1,12 @@
-# Der Monarch sea routes chart: cost, return and odds
+# Sea Routes Chart: Der Monarch Economic Strategy
 
-> All 10 sea routes in Der Monarch with cost, years, chance of return and loot, plus the expected gain of each voyage.
+> All 10 sea routes in Der Monarch, a turn based economic strategy game: cost, years, return chance, loot and the expected gain of each voyage.
 
 - Web: https://apps.schimpf.es/der-monarch/der-monarch-sea-routes-chart/
-- App: Monarch: Economic Strategy, https://apps.schimpf.es/der-monarch/index.md
-In Der Monarch, ships are a way to turn Taler into more Taler, grain or settlers. They can also sink. This chart shows all ten sea routes and which ones pay best on average.
+- App: Turn Based Economic Strategy, https://apps.schimpf.es/der-monarch/index.md
+In Der Monarch, an economic strategy game set in 1720 to 1760, ships turn Taler into more Taler, grain or settlers. They can also sink. This chart shows all ten sea routes and which ones pay best on average.
 
-## How ships work
+## How ships work in this economic strategy game
 
 - Each year the game offers 3 of the 10 routes, picked at random.
 - You can send one ship per route per year. The ship costs its route price at once.
@@ -68,8 +68,8 @@ Values are rounded. The "gain per year" column is a rule of thumb that ignores t
 - Every route has a positive average gain, so on average a ship pays. One voyage can still lose everything.
 - The long routes pay most per voyage but risk the most. China loses the ship six times in ten.
 - Short routes with high return chances suit a small treasury. Nordsee returns 95 % of the time.
-- Grain routes help in a bad harvest year. Nordsee and Ostsee mostly bring grain. See the [feeding and harvest guide](der-monarch-feeding-and-harvest-guide).
-- Neue Welt and Kapland bring settlers, which add to your people count for the next rank. See the [rank requirements](der-monarch-rank-requirements).
+- Grain routes help in a bad harvest year. Nordsee and Ostsee mostly bring grain. See the [feeding and harvest guide](../der-monarch-feeding-and-harvest-guide/).
+- Neue Welt and Kapland bring settlers, which add to your people count for the next rank. See the [rank requirements](../der-monarch-rank-requirements/) to rise to emperor.
 - Only 3 routes are offered per year, so you pick the best of what you get.
 
 ## Timing
@@ -78,4 +78,4 @@ A ship sent in year Y on a 1-year route is settled at the end of year Y and appe
 
 ## Play it
 
-Der Monarch is an Android game for one to four players on one device. All in-game text is in German. Open the app and try the Expeditionen screen in your next year.
+Der Monarch is an Android game with hotseat multiplayer for one to four rulers on one device. All in-game text is in German. Open the app and try the Expeditionen screen in your next year.

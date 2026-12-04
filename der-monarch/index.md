@@ -1,4 +1,4 @@
-# Monarch: Economic Strategy
+# Turn Based Economic Strategy
 
 > Turn based economic strategy with hotseat multiplayer. Rise to emperor by 1760.
 
@@ -15,7 +15,7 @@
 
 Monarch is a turn based economic strategy game set in 1720. You start as a Landvogt (reeve) of a small German territory and have until 1760 to rise to emperor.
 
-The game text is in German only. This 18th century strategy game gives every year nine steps.
+This 18th century strategy game has German text only. Every year of the turn based economic strategy has nine steps.
 
 ## Features
 
@@ -39,7 +39,7 @@ The game text is in German only. This 18th century strategy game gives every yea
 
 ### Feed your people
 
-- Feeding the people is the core of this feed your people game.
+- Feeding your people is the main job in this game.
 - Each person needs 7 bushels of grain, and each serf can work 6 Morgen of land.
 - Crops drain soil strength, fallow land restores it.
 - If you know Hammurabi, this game adds taxes, trade, war, ships and rank.
@@ -49,19 +49,19 @@ The game text is in German only. This 18th century strategy game gives every yea
 - Climb from Landvogt to Baron, Graf, Fürst, Herzog, König and Kaiser.
 - Each rank needs enough people, land, palace, cathedral and markets, and you can be promoted once per year.
 - Your ruler starts at 25, and from 60 on the chance of death rises with every year.
-- Rise to emperor before 1760 ends or age catches up with you.
+- You must reach emperor before 1760 ends.
 
 ### Hotseat multiplayer
 
-- Hotseat multiplayer for 1 to 4 rulers on one device.
+- Hotseat multiplayer for 1 to 4 rulers on one device, pass and play.
 - Brandenburg, Bayern, Sachsen and Württemberg compete for the crown.
 - A handoff screen separates the turns and a standings table shows who leads.
-- It needs no accounts and no second device, so it works as a pass and play strategy game for a group around one phone.
+- It needs no accounts and no second device. Pass one phone around the group.
 
 ### Saving and difficulty
 
 - The game saves after every move, so you can stop and continue later.
-- Three difficulty levels change how good the harvests are and how much grain the rats eat.
+- Three difficulty levels change how good the harvests are and how much grain the mice eat.
 
 ### More features
 
@@ -80,36 +80,42 @@ The game text is in German only. This 18th century strategy game gives every yea
 - [trade](https://apps.schimpf.es/der-monarch/screen-5.png)
 - [ships](https://apps.schimpf.es/der-monarch/screen-6.png)
 - [year_end](https://apps.schimpf.es/der-monarch/screen-7.png)
-- [Screenshot 8](https://apps.schimpf.es/der-monarch/screen-8.png)
+
+## Calculators
+
+- [Which sea route pays best this year?](https://apps.schimpf.es/der-monarch/economic-strategy-game-sea-route-calculator/index.md): Economic Strategy Game Sea Route Calculator
+- [How much grain should I feed my people this year?](https://apps.schimpf.es/der-monarch/feed-your-people-game-grain-calculator/index.md): Feed Your People Game: Grain Calculator for Der Monarch
+- [Should I send my companies to war this year?](https://apps.schimpf.es/der-monarch/rise-to-emperor-war-calculator/index.md): Rise to Emperor War Calculator for Der Monarch
+- [Does my crop plan feed my people in a bad year?](https://apps.schimpf.es/der-monarch/turn-based-economic-strategy-harvest-calculator/index.md): Turn Based Economic Strategy Harvest Calculator
 
 ## Guides
 
-- [Der Monarch feeding and harvest guide with formulas](https://apps.schimpf.es/der-monarch/der-monarch-feeding-and-harvest-guide/index.md): How much grain your people need in Der Monarch, how crops and soil set the harvest, and how feeding changes population. With worked examples.
-- [Der Monarch ranks and what each rank needs](https://apps.schimpf.es/der-monarch/der-monarch-rank-requirements/index.md): Table of every rank in Der Monarch, from Landvogt to Kaiser, with the people, land, palace, cathedral and markets each one needs.
-- [Der Monarch sea routes chart: cost, return and odds](https://apps.schimpf.es/der-monarch/der-monarch-sea-routes-chart/index.md): All 10 sea routes in Der Monarch with cost, years, chance of return and loot, plus the expected gain of each voyage.
+- [Feed Your People Game: Harvest Guide for Der Monarch](https://apps.schimpf.es/der-monarch/der-monarch-feeding-and-harvest-guide/index.md): How much grain people need in Der Monarch, a harvest and taxes game: crops, soil, feeding and population change, with worked examples.
+- [Rise to Emperor: Der Monarch rank requirements](https://apps.schimpf.es/der-monarch/der-monarch-rank-requirements/index.md): Rise to emperor in this 18th century strategy game. Every rank from Landvogt to Kaiser with the people, land, palace, cathedral and markets needed.
+- [Sea Routes Chart: Der Monarch Economic Strategy](https://apps.schimpf.es/der-monarch/der-monarch-sea-routes-chart/index.md): All 10 sea routes in Der Monarch, a turn based economic strategy game: cost, years, return chance, loot and the expected gain of each voyage.
 
 ## Questions and answers
 
 ### What is Der Monarch?
 
-A turn-based economic strategy game set between 1720 and 1760. You feed your people, farm, tax, trade, build, wage war and send ships to rise from Landvogt to Kaiser.
+A turn based economic strategy game for Android, set between 1720 and 1760. You start as a Landvogt (reeve) and try to rise to emperor by feeding your people, farming, taxing, trading, building, waging war and sending ships.
 
-### Is the game available in English?
+### Is the game in English?
 
-No. All text in the game is German, and the game content (crops, ranks, events, sea routes) is written in German too. The guides on this site explain the terms and numbers.
+No. All text in the game is German, including the names of ranks, crops and sea routes. The rules and numbers are explained on this site.
 
-### Which Android versions does it run on?
+### Can I play with friends?
 
-Android 8.0 and newer, on phones and tablets. It follows the light or dark setting of your system.
+Yes, 1 to 4 rulers can play on one device (hotseat, pass and play). A handoff screen separates the turns. There is no online multiplayer. You can also play alone.
 
-### Does it need internet or an account, and where is my game stored?
+### Where is my data stored?
 
-It needs neither. The app has no network access, no account, no analytics and asks for no permissions. Your game is saved on your device after every move and is not part of Android cloud backup, so it does not move to a new phone.
+On your device only. The game saves one game after every move. It has no accounts, no analytics, no ads and no internet permission, and the save is excluded from cloud backup.
 
 ### Do I have to buy anything?
 
-No. The game has no ads, no in-app purchases and no billing code.
+No. The game has no ads, no in-app purchases and no locked features.
 
-### Can I play with other people?
+### Which Android versions does it run on?
 
-Yes, with up to four rulers on one device, passing it around in turn. There is no online multiplayer, and there is one save slot.
+Android 8.0 and newer, on phones and tablets. It follows the system light or dark setting and has a home screen widget.
