@@ -1,9 +1,9 @@
-# AWG to mm² Chart: Wire Size, Area and Resistance
+# AWG to mm² Chart and Conductor Size Calculator
 
-> Convert AWG to mm² with a chart of area, nearest metric size and copper resistance, plus the formula and a worked example.
+> Convert AWG to mm² with a wire gauge chart of area, nearest metric size and copper resistance, plus a conductor size calculator and a worked example.
 
 - Web: https://apps.schimpf.es/offline-wire-gauge-calculator/awg-to-mm2-chart/
-- App: Wire Gauge Calculator: NEC, https://apps.schimpf.es/offline-wire-gauge-calculator/index.md
+- App: Wire Gauge: NEC Wire Size, https://apps.schimpf.es/offline-wire-gauge-calculator/index.md
 An AWG size is a position on a scale. The larger the number, the thinner the wire. This page gives a conversion chart from 18 AWG to 250 kcmil, the formula behind it, and a small calculator for any size.
 
 ## AWG to mm² chart (copper)
@@ -13,7 +13,7 @@ The "next metric size" column is the smallest standard metric cross-section that
 | AWG | Area (mm²) | Next metric size (mm²) | Ω/km | Ω/1000 ft |
 |---|---|---|---|---|
 | 18 | 0.823 | 1 | 20.9 | 6.39 |
-| 16 | 1.31 | 1.5 | 13.2 | 4.01 |
+| 16 | 1.31 | 1.5 | 13.2 | 4.02 |
 | 14 | 2.08 | 2.5 | 8.29 | 2.53 |
 | 12 | 3.31 | 4 | 5.21 | 1.59 |
 | 10 | 5.26 | 6 | 3.28 | 0.999 |
@@ -52,14 +52,14 @@ The AWG diameter is defined by a geometric progression between 36 AWG and 0000 (
 1. n = 10, so d = 0.127 × 92^(26 / 39) = 0.127 × 92^0.6667 = 0.127 × 20.38 = 2.588 mm.
 2. A = π / 4 × 2.588² = 5.26 mm².
 3. Resistance = (1 / 58) / 5.26 × 1000 = 3.28 Ω/km.
-4. In feet: 3.28 × 0.3048 = 0.999 Ω per 1000 ft.
+4. In feet: 3.277 × 0.3048 = 0.999 Ω per 1000 ft.
 5. The smallest metric size at or above 5.26 mm² is 6 mm².
 
 ## Metric sizes
 
 The "next metric size" column uses the nominal cross-sections of IEC 60228, *Conductors of insulated cables*. They run 0.5, 0.75, 1, 1.5, 2.5, 4, 6, 10, 16, 25, 35, 50, 70, 95, 120, 150, 185, 240, 300, 400, 500, 630, 800 and 1000 mm². AWG and metric sizes rarely match exactly, so a wire swap usually means rounding up to the next metric size. Check the current rating of the metric cable separately. Area alone does not give the ampacity, because insulation, installation method and ambient temperature all change it.
 
-## Convert any size
+## Conductor size calculator: convert any size
 
 An interactive calculator is on the web page: https://apps.schimpf.es/offline-wire-gauge-calculator/awg-to-mm2-chart/
 
@@ -69,6 +69,6 @@ An interactive calculator is on the web page: https://apps.schimpf.es/offline-wi
 - Resistance is at 20 °C. Copper resistance rises about 0.39 % per °C, so a wire at 75 °C has about 22 % more resistance.
 - NEC voltage-drop calculations use the resistance values in NFPA 70, Chapter 9, Table 8 (2023 edition), which are for a different temperature and for uncoated conductors. They differ slightly from the figures above. This page does not reproduce NEC tables.
 
-## Use it in the app
+## NEC wire size calculator in the app
 
-Offline Wire Gauge Calculator has this table built in under Reference, for copper and aluminum, in mm² and Ω per km and per 1000 ft. It works without a signal. The same app also sizes wire by NEC ampacity, voltage drop and breaker rules. Each result shows which limit set the size and which NEC table and edition it comes from. Results are estimates; verify with local code and the authority having jurisdiction.
+Offline Wire Gauge Calculator has this table built in under Reference, for copper and aluminum, in mm² and Ω per km and per 1000 ft. It works without a signal. The same app is a wire gauge calculator that sizes wire by NEC ampacity (Table 310.16), voltage drop and breaker rules, with NEC 2023 as the default edition. For a 12 V or 24 V run, see the [12V wire size and voltage drop calculator guide](../12v-wire-size-voltage-drop/). Each result shows which limit set the size and which NEC table and edition it comes from. Results are estimates; verify with local code and the authority having jurisdiction.

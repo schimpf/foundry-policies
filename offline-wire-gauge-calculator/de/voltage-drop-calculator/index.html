@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Spannungsfall berechnen: Rechner für Leitungsquerschnitt</title><meta name="description" content="Spannungsfall berechnen für Gleichstrom, einphasig und dreiphasig: der kleinste Leitungsquerschnitt (AWG), der Ihren Zielwert einhält."><meta name="theme-color" content="#8b5000"><meta name="author" content="Gerrit Schimpf"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://apps.schimpf.es/offline-wire-gauge-calculator/de/voltage-drop-calculator/"><link rel="alternate" hreflang="en" href="https://apps.schimpf.es/offline-wire-gauge-calculator/voltage-drop-calculator/"><link rel="alternate" hreflang="de-DE" href="https://apps.schimpf.es/offline-wire-gauge-calculator/de/voltage-drop-calculator/"><link rel="alternate" hreflang="es-ES" href="https://apps.schimpf.es/offline-wire-gauge-calculator/es/voltage-drop-calculator/"><link rel="alternate" hreflang="x-default" href="https://apps.schimpf.es/offline-wire-gauge-calculator/voltage-drop-calculator/"><link rel="alternate" type="text/markdown" href="index.md"><meta property="og:type" content="website"><meta property="og:site_name" content="Apps by Gerrit Schimpf"><meta property="og:locale" content="de_DE"><meta property="og:title" content="Spannungsfall berechnen: Rechner für Leitungsquerschnitt"><meta property="og:description" content="Spannungsfall berechnen für Gleichstrom, einphasig und dreiphasig: der kleinste Leitungsquerschnitt (AWG), der Ihren Zielwert einhält."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Spannungsfall berechnen: Rechner für Leitungsquerschnitt"><meta name="twitter:description" content="Spannungsfall berechnen für Gleichstrom, einphasig und dreiphasig: der kleinste Leitungsquerschnitt (AWG), der Ihren Zielwert einhält."><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="es_ES"><meta property="og:url" content="https://apps.schimpf.es/offline-wire-gauge-calculator/de/voltage-drop-calculator/"><meta property="og:image" content="https://apps.schimpf.es/offline-wire-gauge-calculator/feature.png"><meta name="twitter:image" content="https://apps.schimpf.es/offline-wire-gauge-calculator/feature.png"><meta property="og:image:width" content="1024"><meta property="og:image:height" content="500"><meta property="og:image:alt" content="Wire Gauge: AWG Rechner"><link rel="icon" href="../../icon.png"><link rel="apple-touch-icon" href="../../icon.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Spannungsfall berechnen: Rechner für Leitungsquerschnitt", "description": "Spannungsfall berechnen für Gleichstrom, einphasig und dreiphasig: der kleinste Leitungsquerschnitt (AWG), der Ihren Zielwert einhält.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "de", "author": {"@type": "Person", "name": "Gerrit Schimpf"}, "publisher": {"@type": "Person", "name": "Gerrit Schimpf"}, "about": {"@type": "MobileApplication", "name": "Wire Gauge: AWG Rechner", "operatingSystem": "Android", "url": "https://apps.schimpf.es/offline-wire-gauge-calculator/de/"}, "url": "https://apps.schimpf.es/offline-wire-gauge-calculator/de/voltage-drop-calculator/", "mainEntityOfPage": "https://apps.schimpf.es/offline-wire-gauge-calculator/de/voltage-drop-calculator/", "image": "https://apps.schimpf.es/offline-wire-gauge-calculator/feature.png"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Alle Apps", "item": "https://apps.schimpf.es/"}, {"@type": "ListItem", "position": 2, "name": "Wire Gauge: AWG Rechner", "item": "https://apps.schimpf.es/offline-wire-gauge-calculator/de/"}, {"@type": "ListItem", "position": 3, "name": "Spannungsfall berechnen: Rechner für Leitungsquerschnitt", "item": "https://apps.schimpf.es/offline-wire-gauge-calculator/de/voltage-drop-calculator/"}]}</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4b109ced8c534fad864090261d3eb430"}'></script><style>
+:root{--bg:#0b0d0c;--bg2:#111413;--card:#161a19;--fg:#f2f4f3;--muted:#a1a8a4;--line:#252b29;--accent:#0f766e;--on:#fff;
+--hi:color-mix(in srgb,var(--accent) 55%,#fff);--soft:color-mix(in srgb,var(--accent) 18%,transparent);
+--frame:#050606;--edge:#2c3230;--shadow:0 40px 80px -30px rgba(0,0,0,.75);--navbg:rgba(11,13,12,.8)}
+@media (prefers-color-scheme:light){:root{--bg:#f7f7f5;--bg2:#eeefec;--card:#fff;--fg:#151816;--muted:#5a615d;--line:#e2e5e1;
+--hi:color-mix(in srgb,var(--accent) 80%,#000);--soft:color-mix(in srgb,var(--accent) 12%,transparent);
+--frame:#101312;--edge:#1f2422;--shadow:0 30px 60px -30px rgba(20,30,25,.45);--navbg:rgba(247,247,245,.85)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--hi)}img{max-width:100%;height:auto}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,5vw,3.6rem);overflow-wrap:break-word;font-weight:800}h2{font-size:clamp(1.7rem,3.5vw,2.6rem);font-weight:750}
+h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}@media (max-width:640px){.wrap{padding:0 16px}}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 12px;z-index:9}.skip:focus{left:8px}
+.nav{position:sticky;top:0;z-index:5;background:var(--navbg);
+backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-weight:700;min-width:0}
+.brand img{border-radius:9px;flex:none}.brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.links{display:flex;gap:22px;margin-left:auto}.links a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.links a:hover{color:var(--fg)}@media (max-width:760px){.links{display:none}.nav .btn{margin-left:auto}}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--on);padding:12px 22px;
+border-radius:999px;text-decoration:none;font-weight:650;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px -10px var(--accent)}.nav .btn{padding:8px 16px;font-size:.9rem}
+.chip{display:inline-block;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--soft);
+color:var(--hi);font-weight:600;font-size:.95rem}
+.band{padding:96px 0;position:relative}.band.alt{background:var(--bg2)}@media (max-width:640px){.band{padding:64px 0}}
+.eyebrow{display:block;color:var(--hi);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.lead{color:var(--muted);font-size:clamp(1.05rem,1.8vw,1.3rem);max-width:640px}
+.hero{overflow:hidden;padding:72px 0 40px;background:
+radial-gradient(55% 60% at 78% 30%,color-mix(in srgb,var(--accent) 38%,transparent),transparent 70%),
+radial-gradient(40% 50% at 5% 100%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero .icon{border-radius:24px;box-shadow:0 20px 40px -18px var(--accent);margin-bottom:24px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
+.hero .actions .badge img{display:block;height:60px;width:auto}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);text-align:center}.hero .lead{margin:0 auto}
+.hero .actions{justify-content:center}.hero .icon{margin:0 auto 20px}}
+.stack{display:flex;justify-content:center;align-items:flex-end;padding:20px 0 40px}
+.stack .phone{width:250px}.stack .phone:nth-child(2){width:280px;z-index:2}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(40px,30px)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-40px,30px)}
+@media (max-width:640px){.stack .phone{width:32vw;padding:6px;border-radius:26px}.stack .phone img{border-radius:21px}
+.stack .phone:nth-child(2){width:46vw}.stack .phone::before{top:12px;width:7px;height:7px;margin-left:-3.5px}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(9vw,4vw)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-9vw,4vw)}}
+.phone{position:relative;flex:none;margin:0;padding:9px;background:var(--frame);border-radius:42px;
+box-shadow:0 0 0 1.5px var(--edge),inset 0 0 0 1px #000,var(--shadow)}
+.phone::before{content:"";position:absolute;top:20px;left:50%;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;
+background:#000;box-shadow:0 0 0 2px #111;z-index:1}
+.phone picture,.tablet picture{display:block}.phone img{display:block;width:100%;height:auto;border-radius:33px;background:#000}
+.tablet{max-width:860px;margin:0 auto;padding:14px;background:var(--frame);border-radius:30px;
+box-shadow:0 0 0 1.5px var(--edge),var(--shadow)}.tablet img{display:block;width:100%;border-radius:18px}
+.tablets{display:grid;gap:32px}
+.gallery{display:flex;gap:32px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px max(24px,calc(50vw - 576px)) 40px;
+scrollbar-width:thin}.gallery figure{margin:0;flex:none;width:240px;scroll-snap-align:center;text-align:center}
+.gallery figcaption{margin-top:18px;color:var(--muted);font-size:.95rem;font-weight:500}
+@media (max-width:640px){.gallery{gap:20px;padding:16px 16px 32px}.gallery figure{width:200px}}
+.head{max-width:720px;margin-bottom:48px}.center{text-align:center;margin-left:auto;margin-right:auto}
+.about p{max-width:720px;color:var(--muted);font-size:1.1rem}
+.features{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;transition:transform .25s,border-color .25s}
+.fcard:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.num{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--soft);color:var(--hi);
+font-weight:800;margin-bottom:18px}.fcard p{color:var(--muted);margin:0 0 12px}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:9px}.checks li{position:relative;padding-left:28px;color:var(--muted);font-size:.97rem}
+.checks li::before{content:"";position:absolute;left:0;top:.42em;width:16px;height:16px;border-radius:50%;background:var(--soft);
+box-shadow:inset 0 0 0 1.5px var(--hi)}
+.checks li::after{content:"";position:absolute;left:5.5px;top:calc(.42em + 4px);width:4px;height:7px;border:solid var(--hi);
+border-width:0 2px 2px 0;transform:rotate(45deg)}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.cards li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;transition:transform .2s,border-color .2s}
+.cards li:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.cards a{color:var(--fg);font-weight:700;text-decoration:none;font-size:1.08rem}.cards a::after{content:"";position:absolute;inset:0}
+.cards small{display:block;color:var(--muted);margin-top:6px;font-size:.93rem}
+.apps li{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 16%,var(--card)),var(--card) 60%)}
+.apps img{border-radius:14px;flex:none}.apps small{margin-top:2px}
+.cta-band{border-radius:32px;padding:64px 32px;text-align:center;border:1px solid var(--line);background:
+radial-gradient(70% 90% at 50% 0%,color-mix(in srgb,var(--accent) 35%,transparent),transparent 70%),var(--card)}
+.cta-band img.icon{border-radius:22px;margin-bottom:20px}.cta-band .lead{margin:0 auto 28px}.cta-band .badge img{height:60px;width:auto}
+.foot{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.92rem}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between}.foot nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+.foot a{color:var(--muted)}.foot a:hover{color:var(--fg)}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 20px;font-size:.92rem;color:var(--muted)}
+.crumbs li+li::before{content:"›";margin-right:6px}.crumbs a{color:var(--muted)}
+.ghero{padding:64px 0 32px;background:radial-gradient(60% 80% at 85% 0%,color-mix(in srgb,var(--accent) 30%,transparent),transparent 70%)}
+.ghero h1{font-size:clamp(2rem,4.5vw,3.2rem);max-width:860px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start;padding-bottom:96px}
+@media (max-width:900px){.layout{grid-template-columns:1fr}}
+.guide{max-width:740px;font-size:1.06rem}.guide h2{font-size:1.7rem;margin-top:1.8em}.guide h3{margin-top:1.5em}
+.guide li{margin:.35em 0}.guide code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.9em}
+.table{overflow-x:auto;margin:20px 0;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;font-size:.96rem}th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--card);font-weight:700}tr:last-child td{border-bottom:0}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin:28px 0;box-shadow:var(--shadow)}
+.calc input,.calc select,.calc button{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.calc .ch{font-weight:700;font-size:1.1rem;margin:0 0 12px}.calc button{background:var(--accent);color:var(--on);border:0;font-weight:650;cursor:pointer}
+.tool-cta{display:flex;gap:16px;align-items:center;background:color-mix(in srgb,var(--accent) 10%,var(--card));border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));border-radius:20px;padding:18px 22px;margin:-12px 0 32px}
+.tool-cta img{border-radius:12px;flex:none}.tool-cta p{color:var(--muted);font-size:.95rem;margin:4px 0 8px}.tool-cta .badge img{height:48px;width:auto;display:block}
+.cta{position:sticky;top:88px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;text-align:center}
+.cta .phone{width:170px;margin:0 auto 20px}.cta img.icon{border-radius:14px}.cta p{color:var(--muted);font-size:.95rem;margin:6px 0 16px}
+.cta .badge img{height:52px;width:auto;margin:12px auto 0;display:block}
+.faq{max-width:820px;display:grid;gap:12px}.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.faq summary{cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--hi);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}.faq details p{color:var(--muted);margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+:root{--accent:#8b5000;--on:#ffffff;--hi:#bf9f73;--soft:rgba(139,80,0,.18)}@media (prefers-color-scheme:light){:root{--hi:#6f4000;--soft:rgba(139,80,0,.12)}}</style></head><body><a class="skip" href="#main">Zum Inhalt</a><header class="nav"><div class="wrap"><a class="brand" href="../"><img src="../../icon.png" alt="" width="32" height="32"><span>Wire Gauge: AWG Rechner</span></a><a class="btn" href="https://play.google.com/store/apps/details?id=es.schimpf.offlinewiregaugecalculator&amp;hl=de&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dnav%26utm_campaign%3Doffline-wire-gauge-calculator-voltage-drop-calculator">App holen</a></div></header><main id="main"><section class="ghero"><div class="wrap"><ol class="crumbs"><li><a href="../../../">Alle Apps</a></li><li><a href="../">Wire Gauge: AWG Rechner</a></li><li>Spannungsfall berechnen: Rechner für Leitungsquerschnitt</li></ol><h1>Spannungsfall berechnen: Rechner für Leitungsquerschnitt</h1><p class="lead">Spannungsfall berechnen für Gleichstrom, einphasig und dreiphasig: der kleinste Leitungsquerschnitt (AWG), der Ihren Zielwert einhält.</p></div></section><div class="wrap layout"><article class="guide"><div class="calc"><form id="voltage-form">
+  <p>
+    <label for="voltage-system">Stromkreis</label>
+    <select id="voltage-system">
+      <option value="dc">DC (12V, 24V, 48V)</option>
+      <option value="ac1" selected>AC einphasig</option>
+      <option value="ac3">AC dreiphasig</option>
+    </select>
+  </p>
+  <p>
+    <label for="voltage-volts">Versorgungsspannung (V)</label>
+    <input id="voltage-volts" type="number" inputmode="decimal" min="1" max="1000" step="any" value="240">
+  </p>
+  <p>
+    <label for="voltage-amps">Laststrom (A)</label>
+    <input id="voltage-amps" type="number" inputmode="decimal" min="0.1" max="2000" step="any" value="32">
+  </p>
+  <p>
+    <label for="voltage-length">Einfache Länge (ft)</label>
+    <input id="voltage-length" type="number" inputmode="decimal" min="1" max="10000" step="any" value="100">
+  </p>
+  <p>
+    <label for="voltage-material">Werkstoff</label>
+    <select id="voltage-material">
+      <option value="cu" selected>Kupfer</option>
+      <option value="al">Aluminium</option>
+    </select>
+  </p>
+  <p>
+    <label for="voltage-target">Spannungsfall-Zielwert (%)</label>
+    <input id="voltage-target" type="number" inputmode="decimal" min="0.5" max="10" step="any" value="3">
+  </p>
+  <ul id="voltage-out" aria-live="polite"></ul>
+</form>
+<script>
+(function () {
+  var RHO_CU = 1 / 58;
+  var RHO_AL = RHO_CU / 0.61;
+  var MM2_PER_KCMIL = 0.506707479;
+  var SIZES = ["18", "16", "14", "12", "10", "8", "6", "4", "3", "2", "1", "0", "-1", "-2", "-3",
+    "k250", "k300", "k350", "k400", "k500", "k600", "k700", "k750", "k800", "k900", "k1000"];
+  function label(code) {
+    if (code.charAt(0) === "k") return code.slice(1) + " kcmil";
+    var n = parseInt(code, 10);
+    return (n <= 0 ? (1 - n) + "/0" : String(n)) + " AWG";
+  }
+  function ohmPerFt(code, rho) {
+    var a;
+    if (code.charAt(0) === "k") {
+      a = parseInt(code.slice(1), 10) * MM2_PER_KCMIL;
+    } else {
+      var d = 0.127 * Math.pow(92, (36 - parseInt(code, 10)) / 39);
+      a = Math.PI / 4 * d * d;
+    }
+    return rho / a * 0.3048;
+  }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function show(lines) {
+    var out = document.getElementById("voltage-out");
+    out.innerHTML = "";
+    lines.forEach(function (t) {
+      var li = document.createElement("li");
+      li.textContent = t.replace(/(\d)\.(\d)/g, "$1,$2");
+      out.appendChild(li);
+    });
+  }
+  function calc() {
+    var system = document.getElementById("voltage-system").value;
+    var rho = document.getElementById("voltage-material").value === "al" ? RHO_AL : RHO_CU;
+    var volts = num("voltage-volts"), amps = num("voltage-amps");
+    var feet = num("voltage-length"), target = num("voltage-target");
+    if (!(volts >= 1 && volts <= 1000 && amps >= 0.1 && amps <= 2000 && feet >= 1 && feet <= 10000 && target >= 0.5 && target <= 10)) {
+      show(["Geben Sie eine Spannung von 1 bis 1000 V, einen Strom von 0,1 bis 2000 A, eine Länge von 1 bis 10000 ft und einen Zielwert von 0,5 bis 10 % ein."]);
+      return;
+    }
+    var factor = system === "ac3" ? Math.sqrt(3) : 2;
+    var sizes = SIZES.filter(function (c) { return system === "dc" || (c !== "18" && c !== "16"); });
+    function drop(code) { return factor * feet * amps * ohmPerFt(code, rho); }
+    var allowed = target / 100 * volts;
+    var idx = -1;
+    for (var i = 0; i < sizes.length; i++) {
+      if (drop(sizes[i]) <= allowed) { idx = i; break; }
+    }
+    if (idx < 0) {
+      show(["Keine Größe bis 1000 kcmil hält den Spannungsfall innerhalb von " + target + " % bei " + amps + " A über " + feet + " ft.",
+        "1000 kcmil: " + drop("k1000").toFixed(2) + " V Spannungsfall (" + (drop("k1000") / volts * 100).toFixed(2) + " %)."]);
+      return;
+    }
+    var v = drop(sizes[idx]);
+    var lines = [
+      "Kleinster Leiter innerhalb von " + target + " %: " + label(sizes[idx]) + " " + (rho === RHO_AL ? "Aluminium" : "Kupfer") +
+        ", " + v.toFixed(2) + " V Spannungsfall (" + (v / volts * 100).toFixed(2) + " %)",
+      "Erlaubter Spannungsfall: " + allowed.toFixed(2) + " V von " + volts + " V",
+      "Last " + amps + " A, " + feet + " ft einfache Länge (" + (feet * 0.3048).toFixed(1) + " m)"
+    ];
+    if (idx > 0) {
+      var w = drop(sizes[idx - 1]);
+      lines.push("Eine Größe kleiner, " + label(sizes[idx - 1]) + ", hat " + w.toFixed(2) + " V Spannungsfall (" + (w / volts * 100).toFixed(2) + " %)");
+    }
+    lines.push("Nur der Spannungsfall. Strombelastbarkeit und Schutzschalter-Regeln können einen größeren Leiter verlangen.");
+    show(lines);
+  }
+  var form = document.getElementById("voltage-form");
+  form.addEventListener("input", calc);
+  form.addEventListener("change", calc);
+  form.addEventListener("submit", function (e) { e.preventDefault(); });
+  calc();
+})();
+</script>
+</div><div class="tool-cta"><img src="../../icon.png" alt="" width="48" height="48" loading="lazy"><div><b>Mehr Berechnungen in der App</b><p>AWG Rechner: Kabelquerschnitt berechnen, Spannungsfall berechnen nach NEC</p><a class="badge" href="https://play.google.com/store/apps/details?id=es.schimpf.offlinewiregaugecalculator&amp;hl=de&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbadge%26utm_campaign%3Doffline-wire-gauge-calculator-voltage-drop-calculator-tool"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="155" height="60"></a></div></div><h2>So wird die Antwort berechnet</h2>
+<p>Der Rechner probiert jede Leitergröße von klein nach groß und stoppt bei der ersten, deren Spannungsfall innerhalb Ihres Zielwerts liegt.</p>
+<ul><li>Spannungsfall in Volt = Faktor × L × I × R</li><li>Faktor: 2 für DC und einphasiges AC (der Strom fließt hin und zurück), 1,732 (√3) für dreiphasiges AC</li><li>L ist die einfache Länge in Fuß (1 ft = 0,3048 m), I der Strom in Ampere, R der Leitungswiderstand in Ohm je Fuß</li><li>Erlaubter Spannungsfall = Zielwert % / 100 × Versorgungsspannung</li></ul>
+<p>Der Widerstand kommt aus der öffentlichen AWG-Durchmesserformel und dem spezifischen Widerstand von weichgeglühtem Kupfer bei 20 °C. Aluminium hat 61 % der Leitfähigkeit von Kupfer, sein Widerstand ist bei gleicher Größe also etwa 1,64-mal so hoch. NFPA 70 (der NEC), Ausgabe 2023, nennt 3 % für einen Endstromkreis und 5 % für Zuleitung und Endstromkreis zusammen, in Hinweisen (Informational Notes) zu den Artikeln 210 und 215. Diese Hinweise sind keine Vorschrift, Sie können also einen strengeren Zielwert setzen.</p>
+<h2>Rechenbeispiel</h2>
+<p>Ein einphasiger Stromkreis mit 240 V führt 32 A über 100 ft (30,5 m) einfache Länge, Kupfer, Zielwert 3 %.</p>
+<ul><li>Erlaubter Spannungsfall: 3 % × 240 V = 7,2 V</li><li>Hin- und Rückweg, 2 × 100 ft × 32 A = 6400 ft·A, mal R der jeweiligen Größe</li></ul>
+<div class="table"><table><thead><tr><th>Größe</th><th>Spannungsfall (V)</th><th>Spannungsfall (%)</th><th>Innerhalb 3 %?</th></tr></thead><tbody><tr><td>14 AWG</td><td>16,16</td><td>6,73</td><td>Nein</td></tr><tr><td>12 AWG</td><td>10,16</td><td>4,24</td><td>Nein</td></tr><tr><td>10 AWG</td><td>6,39</td><td>2,66</td><td>Ja</td></tr><tr><td>8 AWG</td><td>4,02</td><td>1,68</td><td>Ja</td></tr></tbody></table></div>
+<p>Die kleinste Größe, die besteht, ist 10 AWG (5,26 mm²) mit einem Spannungsfall von 6,39 V (2,66 %).</p>
+<h2>Was der Rechner nicht prüft</h2>
+<p>Dieses Werkzeug prüft nur den Spannungsfall. Der Leiter muss den Strom auch tragen, und 32 A bei 125 % für eine Dauerlast ergeben einen Bemessungsstrom von 40 A, der eine größere Leitergröße als 10 AWG verlangen kann. Offline Wire Gauge Calculator prüft alles zusammen und zeigt, was die Größe bestimmt hat:</p>
+<ul><li>Strombelastbarkeit nach NEC Tabelle 310.16 oder 310.17, mit Abminderung für Umgebungstemperatur und Zahl der Leiter</li><li>die Regel für 125 % Dauerlast und die Grenzen für kleine Leiter nach 240.4(D)</li><li>die Anschlusstemperatur nach 110.14(C)</li><li>AC-Reaktanz und Leistungsfaktor aus Kapitel 9 Tabelle 9 sowie den DC-Widerstand aus Tabelle 8</li><li>maximale Länge für einen gewählten Leiter und maximale Last für einen gewählten Leiter und eine Länge</li></ul>
+<p>Die Ergebnisse sind Schätzwerte. Prüfen Sie sie anhand der örtlichen Vorschriften und der zuständigen Behörde.</p></article><aside class="cta"><div class="phone"><picture><source type="image/webp" srcset="../../screen-1.webp"><img src="../../screen-1.png" alt="Wire Gauge: AWG Rechner" width="1080" height="2160" loading="lazy" decoding="async"></picture></div><div><b>Wire Gauge: AWG Rechner</b><p>AWG Rechner: Kabelquerschnitt berechnen, Spannungsfall berechnen nach NEC</p><a href="../">Mehr zur App</a><a class="badge" href="https://play.google.com/store/apps/details?id=es.schimpf.offlinewiregaugecalculator&amp;hl=de&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbadge%26utm_campaign%3Doffline-wire-gauge-calculator-voltage-drop-calculator"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="155" height="60"></a></div></aside></div><section class="band alt"><div class="wrap"><div class="head"><h2>Weitere Ratgeber</h2></div><ul class="cards"><li><a href="../12v-wire-size-voltage-drop/">12V 24V Kabel Rechner: Kabelquerschnitt und Spannungsfall</a><small>Kabelquerschnitt für 12V und 24V berechnen: Formel für den Spannungsfall, ein Rechenbeispiel und die maximale Kabellänge je AWG Größe.</small></li><li><a href="../24v-wire-gauge-calculator/">24V Kabel Rechner: Kabellänge maximal je AWG Größe</a><small>24V Kabel Rechner für 12V, 24V und 48V. Zeigt, wie weit eine AWG Größe reicht, bevor der Spannungsfall Ihren Zielwert überschreitet.</small></li><li><a href="../awg-to-mm2-chart/">AWG Kabelquerschnitt: AWG in mm² Tabelle und Rechner</a><small>AWG in mm² umrechnen: Tabelle mit Querschnitt, nächster Normgröße und Kupferwiderstand, dazu ein AWG Rechner für jede Größe und ein Rechenbeispiel.</small></li><li><a href="../breaker-size-calculator/">Leitungsschutzschalter Größe berechnen nach NEC</a><small>Schutzschalter Größe berechnen: Ampere oder Watt eingeben und die nächste NEC Standardgröße ablesen, mit 125 % Aufschlag bei Dauerlast.</small></li></ul></div></section><section class="band"><div class="wrap"><div class="head"><h2>Weitere Apps</h2></div><ul class="cards apps"><li style="--accent:#4355b9"><img src="../../../alarm-clock/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../../alarm-clock/">Alarm Clock for Heavy Sleepers</a><small>Alarm clock for heavy sleepers: math alarm clock and QR code missions to get up</small></span></li><li style="--accent:#3a6a2a"><img src="../../../german-allotment-club-ledger/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../../german-allotment-club-ledger/">Allotment Club Ledger</a><small>Allotment club ledger for allotment treasurers: plot rent, dues, cash audit</small></span></li><li style="--accent:#006a63"><img src="../../../anti-bucket-list/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../../anti-bucket-list/">Anti-Bucket: Decision Journal</a><small>Decision journal, not to do list, say no journal: log your nos, check in later</small></span></li></ul></div></section></main><footer class="foot"><div class="wrap"><nav aria-label="Footer"><a href="../">Wire Gauge: AWG Rechner</a><a href="../../privacy/">Datenschutz</a><a href="../../../">Alle Apps</a><a href="https://apps.schimpf.es/offline-wire-gauge-calculator/voltage-drop-calculator/" hreflang="en">EN</a><a href="https://apps.schimpf.es/offline-wire-gauge-calculator/es/voltage-drop-calculator/" hreflang="es-ES">ES</a></nav><span>© 2026 Gerrit Schimpf</span></div></footer></body></html>

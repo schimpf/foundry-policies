@@ -1,12 +1,12 @@
-# 12V Wire Size and Voltage Drop Formula, With Example
+# 12V Wire Size and Voltage Drop Calculator, 24V Wire Gauge
 
-> How to pick wire gauge for a 12V or 24V run: the voltage drop formula, a worked example, and the maximum length for each wire size.
+> Wire size and voltage drop calculator for 12V and 24V runs: the formula, a worked example, and the maximum length for each wire gauge.
 
 - Web: https://apps.schimpf.es/offline-wire-gauge-calculator/12v-wire-size-voltage-drop/
-- App: Wire Gauge Calculator: NEC, https://apps.schimpf.es/offline-wire-gauge-calculator/index.md
+- App: Wire Gauge: NEC Wire Size, https://apps.schimpf.es/offline-wire-gauge-calculator/index.md
 On a 12 V circuit, a small voltage loss is a big share of the supply. A 0.6 V drop is 5 % at 12 V but only 0.25 % at 240 V. That is why 12 V and 24 V runs are usually sized by voltage drop first and checked for ampacity afterward. This page shows the formula, a worked example and a table of maximum lengths.
 
-## The DC voltage drop formula
+## Voltage drop calculator formula for DC
 
 Current flows out on one conductor and back on the other, so the resistance that counts is that of twice the one-way length.
 
@@ -21,7 +21,7 @@ A common target is 3 % for a branch circuit. NFPA 70 (the NEC), 2023 edition, su
 
 ## Copper resistance used in the examples
 
-These values are for solid copper at 20 °C, computed from the public AWG diameter formula and annealed copper resistivity. See the [AWG to mm² chart](awg-to-mm2-chart) for how they are derived.
+These values are for solid copper at 20 °C, computed from the public AWG diameter formula and annealed copper resistivity. See the [AWG to mm² chart](../awg-to-mm2-chart/) for how they are derived.
 
 | AWG | Ω per 1000 ft |
 |---|---|
@@ -31,7 +31,7 @@ These values are for solid copper at 20 °C, computed from the public AWG diamet
 | 6 | 0.395 |
 | 4 | 0.248 |
 
-## Worked example: a 240 W load, 15 ft from the battery
+## 12V wire size example: a 240 W load, 15 ft from the battery
 
 A 12 V load draws 240 W. The run is 15 ft one way. Copper wire, 3 % target.
 
@@ -44,7 +44,7 @@ A 12 V load draws 240 W. The run is 15 ft one way. Copper wire, 3 % target.
 |---|---|---|---|
 | 12 | 0.953 | 7.9 | No |
 | 10 | 0.599 | 5.0 | No |
-| 8 | 0.377 | 3.1 | No, just over |
+| 8 | 0.377 | 3.1 | No, 0.14 % over |
 | 6 | 0.237 | 2.0 | Yes |
 | 4 | 0.149 | 1.2 | Yes |
 
@@ -52,7 +52,7 @@ A 12 V load draws 240 W. The run is 15 ft one way. Copper wire, 3 % target.
 
 8 AWG drops 3.14 % and fails the 3 % target, so check each size before you round.
 
-## Maximum one-way length at 20 A, 12 V, 3 %
+## 12V and 24V wire gauge: maximum length at 20 A, 12 V, 3 %
 
 This uses L max = 0.36 / (2 × 20 × R).
 
@@ -61,15 +61,15 @@ This uses L max = 0.36 / (2 × 20 × R).
 | 10 | 9.0 |
 | 8 | 14.3 |
 | 6 | 22.8 |
-| 4 | 36.3 |
+| 4 | 36.2 |
 
 Doubling the voltage to 24 V doubles the allowed drop in volts. The same load takes half the current, so the maximum length is four times as long for the same wire.
 
-## Ampacity still applies
+## NEC ampacity and breaker size still apply
 
-Voltage drop is only one limit. The wire also has to carry the current, and the breaker has to protect the wire. For continuous loads the NEC requires the circuit to be sized for 125 % of the load (NFPA 70, 2023 edition, 210.19(A)(1) and 215.2(A)(1)). A voltage-drop pass does not replace the ampacity check. The larger of the two sizes wins.
+Voltage drop is only one limit. The wire also has to carry the current, and the breaker has to protect the wire. A wire size and breaker size calculator checks ampacity in NEC Table 310.16 (raceway or cable) or Table 310.17 (free air), and derates it for ambient temperature and the number of current-carrying conductors. For continuous loads the NEC requires the circuit to be sized for 125 % of the load (NFPA 70, 2023 edition, 210.19(A)(1) and 215.2(A)(1)). A voltage-drop pass does not replace the ampacity check. The larger of the two sizes wins.
 
-## AC circuits
+## AC voltage drop calculator formula
 
 On AC, the formula uses impedance instead of plain resistance:
 
@@ -79,8 +79,8 @@ On AC, the formula uses impedance instead of plain resistance:
 
 The NEC lists R and X in Chapter 9, Table 9. Table 8 holds the DC resistance values. The values in the tables above are the public-formula figures at 20 °C, so they differ slightly from the NEC tables, and results can differ by a size at the edge.
 
-## Use it in the app
+## NEC wire size calculator in the app
 
-Offline Wire Gauge Calculator does this sum for you without a signal. Enter amps, or watts and volts, the length and your target. It checks voltage drop, ampacity, the breaker rules and the terminal rating, then shows which of them set the size. It uses NEC Chapter 9 Table 8 for DC and Table 9 for AC, and it cites the table and edition in each result. The app also has two reverse modes: maximum length for a chosen wire, and maximum load for a chosen wire and length. DC presets cover 12 V and 24 V, and 18 AWG and 16 AWG are offered for DC.
+Offline Wire Gauge Calculator does this sum for you without a signal, as an NEC wire size calculator with NEC 2023 as the default edition and NEC 2020 one tap away. Enter amps, or watts and volts, the length and your target. It checks voltage drop, ampacity, derating, the breaker size and the terminal rating, then shows which of them set the size. It uses NEC Chapter 9 Table 8 for DC and Table 9 for AC, and it cites the table and edition in each result. The app also has two reverse modes: maximum length for a chosen wire, and maximum load for a chosen wire and length. DC presets cover 12 V and 24 V, and 18 AWG and 16 AWG are offered for DC.
 
 Results are estimates. Verify with local code and the authority having jurisdiction.

@@ -1,86 +1,86 @@
-# 12-V-Kabelquerschnitt und Spannungsfall berechnen
+# 12V 24V Kabel Rechner: Kabelquerschnitt und Spannungsfall
 
-> Kabelquerschnitt für 12 V und 24 V berechnen. Mit Spannungsfall-Formel, Rechenbeispiel und maximaler Leitungslänge je Querschnitt.
+> Kabelquerschnitt für 12V und 24V berechnen: Formel für den Spannungsfall, ein Rechenbeispiel und die maximale Kabellänge je AWG Größe.
 
 - Web: https://apps.schimpf.es/offline-wire-gauge-calculator/de/12v-wire-size-voltage-drop/
-- App: Kabelquerschnitt-Rechner: NEC, https://apps.schimpf.es/offline-wire-gauge-calculator/de/index.md
-Bei 12 V macht schon ein kleiner Spannungsverlust viel aus. 0,6 V Verlust sind bei 12 V 5 %, bei 240 V nur 0,25 %. Deshalb wird der Querschnitt bei 12-V- und 24-V-Leitungen (Wohnmobil, Camper, Boot, Solaranlage) meist zuerst nach dem Spannungsfall gewählt und danach auf Strombelastbarkeit geprüft. Diese Seite zeigt die Formel, ein Rechenbeispiel und eine Tabelle mit maximalen Längen.
+- App: Wire Gauge: AWG Rechner, https://apps.schimpf.es/offline-wire-gauge-calculator/de/index.md
+Bei 12 V ist schon ein kleiner Spannungsverlust ein großer Teil der Versorgung. 0,6 V Spannungsfall sind bei 12 V 5 %, bei 240 V nur 0,25 %. Deshalb wird der Kabelquerschnitt bei 12 V und 24 V meist zuerst nach dem Spannungsfall bestimmt und danach auf Strombelastbarkeit geprüft. Diese Seite zeigt die Formel, ein Rechenbeispiel und eine Tabelle mit maximalen Längen.
 
-## Die Spannungsfall-Formel für Gleichstrom
+## Spannungsfall berechnen: Formel für Gleichstrom
 
 Der Strom fließt auf einem Leiter hin und auf dem anderen zurück. Deshalb zählt der Widerstand der doppelten einfachen Länge.
 
-1. Spannungsfall in Volt: ΔU = 2 × L × I × R
-2. Spannungsfall in Prozent: ΔU / Versorgungsspannung × 100
-3. Zulässiger Spannungsfall in Volt: Ziel in % / 100 × Versorgungsspannung
-4. Maximale einfache Länge: L max = zulässiger Spannungsfall / (2 × I × R)
+1. Spannungsfall in Volt: Spannungsfall = 2 × L × I × R
+2. Spannungsfall in Prozent: Spannungsfall / Versorgungsspannung × 100
+3. Erlaubter Spannungsfall in Volt: Zielwert % / 100 × Versorgungsspannung
+4. Maximale einfache Länge: L max = erlaubter Spannungsfall / (2 × I × R)
 
-L ist die einfache Länge in Metern, I der Strom in Ampere und R der Leiterwiderstand in Ohm pro Meter (der Wert aus der Tabelle in Ω/km geteilt durch 1000). Bei Gleichstrom ergibt Watt geteilt durch Volt den Strom in Ampere.
+Dabei ist L die einfache Länge in Fuß (1 ft = 0,3048 m), I der Strom in Ampere und R der Leitungswiderstand in Ohm je Fuß (der Tabellenwert je 1000 ft geteilt durch 1000). Bei Gleichstrom ergibt Watt geteilt durch Volt den Strom in Ampere.
 
-Ein gängiges Ziel für einen Abzweig ist 3 %. NFPA 70 (die NEC), Ausgabe 2023, nennt 3 % für einen Abzweigstromkreis und 5 % für Zuleitung und Abzweig zusammen, in Hinweisen (informational notes) zu Artikel 210 und 215. Diese Hinweise sind nur Empfehlungen. Sie können ein strengeres Ziel wählen, zum Beispiel für empfindliche Elektronik oder LED-Beleuchtung.
+Ein üblicher Zielwert sind 3 % für einen Endstromkreis. NFPA 70 (der NEC), Ausgabe 2023, nennt 3 % für einen Endstromkreis und 5 % für Zuleitung und Endstromkreis zusammen, in Hinweisen (Informational Notes) zu den Artikeln 210 und 215. Diese Hinweise sind keine Vorschrift. Ihr eigener Zielwert kann strenger sein, zum Beispiel für empfindliche Elektronik oder LED-Beleuchtung.
 
-## Kupferwiderstand für die Beispiele
+## Kupferwiderstand in den Beispielen
 
-Die Werte gelten für massives Kupfer bei 20 °C. Sie sind aus der öffentlichen AWG-Durchmesserformel und dem spezifischen Widerstand von geglühtem Kupfer berechnet. Wie das geht, steht in der [AWG-mm²-Tabelle](awg-to-mm2-chart).
+Die Werte gelten für massives Kupfer bei 20 °C. Sie sind aus der öffentlichen AWG-Durchmesserformel und dem spezifischen Widerstand von weichgeglühtem Kupfer berechnet. Wie sie entstehen, steht in der [AWG-mm²-Tabelle](../awg-to-mm2-chart/).
 
-| AWG | mm² | Ω/km |
-|---|---|---|
-| 12 | 3,31 | 5,21 |
-| 10 | 5,26 | 3,28 |
-| 8 | 8,37 | 2,06 |
-| 6 | 13,3 | 1,30 |
-| 4 | 21,2 | 0,815 |
+| AWG | Ω je 1000 ft |
+|---|---|
+| 12 | 1,59 |
+| 10 | 0,999 |
+| 8 | 0,628 |
+| 6 | 0,395 |
+| 4 | 0,248 |
 
-## Rechenbeispiel: 240 W Last, 5 m von der Batterie
+## 12V Kabelquerschnitt berechnen: 240 W Last, 15 ft (4,6 m) von der Batterie
 
-Eine 12-V-Last nimmt 240 W auf. Die Leitung ist 5 m lang (einfach). Kupfer, Ziel 3 %.
+Ein 12-V-Verbraucher nimmt 240 W auf. Die Leitung ist 15 ft (4,6 m) lang, einfache Strecke. Kupfer, Zielwert 3 %.
 
 1. Strom: 240 W / 12 V = 20 A.
-2. Zulässiger Spannungsfall: 3 % × 12 V = 0,36 V.
-3. Hin- und Rückweg: 2 × 5 m = 10 m. Mal Strom: 10 × 20 = 200 m·A.
-4. Jeden Querschnitt prüfen:
+2. Erlaubter Spannungsfall: 3 % × 12 V = 0,36 V.
+3. Hin- und Rückweg: 2 × 15 ft = 30 ft. Mal den Strom: 30 × 20 = 600 ft·A.
+4. Jede Größe probieren:
 
-| AWG | Spannungsfall (V) | Spannungsfall (%) | Innerhalb von 3 %? |
+| AWG | Spannungsfall (V) | Spannungsfall (%) | Innerhalb 3 %? |
 |---|---|---|---|
-| 12 | 1,04 | 8,7 | Nein |
-| 10 | 0,655 | 5,5 | Nein |
-| 8 | 0,412 | 3,4 | Nein, knapp darüber |
-| 6 | 0,259 | 2,2 | Ja |
-| 4 | 0,163 | 1,4 | Ja |
+| 12 | 0,953 | 7,9 | Nein |
+| 10 | 0,599 | 5,0 | Nein |
+| 8 | 0,377 | 3,1 | Nein, 0,14 % darüber |
+| 6 | 0,237 | 2,0 | Ja |
+| 4 | 0,149 | 1,2 | Ja |
 
-5. Der kleinste Querschnitt, der besteht, ist 6 AWG (13,3 mm², nächste Normgröße 16 mm²). Spannungsfall bei 6 AWG: 200 × 0,001297 = 0,259 V, also 2,16 %.
+5. Die kleinste Größe, die besteht, ist 6 AWG (13,3 mm²). Spannungsfall bei 6 AWG: 600 × 0,000395 = 0,237 V oder 1,98 %.
 
-8 AWG verliert 3,4 % und verfehlt das Ziel von 3 %. Prüfen Sie deshalb jeden Querschnitt, bevor Sie runden.
+8 AWG kommt auf 3,14 % und verfehlt den Zielwert von 3 %. Prüfen Sie deshalb jede Größe, bevor Sie runden.
 
-## Maximale einfache Länge bei 20 A, 12 V, 3 %
+## 12V 24V Kabel: maximale Kabellänge bei 20 A, 12 V, 3 %
 
-Hier gilt L max = 0,36 / (2 × 20 × R).
+Die Rechnung lautet L max = 0,36 / (2 × 20 × R).
 
-| AWG | Max. Länge (m) |
+| AWG | Maximale Länge, ft (m) |
 |---|---|
-| 10 | 2,7 |
-| 8 | 4,4 |
-| 6 | 6,9 |
-| 4 | 11,0 |
+| 10 | 9,0 (2,7) |
+| 8 | 14,3 (4,4) |
+| 6 | 22,8 (6,9) |
+| 4 | 36,2 (11,0) |
 
-Bei 24 V verdoppelt sich der zulässige Spannungsfall in Volt. Dieselbe Last braucht nur den halben Strom, deshalb ist die maximale Länge bei gleichem Leiter viermal so groß.
+Bei 24 V verdoppelt sich der erlaubte Spannungsfall in Volt. Dieselbe Last braucht den halben Strom, deshalb ist die maximale Länge für denselben Leiter viermal so groß.
 
-## Strombelastbarkeit gilt weiterhin
+## NEC Strombelastbarkeit und Schutzschalter gelten weiter
 
-Der Spannungsfall ist nur eine Grenze. Der Leiter muss den Strom auch tragen, und der Schutzschalter muss den Leiter schützen. Bei Dauerlast verlangt die NEC, den Stromkreis für 125 % der Last auszulegen (NFPA 70, Ausgabe 2023, 210.19(A)(1) und 215.2(A)(1)). Ein bestandener Spannungsfall-Test ersetzt die Prüfung der Strombelastbarkeit nicht. Der größere der beiden Querschnitte gilt.
+Der Spannungsfall ist nur eine Grenze. Der Leiter muss den Strom auch tragen, und der Schutzschalter muss den Leiter schützen. Ein NEC Rechner für Leiter und Schutzschalter prüft die Strombelastbarkeit nach NEC Tabelle 310.16 (Rohr oder Kabel) oder Tabelle 310.17 (freie Luft) und mindert sie für Umgebungstemperatur und die Zahl stromführender Leiter. Bei Dauerlast verlangt der NEC, den Stromkreis für 125 % der Last auszulegen (NFPA 70, Ausgabe 2023, 210.19(A)(1) und 215.2(A)(1)). Ein bestandener Spannungsfall ersetzt die Prüfung der Strombelastbarkeit nicht. Die größere der beiden Größen gilt.
 
-## Wechselstrom
+## Spannungsfall bei Wechselstrom berechnen
 
-Bei Wechselstrom steht in der Formel die Impedanz statt des reinen Widerstands:
+Bei Wechselstrom rechnet die Formel mit der Impedanz statt mit dem reinen Widerstand:
 
-- Wirksame Ohm pro Meter: R × cos θ + X × sin θ. Dabei ist cos θ der Leistungsfaktor, R der Widerstand und X die Reaktanz.
-- Einphasig: der Faktor 2 bleibt.
-- Dreiphasig: der Faktor 2 wird zu √3 (1,732).
+- Wirksame Ohm je Fuß: R × cos θ + X × sin θ. Dabei ist cos θ der Leistungsfaktor, R der Widerstand und X die Reaktanz.
+- Einphasig: Der Faktor 2 bleibt.
+- Dreiphasig (Drehstrom): Der Faktor 2 wird zu √3 (1,732).
 
-Die NEC führt R und X in Kapitel 9, Tabelle 9. Tabelle 8 enthält die Gleichstromwiderstände. Die Werte in den Tabellen oben stammen aus der öffentlichen Formel bei 20 °C. Sie weichen leicht von den NEC-Tabellen ab, und am Rand kann sich das Ergebnis um eine Größe unterscheiden.
+Der NEC nennt R und X in Kapitel 9, Tabelle 9. Tabelle 8 enthält die Gleichstromwiderstände. Die Werte in den Tabellen oben sind die Werte der öffentlichen Formel bei 20 °C. Sie weichen leicht von den NEC-Tabellen ab, und am Rand kann das Ergebnis um eine Größe abweichen.
 
-## In der App rechnen
+## NEC Rechner in der App
 
-Der Kabelquerschnitt-Rechner (englischsprachige App) übernimmt diese Rechnung ohne Empfang. Geben Sie Ampere oder Watt und Volt, die Länge und Ihr Ziel ein. Die App prüft Spannungsfall, Strombelastbarkeit, die Regeln für den Schutzschalter und die Anschlussklasse und zeigt, welche Grenze den Querschnitt bestimmt. Sie nutzt NEC Kapitel 9 Tabelle 8 für Gleichstrom und Tabelle 9 für Wechselstrom und nennt Tabelle und Ausgabe in jedem Ergebnis. Dazu gibt es zwei Rückwärts-Modi: maximale Länge für einen gewählten Leiter und maximale Last für einen gewählten Leiter und eine Länge. Die DC-Voreinstellungen decken 12 V und 24 V ab, und 18 AWG und 16 AWG gibt es für DC. Länge wählen Sie in Metern oder Fuß.
+Offline Wire Gauge Calculator rechnet das ohne Empfang für Sie, als NEC Rechner mit NEC 2023 als voreingestellter Ausgabe und NEC 2020 einen Fingertipp entfernt. Geben Sie Ampere oder Watt und Volt, die Länge (in Fuß oder Metern) und Ihren Zielwert ein. Die App prüft Spannungsfall, Strombelastbarkeit, Abminderung, Schutzschaltergröße und Anschlusstemperatur und zeigt, welche davon die Größe bestimmt hat. Sie nutzt NEC Kapitel 9 Tabelle 8 für DC und Tabelle 9 für AC und nennt Tabelle und Ausgabe in jedem Ergebnis. Dazu gibt es zwei Rückwärtsrechnungen: die maximale Länge für einen gewählten Leiter und die maximale Last für einen gewählten Leiter und eine Länge. Die DC-Voreinstellungen decken 12 V und 24 V ab, und 18 AWG und 16 AWG gibt es für DC.
 
-Die Ergebnisse sind Schätzwerte. Prüfen Sie sie anhand der örtlichen Vorschriften und der zuständigen Behörde.
+Die Ergebnisse sind Schätzwerte. Prüfen Sie sie anhand der örtlichen Vorschriften und der zuständigen Behörde. Der NEC ist die US-Norm und gilt in Deutschland nicht, hier gilt DIN VDE 0100.

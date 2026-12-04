@@ -1,6 +1,6 @@
-# Kabelquerschnitt-Rechner: NEC
+# Wire Gauge: AWG Rechner
 
-> Leiterquerschnitt nach NEC: Strombelastbarkeit, Spannungsfall, Schutz
+> AWG Rechner: Kabelquerschnitt berechnen, Spannungsfall berechnen nach NEC
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-wire-gauge-calculator/de/
@@ -13,98 +13,93 @@
 
 ## Über die App
 
-Der Kabelquerschnitt-Rechner ermittelt den Leiterquerschnitt für einen Stromkreis nach NEC-Regeln für Strombelastbarkeit, Spannungsfall und Leitungsschutz. Jedes Ergebnis zeigt, welche Regel den Querschnitt bestimmt hat und aus welcher NEC-Tabelle und Ausgabe es stammt.
+Dieser AWG Rechner ermittelt die Leitergröße für einen Stromkreis nach den NEC-Regeln für Strombelastbarkeit, Spannungsfall und Leitungsschutz. Jedes Ergebnis nennt die Regel, die den Querschnitt bestimmt hat, sowie die NEC-Tabelle und die Ausgabe.
+
+Sie können den Kabelquerschnitt berechnen, wo Sie ihn brauchen: am Verteiler, auf der Baustelle oder in der Werkstatt. Die Tabellen stecken in der App, deshalb funktioniert sie ohne Empfang. Voreingestellt ist NEC 2023, NEC 2020 ist einen Fingertipp entfernt. Die App merkt sich Ihre Wahl.
 
 ## Funktionen
 
-### Querschnitt berechnen oder rückwärts rechnen
+### Querschnitt, maximale länge, maximale last
 
-- Querschnitt: Last, Leitungslänge und Bedingungen eingeben. Sie erhalten Leiterquerschnitt und Leitungsschutzschalter.
-- Max. Länge: Leiter wählen und sehen, wie lang die Leitung bei Ihrem Spannungsfall-Ziel sein darf.
-- Max. Last: Leiter und Länge wählen und sehen, welche Last höchstens möglich ist.
+- Den Kabelquerschnitt berechnen Sie aus Last, Leitungslänge und Bedingungen. Das Ergebnis zeigt den Leiter und die nächste Standardgröße des Schutzschalters.
+- Die maximale Länge zeigt, wie weit ein gewählter Leiter bei Ihrem Spannungsfall-Ziel reicht (Kabellänge maximal).
+- Die maximale Last zeigt, wie viel Last ein gewählter Leiter über eine bestimmte Länge trägt.
 
-### Auf der nec aufgebaut
+### Was der nec rechner prüft
 
-- NEC 2020 und NEC 2023. 2023 ist voreingestellt, die App merkt sich Ihre Wahl.
-- Strombelastbarkeit nach Tabelle 310.16 (Rohr oder Kabel) und Tabelle 310.17 (freie Luft).
+- Strombelastbarkeit der Leitung nach NEC Tabelle 310.16 (Rohr oder Kabel) und Tabelle 310.17 (freie Luft), für Kupfer und Aluminium. Das ergibt einen NEC Ampacity Rechner.
 - Abminderung für Umgebungstemperatur und Anzahl stromführender Leiter.
 - 125 Prozent bei Dauerlast, Grenzwerte für kleine Leiter nach 240.4(D) und Anschlusstemperatur nach 110.14(C).
-- Nächste Standardgröße des Schutzschalters nach 240.6(A). Eigene Größe eingeben oder einen vorhandenen Schalter gegen den Leiter prüfen.
-- Spannungsfall nach Kapitel 9 Tabelle 9 für AC, mit Leistungsfaktor und Rohr aus PVC, Aluminium oder Stahl, sowie nach Tabelle 8 für DC.
+- Nächste Standardgröße des Schutzschalters nach 240.6(A). Sie können eine eigene Größe eingeben oder einen vorhandenen Schalter gegen den Leiter prüfen.
+- Den Spannungsfall berechnen Sie nach Kapitel 9 Tabelle 9 für AC, mit Leistungsfaktor und Rohr aus PVC, Aluminium oder Stahl, und nach Tabelle 8 für DC. Das Ziel ist auf 3 Prozent voreingestellt und lässt sich ändern.
 
-### Für elektriker, heimwerker und 12-v-/24-v-projekte
+### Für ac und dc
 
-- AC einphasig oder dreiphasig, oder DC mit Voreinstellungen für 12 V und 24 V.
+- AC einphasig oder dreiphasig, von 120 V bis 480 V.
+- DC mit Voreinstellungen für 12 V und 24 V oder mit jeder Spannung, die Sie eingeben. So wird die App zum 12V 24V Kabel Rechner für Wohnmobil, Solaranlage und Batterie.
 - Last in Ampere oder in Watt und Volt.
-- Kupfer oder Aluminium, 14 AWG bis 1000 kcmil. 18 und 16 AWG gibt es für DC.
-- THHN, XHHW-2, NM-B und weitere gängige Isolierungen, mit manueller Wahl der Temperaturspalte.
+- Kupfer oder Aluminium, von 14 AWG bis 1000 kcmil. 18 und 16 AWG gibt es für DC.
+- THHN, XHHW-2, NM-B und weitere Isolierungen, mit manueller Wahl der Temperaturspalte.
 - Fuß oder Meter, Fahrenheit oder Celsius.
 
-### Klare antworten
+### Ihre ergebnisse
 
-- Jedes Ergebnis nennt, was den Querschnitt bestimmt: Strombelastbarkeit, Spannungsfall, Schutzschalter oder Anschlüsse.
-- Jedes Ergebnis nennt Tabelle und Ausgabe der NEC.
 - Ergebnisse als Text teilen.
 - Der Verlauf speichert Ihre letzten 10 Berechnungen. Antippen öffnet sie erneut.
 - Ein Widget für den Startbildschirm zeigt die letzten 3 Ergebnisse.
-- Referenztabelle AWG zu mm2 mit Widerstand, berechnet aus öffentlichen Formeln.
+- Die Referenztabelle rechnet AWG in mm² um und nennt den Widerstand, berechnet aus öffentlichen Formeln. Sie zeigt auch den AWG Kabelquerschnitt und die AWG Leitungsgröße.
 
-### Privat entworfen
+### Datenschutz
 
-- Die App funktioniert ohne Empfang. Sie hat keine Internetberechtigung und fordert überhaupt keine Berechtigungen an.
-- Kein Konto, keine Analyse, kein Tracking.
-- Einstellungen und die letzten 10 Ergebnisse bleiben auf Ihrem Gerät.
-
-### Barrierearm
-
-- Helles und dunkles Design folgen der Systemeinstellung.
-- Beschriftungen für Screenreader bei Bedienelementen und Ergebnissen.
-- Große Bedienflächen, Layouts für Smartphone und Tablet.
+Die App hat keine Internetberechtigung und fordert keine Berechtigungen an. Es gibt kein Konto und keine Analyse. Einstellungen und die letzten 10 Ergebnisse bleiben auf Ihrem Gerät.
 
 ### Nicht enthalten
 
 Parallele Leitungen, die 83-Prozent-Regel für Wohnräume nach 310.12, Rohr- und Dosenfüllung, Motorlasten (PS) sowie ABYC- und Schiffstabellen.
 
-Die Ergebnisse sind Schätzwerte. Prüfen Sie sie immer anhand der örtlichen Vorschriften und der zuständigen Behörde (AHJ).
+Die Ergebnisse sind Schätzwerte. Prüfen Sie sie anhand der örtlichen Vorschriften und der zuständigen Behörde (AHJ).
 
 NEC und NFPA 70 sind Marken der NFPA. Diese App steht in keiner Verbindung zur NFPA.
 
 ## Screenshots
 
-- [Screenshot 1](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-1.png)
-- [Screenshot 2](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-2.png)
-- [Screenshot 3](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-3.png)
-- [Screenshot 4](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-4.png)
-- [Screenshot 5](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-5.png)
-- [Screenshot 6](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-6.png)
+- [max-length](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-1.png)
+- [history](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-2.png)
+- [reference](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-3.png)
+
+## Rechner
+
+- [Wie lang darf mein 24V Kabel sein?](https://apps.schimpf.es/offline-wire-gauge-calculator/de/24v-wire-gauge-calculator/index.md): 24V Kabel Rechner: Kabellänge maximal je AWG Größe
+- [Welche Schutzschaltergröße braucht meine Last?](https://apps.schimpf.es/offline-wire-gauge-calculator/de/breaker-size-calculator/index.md): Leitungsschutzschalter Größe berechnen nach NEC
+- [Welcher Leitungsquerschnitt hält den Spannungsfall unter meinem Zielwert?](https://apps.schimpf.es/offline-wire-gauge-calculator/de/voltage-drop-calculator/index.md): Spannungsfall berechnen: Rechner für Leitungsquerschnitt
 
 ## Ratgeber
 
-- [12-V-Kabelquerschnitt und Spannungsfall berechnen](https://apps.schimpf.es/offline-wire-gauge-calculator/de/12v-wire-size-voltage-drop/index.md): Kabelquerschnitt für 12 V und 24 V berechnen. Mit Spannungsfall-Formel, Rechenbeispiel und maximaler Leitungslänge je Querschnitt.
-- [AWG in mm² umrechnen: Tabelle mit Querschnitt, Widerstand](https://apps.schimpf.es/offline-wire-gauge-calculator/de/awg-to-mm2-chart/index.md): AWG in mm² umrechnen. Tabelle mit Querschnitt, nächster metrischer Größe und Kupferwiderstand, dazu Formel und Rechenbeispiel.
+- [12V 24V Kabel Rechner: Kabelquerschnitt und Spannungsfall](https://apps.schimpf.es/offline-wire-gauge-calculator/de/12v-wire-size-voltage-drop/index.md): Kabelquerschnitt für 12V und 24V berechnen: Formel für den Spannungsfall, ein Rechenbeispiel und die maximale Kabellänge je AWG Größe.
+- [AWG Kabelquerschnitt: AWG in mm² Tabelle und Rechner](https://apps.schimpf.es/offline-wire-gauge-calculator/de/awg-to-mm2-chart/index.md): AWG in mm² umrechnen: Tabelle mit Querschnitt, nächster Normgröße und Kupferwiderstand, dazu ein AWG Rechner für jede Größe und ein Rechenbeispiel.
 
 ## Häufige Fragen
 
-### Was kann die App?
+### Was macht der AWG Rechner und NEC Rechner?
 
-Sie ermittelt den Leiterquerschnitt für einen Stromkreis nach NEC-Regeln für Strombelastbarkeit, Spannungsfall und Leitungsschutz, für AC (einphasig oder dreiphasig) und DC (Voreinstellungen für 12 V und 24 V). Jedes Ergebnis nennt die Regel, die den Querschnitt bestimmt hat, sowie Tabelle und Ausgabe der NEC.
+Er bestimmt den Kabelquerschnitt nach NEC Strombelastbarkeit (Tabellen 310.16 und 310.17), Spannungsfall und Schutzschalter-Regeln und zeigt, welche Grenze die Größe bestimmt hat. Dazu gibt er die nächste Standardgröße des Schutzschalters, die maximale Kabellänge für einen gewählten Leiter und die maximale Last für einen gewählten Leiter und eine Länge.
 
-### Was kann sie nicht?
+### Funktioniert die App ohne Internet?
 
-Sie rechnet keine parallelen Leitungen, keine 83-Prozent-Regel für Wohnräume nach 310.12, keine Rohr- und Dosenfüllung, keine Motorlasten (PS) und keine ABYC- oder Schiffstabellen. Die Ergebnisse sind Schätzwerte, prüfen Sie sie anhand der örtlichen Vorschriften und der zuständigen Behörde.
+Ja. Die NEC-Tabellen stecken in der App, und die App hat keine Internetberechtigung. Voreingestellt ist NEC 2023, NEC 2020 ist einen Fingertipp entfernt.
 
-### Funktioniert sie ohne Empfang, und wohin gehen meine Daten?
+### Was ist nicht enthalten?
 
-Ja. Die App hat keine Internetberechtigung, kein Konto, keine Analyse und keine Werbung. Einstellungen und die letzten 10 Ergebnisse bleiben auf Ihrem Gerät (die Android-Sicherung kann sie einschließen).
+Nicht enthalten sind parallele Leitungen, die 83-Prozent-Regel für Wohnräume nach 310.12, Rohr- und Dosenfüllung, Motorlasten (PS) und ABYC-Schiffstabellen. Die Ergebnisse sind Schätzwerte und gelten nach NEC, nicht nach DIN VDE 0100. Prüfen Sie sie anhand der örtlichen Vorschriften und der zuständigen Behörde.
 
-### Muss ich etwas bezahlen?
+### Wo werden meine Daten gespeichert?
 
-Nein. Version 1.0.0 ist kostenlos, ohne Werbung und ohne Abo. Eine kostenpflichtige Pro-Freischaltung ist für eine spätere Version geplant, nicht für diese.
+Ihre Einstellungen und die letzten 10 Berechnungen bleiben auf Ihrem Gerät. Die App hat kein Konto, keine Analyse und keine Werbung und sendet nichts an den Entwickler. Die Android-Sicherung kann Einstellungen und Verlauf enthalten, je nach Ihren Geräteeinstellungen.
+
+### Muss ich etwas kaufen?
+
+Nein. Alle Funktionen sind kostenlos, es gibt keine Werbung und kein Abo.
 
 ### Welche Android-Versionen werden unterstützt?
 
 Android 8.0 (API 26) und neuer, auf Smartphones und Tablets.
-
-### Welche NEC-Ausgaben und Leiterquerschnitte nutzt sie?
-
-NEC 2020 und NEC 2023, voreingestellt ist 2023. Kupfer und Aluminium von 14 AWG bis 1000 kcmil, dazu 18 und 16 AWG für DC. Die App selbst ist auf Englisch.

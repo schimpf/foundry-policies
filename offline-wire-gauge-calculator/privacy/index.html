@@ -18,21 +18,22 @@
 <p><strong>App:</strong> Wire Gauge Calculator (package es.schimpf.offlinewiregaugecalculator)<br>
 <strong>Developer:</strong> Gerrit Schimpf<br>
 <strong>Contact:</strong> <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
-<strong>Effective:</strong> 2026-11-13</p>
+<strong>Effective:</strong> 2026-12-04</p>
 
 <h2>Summary</h2>
-<p>The app does not collect your data. It has no network access, no account, no ads and no analytics. The developer receives nothing from the app.</p>
+<p>The app does not collect your data. It has no network access, no account, no ads and no analytics. The developer receives nothing from the app. Two actions you start yourself hand something to another app: Share, and the "More apps" link (both explained below).</p>
 
 <h2>Network and permissions</h2>
 <ul>
   <li>The app requests no Android permissions. It does not have the INTERNET permission and cannot send data over the network.</li>
   <li>It does not use your location, camera, microphone, contacts, files or device identifiers.</li>
-  <li>It contains no advertising, analytics or crash-reporting code, and no third-party services.</li>
+  <li>It contains no advertising, analytics or crash-reporting code. The only third-party library that talks to a service is Google Play In-App Review, which talks to the Play Store app on your device (see "Rating request").</li>
 </ul>
 
 <h2>What is stored on your device</h2>
 <ul>
   <li><strong>Settings:</strong> NEC edition, units, voltage-drop target, power factor, raceway type, the 125 % continuous-load default, and whether you accepted the first-launch notice.</li>
+  <li><strong>Rating counters:</strong> how many results you saved, the last two days of use and the time of the last rating request.</li>
   <li><strong>History:</strong> your last 10 calculations. They contain numbers and choices (for example load, length, wire material) and the result text. No names, free text or personal details are stored.</li>
 </ul>
 <p>This data lives in the app's private storage. Other apps cannot read it. The home-screen widget shows your last 3 results from this same history.</p>
@@ -40,8 +41,14 @@
 <h2>Sharing</h2>
 <p>The app shares nothing by itself. If you tap Share on a result, the app hands that result as plain text to the app you choose in the Android share sheet. What that app does with the text is governed by that app's own policy.</p>
 
+<h2>Rating request</h2>
+<p>After you have saved 3 results on at least 2 different days, and only after you leave the calculator, the app may ask for a rating through the Google Play In-App Review API. It asks at most once every 60 days. The app keeps a counter, the last two dates of use (as day numbers) and the time of the last request on your device to decide this. The app sends none of it anywhere. The rating window is shown by the Google Play Store app and is covered by Google's privacy policy. The developer does not receive information about whether you rated.</p>
+
+<h2>More apps link</h2>
+<p>On the About screen, "More apps" opens the developer's page (apps.schimpf.es) in your browser. This happens only when you tap it. The link contains a short source tag (utm_source=offline-wire-gauge-calculator), so the website can see that the visit came from this app. Your browser and that website handle the visit like any other web page. The app itself sends nothing.</p>
+
 <h2>Android backup</h2>
-<p>The app allows Android backup for the settings and history only. If you have Google backup turned on for your device, Android may store these in your Google account and restore them on a new device. This is handled by Android and Google under your device settings and Google's privacy policy, not by the developer. You can turn it off in your Android system settings.</p>
+<p>The app allows Android backup for the settings, rating counters and history only. If you have Google backup turned on for your device, Android may store these in your Google account and restore them on a new device. This is handled by Android and Google under your device settings and Google's privacy policy, not by the developer. You can turn it off in your Android system settings.</p>
 
 <h2>Deleting your data</h2>
 <ul>

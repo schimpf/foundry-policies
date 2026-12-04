@@ -1,6 +1,6 @@
-# Wire Gauge Calculator: NEC
+# Wire Gauge: NEC Wire Size
 
-> Size wire by NEC ampacity, voltage drop and breaker rules
+> NEC wire size calculator, voltage drop calculator and breaker size calculator
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-wire-gauge-calculator/
@@ -13,98 +13,93 @@
 
 ## About
 
-Wire Gauge Calculator picks the conductor size for a circuit from NEC ampacity, voltage drop and breaker rules. Every result tells you which rule set the size and which NEC table and edition it comes from.
+This NEC wire size calculator sizes the conductor for a circuit from ampacity, voltage drop and breaker rules. Every result names the rule that set the size and cites the NEC table and edition it comes from.
+
+Use it as a wire gauge calculator and voltage drop calculator at the panel, on a job site or at the workbench. The tables ship inside the app, so it works without a signal. NEC 2023 is the default and NEC 2020 is one tap away. The app remembers your choice.
 
 ## Features
 
-### Size wire, or work backwards
+### Size wire, max length, max load
 
-- Size wire: enter the load, the run length and the conditions. You get the wire size and the breaker.
-- Max length: choose a wire and see how far you can run it within your voltage-drop target.
-- Max load: choose a wire and a length and see the largest load it can carry.
+- Size wire from the load, the run length and the conditions. The result shows the wire size and the next standard breaker size.
+- Max length shows how far a chosen wire can run within your voltage-drop target.
+- Max load shows the largest load a chosen wire can carry over a given length.
 
-### Built on the nec
+### What the wire size calculator checks
 
-- NEC 2020 and NEC 2023. 2023 is the default and the app remembers your choice.
-- Ampacity from Table 310.16 (raceway or cable) and Table 310.17 (free air).
-- Derating for ambient temperature and the number of current-carrying conductors.
+- Ampacity from NEC table 310.16 (raceway or cable) and table 310.17 (open air). It works as an NEC ampacity calculator for copper and aluminum.
+- Derating for ambient temperature and the number of current-carrying conductors, as a wire derating calculator.
 - 125 percent continuous load, 240.4(D) small-conductor limits and 110.14(C) terminal temperature.
-- Next standard breaker size from 240.6(A). Enter your own size or check an existing breaker against the wire.
-- Voltage drop from Chapter 9 Table 9 for AC, with power factor and a PVC, aluminum or steel raceway, and from Table 8 for DC.
+- Next standard breaker size from 240.6(A). Enter your own size, or check an existing breaker against the wire. It works as a breaker size calculator and a wire and breaker size calculator.
+- Voltage drop from Chapter 9 table 9 for AC, with power factor and a PVC, aluminum or steel raceway, and from table 8 for DC. The default target is 3 percent and you can change it.
 
-### For electricians, diyers and 12 v / 24 v builds
+### For ac and dc circuits
 
-- AC single-phase or three-phase, or DC with 12 V and 24 V presets.
+- Single-phase or three-phase AC, from 120 V to 480 V.
+- DC with 12 V and 24 V presets, or any voltage you type. It works as a 24v wire gauge calculator for solar, RV and battery wiring.
 - Load in amps, or in watts and volts.
-- Copper or aluminum, 14 AWG to 1000 kcmil. 18 and 16 AWG are offered for DC.
-- THHN, XHHW-2, NM-B and other common insulation types, with a manual temperature column override.
+- Copper or aluminum, from 14 AWG to 1000 kcmil. 18 and 16 AWG are offered for DC.
+- THHN, XHHW-2, NM-B and other insulation types, with a manual temperature column override.
 - Feet or meters, Fahrenheit or Celsius.
 
-### Clear answers
+### Your results
 
-- Each result names what set the size: ampacity, voltage drop, breaker or terminals.
-- Each result cites the NEC table and edition used.
 - Share a result as plain text.
 - History keeps your last 10 calculations. Tap one to reopen it.
 - A home-screen widget shows your last 3 results.
-- An AWG to mm2 reference table with resistance, computed from public formulas.
+- An AWG to mm² reference table lists resistance, computed from public formulas.
 
-### Private by design
+### Privacy
 
-- It works without a signal. The app has no internet permission and requests no permissions at all.
-- No account, no analytics, no tracking.
-- Your settings and last 10 results stay on your device.
-
-### Accessible
-
-- Light and dark theme follow your system setting.
-- Screen reader labels on controls and results.
-- Large touch targets, with layouts for phones and tablets.
+The app has no internet permission and asks for no permissions. It has no account and no analytics. Your settings and last 10 results stay on your device.
 
 ### Not covered
 
 Parallel runs, the 310.12 dwelling 83 percent rule, conduit and box fill, motor (HP) loads and ABYC or marine tables.
 
-Results are estimates. Always verify with local code and the authority having jurisdiction (AHJ).
+Results are estimates. Verify them with local code and the authority having jurisdiction (AHJ).
 
 NEC and NFPA 70 are trademarks of NFPA. This app is not affiliated with NFPA.
 
 ## Screenshots
 
-- [Screenshot 1](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-1.png)
-- [Screenshot 2](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-2.png)
-- [Screenshot 3](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-3.png)
-- [Screenshot 4](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-4.png)
-- [Screenshot 5](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-5.png)
-- [Screenshot 6](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-6.png)
+- [max-length](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-1.png)
+- [history](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-2.png)
+- [reference](https://apps.schimpf.es/offline-wire-gauge-calculator/screen-3.png)
+
+## Calculators
+
+- [How long can my 24V wire run be?](https://apps.schimpf.es/offline-wire-gauge-calculator/24v-wire-gauge-calculator/index.md): 24V Wire Gauge Calculator: Maximum Length per Wire Size
+- [What breaker size does my load need?](https://apps.schimpf.es/offline-wire-gauge-calculator/breaker-size-calculator/index.md): Breaker Size Calculator for Continuous Loads
+- [Which wire size keeps voltage drop under my target?](https://apps.schimpf.es/offline-wire-gauge-calculator/voltage-drop-calculator/index.md): Voltage Drop Calculator and Wire Size Calculator
 
 ## Guides
 
-- [12V Wire Size and Voltage Drop Formula, With Example](https://apps.schimpf.es/offline-wire-gauge-calculator/12v-wire-size-voltage-drop/index.md): How to pick wire gauge for a 12V or 24V run: the voltage drop formula, a worked example, and the maximum length for each wire size.
-- [AWG to mm² Chart: Wire Size, Area and Resistance](https://apps.schimpf.es/offline-wire-gauge-calculator/awg-to-mm2-chart/index.md): Convert AWG to mm² with a chart of area, nearest metric size and copper resistance, plus the formula and a worked example.
+- [12V Wire Size and Voltage Drop Calculator, 24V Wire Gauge](https://apps.schimpf.es/offline-wire-gauge-calculator/12v-wire-size-voltage-drop/index.md): Wire size and voltage drop calculator for 12V and 24V runs: the formula, a worked example, and the maximum length for each wire gauge.
+- [AWG to mm² Chart and Conductor Size Calculator](https://apps.schimpf.es/offline-wire-gauge-calculator/awg-to-mm2-chart/index.md): Convert AWG to mm² with a wire gauge chart of area, nearest metric size and copper resistance, plus a conductor size calculator and a worked example.
 
 ## Questions and answers
 
-### What does the app do?
+### What does the NEC wire size calculator do?
 
-It picks the wire size for a circuit from NEC ampacity, voltage drop and breaker rules, for AC (single-phase or three-phase) and DC (12 V and 24 V presets). Each result names the rule that set the size and cites the NEC table and edition.
+It sizes a conductor from NEC ampacity (Tables 310.16 and 310.17), voltage drop and breaker rules, and shows which limit set the size. It also gives the next standard breaker size, the maximum length for a chosen wire and the maximum load for a chosen wire and length.
 
-### What does it not do?
+### Does it work without internet?
 
-It does not cover parallel runs, the 310.12 dwelling 83 percent rule, conduit and box fill, motor (HP) loads or ABYC and marine tables. Results are estimates, so verify them with local code and the authority having jurisdiction.
+Yes. The NEC tables ship inside the app, and the app has no internet permission. NEC 2023 is the default and NEC 2020 is one tap away.
 
-### Does it work without a signal, and where does my data go?
+### What does it not cover?
 
-Yes. The app has no internet permission, no account, no analytics and no ads. Your settings and last 10 results stay on your device (Android backup can include them).
+It does not cover parallel runs, the 310.12 dwelling 83 percent rule, conduit and box fill, motor (HP) loads or ABYC marine tables. Results are estimates, so verify them with local code and the authority having jurisdiction.
 
-### Do I have to pay for anything?
+### Where is my data stored?
 
-No. Version 1.0.0 is free, with no ads and no subscription. A paid Pro unlock is planned for a later version, not this one.
+Your settings and last 10 calculations stay on your device. The app has no account, no analytics and no ads, and it sends nothing to the developer. Android backup can include settings and history under your device settings.
 
-### Which Android versions are supported?
+### Do I need to buy anything?
+
+No. All features are free, there are no ads and there is no subscription.
+
+### Which Android versions does it support?
 
 Android 8.0 (API 26) and newer, on phones and tablets.
-
-### Which NEC editions and wire sizes does it use?
-
-NEC 2020 and NEC 2023, with 2023 as the default. Copper and aluminum from 14 AWG to 1000 kcmil, plus 18 and 16 AWG for DC. The app itself is in English.
