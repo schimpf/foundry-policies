@@ -1,19 +1,19 @@
-# Buscar texto en PDF: escanear documentos con OCR
+# PDF con texto buscable: escanear documentos en Android
 
-> Por qué un PDF escaneado no tiene texto y cómo este lector y escáner PDF privado crea un PDF con texto buscable en Android, sin conexión.
+> Crea un PDF con texto buscable en Android: escanea documentos y añade una capa de texto con OCR en un lector y escáner PDF privado.
 
 - Web: https://apps.schimpf.es/offline-pdf-reader-and-scanner/es/make-scanned-pdf-searchable/
 - App: Lector y escáner PDF, https://apps.schimpf.es/offline-pdf-reader-and-scanner/es/index.md
-Escaneas documentos a PDF, abres el archivo, escribes una palabra en el buscador y sale «Sin coincidencias». La página muestra palabras, pero el archivo solo contiene una imagen de ellas. Esta página explica por qué pasa, cómo comprobarlo y cómo conseguir un PDF con texto buscable en Android con un escáner de documentos privado que no sube nada.
+Escaneas documentos a PDF, abres el archivo, buscas una palabra y aparece "Sin coincidencias". La página muestra la palabra, pero el archivo solo guarda una foto de ella. Un escáner de documentos privado en el móvil puede añadir el texto que falta sin subir nada.
 
 ## Por qué un PDF escaneado no tiene texto buscable
 
-Una página PDF puede tener dos tipos de contenido:
+Una página PDF puede contener dos tipos de contenido:
 
-- Los objetos de texto son caracteres reales con una fuente y una posición. Buscar, copiar y resaltar funcionan con ellos.
+- Los objetos de texto son caracteres reales con fuente y posición. Buscar, copiar y resaltar funcionan sobre ellos.
 - Las imágenes son una foto de la página. Ves palabras en la pantalla, pero el archivo no tiene ningún carácter.
 
-Un escaneo con la cámara produce solo una imagen. Un PDF exportado desde Word o desde una página web suele tener texto real. Por eso la búsqueda falla en los escaneos y funciona en los documentos hechos en un ordenador.
+Un escaneo con la cámara produce solo una imagen. Un PDF exportado desde Word o desde una web suele tener texto real. Por eso la búsqueda falla en los escaneos y funciona en documentos hechos en el ordenador.
 
 ## Cómo comprobar si tu PDF tiene capa de texto
 
@@ -25,23 +25,23 @@ Si la búsqueda no encuentra nada y no puedes seleccionar texto, la página es s
 
 ## Qué hace el OCR
 
-OCR significa reconocimiento óptico de caracteres. El programa mira la imagen, encuentra líneas de texto y deduce qué caracteres son. Después escribe esos caracteres en el PDF como una capa invisible sobre la imagen.
+OCR significa reconocimiento óptico de caracteres. El programa examina la imagen, encuentra líneas de texto y deduce qué caracteres son. Después escribe esos caracteres en el PDF como una capa invisible sobre la imagen.
 
 - La página se ve exactamente igual.
-- Buscar, copiar y resaltar ya funcionan en la página.
-- La imagen original sigue en el archivo.
+- Buscar, copiar y resaltar funcionan ahora en la página.
+- La imagen original se queda en el archivo.
 
 La precisión depende del escaneo. Las páginas nítidas, planas y bien iluminadas con texto impreso dan los mejores resultados. Las fotos borrosas, las sombras, la letra manuscrita y las fuentes poco comunes dan más errores.
 
-## Escanear documentos a PDF con OCR: Offline PDF reader and scanner
+## Escáner de documentos con OCR: un lector y escáner PDF privado
 
-Este escáner PDF hace el reconocimiento de texto en tu móvil con el modelo latino de Google ML Kit incluido en la app. No se sube nada y la app no tiene permiso de internet. El reconocimiento de texto es una función Pro (compra única).
+Esta app ejecuta el reconocimiento de texto en tu móvil con el modelo latino incluido de Google ML Kit. No se sube nada y la app no tiene permiso de internet. El reconocimiento de texto es una función Pro (compra única).
 
-### Opción 1: escanear y obtener un PDF con texto buscable
+### Opción 1: escanear documentos y obtener un PDF con texto buscable
 
-1. Abre **Ajustes** y comprueba que **Hacer buscables los escaneos** esté activado. Con Pro desbloqueado viene activado por defecto.
-2. Toca **Escanear documento** en la pantalla de inicio.
-3. Escanea las páginas y toca **Guardar escaneo**.
+1. Abre **Ajustes** y comprueba que **Hacer buscables los escaneos** está activado. Con Pro desbloqueado viene activado por defecto.
+2. Pulsa **Escanear documento** en la pantalla de inicio.
+3. Escanea las páginas y pulsa **Guardar escaneo**.
 4. El reconocimiento de texto empieza al guardar. El progreso aparece en la fila del escaneo en la biblioteca.
 
 El resultado reemplaza el escaneo, así que tienes un archivo por escaneo.
@@ -52,36 +52,36 @@ El resultado reemplaza el escaneo, así que tienes un archivo por escaneo.
 2. Busca una palabra. La app avisa de que no hay capa de texto y pregunta si quieres hacerlo buscable.
 3. Confirma. La app inicia el reconocimiento de texto.
 
-En un PDF importado, la app guarda el resultado como una copia en la biblioteca con el nombre terminado en «(buscable)». El archivo original no cambia.
+Con un PDF importado, la app guarda el resultado como una copia en la biblioteca con el nombre "(buscable)". El archivo original no cambia.
 
 ### Opción 3: después de añadir páginas
 
-Cuando añades páginas a un escaneo guardado en el editor de páginas, las páginas nuevas también pasan por el reconocimiento de texto. Al guardar se reemplaza el escaneo.
+Si añades páginas a un escaneo guardado en el editor de páginas, las páginas nuevas también pasan por el reconocimiento de texto. Guardar reemplaza el escaneo.
 
 ## Qué ocurre durante el reconocimiento
 
-- Cada página se renderiza con 2480 píxeles de ancho. En una página A4 son unos 300 ppp, una resolución habitual para OCR.
+- Cada página se renderiza a 2480 píxeles de ancho. En una página A4 son unos 300 ppp, una resolución habitual para OCR.
 - El modelo de alfabeto latino lee cada página y devuelve líneas de texto con sus posiciones.
 - La app escribe todas las líneas en el PDF como texto invisible y luego reemplaza el archivo una sola vez.
 - Se ejecuta como trabajo normal en segundo plano. Puedes salir de la app mientras termina.
 - Si tarda más de 30 minutos o falla, el escaneo se marca como fallido. El archivo se queda como estaba.
 
-Los documentos largos tardan más, porque cada página se procesa una detrás de otra.
+Los documentos largos tardan más, porque cada página se procesa una por una.
 
-## Límites que debes conocer
+## Límites que conviene conocer
 
-- Solo funciona el alfabeto latino. El español, el inglés, el alemán y otros idiomas escritos con letras latinas funcionan. El cirílico, el griego, el árabe, el chino, el japonés y el coreano no se admiten.
-- El reconocimiento de texto necesita Pro. Leer, escanear sin más y buscar en PDF que ya tienen texto no necesitan Pro.
+- Solo funciona el alfabeto latino. Funcionan el español, el inglés, el alemán y otros idiomas escritos con letras latinas. No se admiten cirílico, griego, árabe, chino, japonés ni coreano.
+- El reconocimiento de texto necesita Pro. Leer, escanear sin más y buscar texto en PDF que ya tienen texto no necesitan Pro.
 - Escanear y Pro necesitan los servicios de Google Play. Leer PDF funciona sin ellos.
-- El OCR puede leer un 5 como un 6. Compara importes, fechas y números como el IBAN o el NIF con la página.
+- El OCR puede leer un 5 como un 6. Compara importes, fechas y números de documento con la página.
 
 ## Después del reconocimiento: buscar y resaltar
 
 Cuando una página tiene capa de texto puedes:
 
-1. Tocar el icono de búsqueda en el lector y escribir una palabra.
-2. Usar los botones de coincidencia siguiente y anterior para saltar entre resultados.
-3. Mantener pulsado y arrastrar sobre el texto para resaltarlo. Los resaltados son anotaciones PDF estándar, así que otros lectores también los muestran. La app los guarda como copia en tu biblioteca y nunca cambia el original.
+1. Pulsar el icono de búsqueda en el lector y escribir una palabra.
+2. Usar los botones de siguiente y anterior para saltar entre coincidencias.
+3. Mantener pulsado y arrastrar sobre el texto para resaltarlo (resaltar texto en PDF). Los resaltados son anotaciones PDF estándar, así que otros lectores también los muestran. La app los guarda como una copia en tu biblioteca y nunca cambia el original.
 
 ## Preguntas
 
@@ -91,12 +91,12 @@ Un poco. La capa de texto es pequeña comparada con las imágenes de las página
 
 ### ¿Puedo buscar antes del OCR?
 
-No. Sin capa de texto no hay nada que buscar. Primero ejecuta el reconocimiento.
+No. Sin capa de texto no hay nada que buscar. Ejecuta primero el reconocimiento.
 
 ### ¿Se envía mi escaneo a un servidor?
 
-No. El reconocimiento se hace en el móvil y la app no tiene permiso de internet.
+No. El reconocimiento se ejecuta en el móvil y la app no tiene permiso de internet.
 
 ## Pruébalo
 
-Offline PDF reader and scanner es un lector y escáner PDF privado. Escanea una página, espera a que termine el reconocimiento y busca una palabra en ella.
+Offline PDF reader and scanner es un escáner de documentos y lector y escáner PDF privado. Escanea una página, espera a que termine el reconocimiento y busca una palabra en ella.

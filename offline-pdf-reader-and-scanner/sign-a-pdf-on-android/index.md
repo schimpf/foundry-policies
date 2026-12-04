@@ -1,12 +1,11 @@
 # Scan and Sign PDF on Android With Your Finger
 
-> Scan and sign a PDF on Android: draw your signature once, sign the PDF, resize it and save a copy. Includes when a drawn signature is accepted.
+> Scan and sign a PDF on Android in a private PDF reader scanner: draw your signature once, place and resize it, save a copy. Legal notes included.
 
 - Web: https://apps.schimpf.es/offline-pdf-reader-and-scanner/sign-a-pdf-on-android/
 - App: PDF Reader & Scanner: Sign PDF, https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md
-Many forms still need a signature, and printing them is a detour. You can scan and sign a PDF on your phone. Scan the paper to PDF, draw your signature on the screen and place it on the page. This page shows the steps and explains what a drawn signature is.
-
-## What you need
+Many forms still need a signature, and printing them is a detour. You can scan and sign a PDF on your phone. Scan the paper to PDF, draw your signature on the screen and place it on the page.
+## What you need to scan and sign a PDF
 
 - An Android phone or tablet (Android 8.0 or newer for this app).
 - The PDF you want to sign.
@@ -80,7 +79,7 @@ No. The app has no internet permission. Only a file you share or export leaves t
 
 No. Signatures are drawn only.
 
-### Can I scan documents to PDF and sign them?
+### Can I scan documents to PDF and sign them with the PDF scanner app?
 
 Yes. Scan the paper to PDF with the document scanner, save it, then open it and add your signature. Placing a signature needs no text layer. Highlighting text does.
 

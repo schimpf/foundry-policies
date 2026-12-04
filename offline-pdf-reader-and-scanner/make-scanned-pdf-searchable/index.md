@@ -1,10 +1,10 @@
 # Searchable PDF on Android: Scan Documents to PDF
 
-> Why a scan has no searchable text, how OCR adds a text layer, and how a private PDF reader scanner app makes a searchable PDF on Android.
+> Make a searchable PDF on Android: scan documents to PDF and add a text layer with OCR in a private document scanner. Nothing is uploaded.
 
 - Web: https://apps.schimpf.es/offline-pdf-reader-and-scanner/make-scanned-pdf-searchable/
 - App: PDF Reader & Scanner: Sign PDF, https://apps.schimpf.es/offline-pdf-reader-and-scanner/index.md
-You scan documents to PDF, open the file, type a word into search and get "no matches". The page shows words, yet the file holds only a picture of them. This page explains why, how to check it, and how to get a searchable PDF on Android with a private document scanner that uploads nothing.
+You scan documents to PDF, open the file, type a word into search and get "no matches". The page shows words, yet the file holds only a picture of them. A private document scanner on your phone can add the missing text without uploading anything.
 
 ## Why a scanned PDF has no searchable text
 
@@ -33,11 +33,11 @@ OCR means optical character recognition. The software looks at the picture, find
 
 Accuracy depends on the scan. Sharp, flat, well-lit pages with printed text give the most accurate results. Blurry photos, shadows, handwriting and unusual fonts give more mistakes.
 
-## Document scanner to PDF with OCR: Offline PDF reader and scanner
+## Document scanner to PDF with OCR: a private PDF reader scanner app
 
 This PDF scanner app runs text recognition on your phone with the bundled Google ML Kit Latin model. Nothing is uploaded, and the app has no internet permission. Text recognition is a Pro feature (a one-time purchase).
 
-### Option 1: scan to PDF with a searchable PDF result
+### Option 1: scan documents to PDF and get a searchable PDF
 
 1. Open **Settings** and check that **Make scans searchable** is on. It is on by default once Pro is unlocked.
 2. Tap **Scan document** on the home screen.
