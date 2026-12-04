@@ -1,6 +1,6 @@
 # Calcular litros de pintura
 
-> Calcular litros de pintura de una habitación: cuánta pintura necesito
+> Calcular litros de pintura, calcular pintura habitación: cuánta pintura necesito
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-paint-coverage-calc/es/
@@ -13,9 +13,9 @@
 
 ## Acerca de la app
 
-Esta app sirve para calcular litros de pintura y redondea el resultado a botes que se venden en la tienda. Funciona en tu dispositivo, sin cuenta ni inicio de sesión, así que puedes usarla en la obra, en la tienda o en un sótano sin cobertura.
+Esta app sirve para calcular litros de pintura y redondea el resultado a los botes que se venden en la tienda. Funciona en tu dispositivo, sin cuenta ni inicio de sesión, así que puedes usarla en la obra, en la tienda o en un sótano sin cobertura.
 
-Para calcular pintura para una habitación, escribe las medidas, elige las manos y la app calcula la cantidad de pintura de paredes, techo, rodapiés e imprimación. Sirve para un dormitorio o para una casa entera, y te dice cuánta pintura necesitas antes de ir a comprar. Los resultados son estimaciones. Comprueba el rendimiento indicado en el bote de pintura y usa la app como guía para saber cuántos litros de pintura comprar.
+Para calcular pintura para una habitación, escribe las medidas, elige las manos y la app calcula la cantidad de pintura de paredes, techo, rodapiés e imprimación. Sirve para un dormitorio o para una casa entera, y te dice cuánta pintura necesitas antes de ir a comprar. Los resultados son estimaciones. Comprueba el rendimiento indicado en el bote de pintura antes de comprar.
 
 ## Funciones
 
@@ -71,38 +71,42 @@ Para calcular pintura para una habitación, escribe las medidas, elige las manos
 ## Capturas
 
 - [Result](https://apps.schimpf.es/offline-paint-coverage-calc/screen-1.png)
-- [Editor](https://apps.schimpf.es/offline-paint-coverage-calc/screen-2.png)
-- [Room list](https://apps.schimpf.es/offline-paint-coverage-calc/screen-3.png)
-- [Settings](https://apps.schimpf.es/offline-paint-coverage-calc/screen-4.png)
+- [Per surface](https://apps.schimpf.es/offline-paint-coverage-calc/screen-2.png)
+- [Editor](https://apps.schimpf.es/offline-paint-coverage-calc/screen-3.png)
+- [Doors, texture, waste](https://apps.schimpf.es/offline-paint-coverage-calc/screen-4.png)
+- [Metric result](https://apps.schimpf.es/offline-paint-coverage-calc/screen-5.png)
+- [Room list](https://apps.schimpf.es/offline-paint-coverage-calc/screen-6.png)
+
+## Calculadoras
+
+- [¿Cuánta pintura necesito para rodapiés y molduras?](https://apps.schimpf.es/offline-paint-coverage-calc/es/baseboard-trim-paint-calculator/index.md): Calcular pintura para rodapiés y molduras
+- [¿Cuánta pintura necesito para un techo?](https://apps.schimpf.es/offline-paint-coverage-calc/es/ceiling-paint-calculator/index.md): Calcular litros de pintura para el techo
+- [¿Cuánta pintura extra necesitan las paredes con textura?](https://apps.schimpf.es/offline-paint-coverage-calc/es/textured-wall-paint-calculator/index.md): Calcular pintura para paredes con textura (gotelé)
 
 ## Guías
 
-- [Cuánta pintura necesito: calcular litros de pintura](https://apps.schimpf.es/offline-paint-coverage-calc/es/how-much-paint-do-i-need-for-a-room/index.md): Calcular pintura de una habitación: fórmula con paredes, puertas, ventanas, manos, desperdicio y textura, ejemplo en litros y calculadora.
-- [Calcular pintura de una habitación de 4x4 m: litros](https://apps.schimpf.es/offline-paint-coverage-calc/es/how-much-paint-for-a-12x12-room/index.md): Una habitación de 4x4 m con paredes de 2,5 m necesita unos 8,5 litros de pintura para dos manos. Tabla por tamaño y el cálculo paso a paso.
-- [Rendimiento de pintura: de sq ft por galón a m² por litro](https://apps.schimpf.es/offline-paint-coverage-calc/es/paint-coverage-sq-ft-per-gallon-to-m2-per-liter/index.md): 350 sq ft por galón son 8,59 m² por litro. Fórmula, tabla de conversión y un ejemplo para calcular los litros de pintura de una habitación.
+- [Cuánta pintura necesito: calcular pintura habitación](https://apps.schimpf.es/offline-paint-coverage-calc/es/how-much-paint-do-i-need-for-a-room/index.md): Calcular litros de pintura de una habitación: superficie de paredes, puertas, ventanas, manos, desperdicio y textura, con un ejemplo.
+- [Calcular litros de pintura para una habitación de 4 × 4 m](https://apps.schimpf.es/offline-paint-coverage-calc/es/how-much-paint-for-a-12x12-room/index.md): Una habitación de 4 × 4 m con paredes de 2,5 m necesita unos 8,5 L de pintura a dos manos. Tabla de litros por tamaño y cálculo paso a paso.
+- [Rendimiento de la pintura: sq ft por galón a m² por litro](https://apps.schimpf.es/offline-paint-coverage-calc/es/paint-coverage-sq-ft-per-gallon-to-m2-per-liter/index.md): Convierte el rendimiento de la pintura de sq ft por galón a m² por litro, con tabla, fórmula y un ejemplo de cuánta pintura necesitas.
 
 ## Preguntas frecuentes
 
-### ¿Qué hace la calculadora de pintura?
+### ¿Qué calcula la app?
 
-Calcula cuánta pintura necesita una habitación a partir de largo, ancho, alto, puertas, ventanas, manos, rendimiento, textura y desperdicio. Redondea el resultado a botes que se venden: galones y cuartos, o botes de 5 L, 2,5 L, 1 L y 0,5 L.
+Calcula cuánta pintura necesita una habitación a partir de sus medidas, puertas y ventanas, manos, rendimiento, textura y desperdicio, y redondea a botes que se pueden comprar. Paredes, techo, rodapiés e imprimación tienen cada uno su cantidad.
 
 ### ¿Qué no hace la app?
 
-No mezcla colores, no iguala tonos, no mide con la cámara y no consulta precios de tiendas. Tú escribes el rendimiento que indica el bote, porque la app no tiene una base de datos de marcas de pintura.
+No iguala colores, no mide con la cámara, no busca precios en tiendas y no lista materiales que no sean pintura. Escribes a mano el rendimiento de tu bote, y los resultados son estimaciones.
 
-### ¿Funciona sin internet y sin cuenta?
+### ¿Necesito internet o una cuenta?
 
-Sí. La app no necesita cuenta, no muestra anuncios y no pide el permiso de internet, así que funciona en un sótano sin cobertura.
+No. La app no tiene permiso de internet ni cuenta, así que funciona en un sótano sin cobertura. Las habitaciones, proyectos y nombres de clientes se quedan en tu dispositivo y quedan fuera de la copia de seguridad en la nube.
 
-### ¿Dónde se guardan mis datos?
+### ¿Qué es gratis y qué requiere una compra?
 
-Las habitaciones, los proyectos y los nombres de clientes se quedan en tu dispositivo y quedan fuera de la copia de seguridad en la nube. La única conexión es con Google Play, para la compra Pro.
-
-### ¿Qué funciones necesitan una compra?
-
-La calculadora de habitaciones, guardar habitaciones, compartir el resultado como texto y el widget son gratis. Los proyectos, la estimación de coste, los presupuestos en PDF y compartir proyectos completos necesitan la compra única Pro a través de Google Play.
+Las habitaciones, el guardado, compartir como texto y el widget de inicio son gratis. Los proyectos, la estimación de coste y los presupuestos en PDF requieren la compra única Pro a través de Google Play.
 
 ### ¿Qué versiones de Android admite?
 
-Android 10 y posteriores, en móviles, tablets y plegables.
+Android 10 y posteriores. Funciona en móviles, tablets y plegables, con dos paneles en pantallas grandes.

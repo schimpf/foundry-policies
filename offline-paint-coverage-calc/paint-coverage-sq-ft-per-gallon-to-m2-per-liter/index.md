@@ -1,6 +1,6 @@
 # Paint Coverage Calculator: sq ft per Gallon to m²/L
 
-> Paint coverage calculator basics: convert sq ft per US gallon to m² per liter, with a table, the formula and a worked room example.
+> Paint coverage calculator basics: convert sq ft per US gallon to m² per liter, with a table, the formula and a worked paint needed example.
 
 - Web: https://apps.schimpf.es/offline-paint-coverage-calc/paint-coverage-sq-ft-per-gallon-to-m2-per-liter/
 - App: Paint Coverage Calculator, https://apps.schimpf.es/offline-paint-coverage-calc/index.md
@@ -50,7 +50,7 @@ Coverage is how much surface one unit of paint covers in a single coat, on a nor
 
 The app handles texture with a factor: smooth 1.00, light texture 1.10, heavy texture 1.20. Primer has its own coverage setting, because primer cans often state a different figure than the topcoat.
 
-## Worked example: paint needed in gallons and liters
+## Worked example: paint calculator in gallons and liters
 
 A room measures 4 × 5 m with 2.5 m walls. It has one door (0.9 × 2.1 m) and one window (1.0 × 1.2 m). You want two coats of smooth paint at 10 m² per liter with 10% waste.
 

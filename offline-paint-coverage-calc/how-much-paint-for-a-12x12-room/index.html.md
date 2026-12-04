@@ -1,6 +1,6 @@
-# How Much Paint for a 12x12 Room? Gallons Chart
+# How Much Paint for a 12x12 Room? Gallons of Paint Chart
 
-> A 12x12 room with 8 ft walls needs about 2 gallons and 1 quart for two coats. Paint quantity table by room size, with the math behind it.
+> A 12x12 room with 8 ft walls needs about 2 gallons and 1 quart for two coats. Gallons of paint calculator table by room size, with the math.
 
 - Web: https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-for-a-12x12-room/
 - App: Paint Coverage Calculator, https://apps.schimpf.es/offline-paint-coverage-calc/index.md
@@ -19,7 +19,7 @@ The figures below use these settings. Two coats, 350 sq ft per gallon and 10% wa
 
 If your can states a different coverage, or your walls are textured, the result changes. See the adjustments below.
 
-## The 12 × 12 room, step by step
+## How much paint do I need for a 12 × 12 room? Step by step
 
 1. Gross walls: 2 × (12 + 12) × 8 = 384 sq ft
 2. Net walls: 384 − 33 = 351 sq ft
@@ -34,7 +34,7 @@ If your can states a different coverage, or your walls are textured, the result 
 - With 10% waste: 0.91 gal
 - Rounded up: 4 quarts = 1 gallon
 
-## Paint quantity by room size: gallons of paint needed (walls only)
+## Paint quantity calculator table: gallons of paint by room size (walls only)
 
 Same assumptions as above: 8 ft walls, one door, one window, two coats, 350 sq ft per gallon, 10% waste.
 
@@ -71,7 +71,7 @@ Net wall area grows in step with height. A 9 ft ceiling adds 12.5% to the gross 
 
 If you skip the openings, 12 × 12 grows to 384 sq ft and 2.41 gal, which rounds to 2 gallons and 2 quarts. Subtracting them saves paint when you have measured them.
 
-## Metric version
+## Wall paint calculator in metric
 
 Take a 4 × 4 m room with 2.5 m walls, one door (0.9 × 2.1 m) and one window (1.0 × 1.2 m), at 10 m² per liter:
 

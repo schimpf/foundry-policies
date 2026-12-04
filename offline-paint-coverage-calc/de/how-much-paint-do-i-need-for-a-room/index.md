@@ -1,27 +1,27 @@
-# Wie viel Farbe brauche ich? Wandfarbe berechnen
+# Farbbedarf berechnen: Wie viel Farbe für einen Raum?
 
-> Farbbedarf berechnen für Wand und Decke: Formel mit Türen, Fenstern, Anstrichen, Verschnitt und Struktur, Rechenbeispiel und Farbrechner.
+> Farbrechner für Räume: Wandfläche, Türen, Fenster, Anstriche, Verschnitt und Struktur. Wandfarbe berechnen mit Rechenbeispiel in Litern.
 
 - Web: https://apps.schimpf.es/offline-paint-coverage-calc/de/how-much-paint-do-i-need-for-a-room/
 - App: Paint Calc: Farbrechner, https://apps.schimpf.es/offline-paint-coverage-calc/de/index.md
-Um den Farbbedarf für einen Raum zu berechnen, ermittelst du die Wandfläche, ziehst Türen und Fenster ab, multiplizierst mit der Zahl der Anstriche, teilst durch die Ergiebigkeit auf dem Eimer und schlägst einen Verschnitt auf. Diese Seite zeigt jeden Schritt an einem Rechenbeispiel und enthält einen Wandfarbe-Rechner, den du direkt hier benutzen kannst.
+Um den Farbbedarf für einen Raum zu berechnen, ermittle die Wandfläche, ziehe Türen und Fenster ab, multipliziere mit der Zahl der Anstriche, teile durch die Ergiebigkeit auf dem Eimer und addiere einen Verschnitt. Diese Seite zeigt jeden Schritt mit einem Rechenbeispiel und einem Farbrechner, den du gleich hier benutzen kannst.
 
 An interactive calculator is on the web page: https://apps.schimpf.es/offline-paint-coverage-calc/de/how-much-paint-do-i-need-for-a-room/
 
-## Farbrechner-Formel für einen Raum
+## Farbbedarf berechnen: die Formel für einen Raum
 
-1. **Wandfläche brutto** = 2 × (Länge + Breite) × Höhe
-2. **Öffnungen** = Breite × Höhe × Anzahl, für jede Tür und jedes Fenster
-3. **Wandfläche netto** = Wandfläche brutto − Öffnungen
-4. **Farbbedarf** = Nettofläche × Anstriche ÷ Ergiebigkeit × Strukturfaktor × (1 + Verschnitt in %)
+1. Bruttowandfläche = 2 × (Länge + Breite) × Höhe
+2. Öffnungen = Breite × Höhe × Anzahl, für jede Tür und jedes Fenster
+3. Nettowandfläche = Bruttowandfläche − Öffnungen
+4. Farbbedarf = Nettofläche × Anstriche ÷ Ergiebigkeit × Strukturfaktor × (1 + Verschnitt in %)
 
-Die Ergiebigkeit steht auf dem Eimer. Sie gibt an, wie viele Quadratmeter ein Liter deckt (bei US-Gebinden: wie viele Quadratfuß eine Gallone deckt). Nimm den Wert für die Farbe, die du kaufen willst. Die App startet mit 10 m² pro Liter (350 sq ft pro Gallone bei imperialen Einheiten), und du kannst den Wert ändern.
+Die Ergiebigkeit steht auf dem Eimer: wie viele Quadratmeter ein Liter streicht (oder wie viele Quadratfuß eine Gallone). Nimm den Wert des Produkts, das du kaufen willst. Der Startwert der App ist 10 m² pro Liter, oder 350 sq ft pro Gallone, und du kannst ihn ändern.
 
 ### Strukturfaktor
 
 Raue Flächen saugen mehr Farbe auf. Die App rechnet mit diesen Faktoren:
 
-| Fläche | Faktor |
+| Oberfläche | Faktor |
 | --- | --- |
 | Glatt | 1,00 |
 | Leichte Struktur | 1,10 (10 % mehr) |
@@ -29,46 +29,48 @@ Raue Flächen saugen mehr Farbe auf. Die App rechnet mit diesen Faktoren:
 
 ### Verschnitt
 
-Der Verschnitt deckt Kleckse, Verlust an der Rolle, Ausbesserungen und die Farbe, die in der Wanne bleibt. Die App startet bei 10 % und erlaubt Werte von 0 % bis 25 %.
+Der Verschnitt deckt Verschüttetes, Verlust an der Rolle, Ausbesserungen und die Farbe, die in der Wanne bleibt. Die App startet bei 10 % und lässt Werte von 0 % bis 25 % zu.
 
-## Rechenbeispiel: Wandfarbe für ein Schlafzimmer in Litern
+## Rechenbeispiel: Wandfarbe berechnen für ein Schlafzimmer in Litern
 
-Ein Schlafzimmer ist 4 m lang, 5 m breit und 2,5 m hoch. Es hat eine Tür (0,9 × 2,1 m) und zwei Fenster (je 1,0 × 1,2 m). Du streichst zweimal auf glatter Wand, der Eimer nennt 10 m² pro Liter, und du planst 10 % Verschnitt ein.
+Ein Schlafzimmer ist 4 m lang, 5 m breit und hat 2,5 m hohe Wände. Es hat eine Tür (0,9 × 2,1 m) und zwei Fenster (je 1,0 × 1,2 m). Du willst zwei Anstriche, glatt, der Eimer nennt 10 m² pro Liter, und du planst 10 % Verschnitt ein.
 
-1. Wandfläche brutto: 2 × (4 + 5) × 2,5 = 45 m²
+1. Bruttowände: 2 × (4 + 5) × 2,5 = 45 m²
 2. Öffnungen: 1,89 + 1,20 + 1,20 = 4,29 m²
-3. Wandfläche netto: 45 − 4,29 = 40,71 m²
-4. Farbe: 40,71 × 2 ÷ 10 = 8,142 l, × 1,00 Struktur = 8,142 l
-5. Mit Verschnitt: 8,142 × 1,10 = 8,96 l
+3. Nettowände: 45 − 4,29 = 40,71 m²
+4. Farbe: 40,71 × 2 ÷ 10 = 8,14 l, × 1,00 Struktur = 8,14 l
+5. Mit Verschnitt: 8,14 × 1,10 = 8,96 l
 
 ### Auf Gebinde aufrunden
 
-Im Baumarkt gibt es keine 8,96 Liter. Die App rundet auf den nächsten halben Liter auf, hier also auf 9 l, und füllt mit den größten Gebinden zuerst: 5 l, 2,5 l, 1 l und 0,5 l. Für das Schlafzimmer ergibt das je ein Gebinde mit 5 l, 2,5 l, 1 l und 0,5 l.
+Niemand verkauft 8,96 l. Die App rundet auf den nächsten halben Liter auf und füllt mit den größten Gebinden zuerst: 5 l, 2,5 l, 1 l und 0,5 l. Aus 8,96 l werden 9 l, also ein 5-l-, ein 2,5-l-, ein 1-l- und ein 0,5-l-Gebinde.
 
-Bei imperialen Einheiten rundet die App auf das nächste Quart. Endet die Rundung bei 3 Quarts, gibt es stattdessen eine Gallone mehr, weil eine Gallone meist weniger kostet als drei Quarts. Aus 2 Gallonen und 3 Quarts werden 3 Gallonen.
+In Fuß und Gallonen rundet die App auf das nächste Quart auf. Ein Raum von 12 × 14 ft mit 8 ft hohen Wänden, einer Tür (3 × 7 ft) und zwei Fenstern (je 3 × 4 ft) braucht bei 350 sq ft pro Gallone 2,33 gal. Das sind 10 Quarts, also 2 Gallonen und 2 Quarts.
 
-## Die Decke
+Enden die Quarts bei 3, gibt die App stattdessen eine Gallone mehr aus. Eine Gallone kostet meist weniger als drei Quarts, aus 2 Gallonen und 3 Quarts werden also 3 Gallonen.
 
-Die Decke ist Länge × Breite, bei 4 × 5 m also 20 m². Bei zwei Anstrichen mit gleicher Ergiebigkeit und 10 % Verschnitt:
+## Raum streichen Rechner für die Decke
 
-20 × 2 ÷ 10 × 1,10 = 4,4 l, aufgerundet 4,5 l (ein Gebinde mit 2,5 l und zwei mit 1 l).
+Die Decke ist Länge × Breite, in einem Raum von 4 × 5 m also 20 m². Mit zwei Anstrichen bei gleicher Ergiebigkeit und 10 % Verschnitt:
 
-Decken werden meist getrennt von den Wänden gestrichen, also rechne sie als eigene Zeile. Die App macht das so: Wände, Decke, Leisten und Grundierung haben jeweils einen eigenen Schalter, eine eigene Anstrichzahl und eine eigene Ergiebigkeit.
+20 × 2 ÷ 10 × 1,10 = 4,40 l, aufgerundet 4,5 l, also ein 2,5-l- und zwei 1-l-Gebinde.
+
+Decken streicht man meist getrennt von den Wänden, rechne sie also als eigene Zeile. Die App macht das: Wände, Decke, Leisten und Grundierung haben jeweils einen eigenen Schalter, eine eigene Zahl von Anstrichen und eine eigene Ergiebigkeit.
 
 ## Leisten und Grundierung
 
-- **Leisten:** Länge der Leisten × ein Band von 0,1 m (10 cm). Als Länge setzt die App zunächst den Raumumfang ein, bei 4 × 5 m also 18 m und damit 1,8 m². Die Struktur erhöht den Bedarf bei Leisten nicht.
-- **Grundierung:** Nettowandfläche, plus Decke, wenn die Decke eingeschaltet ist.
+- Leisten: Länge der Leisten × ein Streifen von 10 cm Höhe (4 Zoll bei Fuß und Zoll). Standardlänge ist der Raumumfang. Die Struktur erhöht den Farbbedarf der Leisten nicht.
+- Grundierung: Nettowandfläche, plus die Decke, wenn die Decke eingeschaltet ist.
 
 ## Häufige Fehler
 
-- **Den zweiten Anstrich vergessen.** Die meisten Farbwechsel brauchen zwei. Die Anstriche multiplizieren das ganze Ergebnis.
-- **Die falsche Ergiebigkeit nehmen.** Sie unterscheidet sich von Produkt zu Produkt, also lies den Eimer.
-- **Den Verschnitt weglassen.** Geht die Farbe mitten in der Wand aus, können neue Chargen anders aussehen.
-- **Abrunden.** Runde immer auf und prüfe dann, ob sich der Rest für Ausbesserungen aufzuheben lohnt.
+- Der zweite Anstrich fehlt. Die meisten Farbwechsel brauchen zwei. Die Anstriche multiplizieren das ganze Ergebnis.
+- Falsche Ergiebigkeit. Sie unterscheidet sich je nach Produkt, lies also den Eimer.
+- Kein Verschnitt. Wenn die Farbe mitten in der Wand ausgeht, können Chargen unterschiedlich aussehen.
+- Abrunden. Runde immer auf und prüfe dann, ob sich der Rest für Ausbesserungen aufzuheben lohnt.
 
 ## Farbrechner für Räume auf dem Handy
 
-Die Formel für jeden Raum mit Türen, Fenstern und mehreren Flächen zu rechnen, dauert. Offline Paint Coverage Calc für Android ist ein Farbrechner, der das alles auf deinem Handy erledigt, ohne Empfang und ohne Konto. Du gibst Länge, Breite und Höhe ein, tippst eine Vorlage für Tür oder Fenster, stellst Anstriche und Ergiebigkeit ein und liest das Ergebnis in Gebinden zu Litern oder in Gallonen und Quarts ab. Räume lassen sich speichern und als Text teilen.
+Die Formel für jeden Raum mit Türen, Fenstern und mehreren Flächen von Hand durchzurechnen dauert lange. Offline Paint Coverage Calc für Android ist ein Farbrechner, der das alles ohne Empfang und ohne Konto auf dem Handy erledigt. Gib Länge, Breite und Höhe ein, tippe auf eine Tür- oder Fenstervorlage, stelle Anstriche und Ergiebigkeit ein und lies das Ergebnis in Litern und Gebinden ab oder in Gallonen und Quarts. Räume lassen sich speichern und als Text teilen.
 
 Die Ergebnisse sind Schätzwerte. Prüfe immer die Ergiebigkeit auf deinem Farbeimer.

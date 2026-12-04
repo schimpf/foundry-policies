@@ -1,6 +1,6 @@
-# How Much Paint Do I Need? Room Paint Calculator
+# How Much Paint Do I Need? Paint Calculator for Rooms
 
-> Room paint calculator and formula: wall area, doors, windows, coats, waste and texture, with a worked gallons example and a small calculator.
+> Paint calculator for rooms: how much paint do I need? Wall area, doors, windows, coats, waste and texture, with a worked gallons example.
 
 - Web: https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-do-i-need-for-a-room/
 - App: Paint Coverage Calculator, https://apps.schimpf.es/offline-paint-coverage-calc/index.md
@@ -8,12 +8,12 @@ To find out how much paint a room needs, work out the wall area, subtract doors 
 
 An interactive calculator is on the web page: https://apps.schimpf.es/offline-paint-coverage-calc/how-much-paint-do-i-need-for-a-room/
 
-## Paint calculator formula for a room
+## Paint needed calculator: the formula for a room
 
-1. **Gross wall area** = 2 × (length + width) × height
-2. **Openings** = width × height × count, for every door and window
-3. **Net wall area** = gross wall area − openings
-4. **Paint needed** = net area × coats ÷ coverage × texture factor × (1 + waste %)
+1. Gross wall area = 2 × (length + width) × height
+2. Openings = width × height × count, for every door and window
+3. Net wall area = gross wall area − openings
+4. Paint needed = net area × coats ÷ coverage × texture factor × (1 + waste %)
 
 Coverage is the number on the can: how many square feet one gallon covers (or how many square meters one liter covers). Use the figure for the product you will buy. The app's starting value is 350 sq ft per gallon, or 10 m² per liter, which you can change.
 
@@ -31,7 +31,7 @@ Rough surfaces soak up more paint. The app uses these factors:
 
 Waste covers spills, roller loss, touch-ups and the paint left in the tray. The app starts at 10% and lets you set anything from 0% to 25%.
 
-## Worked example: gallons of paint for a bedroom
+## Worked example: paint calculator in gallons for a bedroom
 
 A bedroom is 12 ft long, 14 ft wide and has 8 ft walls. It has one door (3 × 7 ft) and two windows (3 × 4 ft each). You want two coats of smooth finish, the can says 350 sq ft per gallon, and you allow 10% waste.
 
@@ -49,7 +49,7 @@ If the rounding ends on 3 quarts, the app gives you one more gallon instead. A g
 
 In metric, the app rounds up to the next half liter and fills it with the largest tins first: 5 L, 2.5 L, 1 L and 0.5 L. For example, 9.22 L becomes 9.5 L, which is one 5 L tin, one 2.5 L tin and two 1 L tins.
 
-## The ceiling
+## Room paint calculator for the ceiling
 
 The ceiling is length × width, so a 12 × 14 ft room has 168 sq ft. With two coats at the same coverage and 10% waste:
 
@@ -59,15 +59,15 @@ Ceilings are usually painted separately from walls, so calculate them as their o
 
 ## Trim and primer
 
-- **Trim:** length of trim × a 4 inch band (0.1 m in metric). By default the length is the room perimeter. Texture does not add paint to trim.
-- **Primer:** net wall area, plus the ceiling when the ceiling is switched on.
+- Trim: length of trim × a 4 inch band (0.1 m in metric). By default the length is the room perimeter. Texture does not add paint to trim.
+- Primer: net wall area, plus the ceiling when the ceiling is switched on.
 
 ## Common mistakes
 
-- **Forgetting the second coat.** Most color changes need two. Coats multiply the whole result.
-- **Using the wrong coverage.** Coverage differs between products, so read the can.
-- **Skipping the waste margin.** Running out mid-wall can cause color differences between batches.
-- **Rounding down.** Always round up, then check whether the leftover is worth keeping for touch-ups.
+- Forgetting the second coat. Most color changes need two. Coats multiply the whole result.
+- Using the wrong coverage. Coverage differs between products, so read the can.
+- Skipping the waste margin. Running out mid-wall can cause color differences between batches.
+- Rounding down. Always round up, then check whether the leftover is worth keeping for touch-ups.
 
 ## Paint coverage calculator for rooms on your phone
 
