@@ -23,7 +23,7 @@
 <body>
 <main>
 <h1>MySQL Pocket - Privacy Policy</h1>
-<p>Effective: November 29, 2026<br>
+<p>Effective: December 4, 2026<br>
 App: MySQL Pocket (package <code>es.schimpf.mysqlpocket</code>) for Android<br>
 Developer: Gerrit Schimpf<br>
 Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>
@@ -45,7 +45,7 @@ Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>
   <tr><td>Internet</td><td>Connect to your database and SSH servers.</td></tr>
   <tr><td>Network state</td><td>Let background widget refreshes run only while the device has a network connection.</td></tr>
   <tr><td>Local network (Android 17 and later)</td><td>Reach servers on your own network, for example 192.168.x.x. The app asks for it at launch.</td></tr>
-  <tr><td>Notifications</td><td>Show a threshold alert when a widget value crosses a limit you set. Alerts require the Pro purchase.</td></tr>
+  <tr><td>Notifications</td><td>Show a threshold alert when a widget value crosses a limit you set. Android 13 and later ask when you save your first alert rule. Alerts require the Pro purchase.</td></tr>
   <tr><td>Biometrics</td><td>Optional app lock and per-connection lock with fingerprint, face or screen lock. The app receives only the result (success or failure) from Android, never your biometric data.</td></tr>
   <tr><td>Google Play Billing</td><td>Buy and verify the one-time Pro purchase.</td></tr>
 </table>
@@ -57,7 +57,7 @@ Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>
   <li>Passwords, SSH passwords, SSH private keys and key passphrases. These are encrypted with a key held in the Android Keystore. The database stores only a reference to them.</li>
   <li>Your saved queries, reports, dashboards, widget settings and alert rules.</li>
   <li>Query history: the last 200 queries, if you leave "Save query history" on. You can turn it off or clear it in Settings.</li>
-  <li>Widget cache: the last result of each widget query, up to 50 rows and 20 columns. It can contain data from your database, so widget values are visible on your home screen even when the app lock is on. Deleting the widget or the connection removes the cache.</li>
+  <li>Widget cache: the last result of each widget query, up to 50 rows and 20 columns. It can contain data from your database, so widget values are visible on your home screen even when the app lock is on. Removing the widget deletes its cache.</li>
   <li>App settings and counters: lock and history settings, the Pro purchase status, and the counters used to decide when to ask for a Play rating (successful query runs, days of use, time of the last request).</li>
 </ul>
 <p>Query results are held in memory while you view them. None of this data is uploaded by the app. Android backup and device-to-device transfer are turned off for the app, so Google Drive backups do not include it.</p>

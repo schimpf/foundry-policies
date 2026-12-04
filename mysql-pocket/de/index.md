@@ -23,7 +23,7 @@ MySQL Pocket ist ein MySQL Client für Android-Smartphones, Tablets und Foldable
 - SSH-Login mit Passwort oder mit ed25519- oder RSA-Schlüssel (mit Passphrase), dazu Jump Hosts
 - TLS 1.2 und 1.3, mit Zertifikat-Pinning für Server mit selbst signiertem Zertifikat. Ein fehlgeschlagener Test zeigt den Fingerabdruck des Zertifikats und die Schaltfläche "Trust this certificate"
 - Fehlermeldungen nennen Ursache und Lösung, etwa bei "Host not allowed" oder geändertem SSH-Hostschlüssel
-- MariaDB SSH nutzt denselben Editor, denselben Schema-Browser und dieselben Widgets. Passwörter und Schlüssel liegen verschlüsselt im Android Keystore
+- Auch als MariaDB Client mit MariaDB SSH-Tunnel nutzt du denselben Editor, denselben Schema-Browser und dieselben Widgets. Passwörter und Schlüssel liegen verschlüsselt im Android Keystore
 
 ### Sql-editor und schema-browser
 
@@ -67,3 +67,41 @@ MySQL Pocket ist ein MySQL Client für Android-Smartphones, Tablets und Foldable
 - Die Basisversion enthält 2 Verbindungen, 1 Widget, 3 Berichte, den vollen SQL-Editor, SSH-Tunnel, TLS und Export
 - Pro ist ein In-App-Kauf über Google Play
 - Pro hebt die Grenzen für Verbindungen, Widgets und Berichte auf und ergänzt Schwellenwert-Alarme
+
+## Screenshots
+
+- [connections-list](https://apps.schimpf.es/mysql-pocket/screen-1.png)
+- [ssh-tunnel](https://apps.schimpf.es/mysql-pocket/screen-2.png)
+- [tls-readonly](https://apps.schimpf.es/mysql-pocket/screen-3.png)
+- [settings](https://apps.schimpf.es/mysql-pocket/screen-4.png)
+
+## Ratgeber
+
+- [MySQL Widget für den Android Startbildschirm](https://apps.schimpf.es/mysql-pocket/de/mysql-home-screen-widget-android/index.md): MySQL Widget für Android: Zeige das Ergebnis einer Abfrage als Zahl, Tabelle oder Sparkline auf dem Startbildschirm. Einrichtung, Intervall und Alarme.
+- [MySQL SSH Tunnel auf Android einrichten](https://apps.schimpf.es/mysql-pocket/de/mysql-ssh-tunnel-android/index.md): MySQL SSH Tunnel auf Android einrichten: Hostfelder, Schlüssel, Jump Hosts, TLS und typische Fehler bei MySQL und MariaDB über SSH.
+
+## Häufige Fragen
+
+### Welche Datenbanken unterstützt der MySQL Client?
+
+MySQL und MariaDB, direkt oder über einen SSH-Tunnel mit TLS 1.2 oder 1.3. Postgres, SQL Server und SQLite werden nicht unterstützt.
+
+### Wo liegen meine Daten und Passwörter?
+
+Nur auf deinem Gerät. Die App hat kein Konto und kein Backend, Passwörter und SSH-Schlüssel sind mit dem Android Keystore verschlüsselt. Das Android-Backup ist für die App abgeschaltet.
+
+### Kann ich vom Handy aus Daten oder das Schema ändern?
+
+Der SQL-Editor führt jede Anweisung aus, die du schreibst, und ein schreibgeschützter Modus pro Verbindung blockiert Schreibzugriffe. Vor UPDATE oder DELETE ohne WHERE fragt die App nach. Das Schema bearbeiten kannst du nicht, nur Tabellen, Views, Prozeduren und Funktionen durchsuchen.
+
+### Was kostet etwas?
+
+Die Basisversion enthält 2 Verbindungen, 1 Widget, 3 Berichte, den vollen SQL-Editor, SSH-Tunnel, TLS und Export. Pro ist ein einmaliger In-App-Kauf über Google Play, hebt diese Grenzen auf und ergänzt Schwellenwert-Alarme.
+
+### Ab welcher Android-Version läuft die App?
+
+Ab Android 10 (API 29), auf Smartphones, Tablets und Foldables.
+
+### Wie oft aktualisiert sich ein Widget auf dem Startbildschirm?
+
+Frühestens alle 15 Minuten, alternativ alle 30 Minuten, 1 Stunde oder 6 Stunden. Widgets führen nur SELECT-Abfragen aus, und bei einer fehlgeschlagenen Aktualisierung bleibt der letzte Wert als veraltet markiert stehen.

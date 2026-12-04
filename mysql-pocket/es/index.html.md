@@ -67,3 +67,41 @@ MySQL Pocket es un cliente MySQL para móviles, tablets y plegables Android. Sir
 - La versión básica incluye 2 conexiones, 1 widget, 3 informes, el editor SQL completo, túnel SSH, TLS y exportación
 - Pro es una compra dentro de la app en Google Play
 - Pro quita los límites de conexiones, widgets e informes y añade las alertas por umbral
+
+## Capturas
+
+- [connections-list](https://apps.schimpf.es/mysql-pocket/screen-1.png)
+- [ssh-tunnel](https://apps.schimpf.es/mysql-pocket/screen-2.png)
+- [tls-readonly](https://apps.schimpf.es/mysql-pocket/screen-3.png)
+- [settings](https://apps.schimpf.es/mysql-pocket/screen-4.png)
+
+## Guías
+
+- [Widget MySQL para la pantalla de inicio de Android](https://apps.schimpf.es/mysql-pocket/es/mysql-home-screen-widget-android/index.md): Widgets SQL en Android: muestra el resultado de una consulta MySQL como número, tabla o minigráfica en la pantalla de inicio. Pasos, intervalo y alertas.
+- [Conexión SSH MySQL en Android: guía de configuración](https://apps.schimpf.es/mysql-pocket/es/mysql-ssh-tunnel-android/index.md): Conecta MySQL o MariaDB por SSH desde el móvil Android: campos del host, claves, saltos, TLS y los errores más habituales con su solución.
+
+## Preguntas frecuentes
+
+### ¿Qué bases de datos admite el cliente MySQL?
+
+MySQL y MariaDB, con conexión directa o por un túnel SSH y TLS 1.2 o 1.3. No admite Postgres, SQL Server ni SQLite.
+
+### ¿Dónde se guardan mis datos y contraseñas?
+
+Solo en tu dispositivo. La app no tiene cuenta ni servidor propio, y las contraseñas y claves SSH se cifran con el Android Keystore. La copia de seguridad de Android está desactivada para la app.
+
+### ¿Puedo cambiar datos o el esquema desde el móvil?
+
+El editor SQL ejecuta cualquier sentencia que escribas, y un modo solo lectura por conexión bloquea las escrituras. La app pide confirmación antes de un UPDATE o DELETE sin WHERE. No permite editar el esquema, solo explorar tablas, vistas, procedimientos y funciones.
+
+### ¿Qué requiere una compra?
+
+La versión básica incluye 2 conexiones, 1 widget, 3 informes, el editor SQL completo, túnel SSH, TLS y exportación. Pro es una compra única dentro de la app en Google Play que quita esos límites y añade las alertas por umbral.
+
+### ¿Con qué versiones de Android funciona?
+
+Con Android 10 (API 29) y posteriores, en móviles, tablets y plegables.
+
+### ¿Cada cuánto se actualiza un widget de la pantalla de inicio?
+
+Como mínimo cada 15 minutos, o cada 30 minutos, 1 hora o 6 horas. Los widgets solo ejecutan consultas SELECT, y si una actualización falla se conserva el último valor marcado como desactualizado.
