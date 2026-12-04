@@ -1,12 +1,12 @@
-# Boat Trailer Tongue Weight Calculator and Formula
+# Boat Trailer Tongue Weight Calculator and Percentage
 
-> Estimate boat trailer tongue weight from item weights and positions. Formula, worked example, the 7 to 10 percent target and a small calculator.
+> Tongue weight calculator for boat trailers: formula, worked example, the 7 to 10 percent tongue weight percentage and trailer axle load.
 
 - Web: https://apps.schimpf.es/offline-boat-trailer-tongue-weight/boat-trailer-tongue-weight-calculator/
-- App: Boat Trailer Tongue Weight, https://apps.schimpf.es/offline-boat-trailer-tongue-weight/index.md
+- App: Tongue Weight: Boat Trailer, https://apps.schimpf.es/offline-boat-trailer-tongue-weight/index.md
 Tongue weight is the downward force the trailer coupler puts on the hitch ball. For a boat trailer, the usual target is 7 to 10 percent of the total trailer weight. This page shows how to estimate it from the weight and position of each item on the trailer, with a worked example and a calculator you can use right here.
 
-## What tongue weight is
+## What trailer tongue weight is
 
 The trailer rests on its axle (or axles) and on the hitch. Whatever the axle does not carry, the hitch carries. That share is the tongue weight.
 
@@ -16,7 +16,7 @@ The trailer rests on its axle (or axles) and on the hitch. Whatever the axle doe
 
 The 7 to 10 percent range is a common rule of thumb and no legal limit. Your trailer maker and hitch maker may give a different range, so check the manuals. The hard limit is the maximum tongue weight printed on your hitch and receiver labels.
 
-## The formula
+## Tongue weight formula
 
 The estimate is a moment balance about the trailer axle. Measure every position in inches from the axle. A position toward the coupler is positive. A position toward the stern is negative.
 
@@ -49,17 +49,17 @@ Take a tandem trailer with a coupler-to-axle distance of 168 inches (14 feet).
 
 That is inside the 7 to 10 percent target.
 
-Check the fuel line: 40 gallons of gasoline at 6.1 lb per gallon is 244 lb. See [boat fuel and water weight per gallon](/boat-fuel-and-water-weight-per-gallon) for the weights of other liquids.
+Check the fuel line: 40 gallons of gasoline at 6.1 lb per gallon is 244 lb. See [boat fuel and water weight per gallon](../boat-fuel-and-water-weight-per-gallon/) for the weights of other liquids.
 
-### Axle load in the same example
+### Trailer axle load in the same example
 
 The axles carry everything except the tongue weight: 3,794 - 306.9 = 3,487.1 lb. On a tandem trailer that is about 1,743.5 lb per axle. Compare it with the axle rating on the trailer VIN plate. The app shows Warn when a load reaches 90 percent of a rating.
 
-## Calculator
+## Boat trailer weight calculator
 
 An interactive calculator is on the web page: https://apps.schimpf.es/offline-boat-trailer-tongue-weight/boat-trailer-tongue-weight-calculator/
 
-## Reading the result
+## Reading the tongue weight percentage
 
 A simple way to read the percent:
 
@@ -82,9 +82,9 @@ This is an estimate. It is only as good as the weights and distances you enter.
 - Liquids move. Fuel and water change both weight and balance as you use them.
 - Weigh the loaded rig on a certified scale when in doubt, or when the result is near a limit.
 
-If the result is outside 7 to 10 percent, see [how to increase boat trailer tongue weight](/how-to-increase-boat-trailer-tongue-weight) for ways to fix it.
+If the result is outside 7 to 10 percent, see [how to increase boat trailer tongue weight](../how-to-increase-boat-trailer-tongue-weight/) for ways to fix it.
 
-## Do it in the app
+## Tongue weight calculator and trailer load checker in the app
 
 The Boat Trailer Tongue Weight app for Android does this for your whole rig. You enter the ratings from your door sticker, hitch label and trailer VIN plate, then add the hull, engine, fuel, water and gear with their positions. It shows the dry and loaded trailer side by side, checks each rating as Pass, Warn or Fail, and suggests changes to reach 7 to 10 percent. It works offline, so you can use it at the ramp.
 

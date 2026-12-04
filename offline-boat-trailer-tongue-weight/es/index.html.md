@@ -1,6 +1,6 @@
-# Peso en lanza para barcos
+# Peso en la lanza: Remolque
 
-> Comprueba peso en lanza, cargas por eje y límites de tu remolque de barco.
+> Peso en la lanza, calculadora remolque barco y carga por eje en la rampa
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/offline-boat-trailer-tongue-weight/es/
@@ -13,88 +13,101 @@
 
 ## Acerca de la app
 
-Comprueba que tu remolque de barco esté bien cargado antes de salir de la rampa.
+El peso en la lanza de un remolque de barco decide cómo se comporta el conjunto. Si es poco, el remolque serpentea. Si es demasiado, la parte trasera del coche se hunde. La app estima el peso en la lanza a partir del peso y la posición de cada objeto sobre el remolque y lo compara con los límites de tu vehículo, tu bola de enganche y tu remolque.
 
-Peso en lanza para barcos trata el vehículo, el remolque y el barco como un solo conjunto. Introduce los valores de la etiqueta de la puerta, de la bola de enganche y de la placa del remolque, añade lo que va sobre el remolque y comprueba de un vistazo si el conjunto cumple. Todo funciona en tu móvil. La app no tiene permiso de internet y no necesita cuenta.
+Introduce los datos de la etiqueta de la puerta, de la bola y de la placa del remolque. La app funciona como calculadora remolque barco para todo el conjunto. Remolque vacío y cargado aparecen lado a lado, y cada comprobación muestra Correcto, Aviso o Fallo.
 
 ## Funciones
 
-### Qué comprueba
+### Peso en la lanza
 
-Cada comprobación muestra Correcto, Aviso o Fallo. El remolque vacío y el cargado aparecen lado a lado, así ves qué cambian el combustible, el agua y el equipo.
+- Calcula el peso en la lanza del remolque de barco con el peso y la posición de cada objeto
+- Muestra el porcentaje de peso en la lanza, con un objetivo del 7 al 10 por ciento
+- Del 5 al 7 y del 10 al 15 por ciento dan un aviso, fuera de ese margen es un fallo
+- Un peso negativo, con la lanza levantada, siempre es un fallo
 
-- Peso en lanza en porcentaje, con el 7 al 10 por ciento como objetivo
-- Peso máximo en lanza del enganche y del receptor
-- Carga del eje del remolque y MMA del remolque
-- Capacidad de remolque, carga útil, MMA del vehículo y MMC del conjunto (GCWR)
-- Carga del eje trasero (GAWR), si indicas la distancia entre ejes y el voladizo del enganche
+### Carga por eje y límites
 
-### Pensada para la rampa
+- Comprueba la carga por eje del remolque, de un eje o de dos ejes
+- Compara con el peso máximo en la bola, la masa máxima del remolque, la capacidad de remolque, la carga útil, la masa del vehículo y la masa del conjunto
+- Añade la comprobación del eje trasero (GAWR) si indicas la distancia entre ejes y la distancia del eje trasero a la bola
+- Aviso al 90 por ciento de un límite y fallo por encima del 100 por ciento
 
-- Remolques de un eje y de dos ejes
-- Elementos de carga con peso y posición: casco, motor, combustible, vivero o agua de lastre, equipo
-- Depósitos de combustible y agua con control de nivel. El peso se calcula según el tamaño y el nivel del depósito.
-- Preajustes para motores fueraborda de 2,5 a 350 CV y para equipo habitual
-- Consejos para llegar al 7 al 10 por ciento: vaciar el vivero, adelantar el barco en el remolque, mover equipo o desplazar el eje
-- Remolques guardados sin límite. Edita, duplica o elimina cualquiera desde la lista.
-- Resumen en PDF para guardar o compartir
-- Widget en la pantalla de inicio para tu último remolque usado
-- Unidades imperiales o métricas
-- Tema claro y oscuro, diseños para móvil y tableta, etiquetas para lectores de pantalla y botones grandes
+### Carga del barco
 
-### Cómo se obtiene el peso en lanza
+- Añade casco, motor, combustible, agua o lastre y equipo, cada uno con su peso y su distancia delante o detrás del eje
+- En los depósitos indicas la capacidad y ajustas el nivel de 5 en 5 por ciento (gasolina 6,1 lb por galón, diésel 7,1, agua 8,34)
+- Valores predefinidos para motores fueraborda de 2,5 a 350 HP y equipo habitual como nevera, batería, ancla y kayak
+- Marca un objeto como solo con carga para que no cuente en el peso en vacío
 
-La app estima el peso en lanza a partir del peso y la posición de cada elemento respecto al eje. No mide nada. Los resultados son tan buenos como los pesos y las distancias que introduces.
+### Ajustes para llegar al 7 al 10 por ciento
 
-### Privacidad
+- Propone vaciar el vivero o el lastre, adelantar el barco sobre el remolque, mover el equipo pesado o desplazar el eje
+- Muestra el porcentaje de peso en la lanza tras cada cambio
+- El cambio más pequeño aparece primero
 
-La app no tiene permiso de internet, ni cuenta, ni anuncios, ni analíticas. Tus conjuntos se quedan en tu móvil y no se incluyen en la copia de seguridad en la nube. Un PDF solo sale del móvil cuando lo compartes o lo guardas.
+### Remolques, widget y pdf
 
-### Compra
+- Guarda todos los remolques que quieras, duplícalos y edítalos desde la lista
+- La lista muestra el estado y el peso en la lanza de cada conjunto con carga
+- El widget muestra el último conjunto usado con su peso en la lanza y su resultado
+- Exporta un resumen en PDF para guardar o compartir
+- Unidades imperiales o métricas, tema claro y oscuro, diseño para móvil y tableta
 
-La app es de pago. Después incluye todas las funciones: conjuntos ilimitados, todos los preajustes, exportación a PDF y widget. No hay compras dentro de la app ni suscripción.
+### Privado en tu móvil
 
-### Seguridad
+- Tus datos se quedan en el móvil y no entran en la copia de seguridad en la nube
+- La app no tiene permiso de internet ni pide una cuenta
+- Funciona en la rampa aunque no haya cobertura
 
-Esta app estima las cargas a partir de los números que introduces. Es una ayuda de planificación, no una báscula certificada. Respeta siempre los valores de tu vehículo, enganche y remolque, y pesa el conjunto en una báscula certificada si tienes dudas. Tú eres responsable de un remolcado seguro y legal.
+### Nota de seguridad
+
+- La app estima las cargas con los datos que introduces. Es una ayuda de planificación y no sustituye a una báscula certificada
+- Respeta los límites de tu vehículo, tu bola y tu remolque
+- Si tienes dudas, pesa el conjunto en una báscula certificada
 
 ## Capturas
 
-- [Disclaimer](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/screen-1.png)
-- [Rig setup](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/screen-2.png)
-- [Rig list](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/screen-3.png)
-- [Add item](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/screen-4.png)
-- [Items](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/screen-5.png)
-- [Results](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/screen-6.png)
+- [results](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/screen-1.png)
+- [rig-list](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/screen-2.png)
+- [items](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/screen-3.png)
+- [setup](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/screen-4.png)
+- [export](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/screen-5.png)
+
+## Calculadoras
+
+- [¿Cuánto cambia el peso en la lanza un depósito de combustible lleno?](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/es/fuel-tank-tongue-weight-calculator/index.md): Peso en la lanza con el depósito lleno: remolque barco
+- [¿Está el eje trasero de mi vehículo dentro de su GAWR con este remolque?](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/es/tow-vehicle-rear-axle-load-calculator/index.md): Carga del eje trasero del coche con remolque (GAWR)
+- [¿Está cada eje de mi remolque de barco dentro de su límite?](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/es/trailer-axle-load-calculator/index.md): Carga por eje del remolque: calculadora de remolque
 
 ## Guías
 
-- [Peso de gasolina, diésel y agua por litro (tabla)](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/es/boat-fuel-and-water-weight-per-gallon/index.md): Cuánto pesan la gasolina, el diésel y el agua por litro, con tabla por tamaño de depósito y un ejemplo del efecto en el peso en lanza del remolque.
-- [Calculadora de peso en lanza para remolque de barco](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/es/boat-trailer-tongue-weight-calculator/index.md): Calcula el peso en lanza de tu remolque de barco según peso y posición de la carga. Fórmula, ejemplo, objetivo de 7 a 10 por ciento y calculadora.
-- [Cómo aumentar el peso en lanza de un remolque de barco](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/es/how-to-increase-boat-trailer-tongue-weight/index.md): Cuatro formas de corregir un peso en lanza bajo en el remolque de barco, con fórmulas y ejemplo. El mismo cálculo sirve si la lanza pesa demasiado.
+- [Remolque de barco: peso del combustible y del agua](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/es/boat-fuel-and-water-weight-per-gallon/index.md): Remolque de barco: peso de la gasolina, el diésel y el agua por litro, tabla por tamaño de depósito y su efecto en el peso en la lanza.
+- [Peso en la lanza: calculadora para remolque de barco](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/es/boat-trailer-tongue-weight-calculator/index.md): Calcula el peso en la lanza de tu remolque de barco: fórmula, ejemplo en kg y cm, objetivo del 7 al 10 por ciento y carga por eje.
+- [Aumentar el peso en la lanza del remolque: 4 formas](https://apps.schimpf.es/offline-boat-trailer-tongue-weight/es/how-to-increase-boat-trailer-tongue-weight/index.md): Cómo aumentar o reducir el peso en la lanza de un remolque de barco: cuatro formas con fórmulas y un ejemplo en kg y cm.
 
 ## Preguntas frecuentes
 
-### ¿Qué hace la app?
+### ¿Qué comprueba la app?
 
-Comprueba un conjunto de vehículo, remolque y barco: peso en lanza (objetivo del 7 al 10 por ciento), límite del enganche y del receptor, carga del eje del remolque, MMA del remolque, capacidad de remolque, carga útil, MMA del vehículo, MMC (GCWR) y carga del eje trasero. Cada comprobación muestra Pass, Warn o Fail, con el remolque vacío y el cargado lado a lado.
+Estima el peso en la lanza de tu remolque de barco a partir del peso y la posición de cada objeto y muestra el porcentaje frente al objetivo del 7 al 10 por ciento. También comprueba la carga por eje del remolque, el límite de la bola, la masa máxima del remolque, la capacidad de remolque, la carga útil, la masa del vehículo, la masa del conjunto y, si indicas la distancia entre ejes y la distancia a la bola, el eje trasero (GAWR). Cada comprobación muestra Correcto, Aviso o Fallo.
 
-### ¿La app pesa mi remolque?
+### ¿Funciona la app sin cobertura y dónde se guardan mis datos?
 
-No. Estima el peso en lanza a partir del peso y la posición de cada elemento respecto al eje, así que el resultado es tan bueno como los datos que introduces. No se conecta a básculas ni sensores y no es una báscula certificada.
+Sí. La app no tiene permiso de internet ni pide una cuenta, así que funciona en la rampa. Tus remolques se quedan en el móvil y no entran en la copia de seguridad en la nube.
 
-### ¿Dónde se quedan mis datos?
+### ¿Mide el peso en la lanza o sustituye a una báscula certificada?
 
-En tu móvil. La app no tiene permiso de internet, ni cuenta, ni anuncios, ni analíticas, y tus conjuntos no se incluyen en la copia de seguridad en la nube. Un PDF solo sale del móvil cuando lo compartes o lo guardas.
+No. El peso en la lanza siempre es una estimación con los datos que introduces, y la app no se conecta a básculas ni sensores. Si tienes dudas o el resultado queda cerca de un límite, pesa el conjunto en una báscula certificada.
 
-### ¿Hay que pagar por funciones después de la compra?
+### ¿Tengo que pagar por funciones o ver anuncios?
 
-No. La app es de pago y ya incluye conjuntos ilimitados, todos los preajustes, exportación a PDF y el widget de la pantalla de inicio. No hay compras dentro de la app ni suscripción.
+La app se compra una sola vez en Google Play. No tiene anuncios, suscripción ni compras dentro de la app, y todas las funciones están incluidas: remolques ilimitados, todos los valores predefinidos, PDF y widget.
 
-### ¿Qué versiones de Android y dispositivos son compatibles?
+### ¿Con qué versiones de Android y dispositivos funciona?
 
-Android 8.0 (API 26) o posterior, en móviles y tabletas. La app sigue el tema claro u oscuro del sistema.
+Funciona en Android 8.0 (API 26) y posteriores, en móviles y tabletas, con tema claro y oscuro y unidades imperiales o métricas.
 
-### ¿Hay unidades métricas y otros idiomas?
+### ¿Qué no cubre la app?
 
-En las unidades sí: un ajuste cambia entre lb, in y gal y kg, cm y litros. Las pantallas de la app están solo en inglés.
+No calcula enganches de distribución de carga ni remolques de tres ejes, y cada remolque guarda un solo estado con carga. La interfaz de la app está en inglés.

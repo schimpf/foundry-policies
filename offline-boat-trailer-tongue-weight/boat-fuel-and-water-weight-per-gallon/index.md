@@ -1,9 +1,9 @@
-# Boat Fuel and Water Weight per Gallon Chart
+# Boat Trailer Weight: Fuel and Water Weight per Gallon
 
-> How much gasoline, diesel and water weigh per gallon, with a chart by tank size and a worked example of how they change trailer tongue weight.
+> Gasoline, diesel and water weight per gallon, a chart by tank size, and a worked example of how fuel changes tongue weight and trailer axle load.
 
 - Web: https://apps.schimpf.es/offline-boat-trailer-tongue-weight/boat-fuel-and-water-weight-per-gallon/
-- App: Boat Trailer Tongue Weight, https://apps.schimpf.es/offline-boat-trailer-tongue-weight/index.md
+- App: Tongue Weight: Boat Trailer, https://apps.schimpf.es/offline-boat-trailer-tongue-weight/index.md
 Fuel and water are some of the heaviest things on a boat that you can change in minutes. Before you trailer the boat, you need their weight to check tongue weight, axle load and tow ratings. This page gives the weight per US gallon, a chart by gallons, and an example of what a full tank does to the load on the hitch.
 
 ## Weight per US gallon
@@ -53,7 +53,7 @@ A tank at 25 percent holds 10 gallons, so 61 lb of gasoline. A tank at 75 percen
 - Diesel: 7.1 lb per gallon is about 0.85 kg per liter
 - Water: 8.34 lb per gallon is about 1.00 kg per liter
 
-## Where the tank sits matters
+## How fuel and water change boat tongue weight
 
 On a trailer, a load adds to the total weight and also shifts the balance. Its position relative to the axle decides how much of it ends up on the hitch. A load behind the axle lifts the tongue. A load ahead of the axle pushes it down.
 
@@ -67,11 +67,11 @@ So a full tank behind the axle takes about 58 lb off the tongue. If the same tan
 
 ### Livewell and ballast water
 
-A 30 gallon livewell holds 30 x 8.34 = 250.2 lb. If it sits 60 inches behind the axle, it lowers the tongue weight by 250.2 x 60 / 168 = about 89 lb. Draining it at the ramp can raise the tongue weight a lot. Water in a ballast tank ahead of the axle does the opposite.
+A 30 gallon livewell holds 30 x 8.34 = 250.2 lb. If it sits 60 inches behind the axle, it lowers the tongue weight by 250.2 x 60 / 168 = about 89 lb. Draining it at the ramp raises the tongue weight by that 89 lb. Water in a ballast tank ahead of the axle does the opposite.
 
-For the full method, see the [boat trailer tongue weight calculator](/boat-trailer-tongue-weight-calculator).
+For the full method, see the [boat trailer tongue weight calculator](../boat-trailer-tongue-weight-calculator/).
 
-## Check the totals too
+## Check trailer axle load and totals too
 
 Fuel and water also add to:
 
@@ -81,7 +81,7 @@ Fuel and water also add to:
 
 Do the check with the tanks as full as you will tow them, and again with them as empty as they will get.
 
-## Do it in the app
+## Boat trailer weight calculator in the app
 
 The Boat Trailer Tongue Weight app for Android works out liquid weight for you. Enter the tank size, pick gasoline, diesel or water, and move the level slider. The weight follows from the tank size and level, and the results update for the dry and the loaded trailer. It works offline.
 

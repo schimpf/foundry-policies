@@ -1,22 +1,22 @@
-# Gewicht von Benzin, Diesel und Wasser pro Liter (Tabelle)
+# Bootsanhänger Beladung: Gewicht von Sprit und Wasser
 
-> Wie viel Benzin, Diesel und Wasser pro Liter wiegen, mit Tabelle nach Tankgröße und Beispiel für den Einfluss auf die Stützlast des Bootstrailers.
+> Bootsanhänger Beladung: Gewicht von Benzin, Diesel und Wasser pro Liter, Tabelle nach Tankgröße und Beispiel zur Stützlast.
 
 - Web: https://apps.schimpf.es/offline-boat-trailer-tongue-weight/de/boat-fuel-and-water-weight-per-gallon/
-- App: Bootstrailer Stützlast, https://apps.schimpf.es/offline-boat-trailer-tongue-weight/de/index.md
-Kraftstoff und Wasser gehören zu den schwersten Dingen an Bord, die du in wenigen Minuten ändern kannst. Bevor du das Boot auf dem Trailer fährst, brauchst du ihr Gewicht, um Stützlast, Achslast und Zugwerte zu prüfen. Diese Seite nennt das Gewicht pro Liter, eine Tabelle nach Tankgröße und ein Beispiel, was ein voller Tank mit der Last auf der Kupplung macht.
+- App: Stützlast: Bootsanhänger, https://apps.schimpf.es/offline-boat-trailer-tongue-weight/de/index.md
+Sprit und Wasser gehören zu den schwersten Dingen an Bord, die sich in wenigen Minuten ändern lassen. Bevor du das Boot auf dem Anhänger fährst, brauchst du ihr Gewicht, um Stützlast, Achslast und Anhängelast zu prüfen. Diese Seite nennt das Gewicht pro Liter, eine Tabelle nach Tankgröße und ein Beispiel, was ein voller Tank mit der Last auf der Kupplung macht.
 
 ## Gewicht pro Liter
 
-| Flüssigkeit | Gewicht pro Liter |
-| --- | --- |
-| Benzin | 0,73 kg |
-| Diesel | 0,85 kg |
-| Frischwasser | 1,00 kg |
+| Flüssigkeit | Gewicht pro Liter | Gewicht pro US-Gallone |
+| --- | --- | --- |
+| Benzin | 0,731 kg | 6,1 lb |
+| Diesel | 0,851 kg | 7,1 lb |
+| Süßwasser | 0,999 kg | 8,34 lb |
 
-- Wasser wiegt bei Zimmertemperatur etwa 1 kg pro Liter. Das ist ein physikalischer Standardwert.
-- Benzin und Diesel schwanken je nach Mischung und Temperatur ein wenig. Benzin liegt meist bei 0,72 bis 0,76 kg pro Liter, Diesel bei 0,84 bis 0,86 kg pro Liter. Die Werte oben sind gerundete Planungswerte. Die App Boat Trailer Tongue Weight rechnet intern mit 6,1 lb pro US-Gallone für Benzin, 7,1 lb für Diesel und 8,34 lb für Wasser. Das entspricht diesen Werten.
-- Eine US-Gallone sind 3,785 Liter. Ein Kilogramm sind etwa 2,2 lb.
+- Wasser wiegt bei Raumtemperatur etwa 1 kg pro Liter. Das ist ein physikalischer Standardwert.
+- Benzin und Diesel schwanken mit Sorte und Temperatur. Benzin liegt meist bei 0,72 bis 0,76 kg pro Liter, Diesel bei 0,84 bis 0,86 kg pro Liter. Die Werte oben sind runde Planungswerte, und die App rechnet mit ihnen (in lb pro US-Gallone, für die Anzeige in kg und Liter umgerechnet).
+- Tankangaben aus den USA stehen in US-Gallonen. Eine US-Gallone sind 3,785 Liter. Eine britische Gallone ist etwa 20 Prozent größer.
 
 ## Tabelle: Gewicht nach Litern
 
@@ -43,46 +43,46 @@ Beispiel: ein 150-Liter-Benzintank, zur Hälfte gefüllt.
 - 150 x 50 / 100 = 75 Liter
 - 75 x 0,731 = 54,8 kg
 
-Bei 25 Prozent sind es 37,5 Liter und 27,4 kg Benzin. Bei 75 Prozent sind es 112,5 Liter und 82,2 kg.
+Bei 25 Prozent sind es 37,5 Liter, also 27,4 kg Benzin. Bei 75 Prozent sind es 112,5 Liter, also 82,2 kg.
 
-## Umrechnung in US-Einheiten
+## Umrechnungen
 
 - 1 US-Gallone = 3,785 Liter
-- 1 kg = 2,205 lb
-- Benzin: 0,73 kg pro Liter sind etwa 6,1 lb pro US-Gallone
-- Diesel: 0,85 kg pro Liter sind etwa 7,1 lb pro US-Gallone
-- Wasser: 1,00 kg pro Liter sind etwa 8,34 lb pro US-Gallone
+- 1 lb = 0,4536 kg
+- Benzin: 6,1 lb pro Gallone sind etwa 0,73 kg pro Liter
+- Diesel: 7,1 lb pro Gallone sind etwa 0,85 kg pro Liter
+- Wasser: 8,34 lb pro Gallone sind etwa 1,00 kg pro Liter
 
-## Die Lage des Tanks zählt
+## So ändern Sprit und Wasser die Stützlast
 
-Auf einem Trailer erhöht eine Ladung das Gesamtgewicht und verschiebt zugleich das Gleichgewicht. Ihre Position relativ zur Achse entscheidet, wie viel davon auf der Kupplung landet. Eine Last hinter der Achse hebt die Deichsel an. Eine Last vor der Achse drückt sie nach unten.
+Auf einem Anhänger erhöht jede Last das Gesamtgewicht und verschiebt zugleich das Gleichgewicht. Ihre Position zur Achse entscheidet, wie viel davon auf der Kupplung landet. Eine Last hinter der Achse hebt die Deichsel. Eine Last vor der Achse drückt sie nach unten.
 
-Rechenbeispiel. Ein Trailer hat 420 cm Abstand von der Kupplung zur Achse. Ein voller 150-Liter-Benzintank sitzt 100 cm hinter der Achse.
+Rechenbeispiel. Ein Anhänger hat 420 cm Abstand von der Kupplung zur Achse. Ein voller 150-Liter-Benzintank sitzt 100 cm hinter der Achse.
 
-1. Kraftstoffgewicht = 150 x 0,731 = 109,6 kg.
-2. Moment = 109,6 x (-100) = -10.960 kg·cm. Das Minuszeichen heißt hinter der Achse.
-3. Wirkung auf die Stützlast = -10.960 / 420 = -26,1 kg.
+1. Kraftstoffgewicht = 150 x 0,731 = etwa 110 kg.
+2. Moment = 110 x (-100) = -11.000 kg·cm. Das Minuszeichen steht für hinter der Achse.
+3. Wirkung auf die Stützlast = -11.000 / 420 = -26 kg.
 
-Ein voller Tank hinter der Achse nimmt also etwa 26 kg von der Stützlast. Ist der Tank halb voll, sind es etwa 13 kg. Wenn du den Kraftstoff verbrauchst, steigt die Stützlast um denselben Betrag, was sie über 10 Prozent treiben kann.
+Ein voller Tank hinter der Achse nimmt also etwa 26 kg von der Stützlast. Ist derselbe Tank halb voll, sind es etwa 13 kg. Mit jedem Liter, den du verbrauchst, steigt die Stützlast wieder, und sie kann über 10 Prozent hinausgehen.
 
 ### Fischbehälter und Ballastwasser
 
-Ein 100-Liter-Fischbehälter fasst 100 x 0,999 = 99,9 kg Wasser. Sitzt er 150 cm hinter der Achse, senkt er die Stützlast um 99,9 x 150 / 420 = etwa 36 kg. Wenn du ihn an der Slipanlage leerst, kann die Stützlast deutlich steigen. Wasser in einem Ballasttank vor der Achse bewirkt das Gegenteil.
+Ein Fischbehälter mit 100 Litern fasst 100 x 0,999 = 99,9 kg. Liegt er 150 cm hinter der Achse, senkt er die Stützlast um 99,9 x 150 / 420 = etwa 36 kg. Leerst du ihn an der Slipanlage, steigt die Stützlast um diese 36 kg. Wasser in einem Ballasttank vor der Achse wirkt umgekehrt.
 
-Die ganze Methode steht im [Stützlast-Rechner für Bootstrailer](/de/boat-trailer-tongue-weight-calculator).
+Die ganze Methode steht im [Stützlast Rechner für Bootsanhänger](../boat-trailer-tongue-weight-calculator/).
 
-## Auch die Summen prüfen
+## Achslast und Gesamtgewicht ebenfalls prüfen
 
-Kraftstoff und Wasser erhöhen auch:
+Sprit und Wasser erhöhen auch:
 
-- das Gesamtgewicht des Trailers, gegen das zulässige Gesamtgewicht des Trailers und die Anhängelast des Fahrzeugs,
-- die Achslast, gegen die Achslast-Angabe des Trailers,
-- das Zuggesamtgewicht, gegen das zulässige Gesamtgewicht des Zugs (GCWR) des Fahrzeugs.
+- das Gesamtgewicht des Anhängers, gemessen am zulässigen Gesamtgewicht des Anhängers und an der Anhängelast des Zugfahrzeugs,
+- die Achslast, gemessen an der zulässigen Achslast des Anhängers,
+- das Gesamtgewicht des Gespanns, gemessen am zulässigen Zuggesamtgewicht.
 
-Prüfe mit den Tanks so voll, wie du sie fährst, und noch einmal so leer, wie sie werden.
+Prüfe einmal mit den Tanks so voll, wie du fährst, und einmal so leer, wie sie werden.
 
-## In der App
+## Gespann Rechner in der App
 
-Die Android-App Boat Trailer Tongue Weight rechnet das Gewicht der Flüssigkeit für dich aus. Gib die Tankgröße ein, wähle Benzin, Diesel oder Wasser und stelle den Füllstand-Regler ein. Das Gewicht ergibt sich aus Tankgröße und Füllstand, und die Ergebnisse für den leeren und den beladenen Trailer aktualisieren sich. Die App läuft offline und lässt sich auf metrische Einheiten umstellen. Die Oberfläche ist auf Englisch.
+Die App Stützlast: Bootsanhänger für Android rechnet das Flüssigkeitsgewicht für dich aus. Du gibst die Tankgröße ein, wählst Benzin, Diesel oder Wasser und stellst den Füllstand mit dem Regler ein. Das Gewicht ergibt sich aus Tankgröße und Füllstand, und die Ergebnisse für den trockenen und den beladenen Anhänger aktualisieren sich. Sie funktioniert ohne Netz.
 
 Die Zahlen auf dieser Seite sind Planungswerte. Wiege das beladene Gespann im Zweifel auf einer geeichten Waage.
