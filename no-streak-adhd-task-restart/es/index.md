@@ -50,7 +50,7 @@ Una rutina que saltas queda "lista para reiniciar". Tocas Reiniciar y el recorda
 - Los avisos dicen "Listo para empezar: Tomar vitaminas". La palabra "saltaste" no aparece en ellos.
 - Sirven como rutina diaria TDAH para vitaminas, la colada, el correo o un paseo por la mañana.
 
-### A tu medida
+### Además
 
 - Exporta tus tareas en JSON o CSV al lugar que elijas.
 - Tema claro y oscuro.

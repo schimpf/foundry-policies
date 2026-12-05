@@ -3,7 +3,7 @@
 > Gib ein, wann die Routine fällig war und wie spät es ist. Du siehst, ob sie Jetzt bereit, Bereit zum Neustart oder Später ist. Ohne Streaks.
 
 - Web: https://apps.schimpf.es/no-streak-adhd-task-restart/de/routine-ready-to-restart-calculator/
-- App: ADHS Aufgaben Neustart, https://apps.schimpf.es/no-streak-adhd-task-restart/de/index.md
+- App: No-Streak: ADHS-Routinen, https://apps.schimpf.es/no-streak-adhd-task-restart/de/index.md
 ## So wird die Antwort berechnet
 
 Eine ADHS Routine Erinnerung hat drei Zustände. Die App leitet sie aus zwei Zeiten ab, der Fälligkeit und der aktuellen Uhrzeit. Nichts wird gespeichert und nichts gezählt.

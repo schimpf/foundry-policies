@@ -3,7 +3,7 @@
 > Wann kommt die ADHS Erinnerung nach einem Neustart wieder? Die vier Neustartzeiten, die 18-Uhr-Regel, Ruhezeiten und Rechenbeispiele.
 
 - Web: https://apps.schimpf.es/no-streak-adhd-task-restart/de/adhd-restart-time-calculator/
-- App: ADHS Aufgaben Neustart, https://apps.schimpf.es/no-streak-adhd-task-restart/de/index.md
+- App: No-Streak: ADHS-Routinen, https://apps.schimpf.es/no-streak-adhd-task-restart/de/index.md
 ## Die Regel in einer Zeile
 
 Wenn du auf Neu starten tippst, kommt die ADHS Erinnerung zu einer Uhrzeit zurück, die von einer Einstellung abhängt, der Neustartzeit. Der normale Plan ändert sich nicht. Diese Seite zeigt die Formel für jede Neustartzeit, mit Beispielen zum Nachrechnen. Die ganze Methode steht unter [Verpasste Routine neu starten](../restart-missed-routine/).

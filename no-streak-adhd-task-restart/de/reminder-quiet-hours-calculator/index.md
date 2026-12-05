@@ -3,7 +3,7 @@
 > Fällt deine ADHS Erinnerung in die Ruhezeiten, und wohin rückt sie? Funktioniert auch über Mitternacht, etwa von 22:00 bis 07:00 Uhr.
 
 - Web: https://apps.schimpf.es/no-streak-adhd-task-restart/de/reminder-quiet-hours-calculator/
-- App: ADHS Aufgaben Neustart, https://apps.schimpf.es/no-streak-adhd-task-restart/de/index.md
+- App: No-Streak: ADHS-Routinen, https://apps.schimpf.es/no-streak-adhd-task-restart/de/index.md
 ## So wird die Antwort berechnet
 
 Ruhezeiten sind ein Zeitfenster am Tag ohne Erinnerungen. Du legst einen Beginn und ein Ende fest. Die App prüft jede Erinnerungszeit gegen dieses Fenster.

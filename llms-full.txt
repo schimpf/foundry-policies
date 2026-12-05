@@ -1942,7 +1942,7 @@ A routine you skip is "ready to restart". Tap Restart and the reminder comes bac
 - Reminders read "Ready to start: Take vitamins". The word "missed" does not appear in them.
 - These no guilt reminders fit an ADHD routine app for vitamins, laundry, emails or a morning walk.
 
-### Made to fit you
+### More
 
 - Export your tasks as JSON or CSV to a place you choose.
 - Light and dark theme.

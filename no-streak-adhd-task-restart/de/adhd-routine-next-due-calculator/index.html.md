@@ -3,7 +3,7 @@
 > Wähle täglich, wöchentlich oder eigene Tage, Erinnerungszeit und Erledigt-Zeit. So siehst du, wann deine ADHS Routine wieder fällig ist. Ohne Streaks.
 
 - Web: https://apps.schimpf.es/no-streak-adhd-task-restart/de/adhd-routine-next-due-calculator/
-- App: ADHS Aufgaben Neustart, https://apps.schimpf.es/no-streak-adhd-task-restart/de/index.md
+- App: No-Streak: ADHS-Routinen, https://apps.schimpf.es/no-streak-adhd-task-restart/de/index.md
 ## So wird die Antwort berechnet
 
 Tippst du bei einer Routine auf Erledigt, springt sie zu ihrem nächsten regulären Termin. Die App nimmt den späteren von zwei Zeitpunkten, jetzt und die aktuelle Fälligkeit. Dann sucht sie den ersten Tag, ab diesem Tag, an dem zwei Dinge stimmen:

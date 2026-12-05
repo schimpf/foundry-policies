@@ -1,6 +1,6 @@
-# ADHS Aufgaben Neustart
+# No-Streak: ADHS-Routinen
 
-> ADHS Aufgaben Neustart, ADHS Routine neu starten, ohne Streaks
+> Aufgaben und Routinen bei ADHS ohne Streaks. Mit einem Tipp neu starten.
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/no-streak-adhd-task-restart/de/
@@ -13,13 +13,13 @@
 
 ## Über die App
 
-No-Streak ist eine App für ADHS Aufgaben und ADHS Routine, gemacht für Erwachsene, die Habit-Tracker aufgegeben haben, weil eine unterbrochene Serie sich wie Versagen anfühlte. Die App arbeitet ohne Streaks. Sie kennt keine Serien, keine Punkte und keinen Zähler für Verpasstes.
+No-Streak ist eine App für Aufgaben und Routinen bei ADHS, gemacht für Erwachsene, die Habit-Tracker aufgegeben haben, weil eine unterbrochene Serie sich wie Versagen anfühlte. Die App arbeitet ohne Streaks. Sie kennt keine Serien, keine Punkte und keinen Zähler für Verpasstes.
 
 Eine übersprungene Routine steht hier auf "Bereit zum Neustart". Du tippst auf Neu starten, und die Erinnerung kommt wieder.
 
 ## Funktionen
 
-### So funktioniert die adhs aufgaben erinnerung
+### So funktionieren die erinnerungen
 
 - Lege Aufgaben und Routinen an: einmalig, täglich, wöchentlich oder an eigenen Tagen.
 - Wähle für jede eine Uhrzeit für die Erinnerung.
@@ -28,8 +28,8 @@ Eine übersprungene Routine steht hier auf "Bereit zum Neustart". Du tippst auf 
 
 ### Routine mit einem tipp neu starten
 
-- Nach Neu starten kommt die ADHS Erinnerung nach 1 Stunde, nach 2 Stunden, heute Abend oder morgen wieder, so wie du es für die Routine festgelegt hast.
-- Du kannst eine Routine neu starten in der App, im Widget oder direkt in der Benachrichtigung.
+- Nach Neu starten kommt die Erinnerung nach 1 Stunde, nach 2 Stunden, heute Abend oder morgen wieder, so wie du es für die Routine festgelegt hast.
+- Du kannst eine Routine in der App, im Widget oder direkt in der Benachrichtigung neu starten.
 - Wenn ein Tag schiefgeht, starte die Routine neu und mach weiter.
 - Der normale Plan bleibt bestehen, der nächste geplante Tag findet also trotzdem statt.
 
@@ -50,7 +50,7 @@ Eine übersprungene Routine steht hier auf "Bereit zum Neustart". Du tippst auf 
 - Erinnerungen lauten "Bereit zum Start: Vitamine nehmen". Das Wort "verpasst" steht nirgends.
 - Das passt zu Routinen bei ADHS im Erwachsenenalter, etwa Vitamine, Wäsche, E-Mails oder ein Spaziergang am Morgen.
 
-### Anpassbar für dich
+### Weiteres
 
 - Exportiere deine Aufgaben als JSON oder CSV an einen Ort deiner Wahl.
 - Helles und dunkles Design.

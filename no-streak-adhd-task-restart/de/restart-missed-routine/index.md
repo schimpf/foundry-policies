@@ -3,7 +3,7 @@
 > So startest du eine verpasste Routine noch am selben Tag neu, ohne Streak und Schuldzähler. Vier Neustartzeiten, Mini-Schritt und ein Beispiel.
 
 - Web: https://apps.schimpf.es/no-streak-adhd-task-restart/de/restart-missed-routine/
-- App: ADHS Aufgaben Neustart, https://apps.schimpf.es/no-streak-adhd-task-restart/de/index.md
+- App: No-Streak: ADHS-Routinen, https://apps.schimpf.es/no-streak-adhd-task-restart/de/index.md
 ## Was ein Routine-Neustart ist
 
 Die meisten Habit-Tracker behandeln einen ausgelassenen Tag als Bruch. Der Zähler springt auf null, und die Routine sieht nach Versagen aus. Für viele Erwachsene mit ADHS ist das der Moment, in dem die App gelöscht wird.
