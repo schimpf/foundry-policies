@@ -4,7 +4,7 @@
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/no-streak-adhd-task-restart/
-- Coming soon to Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.nostreakadhdtaskrestart&hl=en
 - Privacy policy: https://apps.schimpf.es/no-streak-adhd-task-restart/privacy/
 - Productivity
 - Contact: apps@schimpf.es
