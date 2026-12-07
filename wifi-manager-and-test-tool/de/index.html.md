@@ -69,14 +69,18 @@ Funktioniert im hellen und dunklen Modus, auf Handys und Tablets, mit TalkBack. 
 
 ## Screenshots
 
-- [Screenshot 1](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-1.png)
-- [Screenshot 2](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-2.png)
-- [Screenshot 3](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-3.png)
-- [Screenshot 4](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-4.png)
-- [Screenshot 5](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-5.png)
-- [Screenshot 6](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-6.png)
-- [Screenshot 7](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-7.png)
-- [Screenshot 8](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-8.png)
+- [Devices](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-1.png)
+- [Ping](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-2.png)
+- [Ports](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-3.png)
+- [WiFi](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-4.png)
+- [Alerts](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-5.png)
+- [Settings](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-6.png)
+
+## Rechner
+
+- [Ist mein Ping gut, mittel oder schlecht?](https://apps.schimpf.es/wifi-manager-and-test-tool/de/ping-test-results-calculator/index.md): Ping-Rechner: Ist mein Ping gut? Auswertung in ms
+- [Wie lange dauert mein Portscan?](https://apps.schimpf.es/wifi-manager-and-test-tool/de/port-scan-time-calculator/index.md): Portscan-Dauer berechnen (TCP-Connect-Scan)
+- [Wie viele Geräte passen in mein Subnetz und welcher Block wird gescannt?](https://apps.schimpf.es/wifi-manager-and-test-tool/de/subnet-mask-and-cidr-calculator/index.md): Subnetzmaske und CIDR Rechner für dein Heimnetz
 
 ## Ratgeber
 

@@ -69,14 +69,18 @@ Funciona en modo claro y oscuro, en teléfonos y tabletas, con TalkBack. Escanea
 
 ## Capturas
 
-- [Screenshot 1](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-1.png)
-- [Screenshot 2](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-2.png)
-- [Screenshot 3](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-3.png)
-- [Screenshot 4](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-4.png)
-- [Screenshot 5](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-5.png)
-- [Screenshot 6](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-6.png)
-- [Screenshot 7](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-7.png)
-- [Screenshot 8](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-8.png)
+- [Devices](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-1.png)
+- [Ping](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-2.png)
+- [Ports](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-3.png)
+- [WiFi](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-4.png)
+- [Alerts](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-5.png)
+- [Settings](https://apps.schimpf.es/wifi-manager-and-test-tool/screen-6.png)
+
+## Calculadoras
+
+- [¿Mi ping es bueno, regular o malo?](https://apps.schimpf.es/wifi-manager-and-test-tool/es/ping-test-results-calculator/index.md): Calculadora de ping: ¿es bueno mi ping? Resultados en ms
+- [¿Cuánto tardará mi escaneo de puertos?](https://apps.schimpf.es/wifi-manager-and-test-tool/es/port-scan-time-calculator/index.md): Calculadora de tiempo de escaneo de puertos (TCP)
+- [¿Cuántos dispositivos caben en mi subred y qué bloque se escanea?](https://apps.schimpf.es/wifi-manager-and-test-tool/es/subnet-mask-and-cidr-calculator/index.md): Calculadora de máscara de subred y CIDR para tu red
 
 ## Guías
 
