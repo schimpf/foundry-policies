@@ -2337,7 +2337,7 @@ There are no ads, no in-app purchases and no account, so every feature comes wit
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/body-pain-map-log/
-- Coming soon to Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.bodypainmaplog&hl=en
 - Privacy policy: https://apps.schimpf.es/body-pain-map-log/privacy/
 - Health & Fitness
 - Contact: apps@schimpf.es

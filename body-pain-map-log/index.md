@@ -4,7 +4,7 @@
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/body-pain-map-log/
-- Coming soon to Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.bodypainmaplog&hl=en
 - Privacy policy: https://apps.schimpf.es/body-pain-map-log/privacy/
 - Health & Fitness
 - Contact: apps@schimpf.es
