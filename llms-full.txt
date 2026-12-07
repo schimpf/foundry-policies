@@ -13,6 +13,7 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [BP: Blood Pressure Report](https://apps.schimpf.es/health-connect-pdf-reports/index.md): Blood pressure report, Health Connect PDF and heart rate report for your doctor
 - [Brag File: Work Wins Tracker](https://apps.schimpf.es/imposter-syndrome-brag-file/index.md): Brag file and work wins tracker: performance review prep as a PDF
 - [DevManager: Play Console Stats](https://apps.schimpf.es/android-developer-manager/index.md): Play console stats, app revenue tracker and crash and ANR alerts for your apps
+- [Divorce Paperwork Checklist](https://apps.schimpf.es/divorce-paperwork-checklist/index.md): Divorce paperwork checklist, documents and questions to ask a divorce lawyer
 - [Dyslexia Reader: Reading Ruler](https://apps.schimpf.es/dyslexia-reader-android/index.md): Dyslexia reader with dyslexia friendly font and reading ruler for your own books
 - [Field Forms: Job Sheet App](https://apps.schimpf.es/offline-trades-field-forms/index.md): Job sheet app: inspection checklist, photos, signatures and quote to invoice
 - [Fire Extinguisher Inspection](https://apps.schimpf.es/offline-fire-extinguisher-tagging/index.md): Fire extinguisher inspection: NFPA 10 checklist, extinguisher QR tag scanner
@@ -94,6 +95,8 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [App Revenue Tracker: Net Revenue After Play Fees](https://apps.schimpf.es/android-developer-manager/app-revenue-tracker-net-revenue/index.md): DevManager: Play Console Stats, How to work out net revenue for a Google Play app after tax, the service fee and currency conversion, with a worked example and a calculator.
 - [Crash and ANR Alerts: Google Play Rate Limits](https://apps.schimpf.es/android-developer-manager/crash-and-anr-rate-alerts-play-limits/index.md): DevManager: Play Console Stats, The Play bad-behavior limits for crash rate (1.09%) and ANR rate (0.47%), how to read them and how to set crash and ANR alerts for your apps.
 - [Sales Spike Alerts: Percent Above the 7-Day Average](https://apps.schimpf.es/android-developer-manager/sales-spike-alerts-percent-formula/index.md): DevManager: Play Console Stats, How a sales spike alert for installs and revenue is calculated against the 7-day average, with a worked example, defaults and a calculator.
+- [Divorce Paperwork Checklist: 29 Steps by Stage](https://apps.schimpf.es/divorce-paperwork-checklist/divorce-paperwork-checklist/index.md): Divorce Paperwork Checklist, A divorce paperwork checklist in five stages, from the first lawyer meeting to the final decree, with the documents to gather for any US state.
+- [Questions to Ask a Divorce Lawyer: 12 to Bring](https://apps.schimpf.es/divorce-paperwork-checklist/questions-to-ask-divorce-lawyer/index.md): Divorce Paperwork Checklist, 12 divorce lawyer questions on cost, timing, the house, retirement, custody and support, plus how to prepare for the first meeting.
 - [Dyslexia Friendly Font Size and Text Spacing Calculator](https://apps.schimpf.es/dyslexia-reader-android/dyslexia-font-size-spacing-calculator/index.md): Dyslexia Reader: Reading Ruler, See how many screens a text needs with larger text, wider letter and word spacing and taller lines, compared with the Dyslexia Reader defaults.
 - [Dyslexia Friendly Font Compared: OpenDyslexic, Atkinson](https://apps.schimpf.es/dyslexia-reader-android/dyslexia-friendly-fonts-compared/index.md): Dyslexia Reader: Reading Ruler, Dyslexia friendly font comparison of Lexend, OpenDyslexic and Atkinson Hyperlegible, with research notes and text spacing starting values.
 - [Dyslexia Reader for PDF: Use a Dyslexia Font on Android](https://apps.schimpf.es/dyslexia-reader-android/read-pdf-with-dyslexia-font/index.md): Dyslexia Reader: Reading Ruler, Turn a text PDF into reflowable text with a dyslexia friendly font and reading ruler on Android. Steps, limits and fixes for failed imports.
@@ -993,6 +996,117 @@ Developer Manager is a paid app and all features need the purchase, with no free
 ### Which Android versions are supported?
 
 Android 8.0 (API 26) and newer, on phones and tablets, in light and dark theme.
+
+---
+
+# Divorce Paperwork Checklist
+
+> Divorce paperwork checklist, documents and questions to ask a divorce lawyer
+
+- Android app, Gerrit Schimpf
+- Web: https://apps.schimpf.es/divorce-paperwork-checklist/
+- Coming soon to Google Play
+- Privacy policy: https://apps.schimpf.es/divorce-paperwork-checklist/privacy/
+- Productivity
+- Contact: apps@schimpf.es
+- DE: https://apps.schimpf.es/divorce-paperwork-checklist/de/index.md
+- ES: https://apps.schimpf.es/divorce-paperwork-checklist/es/index.md
+
+## About
+
+Divorce Paperwork Checklist keeps your divorce paperwork in one list on your phone. It starts with 29 steps in five stages, from the first meeting with a family lawyer to the copy of the final decree, for any US state. Use it as a divorce organizer, a divorce tracker and a divorce to do list in one place.
+
+You set the due dates and get a reminder at 9:00 AM. There is no account and no sign-in. The content is in English. It is for general orientation only, is not legal advice, and has not been reviewed by a lawyer. Check every step with a licensed attorney in your state.
+
+## Features
+
+### Divorce checklist by stage
+
+- 29 steps in five stages: Prepare, Gather documents, File and serve, Finances, Finalize
+- A progress bar shows how many steps are done, for example 7 of 29
+- Add your own items, and edit or delete them later
+- Mark a step done and add notes to it
+
+### Divorce documents checklist
+
+- Covers the marriage certificate, photo ID, insurance policies, vehicle titles, deed or lease and more
+- Finance steps list tax returns, pay stubs, bank statements, retirement statements and debts
+- Attach up to 5 photos to each item with the camera or the photo picker
+- Photos are encrypted on your phone and lose their location data
+
+### Due dates and reminders
+
+- Set your own due date on any item
+- You get a reminder at 9:00 AM on that day
+- Notifications say only "1 item is due today", never the item title
+- A home-screen widget shows your progress and the next 3 due items
+- The app has no built-in legal deadlines, because courts and counties set them
+
+### Questions to ask your divorce lawyer
+
+- 12 divorce lawyer questions on cost, timing, the house, retirement accounts, custody and support
+- Mark each question as asked and see how many are left
+- Add your own note to any question before the meeting
+- This list needs the purchase described below
+
+### State notes for your state
+
+- Pick your state on first launch to get short notes for that state
+- Each notes screen repeats the disclaimer
+- The purchase adds notes for all 50 states and lets you change your state
+
+### Private on your phone
+
+- No account, no analytics, and no internet permission
+- Your list, notes and photos stay on this phone and are left out of Android backups
+- Optional app lock with a 4 to 8 digit PIN or fingerprint or face
+- The recent apps preview is hidden, and the widget shows no item text while the lock is on
+
+### One purchase for the extras
+
+- The checklist, custom items, photos, reminders and the notes for your own state work without the purchase
+- One purchase through Google Play adds the lawyer questions, notes for all 50 states and state changes
+- It also adds PDF export of your checklist, notes and questions, without photos
+- You choose where the PDF is saved
+
+## Screenshots
+
+- [checklist_progress](https://apps.schimpf.es/divorce-paperwork-checklist/screen-1.png)
+- [item_detail](https://apps.schimpf.es/divorce-paperwork-checklist/screen-2.png)
+- [state_notes](https://apps.schimpf.es/divorce-paperwork-checklist/screen-3.png)
+- [questions](https://apps.schimpf.es/divorce-paperwork-checklist/screen-4.png)
+- [add_item](https://apps.schimpf.es/divorce-paperwork-checklist/screen-5.png)
+
+## Guides
+
+- [Divorce Paperwork Checklist: 29 Steps by Stage](https://apps.schimpf.es/divorce-paperwork-checklist/divorce-paperwork-checklist/index.md): A divorce paperwork checklist in five stages, from the first lawyer meeting to the final decree, with the documents to gather for any US state.
+- [Questions to Ask a Divorce Lawyer: 12 to Bring](https://apps.schimpf.es/divorce-paperwork-checklist/questions-to-ask-divorce-lawyer/index.md): 12 divorce lawyer questions on cost, timing, the house, retirement, custody and support, plus how to prepare for the first meeting.
+
+## Questions and answers
+
+### What does Divorce Paperwork Checklist do?
+
+It gives you 29 steps in five stages, from the first lawyer meeting to the final decree, for any US state. You can add your own items, attach up to 5 photos per item, set due dates and mark 12 lawyer questions as asked.
+
+### Does it give legal advice?
+
+No. The content is for general orientation only and no lawyer has reviewed it. It has no built-in legal deadlines, so check every step with a licensed attorney in your state.
+
+### Where is my data stored?
+
+Only on your phone. There is no account, no sign-in and no internet permission, and your list, notes and photos are left out of Android backups. Photos are encrypted and lose their location data.
+
+### What needs a purchase?
+
+The lawyer questions, notes for all 50 states, changing your state and PDF export need the one-time purchase. The checklist, custom items, photos, reminders and notes for your own state are free.
+
+### Which Android versions does it support?
+
+Android 8.0 (API 26) and newer, on phones and tablets.
+
+### Can I protect the app with a PIN?
+
+Yes. You can turn on an app lock with a 4 to 8 digit PIN, fingerprint or face. It is off by default.
 
 ---
 
