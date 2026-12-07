@@ -4,7 +4,7 @@
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/wifi-manager-and-test-tool/es/
-- Pronto en Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.wifimanagerandtesttool&hl=es
 - Privacidad: https://apps.schimpf.es/wifi-manager-and-test-tool/privacy/
 - Tools
 - Contacto: apps@schimpf.es
