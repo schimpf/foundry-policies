@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Sundowning Log</title>
+<style>
+  body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; color: #1c1b1f; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  @media (prefers-color-scheme: dark) { body { background: #141218; color: #e6e1e5; } a { color: #d0bcff; } }
+</style>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://apps.schimpf.es/sundowning-episode-log/privacy/"></head>
+<body>
+<h1>Privacy Policy: Sundowning Log</h1>
+<p>App: Sundowning Log (package es.schimpf.sundowningepisodelog)<br>
+Developer: Gerrit Schimpf<br>
+Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
+Effective: 2026-12-07</p>
+
+<h2>Summary</h2>
+<ul>
+  <li>The developer collects no data from you.</li>
+  <li>The app has no account, no analytics, no ads and no crash reporting.</li>
+  <li>The app has no internet permission. It cannot send your log anywhere.</li>
+  <li>Your log stays on your phone, in an encrypted database.</li>
+</ul>
+
+<h2>What the app stores</h2>
+<p>The app stores the following on your device only:</p>
+<ul>
+  <li>Episodes you log: start and end time, severity (1 to 5), triggers, responses you tried, whether they helped, context tags and an optional note.</li>
+  <li>Your own custom triggers, responses and tags.</li>
+  <li>Settings: reminder time, lock choice, onboarding state and purchase state.</li>
+  <li>If you set an app lock: a salted hash of your PIN. The PIN itself is not stored.</li>
+</ul>
+<p>The episode database is encrypted with SQLCipher. Its key is random and is protected by the Android Keystore. Cloud backup and device-to-device transfer are turned off for all app data.</p>
+<p>Episodes can describe health. Treat your phone and any exported file as sensitive.</p>
+
+<h2>Network use</h2>
+<p>The app itself makes no network connections and does not hold the internet permission. Three features involve other software on your phone:</p>
+<ul>
+  <li>Purchases: the PDF report is a one-time purchase handled by Google Play. The app talks to the Google Play app on your device. Google processes payment and purchase data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The developer receives no payment details.</li>
+  <li>Review prompt: after you have logged episodes on several days, the app may ask Google Play to show its rating dialog, at most once every 60 days. Google Play handles the dialog. The app learns nothing about your answer.</li>
+  <li>More apps link: the About screen has a link that opens apps.schimpf.es in your browser when you tap it. The link includes the tag utm_source=sundowning-episode-log so the developer can count visits. The app does not send any data from your log.</li>
+</ul>
+
+<h2>Permissions</h2>
+<ul>
+  <li>Notifications (POST_NOTIFICATIONS): to show the daily evening reminder. The text is generic and contains no episode data. You can turn the reminder off.</li>
+  <li>Biometrics (USE_BIOMETRIC): to unlock the app with fingerprint or face, if you turn that on. Android handles the biometric data. The app never sees it.</li>
+  <li>Billing (com.android.vending.BILLING): to buy the PDF report through Google Play.</li>
+</ul>
+<p>The app does not request location, contacts, camera, microphone, photos or storage permissions.</p>
+
+<h2>Reports and sharing</h2>
+<p>When you export a CSV or PDF report, the app writes the file to its private cache folder and opens the Android share sheet. The file goes only where you send it, for example to a doctor by email. The app deletes exported files from its cache when it starts and after sharing. Once you share a file, the receiving app or person controls it.</p>
+<p>The home screen widget shows the number of episodes today and the time and severity of the last one. It shows no notes.</p>
+
+<h2>Sharing with third parties</h2>
+<p>The developer shares no data with anyone, because the developer has none. The app contains no advertising or analytics libraries.</p>
+
+<h2>Retention and deletion</h2>
+<ul>
+  <li>Data stays on your phone until you remove it.</li>
+  <li>Delete one episode from its detail screen.</li>
+  <li>Delete everything with Settings, Data, Delete all data.</li>
+  <li>Uninstalling the app removes all app data.</li>
+</ul>
+<p>The developer cannot recover or delete your data, because it never leaves your phone. A lost phone or an uninstall without a shared report means the log is gone.</p>
+
+<h2>Children</h2>
+<p>The app is for adult caregivers. It is not directed at children and collects no data from anyone.</p>
+
+<h2>Not medical advice</h2>
+<p>The app helps you keep notes for the care team. It does not diagnose or treat anything.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version appears at this address with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Questions: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>
+</body>
+</html>
