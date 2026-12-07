@@ -21,6 +21,7 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Horse Care Log: Health Record](https://apps.schimpf.es/horse-care-log/index.md): Horse care log: farrier reminder and horse vaccine tracker for all horses
 - [Job Loss Plan Layoff Checklist](https://apps.schimpf.es/job-loss-12-week-plan/index.md): Layoff checklist, runway calculator and COBRA deadline reminder for 12 weeks
 - [Metronome & Practice Log](https://apps.schimpf.es/metronome-and-practice-log/index.md): Metronome practice log, tap tempo metronome and practice tracker
+- [Mindful Hunger: Hunger Scale](https://apps.schimpf.es/mindful-hunger-scale-log/index.md): Hunger scale log and hunger fullness scale: check in before and after meals
 - [Minijob Calculator: Hours Log](https://apps.schimpf.es/offline-german-minijob-calculator/index.md): Minijob Calculator with a minijob hours log and minijob employer cost
 - [MySQL Pocket: MySQL Client](https://apps.schimpf.es/mysql-pocket/index.md): MySQL client and MySQL widget with SSH tunnel to check data on your phone
 - [No-Streak: ADHD Task Restart](https://apps.schimpf.es/no-streak-adhd-task-restart/index.md): ADHD task restart, ADHD routine reminder, no streak habit tracker
@@ -124,6 +125,13 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Practice Time Tracker, Weekly Total Calculator](https://apps.schimpf.es/metronome-and-practice-log/practice-time-tracker-calculator/index.md): Metronome & Practice Log, Add up your practice sessions for 7 days and see your total, with the 30-second rule of the practice time tracker in Metronome and Practice Log.
 - [Tap Tempo Metronome Calculator, Find the BPM](https://apps.schimpf.es/metronome-and-practice-log/tap-tempo-metronome-calculator/index.md): Metronome & Practice Log, Tap a song's beat or paste tap times to get the BPM with the same median method as the tap tempo metronome in Metronome and Practice Log.
 - [Tempo Markings BPM Chart: Largo to Prestissimo](https://apps.schimpf.es/metronome-and-practice-log/tempo-markings-bpm-chart/index.md): Metronome & Practice Log, Tempo markings with BPM ranges from Largo to Prestissimo, plus how to set a tempo with a tap tempo metronome and log it in a practice tracker.
+- [Hunger Check-In Before and After Meals](https://apps.schimpf.es/mindful-hunger-scale-log/hunger-check-in-before-and-after-meals/index.md): Mindful Hunger: Hunger Scale, How to do a hunger check-in before and after a meal: what to notice, how to pair the two entries, and what to do if you forget the first one.
+- [Hunger Fullness Scale Chart With 5 Levels](https://apps.schimpf.es/mindful-hunger-scale-log/hunger-fullness-scale-chart/index.md): Mindful Hunger: Hunger Scale, A hunger fullness scale chart with five plain-word levels, what each one can feel like, and how to rate yourself before and after a meal.
+- [Hunger Scale Log Patterns Explained](https://apps.schimpf.es/mindful-hunger-scale-log/hunger-scale-log-patterns-explained/index.md): Mindful Hunger: Hunger Scale, How a hunger scale log turns check-ins into patterns: weekly summary, long gaps, eating when not hungry and past-full trends, with a worked example.
+- [Long Gap Between Meals Calculator for a Hunger Log](https://apps.schimpf.es/mindful-hunger-scale-log/long-gap-between-meals-calculator/index.md): Mindful Hunger: Hunger Scale, Enter your before-meal check-in times per day and count gaps of 6 hours or more the way a hunger scale log does.
+- [Most Common Hunger Level Calculator for a Hunger Scale](https://apps.schimpf.es/mindful-hunger-scale-log/most-common-hunger-level-calculator/index.md): Mindful Hunger: Hunger Scale, Enter how often you picked each hunger fullness scale level and see the most common level, including how the app breaks a tie.
+- [Hunger Scale Log: Sometimes or Often Calculator](https://apps.schimpf.es/mindful-hunger-scale-log/often-or-sometimes-hunger-pattern-calculator/index.md): Mindful Hunger: Hunger Scale, Enter a count and a total from your hunger scale log and see whether the app words the pattern as never, sometimes or often.
+- [Past Full Trend Calculator for a Hunger Scale Log](https://apps.schimpf.es/mindful-hunger-scale-log/past-full-trend-calculator/index.md): Mindful Hunger: Hunger Scale, Compare Overfull after check-ins in the last 14 days with the 14 days before and see if the trend reads fewer, similar or more.
 - [Minijob Employer Cost 2026: Table and Calculator](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-employer-cost-table/index.md): Minijob Calculator: Hours Log, Minijob employer cost on 603 euro: pension, health, tax, U1, U2 and levies for commercial and household employers, with worked examples.
 - [Minijob Calculator: Maximum Hours 2026 and 2027](https://apps.schimpf.es/offline-german-minijob-calculator/minijob-max-hours-per-month/index.md): Minijob Calculator: Hours Log, Minijob calculator for maximum hours per month at your wage, with formula, example and table for the 2026 limit of 603 euro and the yearly limit.
 - [MySQL Widget for the Android Home Screen](https://apps.schimpf.es/mysql-pocket/mysql-home-screen-widget-android/index.md): MySQL Pocket: MySQL Client, Show a MySQL query result on your Android home screen as a number, small table or sparkline. Setup steps, refresh limits and threshold alerts.
@@ -1831,6 +1839,123 @@ The metronome, tap tempo metronome, practice log, practice streak and the 7-day 
 ### Which Android versions are supported?
 
 Android 8.0 or newer. The app works on phones and tablets, and on tablets the metronome and the log sit side by side.
+
+---
+
+# Mindful Hunger: Hunger Scale
+
+> Hunger scale log and hunger fullness scale: check in before and after meals
+
+- Android app, Gerrit Schimpf
+- Web: https://apps.schimpf.es/mindful-hunger-scale-log/
+- Coming soon to Google Play
+- Privacy policy: https://apps.schimpf.es/mindful-hunger-scale-log/privacy/
+- Health & Fitness
+- Contact: apps@schimpf.es
+- DE: https://apps.schimpf.es/mindful-hunger-scale-log/de/index.md
+- ES: https://apps.schimpf.es/mindful-hunger-scale-log/es/index.md
+
+## About
+
+Mindful Hunger is a hunger scale log for before and after meals. You pick one of five plain words, from Very hungry to Overfull, and the app saves it with the time. There are no calories, no food lists and no weight.
+
+Use the hunger fullness scale as an intuitive eating journal or a mindful eating journal. Each hunger check-in takes a few taps, and an after check-in links to your latest before.
+
+## Features
+
+### Hunger scale log
+
+- Five words: Very hungry, Hungry, Neutral, Satisfied, Overfull
+- Numbers 1 to 5 are optional and can be hidden in the app, widget, reminders and PDF
+- Add stomach, energy and mood cues such as Growling, Calm or Stressed
+- Add a short note to any entry
+
+### Before and after meals
+
+- Tap Before eating when you sit down and Log after eating when you finish
+- The after check-in links to your open before, so each meal shows as a pair
+- Edit or delete any entry in History
+- Log an after without a before if you forgot the first one
+
+### Quick check-ins
+
+- Set reminders for the times and weekdays you choose
+- Answer from the notification with Log before or Log after
+- Add the home screen widget to see your latest check-in and log with one tap
+
+### Your week at a glance
+
+- Home shows a 7-day chart of your average level and your three latest entries
+- Insights shows how often each level came before meals
+- The wording stays calm: "sometimes" and "often", never good or bad
+
+### Pro purchase
+
+- Logging, history and the weekly summary need no purchase
+- Pro is a single purchase through Google Play
+- Pro adds long gaps between meals, eating when not hungry and past-full patterns over the last 4 weeks
+- Pro adds a PDF of your check-ins for a therapist or dietitian, for 4 weeks, 3 months or all entries, with notes only if you choose
+
+### Private by design
+
+- Check-ins stay on your phone in an encrypted database
+- There is no account and no cloud sync, and the app has no internet permission
+- Your data is left out of device backups
+- Optional app lock with fingerprint, face or device PIN, and the app is hidden in recent apps
+
+### Safe use
+
+- This app is not a treatment and gives no medical advice
+- Support lines for the United States, United Kingdom, Germany and Spain, plus a search for other countries
+- Available in English, German and Spanish
+
+## Screenshots
+
+- [home-with-checkins](https://apps.schimpf.es/mindful-hunger-scale-log/screen-1.png)
+- [insights](https://apps.schimpf.es/mindful-hunger-scale-log/screen-2.png)
+- [history](https://apps.schimpf.es/mindful-hunger-scale-log/screen-3.png)
+- [check-in](https://apps.schimpf.es/mindful-hunger-scale-log/screen-4.png)
+- [pro](https://apps.schimpf.es/mindful-hunger-scale-log/screen-5.png)
+- [settings](https://apps.schimpf.es/mindful-hunger-scale-log/screen-6.png)
+
+## Calculators
+
+- [How often did I go 6 hours or more between meals?](https://apps.schimpf.es/mindful-hunger-scale-log/long-gap-between-meals-calculator/index.md): Long Gap Between Meals Calculator for a Hunger Log
+- [Which hunger level is my most common one?](https://apps.schimpf.es/mindful-hunger-scale-log/most-common-hunger-level-calculator/index.md): Most Common Hunger Level Calculator for a Hunger Scale
+- [Is my hunger pattern "sometimes" or "often"?](https://apps.schimpf.es/mindful-hunger-scale-log/often-or-sometimes-hunger-pattern-calculator/index.md): Hunger Scale Log: Sometimes or Often Calculator
+- [Am I ending meals past full less often?](https://apps.schimpf.es/mindful-hunger-scale-log/past-full-trend-calculator/index.md): Past Full Trend Calculator for a Hunger Scale Log
+
+## Guides
+
+- [Hunger Check-In Before and After Meals](https://apps.schimpf.es/mindful-hunger-scale-log/hunger-check-in-before-and-after-meals/index.md): How to do a hunger check-in before and after a meal: what to notice, how to pair the two entries, and what to do if you forget the first one.
+- [Hunger Fullness Scale Chart With 5 Levels](https://apps.schimpf.es/mindful-hunger-scale-log/hunger-fullness-scale-chart/index.md): A hunger fullness scale chart with five plain-word levels, what each one can feel like, and how to rate yourself before and after a meal.
+- [Hunger Scale Log Patterns Explained](https://apps.schimpf.es/mindful-hunger-scale-log/hunger-scale-log-patterns-explained/index.md): How a hunger scale log turns check-ins into patterns: weekly summary, long gaps, eating when not hungry and past-full trends, with a worked example.
+
+## Questions and answers
+
+### Does the hunger scale log count calories or track food?
+
+No. You pick one of five words, from Very hungry to Overfull, and the app saves it with the time. There are no calories, no food lists and no weight.
+
+### Where is my data stored?
+
+Check-ins stay on your phone in an encrypted database. There is no account and no cloud sync, the app has no internet permission, and your data is left out of device backups.
+
+### What is free and what needs a purchase?
+
+Logging, history, reminders, the widget, app lock and the weekly summary are free. Pro is a single purchase through Google Play and adds long gaps between meals, eating when not hungry, past-full patterns and a PDF export.
+
+### Which Android versions does it run on?
+
+Android 8.0 (API 26) and newer, on phones and tablets. It is available in English, German and Spanish.
+
+### Can I hide the numbers if they feel like a score?
+
+Yes. The numbers 1 to 5 are optional and can be hidden in the app, widget, reminders and PDF. The app has no streaks, and it is not a treatment or medical advice.
+
+### What if I forget the check-in before a meal?
+
+You can log an after check-in on its own and it saves without a link. A before stays open for 6 hours, then expires and stays in History.
 
 ---
 
