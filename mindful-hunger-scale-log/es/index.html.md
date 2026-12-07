@@ -4,7 +4,7 @@
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/mindful-hunger-scale-log/es/
-- Pronto en Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.mindfulhungerscalelog&hl=es
 - Privacidad: https://apps.schimpf.es/mindful-hunger-scale-log/privacy/
 - Health & Fitness
 - Contacto: apps@schimpf.es
