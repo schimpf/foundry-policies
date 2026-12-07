@@ -1868,7 +1868,7 @@ Yes. An optional lock uses your fingerprint or screen lock. While it is on, the 
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/home-inventory-claims/
-- Coming soon to Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.homeinventoryclaims&hl=en
 - Privacy policy: https://apps.schimpf.es/home-inventory-claims/privacy/
 - House And Home
 - Contact: apps@schimpf.es
