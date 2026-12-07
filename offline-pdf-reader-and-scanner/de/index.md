@@ -15,7 +15,7 @@
 
 Dieser PDF Leser Scanner liest, scannt und unterschreibt PDFs direkt auf dem Handy. Die App hat keine Internetberechtigung, kein Konto und keine Analyse-Tools. Ein Dokument verlässt dein Handy nur, wenn du es selbst teilst oder exportierst.
 
-Verfügbar auf Deutsch, Englisch und Spanisch. Scannen und der Pro-Kauf brauchen die Google Play-Dienste. PDFs lesen geht auch ohne sie.
+Du kannst Dokumente scannen und als PDF speichern, PDFs durchsuchbar machen und PDF unterschreiben, alles in einer App. Verfügbar auf Deutsch, Englisch und Spanisch. Scannen und der Pro-Kauf brauchen die Google Play-Dienste. PDFs lesen geht auch ohne sie.
 
 ## Funktionen
 
@@ -45,7 +45,7 @@ Verfügbar auf Deutsch, Englisch und Spanisch. Scannen und der Pro-Kauf brauchen
 
 ### Pdf markieren und unterschreiben (PRO)
 
-- Text im PDF markieren, mit normalen PDF-Markierungen, die auch andere Reader anzeigen.
+- PDF Text markieren: normale PDF-Markierungen, die auch andere Reader anzeigen.
 - PDF unterschreiben mit einer Unterschrift, die du einmal zeichnest und dann auf der Seite platzierst und in der Größe anpasst.
 - Änderungen landen als Kopie in deiner Bibliothek. Die Originaldatei bleibt unverändert.
 
@@ -58,7 +58,7 @@ Verfügbar auf Deutsch, Englisch und Spanisch. Scannen und der Pro-Kauf brauchen
 
 - Die Bibliothek ist vom Android-Backup ausgeschlossen.
 - Deine Unterschrift ist mit einem Schlüssel verschlüsselt, der das Handy nie verlässt.
-- Nichts wird hochgeladen.
+- Nichts wird hochgeladen. Lesen, Scannen und Unterschreiben passieren im PDF Leser Scanner auf deinem Handy.
 
 ### Widget für den startbildschirm
 
@@ -73,32 +73,32 @@ Verfügbar auf Deutsch, Englisch und Spanisch. Scannen und der Pro-Kauf brauchen
 
 ## Ratgeber
 
-- [PDF durchsuchbar machen: Dokumente scannen mit OCR](https://apps.schimpf.es/offline-pdf-reader-and-scanner/de/make-scanned-pdf-searchable/index.md): PDF durchsuchbar machen auf Android: Dokumente scannen und per Texterkennung (OCR) eine Textebene anlegen. Privat, nichts wird hochgeladen.
-- [Passwortgeschütztes PDF öffnen auf Android](https://apps.schimpf.es/offline-pdf-reader-and-scanner/de/open-password-protected-pdf-on-android/index.md): Passwortgeschütztes PDF auf Android öffnen: die zwei PDF-Passwörter und welche Android-Versionen es in diesem privaten PDF Leser unterstützen.
-- [PDF unterschreiben und Dokumente scannen auf Android](https://apps.schimpf.es/offline-pdf-reader-and-scanner/de/sign-a-pdf-on-android/index.md): PDF unterschreiben und Dokumente scannen auf Android im privaten PDF Leser Scanner: einmal zeichnen, platzieren, als Kopie speichern.
+- [PDF durchsuchbar machen: Dokumente scannen auf Android](https://apps.schimpf.es/offline-pdf-reader-and-scanner/de/make-scanned-pdf-searchable/index.md): PDF durchsuchbar machen und Dokumente scannen auf Android: Texterkennung (OCR) im privaten PDF Leser Scanner, nichts wird hochgeladen.
+- [Passwortgeschütztes PDF öffnen auf Android](https://apps.schimpf.es/offline-pdf-reader-and-scanner/de/open-password-protected-pdf-on-android/index.md): PDF mit Passwort öffnen auf Android: die zwei PDF-Passwörter und welche Android-Versionen es im privaten PDF Leser Scanner unterstützen.
+- [PDF unterschreiben und Dokumente scannen auf Android](https://apps.schimpf.es/offline-pdf-reader-and-scanner/de/sign-a-pdf-on-android/index.md): PDF unterschreiben auf Android: Unterschrift einmal zeichnen, platzieren, als Kopie speichern. Mit rechtlichen Hinweisen. Offline, ohne Upload.
 
 ## Häufige Fragen
 
-### Was kann dieser PDF Leser Scanner?
+### Braucht die App eine Internetverbindung?
 
-Er öffnet PDFs mit Suche, Inhaltsverzeichnis und Nachtseiten und scannt Dokumente als PDF mit Kantenerkennung, ohne Scanlimit und ohne Wasserzeichen. Mit Pro kann er außerdem Text markieren und PDFs unterschreiben.
+Nein. Sie hat keine Internetberechtigung, kein Konto und keine Analyse-Tools. Ein Dokument verlässt dein Handy nur, wenn du es selbst teilst oder exportierst.
 
-### Wo liegen meine Dateien?
+### Wo werden meine Scans und meine Unterschrift gespeichert?
 
-Auf deinem Handy, in einer privaten Bibliothek, die vom Android-Backup ausgeschlossen ist. Die App hat keine Internetberechtigung, eine Datei verlässt das Handy also nur, wenn du sie teilst oder exportierst.
+Scans liegen als PDF in der privaten Bibliothek der App auf deinem Handy, die vom Android-Backup ausgeschlossen ist. Deine Unterschrift ist mit einem Schlüssel verschlüsselt, der das Handy nie verlässt.
 
-### Was braucht einen Kauf?
+### Was ist kostenlos und was braucht Pro?
 
-Lesen, Scannen, Suchen, Exportieren und Teilen sind kostenlos. Durchsuchbare Scans (Texterkennung), Markierungen und Unterschriften gehören zu Pro, einem einmaligen Kauf in Google Play ohne Abo.
+PDFs lesen, Text suchen, Dokumente scannen ohne Limit und Wasserzeichen, Exportieren und Teilen sind kostenlos. Pro ist ein einmaliger In-App-Kauf in Google Play und bringt durchsuchbare Scans (Texterkennung), Markierungen und Unterschriften.
+
+### Kann die App passwortgeschützte PDFs öffnen?
+
+Ja, ab Android 15. Auf älteren Versionen weist die App darauf hin, dass sie solche PDFs nicht öffnen kann. Passwörter entfernt oder knackt sie nicht.
 
 ### Welche Android-Versionen werden unterstützt?
 
-Android 8.0 und neuer. Passwortgeschützte PDFs öffnen sich ab Android 15. Auf älteren Versionen zeigt die App stattdessen eine Meldung.
+Android 8.0 oder neuer. Scannen und der Pro-Kauf brauchen die Google-Play-Dienste, PDFs lesen geht auch ohne sie.
 
-### Funktioniert die App ohne Google Play-Dienste?
+### Funktioniert die Texterkennung in meiner Sprache?
 
-PDFs lesen funktioniert. Zum Scannen und zum Kauf von Pro braucht die App die Google Play-Dienste.
-
-### Ändert die App mein Original-PDF?
-
-Nein. Markierungen, Unterschriften und die Texterkennung bei einem importierten PDF landen als Kopie in deiner Bibliothek. Bei eigenen Scans ersetzt die Texterkennung den Scan, du behältst also eine Datei pro Scan.
+Sie funktioniert für Sprachen mit lateinischer Schrift, etwa Deutsch, Englisch und Spanisch. Kyrillisch, Griechisch, Arabisch, Chinesisch, Japanisch und Koreanisch werden nicht unterstützt.

@@ -15,7 +15,7 @@
 
 This PDF reader scanner app keeps your files on your phone. It has no internet permission, no account and no analytics, so a document leaves the phone only when you share or export it yourself.
 
-Available in English, German and Spanish. Scanning and the Pro purchase need Google Play services. Reading PDFs works without them.
+Use it as a private PDF reader and as a document scanner to PDF. Open a file, scan paper pages, make them searchable and sign PDF forms and letters in one app. Available in English, German and Spanish. Scanning and the Pro purchase need Google Play services. Reading PDFs works without them.
 
 ## Features
 
@@ -32,22 +32,21 @@ Available in English, German and Spanish. Scanning and the Pro purchase need Goo
 ### Scan documents to pdf
 
 - Tap Scan and the Google ML Kit document scanner finds the page edges and crops them.
-- The scanner has no scan limit and adds no watermark.
-- Save each scan as a PDF in a private library on your phone.
+- Scan documents to PDF with no scan limit and no watermark.
+- Save each scan in a private library on your phone.
 - Search, sort and rename scans, with a thumbnail of the first page.
 - Add or delete pages in a saved scan.
 - Export to any folder or share the PDF.
 
 ### Searchable pdf (PRO)
 
-- Text recognition (Latin alphabet) runs on your phone after each scan.
+- Text recognition (Latin alphabet) runs on your phone after each scan, so you get a searchable PDF.
 - It also works on PDFs that only contain images.
 
 ### Highlight and sign pdf (PRO)
 
 - Highlight text with standard PDF highlights that other readers show too.
 - Sign PDF files with a signature you draw once, then place and resize on the page.
-- You can scan and sign PDF documents in the same app.
 - Edits are saved as a copy in your library. The original file stays untouched.
 
 ### Buying pro
@@ -59,7 +58,7 @@ Available in English, German and Spanish. Scanning and the Pro purchase need Goo
 
 - The library is excluded from Android backup.
 - Your signature is encrypted with a key that never leaves the phone.
-- Nothing is uploaded.
+- Nothing is uploaded. Reading, scanning and signing all happen in this PDF reader scanner on your phone.
 
 ### Home screen widget
 
@@ -80,26 +79,26 @@ Available in English, German and Spanish. Scanning and the Pro purchase need Goo
 
 ## Questions and answers
 
-### What does this PDF reader scanner do?
+### Does the app need an internet connection?
 
-It opens PDFs with search, a table of contents and night pages, and scans documents to PDF with edge detection, no scan limit and no watermark. It can also highlight text and sign PDFs (Pro).
+No. It has no internet permission, no account and no analytics. A document leaves your phone only when you share or export it yourself.
 
-### Where are my files stored?
+### Where are my scans and signature stored?
 
-On your phone, in a private library that is excluded from Android backup. The app has no internet permission, so a file leaves the phone only when you share or export it.
+Scans are saved as PDF files in the app's private library on your phone, which is excluded from Android backup. Your signature is encrypted with a key that never leaves the phone.
 
-### What needs a purchase?
+### What is free and what needs Pro?
 
-Reading, scanning, search, export and sharing are free. Searchable scans (text recognition), highlights and signatures are Pro, a one-time purchase in Google Play with no subscription.
+Reading, searching text, scanning without limit or watermark, export and sharing are free. Pro is a one-time in-app purchase in Google Play and adds searchable scans (text recognition), highlights and signatures.
+
+### Can it open password-protected PDFs?
+
+Yes, on Android 15 or later. On older versions the app tells you that it cannot open them. It does not remove or crack passwords.
 
 ### Which Android versions does it support?
 
-Android 8.0 and newer. Password-protected PDFs open on Android 15 and newer. Older versions show a message instead.
+Android 8.0 or newer. Scanning and buying Pro need Google Play services, while reading PDFs works without them.
 
-### Does it work without Google Play services?
+### Does text recognition work in my language?
 
-Reading PDFs works. Scanning needs Google Play services, and so does buying Pro.
-
-### Does it change my original PDF?
-
-No. Highlights, signatures and text recognition on an imported PDF are saved as a copy in your library. Text recognition on your own scans replaces the scan, so you keep one file per scan.
+It works for languages written in Latin letters, such as English, German and Spanish. Cyrillic, Greek, Arabic, Chinese, Japanese and Korean are not supported.

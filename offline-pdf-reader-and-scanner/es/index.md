@@ -15,7 +15,7 @@
 
 Este lector PDF privado guarda tus archivos en el móvil. No tiene permiso de internet, ni cuenta, ni analíticas, así que un documento sale del teléfono solo si lo compartes o lo exportas tú.
 
-Disponible en español, inglés y alemán. Escanear y la compra de Pro requieren los servicios de Google Play. Leer PDF funciona sin ellos.
+Puedes escanear documentos, buscar texto en PDF, resaltar texto en PDF y firmar PDF en una sola app. Disponible en español, inglés y alemán. Escanear y la compra de Pro requieren los servicios de Google Play. Leer PDF funciona sin ellos.
 
 ## Funciones
 
@@ -32,7 +32,7 @@ Disponible en español, inglés y alemán. Escanear y la compra de Pro requieren
 ### Escanear documentos a pdf
 
 - Pulsa Escanear y el escáner de documentos de Google ML Kit detecta los bordes de la página y la recorta.
-- El escáner no tiene límite de escaneos ni marca de agua.
+- Escanear documentos no tiene límite ni marca de agua.
 - Guarda cada escaneo como PDF en una biblioteca privada del móvil.
 - Busca, ordena y renombra los escaneos, con miniatura de la primera página.
 - Añade o elimina páginas de un escaneo guardado.
@@ -58,8 +58,7 @@ Disponible en español, inglés y alemán. Escanear y la compra de Pro requieren
 
 - La biblioteca queda fuera de las copias de seguridad de Android.
 - Tu firma se cifra con una clave que nunca sale del móvil.
-- No se sube nada.
-- Buscar texto en PDF, resaltar y firmar ocurren en el propio móvil.
+- No se sube nada. Buscar texto en PDF, resaltar y firmar ocurren en el propio móvil.
 
 ### Widget para la pantalla de inicio
 
@@ -74,32 +73,32 @@ Disponible en español, inglés y alemán. Escanear y la compra de Pro requieren
 
 ## Guías
 
-- [PDF con texto buscable: escanear documentos en Android](https://apps.schimpf.es/offline-pdf-reader-and-scanner/es/make-scanned-pdf-searchable/index.md): Crea un PDF con texto buscable en Android: escanea documentos y añade una capa de texto con OCR en un lector y escáner PDF privado.
-- [Abrir un PDF con contraseña en Android](https://apps.schimpf.es/offline-pdf-reader-and-scanner/es/open-password-protected-pdf-on-android/index.md): Abre un PDF con contraseña en Android con un lector pdf privado: las dos contraseñas de un PDF y qué versiones de Android lo permiten.
-- [Firmar PDF y escanear documentos en Android](https://apps.schimpf.es/offline-pdf-reader-and-scanner/es/sign-a-pdf-on-android/index.md): Firmar PDF en Android y escanear documentos en un lector y escáner PDF privado: dibuja tu firma una vez, colócala y guarda una copia.
+- [PDF con texto buscable: escanear documentos en Android](https://apps.schimpf.es/offline-pdf-reader-and-scanner/es/make-scanned-pdf-searchable/index.md): Haz un PDF con texto buscable en Android: escanea documentos y añade texto con OCR en un lector y escáner PDF privado. No se sube nada.
+- [Abrir PDF con contraseña en Android](https://apps.schimpf.es/offline-pdf-reader-and-scanner/es/open-password-protected-pdf-on-android/index.md): Abre un PDF con contraseña en Android con un lector y escáner PDF privado: las dos contraseñas de un PDF y qué versiones de Android lo admiten.
+- [Firmar PDF en Android: escanear y firmar con el dedo](https://apps.schimpf.es/offline-pdf-reader-and-scanner/es/sign-a-pdf-on-android/index.md): Firmar PDF en Android: dibuja tu firma una vez, colócala y cambia su tamaño, guarda una copia. Con notas legales. Funciona sin conexión.
 
 ## Preguntas frecuentes
 
-### ¿Qué hace este lector y escáner PDF?
+### ¿La app necesita conexión a internet?
 
-Abre PDF con búsqueda, índice y páginas nocturnas, y escanea documentos a PDF con detección de bordes, sin límite de escaneos y sin marca de agua. Con Pro también resalta texto y firma PDF.
+No. No tiene permiso de internet, ni cuenta, ni analíticas. Un documento sale de tu móvil solo si lo compartes o lo exportas tú.
 
-### ¿Dónde se guardan mis archivos?
+### ¿Dónde se guardan mis escaneos y mi firma?
 
-En tu móvil, en una biblioteca privada que queda fuera de la copia de seguridad de Android. La app no tiene permiso de internet, así que un archivo solo sale del móvil cuando lo compartes o lo exportas.
+Los escaneos se guardan como PDF en la biblioteca privada de la app en tu móvil, que queda fuera de las copias de seguridad de Android. Tu firma se cifra con una clave que nunca sale del móvil.
 
-### ¿Qué requiere una compra?
+### ¿Qué es gratis y qué necesita Pro?
 
-Leer, escanear, buscar, exportar y compartir son gratis. Los escaneos con texto buscable (reconocimiento de texto), los resaltados y las firmas son Pro, una compra única en Google Play sin suscripción.
+Leer PDF, buscar texto, escanear sin límite ni marca de agua, exportar y compartir son gratis. Pro es una compra única dentro de la app en Google Play y añade escaneos con texto buscable (reconocimiento de texto), resaltados y firmas.
+
+### ¿Puede abrir PDF con contraseña?
+
+Sí, en Android 15 o posterior. En versiones anteriores la app avisa de que no puede abrirlos. No quita ni descifra contraseñas.
 
 ### ¿Qué versiones de Android admite?
 
-Android 8.0 y posteriores. Los PDF con contraseña se abren en Android 15 y posteriores. En versiones anteriores la app muestra un mensaje.
+Android 8.0 o posterior. Escanear y comprar Pro requieren los servicios de Google Play, mientras que leer PDF funciona sin ellos.
 
-### ¿Funciona sin los servicios de Google Play?
+### ¿El reconocimiento de texto funciona en mi idioma?
 
-Leer PDF funciona. Escanear y comprar Pro requieren los servicios de Google Play.
-
-### ¿Cambia mi PDF original?
-
-No. Los resaltados, las firmas y el reconocimiento de texto de un PDF importado se guardan como copia en tu biblioteca. En tus propios escaneos, el reconocimiento de texto reemplaza el escaneo, así que tienes un archivo por escaneo.
+Funciona con idiomas escritos con letras latinas, como español, inglés y alemán. El cirílico, el griego, el árabe, el chino, el japonés y el coreano no se admiten.

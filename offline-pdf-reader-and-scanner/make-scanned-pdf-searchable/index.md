@@ -99,4 +99,4 @@ No. Recognition runs on the phone, and the app has no internet permission.
 
 ## Try it
 
-Offline PDF reader and scanner is a private document scanner and PDF reader scanner app. Scan a page, wait for recognition to finish and search for a word on it.
+Offline PDF reader and scanner is a private document scanner and PDF reader scanner app. Scan to PDF, wait for recognition to finish and search for a word on the page. You can then sign PDF files from the same library.
