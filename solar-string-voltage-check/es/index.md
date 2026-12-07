@@ -4,7 +4,7 @@
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/solar-string-voltage-check/es/
-- Pronto en Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.solarstringvoltagecheck&hl=es
 - Privacidad: https://apps.schimpf.es/solar-string-voltage-check/privacy/
 - Tools
 - Contacto: apps@schimpf.es
