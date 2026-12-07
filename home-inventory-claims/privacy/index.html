@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy: Kept (Home Inventory Claims)</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1b1b1f; background: #fff; margin: 0; padding: 24px 16px 64px; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.7rem; margin-bottom: 0.2em; }
+  h2 { font-size: 1.2rem; margin-top: 2em; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+  th, td { border: 1px solid #c9c9d0; padding: 8px 10px; text-align: left; vertical-align: top; font-size: 0.95rem; }
+  th { background: #f1f1f5; }
+  .meta { color: #55555c; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #121214; color: #e6e6ea; }
+    th { background: #232328; }
+    th, td { border-color: #3a3a42; }
+    .meta { color: #a4a4ad; }
+  }
+</style>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://apps.schimpf.es/home-inventory-claims/privacy/"></head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta">App: Kept, a home inventory app (package es.schimpf.homeinventoryclaims)<br>
+Developer: Gerrit Schimpf<br>
+Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
+Effective: 2026-12-07</p>
+
+<h2>Summary</h2>
+<ul>
+  <li>The developer collects no data about you. The app has no account, no backend and no analytics.</li>
+  <li>Everything you enter stays on your phone, encrypted.</li>
+  <li>The app does not have the INTERNET permission. It cannot send data over the network itself.</li>
+  <li>Data leaves your phone only when you create an export and share it.</li>
+</ul>
+
+<h2>What the app stores on your phone</h2>
+<p>You enter this data. It is kept in the app's private storage and nowhere else:</p>
+<ul>
+  <li>Home name and rooms.</li>
+  <li>Items: name, quantity, purchase price, replacement value, purchase date, depreciation note, serial number, barcode and notes.</li>
+  <li>Photos of items, receipts and serial numbers, and room videos (up to 60 seconds, 720p).</li>
+  <li>Checklist progress.</li>
+  <li>Settings: app lock on or off, backup reminder on or off, whether Premium is owned (a cached copy of what Google Play reports), whether the reviewer code was applied, the last offer you were shown, dates used to decide when to ask for a Play review, and the date of your last export.</li>
+</ul>
+<p>The database is encrypted with SQLCipher. Photos and videos are encrypted with AES-256 (Tink streaming encryption). The keys are wrapped by keys in the Android Keystore, which uses hardware-backed storage when your device has it. A new video is first recorded to the app's cache folder and is encrypted and deleted within seconds. The cache is also cleared when the app starts.</p>
+<p>Android cloud backup and device-to-device transfer are turned off for this app, so this data is not copied to Google or to a new phone. You must export it yourself if you want a copy.</p>
+
+<h2>Permissions</h2>
+<table>
+  <tr><th>Permission</th><th>Why</th></tr>
+  <tr><td>Camera</td><td>Take item, receipt and serial number photos, scan barcodes and record room videos. Asked the first time you use one of these. Barcode scanning runs on your phone with a model bundled in the app. A scanned code only fills the barcode field. There is no product lookup.</td></tr>
+  <tr><td>Microphone</td><td>Record sound with room videos, and dictate into the name and notes fields on Android 12 and newer. Asked on first use.</td></tr>
+  <tr><td>Notifications</td><td>One local reminder a week after an export, to copy the export off your phone. Only if you turn the reminder on.</td></tr>
+  <tr><td>Biometric</td><td>Optional app lock with fingerprint, face or your screen lock. The app receives only a yes or no from Android. It never sees or stores your fingerprint or face data.</td></tr>
+  <tr><td>Google Play Billing</td><td>Lets the app ask Google Play whether you own Premium and start the purchase.</td></tr>
+</table>
+<p>The app does not request location, contacts, storage, phone or network permissions.</p>
+
+<h2>Network use</h2>
+<ul>
+  <li>The app has no INTERNET permission and makes no network connections of its own.</li>
+  <li>Google Play Billing and the Google Play in-app review prompt run through the Google Play Store app on your phone. Google handles the purchase, your payment details and your Google account. The developer receives none of that. Google's own privacy policy applies to it.</li>
+  <li>Dictation uses Android's speech recognizer. The app asks for the on-device recognizer. On some phones the system recognizer may use the network. That happens in Android, outside this app.</li>
+  <li>The "More apps" row in Settings opens https://apps.schimpf.es in your web browser. The link carries the tags utm_source, utm_medium and utm_campaign so the site can tell the visit came from this app. Only your browser connects to that site, and only after you tap the row.</li>
+</ul>
+
+<h2>Analytics, advertising and tracking</h2>
+<p>None. The app contains no analytics, crash reporting or advertising code. It does not use an advertising ID and does not track you. The developer receives no logs of your data.</p>
+
+<h2>Sharing</h2>
+<p>The developer shares nothing, because the developer has nothing. When you create a PDF report or an encrypted ZIP, the app saves the file in its cache and opens the Android share sheet. You choose where it goes. The file is deleted from the cache after sharing and at the next app start. A PDF report is not password protected. The ZIP is protected with the password you choose (at least 10 characters). A lost ZIP password cannot be recovered by anyone.</p>
+<p>The home screen widget shows your item count and total value. While the app lock is on, it hides the value. The app also hides its preview in the recent apps list on Android 13 and newer.</p>
+
+<h2>Retention and deletion</h2>
+<ul>
+  <li>Delete an item, a room or a video in the app and its data and files are deleted from the phone.</li>
+  <li>Uninstalling the app removes all data the app holds.</li>
+  <li>Exports you saved or sent elsewhere are copies outside the app. Delete those yourself.</li>
+  <li>The developer holds no copy, so there is nothing to request from the developer.</li>
+</ul>
+
+<h2>Children</h2>
+<p>The app is not aimed at children and the developer collects no data from anyone.</p>
+
+<h2>Not insurance or legal advice</h2>
+<p>The app is a record keeper. It does not file claims and does not contact insurers. Check with your insurer what proof it accepts.</p>
+
+<h2>Changes</h2>
+<p>If the app starts to handle data differently, this page will be updated and the effective date changed before the new version is released.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a>.</p>
+</main>
+</body>
+</html>
