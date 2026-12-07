@@ -46,6 +46,7 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [String Check: PV Calculator](https://apps.schimpf.es/solar-string-voltage-check/index.md): PV String Calculator: Voc Vmp MPPT check and NEC 690.7 string sizing
 - [Stutter Practice: DAF](https://apps.schimpf.es/android-stutter-practice-offline/index.md): Stutter practice DAF, DAF stuttering exercises and paced speech
 - [Sundowning Log: Dementia Care](https://apps.schimpf.es/sundowning-episode-log/index.md): Sundowning Log: agitation tracker for dementia caregivers, evening patterns
+- [Tarot Journal App: Spreads](https://apps.schimpf.es/tarot-spread-journal/index.md): Tarot journal app: save tarot spreads, with a tarot card meanings guide
 - [TDS Section Calculator](https://apps.schimpf.es/india-offline-tds-section-calc/index.md): TDS section calculator and TDS calculator app for non salary TDS payments
 - [Tekkno Rave DAW: Beat Maker](https://apps.schimpf.es/tekkno-rave-daw/index.md): Hard techno and hardcore groovebox with pads, a pitch grid and a song view.
 - [Time Blocking Planner](https://apps.schimpf.es/time-blocking/index.md): Time blocking planner, 24 hour planner and color coded planner for each day
@@ -252,6 +253,11 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Sundowning Peak Time Calculator for Evening Agitation](https://apps.schimpf.es/sundowning-episode-log/evening-agitation-peak-time-calculator/index.md): Sundowning Log: Dementia Care, Enter the start times from your sundowning log and see which three-hour block has the most episodes of evening agitation in dementia.
 - [Dementia Agitation Log for the Doctor Visit](https://apps.schimpf.es/sundowning-episode-log/sundowning-doctor-report/index.md): Sundowning Log: Dementia Care, What to bring to a doctor about sundowning and evening agitation: the table, the numbers to calculate and how to share a CSV or PDF report.
 - [Sundowning Log: What to Write Down Each Time](https://apps.schimpf.es/sundowning-episode-log/sundowning-log-what-to-record/index.md): Sundowning Log: Dementia Care, A sundowning log template for dementia caregivers. Seven things to record per episode, with a worked example and how to read the pattern.
+- [Celtic Cross Spread: 10 Positions Explained](https://apps.schimpf.es/tarot-spread-journal/celtic-cross-spread-positions/index.md): Tarot Journal App: Spreads, The 10 positions of the Celtic Cross tarot spread, what each one asks, and a worked example reading you can copy into your tarot journal.
+- [How Many Tarot Spreads Are Possible? Calculator](https://apps.schimpf.es/tarot-spread-journal/possible-tarot-spreads-calculator/index.md): Tarot Journal App: Spreads, Count the different tarot spreads a 78-card deck can make for a 1-card draw, a 3-card spread or a Celtic Cross, with and without reversed cards.
+- [Reversed Tarot Cards Calculator: How Many to Expect](https://apps.schimpf.es/tarot-spread-journal/reversed-tarot-card-chance-calculator/index.md): Tarot Journal App: Spreads, Find the chance of getting a set number of reversed cards in a tarot spread, from a 3-card draw to a Celtic Cross, and log them in a tarot journal.
+- [Tarot Card Probability Calculator for Any Spread](https://apps.schimpf.es/tarot-spread-journal/tarot-card-probability-calculator/index.md): Tarot Journal App: Spreads, Work out the chance that a card, a suit or the major arcana shows up in your tarot spread, from a 1-card draw to a Celtic Cross.
+- [What to Write in a Tarot Reading Journal](https://apps.schimpf.es/tarot-spread-journal/tarot-reading-journal-what-to-write/index.md): Tarot Journal App: Spreads, A simple format for a tarot reading log: what to note, how to track tarot readings over time, and a filled-in example for a three-card spread.
 - [TDS Without PAN: Higher Rate Calculator](https://apps.schimpf.es/india-offline-tds-section-calc/higher-tds-rate-without-pan-calculator/index.md): TDS Section Calculator, TDS without PAN higher rate: compare the TDS you deduct with and without a PAN for any non salary section and see the extra amount withheld.
 - [Section 393 TDS: Old and New Section Numbers](https://apps.schimpf.es/india-offline-tds-section-calc/section-393-tds-old-and-new-section-numbers/index.md): TDS Section Calculator, Income tax act 2025 section mapping for TDS. Find the section 393 serial for 194C, 194J, 194A and others, with rate and threshold.
 - [TDS Due Date Chart and Late Interest Calculator](https://apps.schimpf.es/india-offline-tds-section-calc/tds-due-dates-and-late-interest/index.md): TDS Section Calculator, TDS due date chart for non salary TDS: monthly deposit dates, 26Q return dates, late interest and late filing fee, with a worked example.
@@ -4640,6 +4646,115 @@ Yes. Export a CSV file for any date range, or buy the PDF doctor report with the
 ### Which Android versions does it run on?
 
 Android 8.0 (API 26) and newer, on phones and tablets.
+
+---
+
+# Tarot Journal App: Spreads
+
+> Tarot journal app: save tarot spreads, with a tarot card meanings guide
+
+- Android app, Gerrit Schimpf
+- Web: https://apps.schimpf.es/tarot-spread-journal/
+- Coming soon to Google Play
+- Privacy policy: https://apps.schimpf.es/tarot-spread-journal/privacy/
+- Lifestyle
+- Contact: apps@schimpf.es
+- DE: https://apps.schimpf.es/tarot-spread-journal/de/index.md
+- ES: https://apps.schimpf.es/tarot-spread-journal/es/index.md
+
+## About
+
+Tarot Spread Journal is a tarot journal app for keeping a tarot reading journal on your phone. Lay a spread, note the question, save the cards and read them again weeks later. There is no account and no sign-up.
+
+The app includes all 78 Rider-Waite-Smith cards with upright and reversed meanings, so it works as a tarot card meanings guide for beginners and as a private tarot diary for readers with more experience.
+
+## Features
+
+### Lay a spread
+
+- Choose One Card, Three Cards or the 10-card Celtic Cross spread.
+- Draw all cards at random or pick each card yourself for every position.
+- Turn reversed cards on or off, and flip any card with a tap.
+- Add your question and notes, then save the reading to your tarot journal.
+
+### Tarot card meanings
+
+- All 78 cards: 22 Major Arcana plus Wands, Cups, Swords and Pentacles.
+- Upright and reversed meanings for each card, condensed from A. E. Waite's Pictorial Key to the Tarot (1911).
+- Search by card name or filter by suit.
+- Tarot for beginners: read the meaning next to the card you drew.
+
+### Track tarot readings
+
+- Every reading in your journal shows its date, spread, question and cards.
+- Search past readings by question or note, edit them or delete them.
+- Use it as a tarot reading log to see which cards come back.
+- A home screen widget shows your latest reading or a card of the day.
+
+### Private tarot diary
+
+- Your journal is stored encrypted on the device.
+- Lock the app with fingerprint, face or your screen lock.
+- Back up to a password-protected file and restore it on a new phone.
+- The app has no internet permission and no tracking.
+
+### Pro features
+
+- Pro is a purchase through Google Play.
+- Five more spreads: Relationship, Horseshoe, Past Present Future, Yes or No and Year Ahead.
+- A tarot spread builder: create your own spread and place each position where you want it.
+- Export readings as PDF or Markdown.
+
+### Phones and tablets
+
+- Works in light and dark mode, following your system setting.
+- Available in English, Spanish and German. Pick the language in Settings.
+- Tablets show the journal list and the reading side by side.
+
+## Screenshots
+
+- [saved-celtic-cross](https://apps.schimpf.es/tarot-spread-journal/screen-1.png)
+- [journal-list](https://apps.schimpf.es/tarot-spread-journal/screen-2.png)
+- [card-detail](https://apps.schimpf.es/tarot-spread-journal/screen-3.png)
+- [spread-picker](https://apps.schimpf.es/tarot-spread-journal/screen-4.png)
+- [settings](https://apps.schimpf.es/tarot-spread-journal/screen-5.png)
+
+## Calculators
+
+- [How many different tarot spreads are possible?](https://apps.schimpf.es/tarot-spread-journal/possible-tarot-spreads-calculator/index.md): How Many Tarot Spreads Are Possible? Calculator
+- [How many reversed cards should I expect in a tarot spread?](https://apps.schimpf.es/tarot-spread-journal/reversed-tarot-card-chance-calculator/index.md): Reversed Tarot Cards Calculator: How Many to Expect
+- [How likely is a card to show up in my tarot spread?](https://apps.schimpf.es/tarot-spread-journal/tarot-card-probability-calculator/index.md): Tarot Card Probability Calculator for Any Spread
+
+## Guides
+
+- [Celtic Cross Spread: 10 Positions Explained](https://apps.schimpf.es/tarot-spread-journal/celtic-cross-spread-positions/index.md): The 10 positions of the Celtic Cross tarot spread, what each one asks, and a worked example reading you can copy into your tarot journal.
+- [What to Write in a Tarot Reading Journal](https://apps.schimpf.es/tarot-spread-journal/tarot-reading-journal-what-to-write/index.md): A simple format for a tarot reading log: what to note, how to track tarot readings over time, and a filled-in example for a three-card spread.
+
+## Questions and answers
+
+### What does the tarot journal app do?
+
+You lay a Celtic Cross, Three Cards or One Card spread, draw the cards at random or pick them yourself, and save the reading with your question and notes. It has upright and reversed meanings for all 78 Rider-Waite-Smith cards, condensed from A. E. Waite (1911).
+
+### Where is my private tarot diary stored?
+
+Only on your phone, encrypted. The app has no internet permission, no account and no tracking, so your readings never leave the device.
+
+### Can I lock the app and back up my readings?
+
+Yes, both are free. You can lock the app with fingerprint, face or your screen lock, and back up to a password-protected file that you restore on a new phone.
+
+### What is free and what needs Pro?
+
+All 78 cards, the journal, three spreads (One Card, Three Cards, Celtic Cross), app lock and backup are free. Pro is a one-time purchase through Google Play for five more spreads, the tarot spread builder and PDF or Markdown export.
+
+### Does the app tell my fortune or predict anything?
+
+No. It lays the spread, shows the card meanings and stores your notes. The reading is yours.
+
+### Which Android versions and devices work?
+
+Android 8.0 or newer, on phones and tablets. It follows your light or dark setting and comes in English, Spanish and German.
 
 ---
 
