@@ -4,7 +4,7 @@
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/imposter-syndrome-brag-file/es/
-- Pronto en Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.impostersyndromebragfile&hl=es
 - Privacidad: https://apps.schimpf.es/imposter-syndrome-brag-file/privacy/
 - Productivity
 - Contacto: apps@schimpf.es
