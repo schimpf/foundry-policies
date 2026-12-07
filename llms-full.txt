@@ -15,6 +15,7 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Dyslexia Reader: Reading Ruler](https://apps.schimpf.es/dyslexia-reader-android/index.md): Dyslexia reader with dyslexia friendly font and reading ruler for your own books
 - [Field Forms: Job Sheet App](https://apps.schimpf.es/offline-trades-field-forms/index.md): Job sheet app: inspection checklist, photos, signatures and quote to invoice
 - [Fire Extinguisher Inspection](https://apps.schimpf.es/offline-fire-extinguisher-tagging/index.md): Fire extinguisher inspection: NFPA 10 checklist, extinguisher QR tag scanner
+- [Frost Dates: Planting Calendar](https://apps.schimpf.es/frost-date-garden-calendar/index.md): Frost date calendar with a seed starting schedule and vegetable planting dates
 - [GLP Mate: GLP-1 Diary](https://apps.schimpf.es/glp1/index.md): GLP-1 diary with injection site rotation and a food noise tracker.
 - [Hive Log: Hive Inspection Log](https://apps.schimpf.es/beekeeping-hive-log/index.md): Hive inspection log, varroa tracker and beekeeping logbook for every hive
 - [Horse Care Log: Health Record](https://apps.schimpf.es/horse-care-log/index.md): Horse care log: farrier reminder and horse vaccine tracker for all horses
@@ -96,6 +97,12 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Monthly Fire Extinguisher Inspection Due Date](https://apps.schimpf.es/offline-fire-extinguisher-tagging/monthly-fire-extinguisher-inspection-due-date/index.md): Fire Extinguisher Inspection, Check whether your monthly fire extinguisher inspection is overdue. NFPA 10 sets intervals of at most 31 days, so the calculator adds 31 days.
 - [NFPA 10 Checklist: Monthly and Annual Inspection](https://apps.schimpf.es/offline-fire-extinguisher-tagging/nfpa-10-monthly-annual-inspection-checklist/index.md): Fire Extinguisher Inspection, NFPA 10 checklist for monthly and annual fire extinguisher inspection: 8 monthly and 16 annual items, CO2 changes and what to record on a fail.
 - [6-Year Fire Extinguisher Maintenance Calculator](https://apps.schimpf.es/offline-fire-extinguisher-tagging/six-year-fire-extinguisher-maintenance-calculator/index.md): Fire Extinguisher Inspection, Find out if a fire extinguisher needs 6-year maintenance under NFPA 10 and when it is due, from the type and the manufacture date or last service.
+- [Fall Planting Date Calculator from First Frost Date](https://apps.schimpf.es/frost-date-garden-calendar/fall-planting-date-calculator/index.md): Frost Dates: Planting Calendar, Enter your first frost date and get fall planting dates for spinach, lettuce, kale, garlic and more, with the first harvest dates.
+- [Frost Date Calendar: Last and First Frost Dates](https://apps.schimpf.es/frost-date-garden-calendar/frost-date-calendar/index.md): Frost Dates: Planting Calendar, How a frost date calendar works: last frost date, first frost date and the frost risk buffer for tender crops, with a worked example.
+- [Seed Starting Date Calculator by Last Frost Date](https://apps.schimpf.es/frost-date-garden-calendar/seed-starting-date-calculator/index.md): Frost Dates: Planting Calendar, Enter your last frost date and a crop. Get the dates to start seeds indoors and to transplant, from a seed starting schedule of weeks before frost.
+- [Seed Starting Schedule: Weeks Before Last Frost](https://apps.schimpf.es/frost-date-garden-calendar/seed-starting-schedule/index.md): Frost Dates: Planting Calendar, A seed starting schedule by crop: how many weeks before your last frost date to sow tomato, pepper, onion and basil, with dates.
+- [Succession Planting Calculator: How Many Sowings Fit?](https://apps.schimpf.es/frost-date-garden-calendar/succession-planting-calculator/index.md): Frost Dates: Planting Calendar, Plan succession planting for lettuce, radish, carrot and more. Enter an interval and a count, and see which sowings land inside the sowing windows.
+- [When to Sow Seeds Outside: Planting Calendar Dates](https://apps.schimpf.es/frost-date-garden-calendar/when-to-sow-seeds/index.md): Frost Dates: Planting Calendar, When to sow seeds outdoors by frost date: weeks for pea, carrot, bean and corn, fall sowing, and a succession planting example.
 - [BMI Calculator and Chart in kg/cm and lb/in](https://apps.schimpf.es/glp1/bmi-calculator-kg-cm-lb-in/index.md): GLP Mate: GLP-1 Diary, Calculate BMI in kg and cm or lb and inches, with the WHO chart and a worked example. Then log weight in a GLP-1 diary. For adults only.
 - [Semaglutide Tirzepatide Half-Life Chart and Tracker](https://apps.schimpf.es/glp1/semaglutide-tirzepatide-half-life-chart/index.md): GLP Mate: GLP-1 Diary, Half-life of semaglutide, tirzepatide and liraglutide with a decay table, formula and worked example. Use it in a GLP-1 diary or shot tracker.
 - [Bee Syrup Ratio 1:1 and 2:1 Chart and Converter](https://apps.schimpf.es/beekeeping-hive-log/bee-syrup-ratio-1-1-and-2-1/index.md): Hive Log: Hive Inspection Log, Sugar and water amounts for 1:1 and 2:1 bee syrup, with a chart, worked examples and metric to imperial conversions.
@@ -1178,6 +1185,123 @@ The free version holds 1 client and 25 extinguishers and puts a watermark on rep
 ### Which Android versions does it run on?
 
 Android 8.0 (API 26) or newer, on phones and tablets. It follows the system light or dark theme.
+
+---
+
+# Frost Dates: Planting Calendar
+
+> Frost date calendar with a seed starting schedule and vegetable planting dates
+
+- Android app, Gerrit Schimpf
+- Web: https://apps.schimpf.es/frost-date-garden-calendar/
+- Coming soon to Google Play
+- Privacy policy: https://apps.schimpf.es/frost-date-garden-calendar/privacy/
+- House &Amp; Home
+- Contact: apps@schimpf.es
+- DE: https://apps.schimpf.es/frost-date-garden-calendar/de/index.md
+- ES: https://apps.schimpf.es/frost-date-garden-calendar/es/index.md
+
+## About
+
+Frost Dates is a frost date calendar for vegetable and herb gardeners. Pick your town and the app shows your last frost date and your first frost date. It then turns them into a planting calendar for each crop.
+
+The app works in both hemispheres and in climates without frost. It needs no account and has no internet permission.
+
+## Features
+
+### Frost date calendar for your town
+
+- Search more than 300 towns and cities, or type your own frost dates
+- See how many days are left until your last spring frost and first fall frost
+- In the southern hemisphere the seasons flip for you
+- In a climate without frost you enter your growing season instead
+
+### Seed starting schedule
+
+- Every crop has dates to sow indoors, sow outside, transplant and harvest
+- The seed starting schedule counts from your last frost date
+- A frost risk buffer (10 days by default) moves tender crops later
+- Tomato, bell pepper, lettuce, pea and about 75 more crops
+
+### Planting calendar for 80 crops
+
+- The month view shows what to sow or plant on each day
+- The by-crop view draws every window as a bar and marks today
+- "Can sow now" lists what you can sow today, with no chart to read
+- Spacing and seed depth in metric or imperial units
+
+### Reminders and home screen widget
+
+- Turn on a reminder for any crop and get a notification the day its sowing window opens
+- Get a weekly digest on the day and time you choose
+- The widget shows your next 4 tasks on the home screen
+- Reminders run on your phone and need no connection
+
+### Sowing journal
+
+- Log the crop, date and note for every sowing
+- The basic version holds up to 20 entries
+- Edit or delete an entry at any time
+
+### Pro for succession planting
+
+- Pro is a purchase in Google Play
+- Plan succession planting with your own interval and number of sowings
+- Keep more than 20 journal entries
+- Add more than one garden, for example home and allotment
+
+### Your data stays on your phone
+
+- Gardens and journal never leave the device, because the app has no internet permission
+- No account and no analytics
+- Frost dates are medians for each place (half of all years frost earlier, half later), so check your local weather too
+
+## Screenshots
+
+- [today](https://apps.schimpf.es/frost-date-garden-calendar/screen-1.png)
+- [calendar-month](https://apps.schimpf.es/frost-date-garden-calendar/screen-2.png)
+- [calendar-by-crop](https://apps.schimpf.es/frost-date-garden-calendar/screen-3.png)
+- [crops-sow-now](https://apps.schimpf.es/frost-date-garden-calendar/screen-4.png)
+- [crop-detail](https://apps.schimpf.es/frost-date-garden-calendar/screen-5.png)
+- [journal](https://apps.schimpf.es/frost-date-garden-calendar/screen-6.png)
+
+## Calculators
+
+- [When do I plant fall crops before the first frost?](https://apps.schimpf.es/frost-date-garden-calendar/fall-planting-date-calculator/index.md): Fall Planting Date Calculator from First Frost Date
+- [When should I start seeds indoors?](https://apps.schimpf.es/frost-date-garden-calendar/seed-starting-date-calculator/index.md): Seed Starting Date Calculator by Last Frost Date
+- [How many succession sowings fit in my season?](https://apps.schimpf.es/frost-date-garden-calendar/succession-planting-calculator/index.md): Succession Planting Calculator: How Many Sowings Fit?
+
+## Guides
+
+- [Frost Date Calendar: Last and First Frost Dates](https://apps.schimpf.es/frost-date-garden-calendar/frost-date-calendar/index.md): How a frost date calendar works: last frost date, first frost date and the frost risk buffer for tender crops, with a worked example.
+- [Seed Starting Schedule: Weeks Before Last Frost](https://apps.schimpf.es/frost-date-garden-calendar/seed-starting-schedule/index.md): A seed starting schedule by crop: how many weeks before your last frost date to sow tomato, pepper, onion and basil, with dates.
+- [When to Sow Seeds Outside: Planting Calendar Dates](https://apps.schimpf.es/frost-date-garden-calendar/when-to-sow-seeds/index.md): When to sow seeds outdoors by frost date: weeks for pea, carrot, bean and corn, fall sowing, and a succession planting example.
+
+## Questions and answers
+
+### What does the app do?
+
+You pick your town from more than 300 places or type your own last and first frost dates. The app turns them into a frost date calendar with sow indoors, sow outside, transplant and harvest dates for 80 vegetables and herbs, plus reminders, a weekly digest, a home screen widget and a sowing journal.
+
+### What does it not do?
+
+It shows no weather forecast and gives no pest, disease or soil advice. It has no bed layout designer, no account and no cloud sync. The frost dates are 50% averages, so half of all years bring frost later in spring or earlier in fall.
+
+### Does it work without internet, and where does my data stay?
+
+The app has no internet permission, so it works offline and sends nothing anywhere. Your gardens and journal stay on your phone. There is no account and no analytics.
+
+### What is free and what needs a purchase?
+
+The calendar, all 80 crops, reminders, the widget, 1 garden and 20 journal entries are free. Pro is a one-time purchase in Google Play that adds succession planting, more than 20 journal entries and more than one garden. There is no subscription.
+
+### Does it work in the southern hemisphere or where there is no frost?
+
+Yes. In the southern hemisphere the seasons flip for you. In a climate without frost you enter a growing season instead of frost dates, and the frost risk buffer is 0.
+
+### Which Android versions does it support?
+
+Android 8.0 and newer, on phones and tablets. The app is available in English, German and Spanish and shows spacing and depth in metric or imperial units.
 
 ---
 
