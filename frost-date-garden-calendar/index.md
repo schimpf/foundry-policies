@@ -4,7 +4,7 @@
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/frost-date-garden-calendar/
-- Coming soon to Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.frostdategardencalendar&hl=en
 - Privacy policy: https://apps.schimpf.es/frost-date-garden-calendar/privacy/
 - House &Amp; Home
 - Contact: apps@schimpf.es
