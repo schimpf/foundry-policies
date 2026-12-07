@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Pantry: NFC Inventory Tracker</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  p.meta { color: GrayText; margin-top: 0; }
+  ul { padding-left: 1.25rem; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: 0.4rem 0.5rem; border-bottom: 1px solid GrayText; vertical-align: top; }
+</style>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://apps.schimpf.es/nfc-pantry-restock-tags/privacy/"></head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta">Pantry: NFC Inventory Tracker (package es.schimpf.nfcpantryrestocktags)<br>
+Developer: Gerrit Schimpf<br>
+Effective: 2026-12-07</p>
+
+<h2>Short version</h2>
+<ul>
+  <li>The app has no account, no backend and no internet access.</li>
+  <li>Your items, counts and history stay on your phone.</li>
+  <li>The app has no ads, no analytics and no crash reporting.</li>
+  <li>I do not collect, receive or sell any of your data.</li>
+</ul>
+
+<h2>What the app stores on your phone</h2>
+<ul>
+  <li>Your items: name, optional unit, quantity and low-stock level.</li>
+  <li>A history of every change: amount, time and type (restock, use, hand edit, undo).</li>
+  <li>Settings: default tap action, amount per tap, notification and widget options, and whether you finished the intro.</li>
+  <li>Whether Pro is unlocked, and how many restocks you logged and on which days (used only to decide when to ask for a Play Store rating).</li>
+</ul>
+<p>This data sits in the app's private storage. Other apps cannot read it. The app turns off Android's cloud backup and device-transfer copy for this data, so it does not go to Google Drive or to a new phone on its own.</p>
+
+<h2>What goes on an NFC sticker</h2>
+<p>A sticker holds one random code (a UUID) and nothing else. It holds no item name and no quantity. Anyone who scans it sees only that code. The app matches the code to an item on your phone.</p>
+
+<h2>Permissions</h2>
+<table>
+  <tr><th>Permission</th><th>Why</th></tr>
+  <tr><td>NFC</td><td>To read and write your stickers. NFC is optional: the app also works without it, and you can change counts by hand.</td></tr>
+  <tr><td>Notifications (Android 13 and later)</td><td>To tell you when an item reaches its low-stock level. You can turn this off in the app or in Android settings.</td></tr>
+  <tr><td>Google Play Billing</td><td>To buy and check the Pro unlock through Google Play.</td></tr>
+</table>
+<p>The app does not request the INTERNET permission, so it cannot send data over the network itself. It does not request location, contacts, camera, microphone or storage permissions.</p>
+
+<h2>Notifications and the widget</h2>
+<ul>
+  <li>A low-stock notification shows the item name and the amount left. If your lock screen hides private content, it shows only "An item is running low" until you unlock.</li>
+  <li>The home-screen widget lists low items. It shows item names by default. Turn off "Show item names on widget" in Settings to keep names off your home screen.</li>
+</ul>
+
+<h2>Files you create</h2>
+<p>With Pro you can export a CSV file of your items and save an encrypted backup file. You pick the place with Android's file picker. The backup is encrypted with AES-256-GCM, using a key made from a password you choose. I cannot open it and cannot recover a lost password. After you save a file, it is yours: the app does not track where it goes. Restoring a backup replaces the items and history on the phone.</p>
+
+<h2>Google Play</h2>
+<p>Purchases and the rating prompt run through the Google Play Store app on your phone. The app has no internet access of its own and talks to the Play Store app only on the device. Google handles your payment details and purchase records under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. I do not see your name, card or email. The app only learns whether Pro is owned. The app does not collect your rating or review.</p>
+
+<h2>Links</h2>
+<p>The "More apps" row in Settings opens <a href="https://apps.schimpf.es/">apps.schimpf.es</a> in your browser, only when you tap it. Your browser then connects to that site, not the app.</p>
+
+<h2>Sharing</h2>
+<p>The app shares nothing with me or any third party. It has no ad, analytics or tracking software. The restock list has a Share button that sends the list as text to the app you choose. That happens only when you tap it, and you decide where it goes.</p>
+
+<h2>Children</h2>
+<p>The app is not aimed at children and collects no personal data from anyone.</p>
+
+<h2>Keeping and deleting your data</h2>
+<ul>
+  <li>Delete an item in the app to remove it and its history.</li>
+  <li>Clear the app's storage in Android settings, or uninstall the app, to remove everything the app stores on the phone.</li>
+  <li>Backup and CSV files you saved stay where you put them. Delete them yourself.</li>
+  <li>I hold no copy of your data, so there is nothing for me to delete.</li>
+</ul>
+
+<h2>Changes</h2>
+<p>If the app starts to handle data differently, I will update this page and its effective date before the change reaches users.</p>
+
+<h2>Contact</h2>
+<p>Gerrit Schimpf, <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>
+</main>
+</body>
+</html>
