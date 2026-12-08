@@ -4,7 +4,7 @@
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/divorce-paperwork-checklist/
-- Coming soon to Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.divorcepaperworkchecklist&hl=en
 - Privacy policy: https://apps.schimpf.es/divorce-paperwork-checklist/privacy/
 - Productivity
 - Contact: apps@schimpf.es
