@@ -4,7 +4,7 @@
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/tarot-spread-journal/es/
-- Pronto en Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.tarotspreadjournal&hl=es
 - Privacidad: https://apps.schimpf.es/tarot-spread-journal/privacy/
 - Lifestyle
 - Contacto: apps@schimpf.es
