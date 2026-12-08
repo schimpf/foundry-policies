@@ -4,7 +4,7 @@
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/chronic-illness-appeal-tracker/
-- Coming soon to Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.chronicillnessappealtracker&hl=en
 - Privacy policy: https://apps.schimpf.es/chronic-illness-appeal-tracker/privacy/
 - Medical
 - Contact: apps@schimpf.es
