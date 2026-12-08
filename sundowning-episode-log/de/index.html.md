@@ -4,7 +4,7 @@
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/sundowning-episode-log/de/
-- Bald bei Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.sundowningepisodelog&hl=de
 - Datenschutz: https://apps.schimpf.es/sundowning-episode-log/privacy/
 - Health And Fitness
 - Kontakt: apps@schimpf.es
