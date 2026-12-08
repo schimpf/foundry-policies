@@ -4,7 +4,7 @@
 
 - app para Android, Gerrit Schimpf
 - Web: https://apps.schimpf.es/memory-palace-builder/es/
-- Pronto en Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.memorypalacebuilder&hl=es
 - Privacidad: https://apps.schimpf.es/memory-palace-builder/privacy/
 - Education
 - Contacto: apps@schimpf.es
