@@ -4,7 +4,7 @@
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/nfc-pantry-restock-tags/de/
-- Bald bei Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.nfcpantryrestocktags&hl=de
 - Datenschutz: https://apps.schimpf.es/nfc-pantry-restock-tags/privacy/
 - Productivity
 - Kontakt: apps@schimpf.es
