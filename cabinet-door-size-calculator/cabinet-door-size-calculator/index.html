@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cabinet Door Size Calculator: Overlay and Reveal</title><meta name="description" content="Work out cabinet door size from the opening, overlay and reveal. Formula, worked example in inches, and a calculator for cabinet door cut sizes."><meta name="theme-color" content="#0f766e"><meta name="author" content="Gerrit Schimpf"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://apps.schimpf.es/cabinet-door-size-calculator/cabinet-door-size-calculator/"><link rel="alternate" hreflang="en" href="https://apps.schimpf.es/cabinet-door-size-calculator/cabinet-door-size-calculator/"><link rel="alternate" hreflang="de-DE" href="https://apps.schimpf.es/cabinet-door-size-calculator/de/cabinet-door-size-calculator/"><link rel="alternate" hreflang="es-ES" href="https://apps.schimpf.es/cabinet-door-size-calculator/es/cabinet-door-size-calculator/"><link rel="alternate" hreflang="x-default" href="https://apps.schimpf.es/cabinet-door-size-calculator/cabinet-door-size-calculator/"><link rel="alternate" type="text/markdown" href="index.md"><meta property="og:type" content="website"><meta property="og:site_name" content="Apps by Gerrit Schimpf"><meta property="og:locale" content="en_US"><meta property="og:title" content="Cabinet Door Size Calculator: Overlay and Reveal"><meta property="og:description" content="Work out cabinet door size from the opening, overlay and reveal. Formula, worked example in inches, and a calculator for cabinet door cut sizes."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Cabinet Door Size Calculator: Overlay and Reveal"><meta name="twitter:description" content="Work out cabinet door size from the opening, overlay and reveal. Formula, worked example in inches, and a calculator for cabinet door cut sizes."><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:url" content="https://apps.schimpf.es/cabinet-door-size-calculator/cabinet-door-size-calculator/"><meta property="og:image" content="https://apps.schimpf.es/cabinet-door-size-calculator/feature.png"><meta name="twitter:image" content="https://apps.schimpf.es/cabinet-door-size-calculator/feature.png"><meta property="og:image:width" content="1024"><meta property="og:image:height" content="500"><meta property="og:image:alt" content="Cabinet Door Calculator"><link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../icon.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cabinet Door Size Calculator: Overlay and Reveal", "description": "Work out cabinet door size from the opening, overlay and reveal. Formula, worked example in inches, and a calculator for cabinet door cut sizes.", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "inLanguage": "en", "author": {"@type": "Person", "name": "Gerrit Schimpf"}, "publisher": {"@type": "Person", "name": "Gerrit Schimpf"}, "about": {"@type": "MobileApplication", "name": "Cabinet Door Calculator", "operatingSystem": "Android", "url": "https://apps.schimpf.es/cabinet-door-size-calculator/"}, "url": "https://apps.schimpf.es/cabinet-door-size-calculator/cabinet-door-size-calculator/", "mainEntityOfPage": "https://apps.schimpf.es/cabinet-door-size-calculator/cabinet-door-size-calculator/", "image": "https://apps.schimpf.es/cabinet-door-size-calculator/feature.png"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "All apps", "item": "https://apps.schimpf.es/"}, {"@type": "ListItem", "position": 2, "name": "Cabinet Door Calculator", "item": "https://apps.schimpf.es/cabinet-door-size-calculator/"}, {"@type": "ListItem", "position": 3, "name": "Cabinet Door Size Calculator: Overlay and Reveal", "item": "https://apps.schimpf.es/cabinet-door-size-calculator/cabinet-door-size-calculator/"}]}</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4b109ced8c534fad864090261d3eb430"}'></script><style>
+:root{--bg:#0b0d0c;--bg2:#111413;--card:#161a19;--fg:#f2f4f3;--muted:#a1a8a4;--line:#252b29;--accent:#0f766e;--on:#fff;
+--hi:color-mix(in srgb,var(--accent) 55%,#fff);--soft:color-mix(in srgb,var(--accent) 18%,transparent);
+--frame:#050606;--edge:#2c3230;--shadow:0 40px 80px -30px rgba(0,0,0,.75);--navbg:rgba(11,13,12,.8)}
+@media (prefers-color-scheme:light){:root{--bg:#f7f7f5;--bg2:#eeefec;--card:#fff;--fg:#151816;--muted:#5a615d;--line:#e2e5e1;
+--hi:color-mix(in srgb,var(--accent) 80%,#000);--soft:color-mix(in srgb,var(--accent) 12%,transparent);
+--frame:#101312;--edge:#1f2422;--shadow:0 30px 60px -30px rgba(20,30,25,.45);--navbg:rgba(247,247,245,.85)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--hi)}img{max-width:100%;height:auto}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,5vw,3.6rem);overflow-wrap:break-word;font-weight:800}h2{font-size:clamp(1.7rem,3.5vw,2.6rem);font-weight:750}
+h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}@media (max-width:640px){.wrap{padding:0 16px}}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 12px;z-index:9}.skip:focus{left:8px}
+.nav{position:sticky;top:0;z-index:5;background:var(--navbg);
+backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-weight:700;min-width:0}
+.brand img{border-radius:9px;flex:none}.brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.links{display:flex;gap:22px;margin-left:auto}.links a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.links a:hover{color:var(--fg)}@media (max-width:760px){.links{display:none}.nav .btn{margin-left:auto}}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--on);padding:12px 22px;
+border-radius:999px;text-decoration:none;font-weight:650;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px -10px var(--accent)}.nav .btn{padding:8px 16px;font-size:.9rem}
+.chip{display:inline-block;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--soft);
+color:var(--hi);font-weight:600;font-size:.95rem}
+.band{padding:96px 0;position:relative}.band.alt{background:var(--bg2)}@media (max-width:640px){.band{padding:64px 0}}
+.eyebrow{display:block;color:var(--hi);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.lead{color:var(--muted);font-size:clamp(1.05rem,1.8vw,1.3rem);max-width:640px}
+.hero{overflow:hidden;padding:72px 0 40px;background:
+radial-gradient(55% 60% at 78% 30%,color-mix(in srgb,var(--accent) 38%,transparent),transparent 70%),
+radial-gradient(40% 50% at 5% 100%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero .icon{border-radius:24px;box-shadow:0 20px 40px -18px var(--accent);margin-bottom:24px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
+.hero .actions .badge img{display:block;height:60px;width:auto}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);text-align:center}.hero .lead{margin:0 auto}
+.hero .actions{justify-content:center}.hero .icon{margin:0 auto 20px}}
+.stack{display:flex;justify-content:center;align-items:flex-end;padding:20px 0 40px}
+.stack .phone{width:250px}.stack .phone:nth-child(2){width:280px;z-index:2}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(40px,30px)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-40px,30px)}
+@media (max-width:640px){.stack .phone{width:32vw;padding:6px;border-radius:26px}.stack .phone img{border-radius:21px}
+.stack .phone:nth-child(2){width:46vw}.stack .phone::before{top:12px;width:7px;height:7px;margin-left:-3.5px}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(9vw,4vw)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-9vw,4vw)}}
+.phone{position:relative;flex:none;margin:0;padding:9px;background:var(--frame);border-radius:42px;
+box-shadow:0 0 0 1.5px var(--edge),inset 0 0 0 1px #000,var(--shadow)}
+.phone::before{content:"";position:absolute;top:20px;left:50%;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;
+background:#000;box-shadow:0 0 0 2px #111;z-index:1}
+.phone picture,.tablet picture{display:block}.phone img{display:block;width:100%;height:auto;border-radius:33px;background:#000}
+.tablet{max-width:860px;margin:0 auto;padding:14px;background:var(--frame);border-radius:30px;
+box-shadow:0 0 0 1.5px var(--edge),var(--shadow)}.tablet img{display:block;width:100%;border-radius:18px}
+.tablets{display:grid;gap:32px}
+.gallery{display:flex;gap:32px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px max(24px,calc(50vw - 576px)) 40px;
+scrollbar-width:thin}.gallery figure{margin:0;flex:none;width:240px;scroll-snap-align:center;text-align:center}
+.gallery figcaption{margin-top:18px;color:var(--muted);font-size:.95rem;font-weight:500}
+@media (max-width:640px){.gallery{gap:20px;padding:16px 16px 32px}.gallery figure{width:200px}}
+.head{max-width:720px;margin-bottom:48px}.center{text-align:center;margin-left:auto;margin-right:auto}
+.about p{max-width:720px;color:var(--muted);font-size:1.1rem}
+.features{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;transition:transform .25s,border-color .25s}
+.fcard:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.num{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--soft);color:var(--hi);
+font-weight:800;margin-bottom:18px}.fcard p{color:var(--muted);margin:0 0 12px}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:9px}.checks li{position:relative;padding-left:28px;color:var(--muted);font-size:.97rem}
+.checks li::before{content:"";position:absolute;left:0;top:.42em;width:16px;height:16px;border-radius:50%;background:var(--soft);
+box-shadow:inset 0 0 0 1.5px var(--hi)}
+.checks li::after{content:"";position:absolute;left:5.5px;top:calc(.42em + 4px);width:4px;height:7px;border:solid var(--hi);
+border-width:0 2px 2px 0;transform:rotate(45deg)}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.cards li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;transition:transform .2s,border-color .2s}
+.cards li:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.cards a{color:var(--fg);font-weight:700;text-decoration:none;font-size:1.08rem}.cards a::after{content:"";position:absolute;inset:0}
+.cards small{display:block;color:var(--muted);margin-top:6px;font-size:.93rem}
+.apps li{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 16%,var(--card)),var(--card) 60%)}
+.apps img{border-radius:14px;flex:none}.apps small{margin-top:2px}
+.cta-band{border-radius:32px;padding:64px 32px;text-align:center;border:1px solid var(--line);background:
+radial-gradient(70% 90% at 50% 0%,color-mix(in srgb,var(--accent) 35%,transparent),transparent 70%),var(--card)}
+.cta-band img.icon{border-radius:22px;margin-bottom:20px}.cta-band .lead{margin:0 auto 28px}.cta-band .badge img{height:60px;width:auto}
+.foot{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.92rem}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between}.foot nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+.foot a{color:var(--muted)}.foot a:hover{color:var(--fg)}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 20px;font-size:.92rem;color:var(--muted)}
+.crumbs li+li::before{content:"›";margin-right:6px}.crumbs a{color:var(--muted)}
+.ghero{padding:64px 0 32px;background:radial-gradient(60% 80% at 85% 0%,color-mix(in srgb,var(--accent) 30%,transparent),transparent 70%)}
+.ghero h1{font-size:clamp(2rem,4.5vw,3.2rem);max-width:860px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start;padding-bottom:96px}
+@media (max-width:900px){.layout{grid-template-columns:1fr}}
+.guide{max-width:740px;font-size:1.06rem}.guide h2{font-size:1.7rem;margin-top:1.8em}.guide h3{margin-top:1.5em}
+.guide li{margin:.35em 0}.guide code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.9em}
+.table{overflow-x:auto;margin:20px 0;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;font-size:.96rem}th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--card);font-weight:700}tr:last-child td{border-bottom:0}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin:28px 0;box-shadow:var(--shadow)}
+.calc input,.calc select,.calc button{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.calc .ch{font-weight:700;font-size:1.1rem;margin:0 0 12px}.calc button{background:var(--accent);color:var(--on);border:0;font-weight:650;cursor:pointer}
+.tool-cta{display:flex;gap:16px;align-items:center;background:color-mix(in srgb,var(--accent) 10%,var(--card));border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));border-radius:20px;padding:18px 22px;margin:-12px 0 32px}
+.tool-cta img{border-radius:12px;flex:none}.tool-cta p{color:var(--muted);font-size:.95rem;margin:4px 0 8px}.tool-cta .badge img{height:48px;width:auto;display:block}
+.cta{position:sticky;top:88px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;text-align:center}
+.cta .phone{width:170px;margin:0 auto 20px}.cta img.icon{border-radius:14px}.cta p{color:var(--muted);font-size:.95rem;margin:6px 0 16px}
+.cta .badge img{height:52px;width:auto;margin:12px auto 0;display:block}
+.faq{max-width:820px;display:grid;gap:12px}.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.faq summary{cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--hi);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}.faq details p{color:var(--muted);margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+:root{--accent:#0f766e;--on:#ffffff;--hi:#7bb4af;--soft:rgba(15,118,110,.18)}@media (prefers-color-scheme:light){:root{--hi:#0c5e58;--soft:rgba(15,118,110,.12)}}</style></head><body><a class="skip" href="#main">Skip to content</a><header class="nav"><div class="wrap"><a class="brand" href="../"><img src="../icon.png" alt="" width="32" height="32"><span>Cabinet Door Calculator</span></a><a class="btn" href="../">More about the app</a></div></header><main id="main"><section class="ghero"><div class="wrap"><ol class="crumbs"><li><a href="../../">All apps</a></li><li><a href="../">Cabinet Door Calculator</a></li><li>Cabinet Door Size Calculator: Overlay and Reveal</li></ol><h1>Cabinet Door Size Calculator: Overlay and Reveal</h1><p class="lead">Work out cabinet door size from the opening, overlay and reveal. Formula, worked example in inches, and a calculator for cabinet door cut sizes.</p></div></section><div class="wrap layout"><article class="guide"><h2>Cabinet door size formula</h2>
+<p>A cabinet door size is the opening plus the overlay on each side, minus the reveal on each side. The same rule works for width and height:</p>
+<p><strong>door size = opening + overlay (side A) + overlay (side B) - reveal (side A) - reveal (side B)</strong></p>
+<ul><li>Opening is the clear space the door covers, measured on the cabinet.</li><li>Overlay is how far the door lies over the cabinet frame or box edge.</li><li>Reveal is the small gap left between the door edge and the next part, so the door can swing and the edges do not rub.</li></ul>
+<p>For an inset door, the door sits inside the opening and has no overlay. The size is the opening minus the reveal on each side.</p>
+<h2>Cabinet door calculator</h2>
+<p>Enter the opening and pick the overlay. The result is rounded to 1/32 inch or 0.5 mm.</p>
+<div class="calc"><form id="cdc" onsubmit="return false">
+  <p>
+    <label>Unit
+      <select id="cdc-unit">
+        <option value="in">Inches</option>
+        <option value="mm">Millimeters</option>
+      </select>
+    </label>
+  </p>
+  <p><label>Opening width <input id="cdc-w" type="text" value="15 1/2" inputmode="text"></label></p>
+  <p><label>Opening height <input id="cdc-h" type="text" value="28 3/4" inputmode="text"></label></p>
+  <p>
+    <label>Overlay
+      <select id="cdc-ov">
+        <option value="full">Full</option>
+        <option value="half">Half</option>
+        <option value="inset">Inset</option>
+        <option value="custom">Custom lip</option>
+      </select>
+    </label>
+  </p>
+  <p><label>Custom lip per side <input id="cdc-lip" type="text" value="1/4"></label></p>
+  <p><label>Reveal on all sides <input id="cdc-rev" type="text" value="1/16"></label></p>
+  <p><button id="cdc-go" type="button">Calculate door size</button></p>
+  <p id="cdc-out" aria-live="polite"></p>
+  <script>
+  (function () {
+    var $ = function (id) { return document.getElementById(id); };
+    function parse(t, unit) {
+      t = String(t).trim().replace(/"$/, "").replace(/mm$/, "").trim().replace(/(\d)-(\d)/g, "$1 $2").replace(/\s+/g, " ");
+      if (!t) return null;
+      var m;
+      if (unit === "in") {
+        if ((m = /^(\d+)\s+(\d+)\/(\d+)$/.exec(t))) return +m[3] ? +m[1] + m[2] / m[3] : null;
+        if ((m = /^(\d+)\/(\d+)$/.exec(t))) return +m[2] ? m[1] / m[2] : null;
+      }
+      if (!/^\d*[.,]?\d*$/.test(t) || t === "." || t === ",") return null;
+      return parseFloat(t.replace(",", "."));
+    }
+    function fmt(v, unit) {
+      if (unit === "mm") {
+        var r = Math.floor(v * 2 + 0.5 + 1e-9) / 2;
+        return (r % 1 === 0 ? String(r) : r.toFixed(1)) + " mm";
+      }
+      var u = Math.floor(v * 32 + 0.5 + 1e-9), w = Math.floor(u / 32), n = u % 32, d = 32;
+      while (n && n % 2 === 0) { n /= 2; d /= 2; }
+      return (n ? (w ? w + " " : "") + n + "/" + d : String(w)) + '"';
+    }
+    function run() {
+      var unit = $("cdc-unit").value, out = $("cdc-out");
+      var w = parse($("cdc-w").value, unit), h = parse($("cdc-h").value, unit);
+      var rev = parse($("cdc-rev").value, unit), ov = $("cdc-ov").value, o;
+      if (ov === "full") o = unit === "in" ? 0.5 : 12.7;
+      else if (ov === "half") o = unit === "in" ? 0.375 : 9.525;
+      else if (ov === "inset") o = 0;
+      else o = parse($("cdc-lip").value, unit);
+      if (w === null || h === null || rev === null || o === null) { out.textContent = "Enter the opening, overlay and reveal as numbers or fractions, for example 15 1/2."; return; }
+      var dw = w + 2 * o - 2 * rev, dh = h + 2 * o - 2 * rev;
+      if (dw <= 0 || dh <= 0) { out.textContent = "The overlay and reveal do not fit this opening."; return; }
+      out.textContent = "Door size: " + fmt(dw, unit) + " x " + fmt(dh, unit);
+    }
+    $("cdc-go").addEventListener("click", run);
+    $("cdc-unit").addEventListener("change", function () {
+      var mm = this.value === "mm";
+      $("cdc-w").value = mm ? "393.7" : "15 1/2";
+      $("cdc-h").value = mm ? "730.3" : "28 3/4";
+      $("cdc-lip").value = mm ? "6" : "1/4";
+      $("cdc-rev").value = mm ? "1.5" : "1/16";
+      $("cdc-out").textContent = "";
+    });
+  })();
+  </script>
+</form>
+</div>
+<h2>Worked example: full overlay</h2>
+<p>An opening is 15 1/2" wide and 28 3/4" high. The door has a full overlay of 1/2" and a reveal of 1/16" on every side.</p>
+<ol><li>Width: 15 1/2 + 1/2 + 1/2 - 1/16 - 1/16 = 16 3/8</li><li>Height: 28 3/4 + 1/2 + 1/2 - 1/16 - 1/16 = 29 5/8</li></ol>
+<p>The cabinet door cut size is 16 3/8" x 29 5/8".</p>
+<h2>Cabinet door dimensions by overlay type</h2>
+<p>The same opening (15 1/2" x 28 3/4") with a 1/16" reveal on all sides gives these door sizes:</p>
+<div class="table"><table><thead><tr><th>Overlay</th><th>Overlay per side</th><th>Door width</th><th>Door height</th></tr></thead><tbody><tr><td>Full</td><td>1/2"</td><td>16 3/8"</td><td>29 5/8"</td></tr><tr><td>Half</td><td>3/8"</td><td>16 1/8"</td><td>29 3/8"</td></tr><tr><td>Inset</td><td>none</td><td>15 3/8"</td><td>28 5/8"</td></tr></tbody></table></div>
+<p>The app starts a full overlay at 1/2" and a half overlay at 3/8". Both can be changed, and a custom lip takes any value you type.</p>
+<h2>Pair doors</h2>
+<p>Two doors that close on a center gap share the combined width. Work out the single door width first, then take off the gap and divide by two:</p>
+<p><strong>each door width = (single door width - center gap) / 2</strong></p>
+<p>Example: the opening above has a single door width of 16 3/8". With a center gap of 1/8":</p>
+<ul><li>(16 3/8 - 1/8) / 2 = 8 1/8"</li><li>Each door is 8 1/8" x 29 5/8", and you cut 2.</li></ul>
+<h2>Different reveals per side</h2>
+<p>Hinge sides, bottom edges and tight spots often need their own reveal. Put each side's value into the formula. With a 1/8" reveal on the left and 1/16" on the right, the width formula takes off 1/8 + 1/16 = 3/16" in total. The height works the same way with the top and bottom values.</p>
+<h2>Millimeter example</h2>
+<p>The formula is the same in millimeters. An opening of 400 x 700 mm with a full overlay of 12.7 mm (1/2") and a reveal of 1.5 mm on every side gives:</p>
+<ol><li>Width: 400 + 12.7 + 12.7 - 1.5 - 1.5 = 422.4 mm</li><li>Height: 700 + 12.7 + 12.7 - 1.5 - 1.5 = 722.4 mm</li></ol>
+<p>Type your own value as a custom lip, for example 16 mm, and the result becomes 429 x 729 mm with the same reveal.</p>
+<h2>Rounding the result</h2>
+<p>A door size such as 16.3125" is not a number your tape shows. Round to the finest step your saw and tape can hold. The calculator above rounds to 1/32" or 0.5 mm. The app also offers 1/16", 1 mm and 0.1 mm. Rounding happens once, on the finished size, so errors do not add up across several steps.</p>
+<h2>Check before you cut</h2>
+<ul><li>Measure the opening in two places for each direction and use the smaller number.</li><li>Use the same unit for every value. 1/16" is about 1.6 mm.</li><li>A result that is zero or negative means the overlay and reveal do not fit the opening. Change one of them.</li><li>For a drawer stack, use the <a href="../drawer-front-size-calculator/">drawer front size calculator</a>.</li><li>For a frame door with a center panel, use the <a href="../shaker-door-size-calculator/">shaker door size calculator</a>.</li></ul>
+<h2>Use the app for a full cut list</h2>
+<p>The Cabinet Door Calculator app runs this formula for every opening in a project. It takes the opening in inches or millimeters on a fraction keypad, offers full, half, inset and custom lip overlays, and rounds to 1/16 or 1/32 inch, or to 1, 0.5 or 0.1 mm. Equal sizes are grouped into one cut list row with a quantity, so 4 identical doors show as one line.</p></article><aside class="cta"><div class="phone"><picture><source type="image/webp" srcset="../screen-1.webp"><img src="../screen-1.png" alt="Cabinet Door Calculator" width="1080" height="2160" loading="lazy" decoding="async"></picture></div><div><b>Cabinet Door Calculator</b><p>Cabinet Door Calculator: cabinet cut list and drawer front size from an opening</p><a href="../">More about the app</a></div></aside></div><section class="band alt"><div class="wrap"><div class="head"><h2>More guides</h2></div><ul class="cards"><li><a href="../cabinet-door-overlay-calculator/">Cabinet Door Overlay Calculator: Full, Half or Inset</a><small>Door overlay calculator: see the cabinet door size for full, half and inset overlay from your opening and reveal, in inches or mm.</small></li><li><a href="../double-cabinet-door-size-calculator/">Double Cabinet Door Size Calculator: Width of Each Door</a><small>Cabinet door size for a pair of doors: enter the opening, overlay, reveal and center gap to get the width and height of each door.</small></li><li><a href="../drawer-front-height-calculator/">Drawer Front Height Calculator: Equal or Custom Heights</a><small>Drawer front calculator: get the height of each drawer front from the opening, overlay, reveal and gap, with equal or custom heights.</small></li><li><a href="../drawer-front-size-calculator/">Drawer Front Size Calculator: Heights for 1 to 8 Drawers</a><small>Find drawer front size for a stack of drawers from the opening, overlay, reveal and gap. Formula, worked example and how the bottom drawer takes the remainder.</small></li><li><a href="../shaker-door-size-calculator/">Shaker Door Size Calculator: Rail, Stile and Panel</a><small>Shaker door size from the opening. Stile, rail and panel cut sizes with formulas, a worked example in inches and the groove and clearance values.</small></li></ul></div></section><section class="band"><div class="wrap"><div class="head"><h2>More apps</h2></div><ul class="cards apps"><li style="--accent:#4355b9"><img src="../../alarm-clock/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../alarm-clock/">Alarm Clock for Heavy Sleepers</a><small>Alarm clock for heavy sleepers: math alarm clock and QR code missions to get up</small></span></li><li style="--accent:#3a6a2a"><img src="../../german-allotment-club-ledger/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../german-allotment-club-ledger/">Allotment Club Ledger</a><small>Allotment club ledger for allotment treasurers: plot rent, dues, cash audit</small></span></li><li style="--accent:#006a63"><img src="../../anti-bucket-list/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../anti-bucket-list/">Anti-Bucket: Decision Journal</a><small>Decision journal, not to do list, say no journal: log your nos, check in later</small></span></li></ul></div></section></main><footer class="foot"><div class="wrap"><nav aria-label="Footer"><a href="../">Cabinet Door Calculator</a><a href="../privacy/">Privacy policy</a><a href="../../">All apps</a><a href="https://apps.schimpf.es/cabinet-door-size-calculator/de/cabinet-door-size-calculator/" hreflang="de-DE">DE</a><a href="https://apps.schimpf.es/cabinet-door-size-calculator/es/cabinet-door-size-calculator/" hreflang="es-ES">ES</a></nav><span>© 2026 Gerrit Schimpf</span></div></footer></body></html>
