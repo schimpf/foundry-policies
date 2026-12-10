@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Co-Parent Exchange Log</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1d2b2c; background: #fff; margin: 0; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; color: #2f6c71; }
+  .meta { color: #55696a; margin-top: 0; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #121a1b; color: #e3eced; }
+    h2 { color: #7fc3c8; }
+    .meta { color: #9db3b5; }
+  }
+</style>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://apps.schimpf.es/co-parent-exchange-log/privacy/"></head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta">Co-Parent Exchange Log (package es.schimpf.coparentexchangelog)<br>
+Developer: Gerrit Schimpf<br>
+Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
+Effective: 2026-12-10</p>
+
+<h2>Short version</h2>
+<ul>
+  <li>The developer collects no data from you. The app has no server, no account and no analytics.</li>
+  <li>The release build has no INTERNET permission, so the app cannot send your entries anywhere.</li>
+  <li>Your entries, children's names and photos stay on your phone, encrypted.</li>
+</ul>
+
+<h2>What the app stores on your phone</h2>
+<ul>
+  <li>Handover entries: date and time, drop-off or pick-up, place, children, status (on time, late, no-show), minutes late, condition of the child and notes.</li>
+  <li>Edit history: every change is saved as a new revision with a SHA-256 hash chain. Nothing is hard deleted. A voided entry stays in the record, marked as voided.</li>
+  <li>Children: first names and an optional birth year.</li>
+  <li>Photos (optional, after the purchase): re-encoded when saved, which removes EXIF and GPS data.</li>
+  <li>Location stamp (optional): saved only if you turn it on in Settings and allow the location permission. It is off by default.</li>
+  <li>Settings, such as app lock and location stamp, and a flag that records whether the purchase is owned.</li>
+</ul>
+<p>Names, places, conditions, notes and photos are encrypted with AES-256-GCM. The key is created in the Android Keystore and cannot be exported from the phone. Timestamps are stored unencrypted so the list can be sorted.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li>Location (fine and coarse): used only when you turn on the location stamp. The app does not read your location in the background.</li>
+  <li>Google Play Billing: used for the one-time purchase.</li>
+  <li>Fingerprint or screen lock: used for the optional app lock. The check is done by Android. The app never receives your fingerprint or PIN.</li>
+  <li>The app has no INTERNET permission, no camera, no microphone, no contacts and no storage permission. Photos are chosen with the Android photo picker.</li>
+</ul>
+
+<h2>Network use</h2>
+<p>The app makes no network requests of its own. Two things leave the app, and both start with your own action:</p>
+<ul>
+  <li>Purchase: the Google Play app handles the payment and tells the app whether you own the purchase. Google processes this under its own privacy policy. The app stores only the result on your phone, so it keeps working without a connection.</li>
+  <li>"More apps" in Settings opens apps.schimpf.es in your browser. The link carries a source tag (co-parent-exchange-log). No entry data is part of it.</li>
+</ul>
+
+<h2>Sharing, exports and backups</h2>
+<ul>
+  <li>Exports (CSV, PDF) are created in the app's cache folder and passed to the app you pick in the Android share sheet. The app has no control over what that app does with the file. Share exports only with people you trust. They contain child-related data.</li>
+  <li>Backups are files you save to a folder you choose. They are encrypted with a key derived from your backup password (PBKDF2-SHA256, 310000 rounds, AES-GCM). The password is never stored. If you lose it, nobody can open the backup, including the developer.</li>
+  <li>Android's own cloud backup is turned off for this app (allowBackup=false).</li>
+</ul>
+
+<h2>Home screen widget</h2>
+<p>The optional widget shows your last logged handover. If the app lock is on, the widget hides the details.</p>
+
+<h2>Analytics, ads and third parties</h2>
+<ul>
+  <li>No analytics, no advertising, no crash reporting, no tracking, no third-party SDKs that send data.</li>
+  <li>The app does not log entry data.</li>
+  <li>The recents preview is hidden on Android 13 and later, so the last screen does not show in the app switcher.</li>
+</ul>
+
+<h2>Your choices and deletion</h2>
+<ul>
+  <li>The developer holds none of your data, so there is nothing to request from the developer.</li>
+  <li>Uninstalling the app, or clearing its storage in Android settings, deletes all entries, names, photos and settings from the phone. Backup files and exports you saved or shared stay where you put them. Delete them yourself.</li>
+  <li>Inside the app, entries cannot be deleted, only voided. This is meant to keep the record consistent.</li>
+  <li>You can turn off the location stamp and withdraw the location permission in Android settings at any time.</li>
+</ul>
+
+<h2>Children's data</h2>
+<p>The app is for parents. It is not directed at children. It stores children's first names and notes that a parent types in, and only on the parent's phone.</p>
+
+<h2>Limits of the records</h2>
+<p>The hash chain shows that records are consistent inside the app. It cannot rule out changes by someone with full control of the phone. The app is a personal record, not legal advice.</p>
+
+<h2>Changes to this policy</h2>
+<p>If the app starts to collect or send data, this page changes before that release, and the effective date above changes with it.</p>
+
+<h2>Contact</h2>
+<p>Gerrit Schimpf, <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>
+</main>
+</body>
+</html>

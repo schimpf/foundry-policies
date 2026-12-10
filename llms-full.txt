@@ -16,6 +16,7 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [DevManager: Play Console Stats](https://apps.schimpf.es/android-developer-manager/index.md): Play console stats, app revenue tracker and crash and ANR alerts for your apps
 - [Divorce Paperwork Checklist](https://apps.schimpf.es/divorce-paperwork-checklist/index.md): Divorce paperwork checklist, documents and questions to ask a divorce lawyer
 - [Dyslexia Reader: Reading Ruler](https://apps.schimpf.es/dyslexia-reader-android/index.md): Dyslexia reader with dyslexia friendly font and reading ruler for your own books
+- [Exchange Log: Custody Log](https://apps.schimpf.es/co-parent-exchange-log/index.md): Custody log and parenting time log for every handover, with locked times
 - [Field Forms: Job Sheet App](https://apps.schimpf.es/offline-trades-field-forms/index.md): Job sheet app: inspection checklist, photos, signatures and quote to invoice
 - [Fire Extinguisher Inspection](https://apps.schimpf.es/offline-fire-extinguisher-tagging/index.md): Fire extinguisher inspection: NFPA 10 checklist, extinguisher QR tag scanner
 - [Frost Dates: Planting Calendar](https://apps.schimpf.es/frost-date-garden-calendar/index.md): Frost date calendar with a seed starting schedule and vegetable planting dates
@@ -116,6 +117,11 @@ Sitemap: https://apps.schimpf.es/sitemap.xml
 - [Reading Ruler Height Calculator for Line Focus Reading](https://apps.schimpf.es/dyslexia-reader-android/reading-ruler-height-calculator/index.md): Dyslexia Reader: Reading Ruler, Work out how tall a line focus ruler is for your text size and line height, and how many lines stay dimmed. Reading ruler sizes from 1 to 5 lines.
 - [Reading Time Calculator for Books and Dyslexia Readers](https://apps.schimpf.es/dyslexia-reader-android/reading-time-calculator/index.md): Dyslexia Reader: Reading Ruler, Work out how long a book takes to read from its word or character count. Formula, worked examples and a small reading time calculator.
 - [Text to Speech Reader Time Calculator: Listen or Read?](https://apps.schimpf.es/dyslexia-reader-android/text-to-speech-reading-time-calculator/index.md): Dyslexia Reader: Reading Ruler, Compare reading a text yourself with a text to speech reader at 0.75x to 2x. Enter the word count and your pace to see which finishes first.
+- [Custody Documentation: Export Your Records](https://apps.schimpf.es/co-parent-exchange-log/custody-documentation-export-csv-pdf/index.md): Exchange Log: Custody Log, How to export custody records as CSV or PDF, what each column means, and what the SHA-256 integrity line does and does not show.
+- [Custody Log CSV Hash Checker (SHA-256)](https://apps.schimpf.es/co-parent-exchange-log/custody-log-hash-checker/index.md): Exchange Log: Custody Log, Check whether an exported custody log CSV still matches the SHA-256 line printed in it. Paste the file and compare the body hash.
+- [Custody Log: What to Write at Each Handover](https://apps.schimpf.es/co-parent-exchange-log/custody-log-what-to-write/index.md): Exchange Log: Custody Log, How to keep a custody handover log: the fields to record at each pick up and drop off, with a worked example entry and wording rules.
+- [Custody Log Late Handover Count and Minutes Calculator](https://apps.schimpf.es/co-parent-exchange-log/late-handover-count-calculator/index.md): Exchange Log: Custody Log, Enter the times from your custody handover log and see how many handovers were late, on time, no-show or voided, and the total minutes late.
+- [Late Pickup Log: How to Count Minutes Late](https://apps.schimpf.es/co-parent-exchange-log/late-pickup-log-minutes-late/index.md): Exchange Log: Custody Log, How to record a late pickup in a custody log: the minutes-late rule, worked examples and a calculator for expected versus actual time.
 - [Invoice Due Date and Overdue: Quote to Invoice](https://apps.schimpf.es/offline-trades-field-forms/invoice-due-date-and-overdue/index.md): Field Forms: Job Sheet App, Set payment terms, work out the invoice due date and tell when it is overdue, with a worked example and a routine from quote to invoice.
 - [Quote and Invoice Total With Tax: Calculator](https://apps.schimpf.es/offline-trades-field-forms/invoice-total-with-tax-calculator/index.md): Field Forms: Job Sheet App, Work out a quote and invoice total from line items: subtotal, tax, discounts and rounding, with a worked example and a small calculator.
 - [Job Sheet Template: Fields for a Job Sheet App](https://apps.schimpf.es/offline-trades-field-forms/job-sheet-template/index.md): Field Forms: Job Sheet App, Job sheet template for tradespeople: the fields to include, what to write in each, and how to get a client signature and send it the same day.
@@ -1384,6 +1390,115 @@ Yes. It uses the voice installed on your phone and prefers offline voices. It ke
 ### Which Android versions does it run on?
 
 Android 10 (API 29) and newer, on phones and tablets.
+
+---
+
+# Exchange Log: Custody Log
+
+> Custody log and parenting time log for every handover, with locked times
+
+- Android app, Gerrit Schimpf
+- Web: https://apps.schimpf.es/co-parent-exchange-log/
+- Coming soon to Google Play
+- Privacy policy: https://apps.schimpf.es/co-parent-exchange-log/privacy/
+- Parenting
+- Contact: apps@schimpf.es
+- DE: https://apps.schimpf.es/co-parent-exchange-log/de/index.md
+- ES: https://apps.schimpf.es/co-parent-exchange-log/es/index.md
+
+## About
+
+Exchange Log is a custody log for one parent. After each pick-up or drop-off you save the date, the time, the place, the children and a note. The saved time is locked, so the entry reads the same months later.
+
+Everything stays on your phone. There is no account, no cloud and no analytics, and the release build has no internet permission.
+
+## Features
+
+### One-tap custody handover log
+
+- Log a drop-off or pick-up with date, time, place, children, the child's condition and a note.
+- Mark a handover as late, with the time you expected and the minutes late, or as a no-show.
+- Filter the list to late handovers only to keep a late pickup log.
+- A home screen widget shows your last handover.
+
+### Edit history that stays on the record
+
+- The saved time cannot be changed. An edit adds a revision and the original stays.
+- A voided entry stays in the record, marked as voided. Entries are never deleted.
+- Each revision is chained with SHA-256. Verify records in Settings checks the chain.
+- The chain shows that records are consistent inside the app. It cannot rule out changes by someone with full control of your phone.
+
+### Custody documentation for court or mediation
+
+- Export your custody records as CSV for the last 30 days, the last 90 days or a date range you pick.
+- The PDF report lists every entry, counts late handovers and no-shows, and ends with an integrity line and record hash.
+- Use it as a custody journal for your own notes. It is not legal advice.
+
+### Private by design
+
+- Names, places, notes and photos are encrypted with a key in the Android Keystore.
+- App lock opens with your fingerprint or screen lock and locks again after 30 seconds in the background.
+- The recents preview is hidden on Android 13 and later.
+- The location stamp is optional and asks for permission once.
+
+### What the purchase adds
+
+- Without a purchase: logging, the entry list, edit history, CSV export and app lock.
+- One purchase on Google Play adds PDF reports, photos on each handover and an encrypted backup file.
+- The backup is protected by your password, which the app does not store. Restore it into an empty log on a new phone.
+- Restore purchase in Settings checks your Google Play purchases again.
+
+### Phone and tablet
+
+- Follows the system light or dark theme.
+- Tablets show the list and the entry side by side.
+- TalkBack labels and 48dp touch targets.
+
+## Screenshots
+
+- [Handover list](https://apps.schimpf.es/co-parent-exchange-log/screen-1.png)
+- [Handover detail](https://apps.schimpf.es/co-parent-exchange-log/screen-2.png)
+- [Late handovers](https://apps.schimpf.es/co-parent-exchange-log/screen-3.png)
+- [Export](https://apps.schimpf.es/co-parent-exchange-log/screen-4.png)
+- [Verify records](https://apps.schimpf.es/co-parent-exchange-log/screen-5.png)
+- [Paywall](https://apps.schimpf.es/co-parent-exchange-log/screen-6.png)
+
+## Calculators
+
+- [Has my exported custody log CSV changed since I created it?](https://apps.schimpf.es/co-parent-exchange-log/custody-log-hash-checker/index.md): Custody Log CSV Hash Checker (SHA-256)
+- [How many late handovers and minutes late are in my custody log?](https://apps.schimpf.es/co-parent-exchange-log/late-handover-count-calculator/index.md): Custody Log Late Handover Count and Minutes Calculator
+
+## Guides
+
+- [Custody Documentation: Export Your Records](https://apps.schimpf.es/co-parent-exchange-log/custody-documentation-export-csv-pdf/index.md): How to export custody records as CSV or PDF, what each column means, and what the SHA-256 integrity line does and does not show.
+- [Custody Log: What to Write at Each Handover](https://apps.schimpf.es/co-parent-exchange-log/custody-log-what-to-write/index.md): How to keep a custody handover log: the fields to record at each pick up and drop off, with a worked example entry and wording rules.
+- [Late Pickup Log: How to Count Minutes Late](https://apps.schimpf.es/co-parent-exchange-log/late-pickup-log-minutes-late/index.md): How to record a late pickup in a custody log: the minutes-late rule, worked examples and a calculator for expected versus actual time.
+
+## Questions and answers
+
+### Does the app need an account or an internet connection?
+
+No. There is no account and no cloud, and the release build has no internet permission. Only the Google Play purchase and its check need a connection.
+
+### Where is my custody log stored?
+
+Only on your phone. Names, places, notes and photos are encrypted with a key in the Android Keystore, and nothing is sent anywhere unless you share an export or save a backup file yourself.
+
+### What is free and what needs a purchase?
+
+Logging, the entry list, edit history, CSV export and app lock are free. One purchase on Google Play adds PDF reports, photos on each handover and an encrypted backup file. It is a single purchase, not a subscription.
+
+### Can I change or delete an entry later?
+
+The saved time is locked. An edit adds a revision and keeps the original, and a voided entry stays in the record marked as voided. Entries are never deleted.
+
+### Will a court accept the export?
+
+That is the court's decision, and the app gives no legal advice. Each revision is chained with SHA-256 and the PDF ends with an integrity line, which shows the records are consistent inside the app but cannot rule out changes by someone with full control of your phone.
+
+### Which Android versions does it run on?
+
+Android 8.0 and later, on phones and tablets. The preview in recent apps is hidden on Android 13 and later.
 
 ---
 
