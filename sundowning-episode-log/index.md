@@ -68,7 +68,6 @@ Take the episode log to the next appointment as a CSV file or a PDF doctor repor
 ## Calculators
 
 - [Are sundowning episodes getting milder or stronger?](https://apps.schimpf.es/sundowning-episode-log/agitation-severity-average-calculator/index.md): Agitation Severity Average for a Sundowning Log
-- [Which response helps most during sundowning?](https://apps.schimpf.es/sundowning-episode-log/dementia-response-helped-calculator/index.md): Dementia Agitation: Which Response Helps Most?
 - [When does evening agitation start most often?](https://apps.schimpf.es/sundowning-episode-log/evening-agitation-peak-time-calculator/index.md): Sundowning Peak Time Calculator for Evening Agitation
 
 ## Guides

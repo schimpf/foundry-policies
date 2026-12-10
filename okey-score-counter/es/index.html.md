@@ -68,7 +68,6 @@ La app es un anotador de puntos okey que sustituye al papel. Las bonificaciones 
 ## Calculadoras
 
 - [¿Quién va primero en mi partida de Okey 101 tras estas rondas?](https://apps.schimpf.es/okey-score-counter/es/101-okey-scoreboard-calculator/index.md): Okey 101 Marcador: ¿quién va primero tras las rondas?
-- [En el Okey 101, ¿sale más barato abrir o aceptar la penalización por no abrir?](https://apps.schimpf.es/okey-score-counter/es/closed-or-open-101-okey-calculator/index.md): Okey 101: ¿abrir o penalización por no abrir?
 - [¿Cuántos puntos recibe cada jugador en una ronda de Okey clásico?](https://apps.schimpf.es/okey-score-counter/es/okey-penalty-points-calculator/index.md): Calculadora de penalizaciones del okey clásico
 
 ## Guías

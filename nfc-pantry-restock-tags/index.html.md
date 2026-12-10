@@ -72,7 +72,6 @@ Everything stays on your phone. The app has no account and no internet permissio
 
 - [When will my stock reach the low stock alert?](https://apps.schimpf.es/nfc-pantry-restock-tags/days-until-low-stock-alert-calculator/index.md): Days Until Low Stock Alert Calculator
 - [Which pantry items are low and how much should I buy?](https://apps.schimpf.es/nfc-pantry-restock-tags/pantry-restock-list-calculator/index.md): Pantry Restock List Calculator
-- [How many NFC taps does a delivery take at my step size?](https://apps.schimpf.es/nfc-pantry-restock-tags/tap-to-restock-taps-calculator/index.md): Tap to Restock Calculator for NFC Tags
 
 ## Guides
 

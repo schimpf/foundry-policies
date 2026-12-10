@@ -88,7 +88,6 @@ Use it for binaural beats sleep sessions, binaural beats focus work or binaural 
 
 - [How big is my binaural beats WAV file?](https://apps.schimpf.es/binaural-beats/binaural-beats-wav-file-size-calculator/index.md): Binaural Beats WAV File Size Calculator
 - [Which beat type fits my beat rate and speakers?](https://apps.schimpf.es/binaural-beats/isochronic-tones-or-binaural-beats-calculator/index.md): Isochronic Tones or Binaural Beats? Beat Type Picker
-- [How long does a beat glide spend in each brain wave band?](https://apps.schimpf.es/binaural-beats/sleep-binaural-beats-glide-calculator/index.md): Sleep Binaural Beats Glide Calculator by Band
 
 ## Guides
 

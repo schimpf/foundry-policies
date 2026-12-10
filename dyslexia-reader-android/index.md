@@ -80,8 +80,6 @@ Your books stay on your phone. The app needs no account and has no internet perm
 
 ## Calculators
 
-- [How much longer does a text get with dyslexia friendly spacing?](https://apps.schimpf.es/dyslexia-reader-android/dyslexia-font-size-spacing-calculator/index.md): Dyslexia Friendly Font Size and Text Spacing Calculator
-- [How many lines should my reading ruler cover?](https://apps.schimpf.es/dyslexia-reader-android/reading-ruler-height-calculator/index.md): Reading Ruler Height Calculator for Line Focus Reading
 - [Is listening to text to speech faster than reading it myself?](https://apps.schimpf.es/dyslexia-reader-android/text-to-speech-reading-time-calculator/index.md): Text to Speech Reader Time Calculator: Listen or Read?
 
 ## Guides

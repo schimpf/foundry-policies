@@ -77,7 +77,6 @@ La app ofrece ayuda general y no sustituye el asesoramiento legal ni médico.
 
 ## Calculadoras
 
-- [¿Cuándo llegarán los recordatorios de mi plazo de apelación?](https://apps.schimpf.es/chronic-illness-appeal-tracker/es/appeal-reminder-dates-calculator/index.md): Calculadora de recordatorio de fecha límite de apelación
 - [¿Cuántos días me quedan para apelar la denegación de mi seguro?](https://apps.schimpf.es/chronic-illness-appeal-tracker/es/insurance-appeal-deadline-calculator/index.md): Calculadora de plazos de apelación de seguro médico
 
 ## Guías

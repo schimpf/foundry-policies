@@ -76,10 +76,6 @@ Use the hunger fullness scale as an intuitive eating journal or a mindful eating
 
 ## Calculators
 
-- [How often did I go 6 hours or more between meals?](https://apps.schimpf.es/mindful-hunger-scale-log/long-gap-between-meals-calculator/index.md): Long Gap Between Meals Calculator for a Hunger Log
-- [Which hunger level is my most common one?](https://apps.schimpf.es/mindful-hunger-scale-log/most-common-hunger-level-calculator/index.md): Most Common Hunger Level Calculator for a Hunger Scale
-- [Is my hunger pattern "sometimes" or "often"?](https://apps.schimpf.es/mindful-hunger-scale-log/often-or-sometimes-hunger-pattern-calculator/index.md): Hunger Scale Log: Sometimes or Often Calculator
-- [Am I ending meals past full less often?](https://apps.schimpf.es/mindful-hunger-scale-log/past-full-trend-calculator/index.md): Past Full Trend Calculator for a Hunger Scale Log
 
 ## Guides
 

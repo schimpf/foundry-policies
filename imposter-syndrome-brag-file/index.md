@@ -74,9 +74,6 @@ When a coworker sends kind words in chat, share the screenshot with the app. Bra
 
 ## Calculators
 
-- [Should I group my work wins by quarter or by tag?](https://apps.schimpf.es/imposter-syndrome-brag-file/brag-file-pdf-grouping-calculator/index.md): Brag File PDF Grouping: By Quarter or By Tag?
-- [Which dates does last quarter cover for my review?](https://apps.schimpf.es/imposter-syndrome-brag-file/performance-review-quarter-calculator/index.md): Performance Review Quarter Calculator: Last Quarter Dates
-- [How long until I reach the 10 screenshot limit?](https://apps.schimpf.es/imposter-syndrome-brag-file/praise-screenshot-limit-calculator/index.md): Praise Screenshot Limit Calculator for Your Brag File
 
 ## Guides
 

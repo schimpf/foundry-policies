@@ -85,5 +85,3 @@ Offline Plumber Invoice App es una app para fontaneros que trabajan solos. Su li
 4. Añade el artículo a un presupuesto. La línea toma el precio de venta y aún puedes cambiar el precio en la línea.
 
 La app usa la fórmula de arriba con céntimos enteros y redondea la mitad hacia arriba. El recargo puede llegar al 1000 %. Un artículo sin coste no tiene precio, y el presupuesto no se puede firmar hasta que cada línea tenga uno.
-
-Los artículos de mano de obra se marcan como mano de obra y por defecto no llevan impuesto. Lo que pasa después de fijar el precio está en [cómo un presupuesto suma impuesto y depósito](../plumbing-quote-sales-tax-and-deposit/).

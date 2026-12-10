@@ -88,7 +88,6 @@ Sirve para dormir con ondas delta, para sonidos para concentrarte y para meditar
 
 - [¿Cuánto pesa mi archivo WAV de tonos binaurales?](https://apps.schimpf.es/binaural-beats/es/binaural-beats-wav-file-size-calculator/index.md): Tonos binaurales: tamaño del archivo WAV
 - [¿Qué tipo de pulso encaja con mi frecuencia y mis altavoces?](https://apps.schimpf.es/binaural-beats/es/isochronic-tones-or-binaural-beats-calculator/index.md): Tonos isocrónicos o binaurales: elige el tipo de pulso
-- [¿Cuánto tiempo pasa un deslizamiento del pulso en cada banda de ondas cerebrales?](https://apps.schimpf.es/binaural-beats/es/sleep-binaural-beats-glide-calculator/index.md): Tonos binaurales para dormir: calculadora de recorrido
 
 ## Guías
 

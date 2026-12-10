@@ -76,7 +76,6 @@ Appeal Tracker gives general help only. It is not legal or medical advice, and r
 
 ## Calculators
 
-- [When will my appeal deadline reminders arrive?](https://apps.schimpf.es/chronic-illness-appeal-tracker/appeal-reminder-dates-calculator/index.md): Appeal Deadline Reminder Dates Calculator
 - [How many days are left to appeal my insurance denial?](https://apps.schimpf.es/chronic-illness-appeal-tracker/insurance-appeal-deadline-calculator/index.md): Insurance Appeal Deadline Calculator: Days Left
 
 ## Guides

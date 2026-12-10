@@ -68,7 +68,6 @@ Llévate el registro a la consulta como archivo CSV o como informe PDF para el m
 ## Calculadoras
 
 - [¿Los episodios del síndrome del ocaso son cada vez más leves o más fuertes?](https://apps.schimpf.es/sundowning-episode-log/es/agitation-severity-average-calculator/index.md): Gravedad media de la agitación en el registro del ocaso
-- [¿Qué respuesta ayuda más durante el síndrome del ocaso?](https://apps.schimpf.es/sundowning-episode-log/es/dementia-response-helped-calculator/index.md): Agitación en demencia: ¿qué respuesta ayuda más?
 - [¿A qué hora empieza más a menudo la agitación vespertina?](https://apps.schimpf.es/sundowning-episode-log/es/evening-agitation-peak-time-calculator/index.md): Hora punta de la agitación vespertina: síndrome del ocaso
 
 ## Guías

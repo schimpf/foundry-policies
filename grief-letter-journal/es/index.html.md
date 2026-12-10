@@ -76,13 +76,9 @@ Esta app no sustituye el apoyo profesional. Si lo estás pasando mal, habla con 
 
 ## Calculadoras
 
-- [¿Qué llega antes, el cumpleaños o el aniversario?](https://apps.schimpf.es/grief-letter-journal/es/birthday-or-death-anniversary-calculator/index.md): Cumpleaños o aniversario: ¿cuál llega primero?
-- [¿Cuándo llegará mi recordatorio de aniversario?](https://apps.schimpf.es/grief-letter-journal/es/grief-anniversary-reminder-calculator/index.md): Calculadora de recordatorio de aniversario de duelo
-- [¿Cuánto tiempo hace que murió mi ser querido?](https://apps.schimpf.es/grief-letter-journal/es/how-long-since-death-calculator/index.md): Cuánto tiempo hace del fallecimiento: calculadora
 
 ## Guías
 
-- [Calculadora de aniversario de fallecimiento y año bisiesto](https://apps.schimpf.es/grief-letter-journal/es/death-anniversary-date-calculator/index.md): Calcula el próximo aniversario de fallecimiento o cumpleaños de un ser querido, los días que faltan y la regla del 29 de febrero.
 - [Cartas de duelo: ideas para cartas no enviadas](https://apps.schimpf.es/grief-letter-journal/es/unsent-letter-prompts-for-grief/index.md): Escribe cartas de duelo y cartas no enviadas a un ser querido fallecido. Ideas para tu madre, padre, pareja, hijo, hermano, amigo o mascota.
 
 ## Preguntas frecuentes

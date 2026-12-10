@@ -68,7 +68,6 @@ The app works as a 101 okey score keeper and as an okey score tracker. Finish va
 ## Calculators
 
 - [Who leads my 101 Okey match after these rounds?](https://apps.schimpf.es/okey-score-counter/101-okey-scoreboard-calculator/index.md): 101 Okey Scoreboard Calculator: Who Leads the Match?
-- [Is it cheaper to open in 101 Okey or take the no-open penalty?](https://apps.schimpf.es/okey-score-counter/closed-or-open-101-okey-calculator/index.md): 101 Okey No Open Penalty: Open or Stay Closed?
 - [How many points does each player get in a standard Okey round?](https://apps.schimpf.es/okey-score-counter/okey-penalty-points-calculator/index.md): Okey Penalty Points Calculator for Standard Okey
 
 ## Guides

@@ -75,8 +75,6 @@ Escribe lo que necesitas, como "pastillas cada 4h, insistir cada 10m", y tu prim
 
 ## Calculadoras
 
-- [¿Escalada suave o fuerte para mi recordatorio insistente?](https://apps.schimpf.es/persistent-reminder-pro/es/gentle-or-strong-escalating-reminder-calculator/index.md): Escalada suave o fuerte: calculadora de recordatorio
-- [¿Cuántas veces insistirá un recordatorio persistente antes de que responda?](https://apps.schimpf.es/persistent-reminder-pro/es/persistent-reminder-nag-count-calculator/index.md): Recordatorio persistente: cuántos avisos da, calculadora
 - [¿Cuándo suena mi recordatorio insistente si las horas de silencio están activas?](https://apps.schimpf.es/persistent-reminder-pro/es/quiet-hours-persistent-reminder-calculator/index.md): Horas de silencio y recordatorio persistente: calculadora
 
 ## Guías

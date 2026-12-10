@@ -86,7 +86,6 @@ Si aún trabajas, indica tu fecha de jubilación y verás la cuenta atrás de la
 
 ## Calculadoras
 
-- [¿En qué fecha terminan mis primeros 90 días de jubilación?](https://apps.schimpf.es/retirement-purpose-planner/es/first-90-days-of-retirement-calculator/index.md): Primeros meses de jubilación: fechas de los 90 días
 - [¿Cuántas horas de voluntariado registraré este año?](https://apps.schimpf.es/retirement-purpose-planner/es/volunteer-hours-log-calculator/index.md): Horas de voluntariado: calculadora del total anual
 - [¿Cuántas horas a la semana llena mi rutina de jubilación?](https://apps.schimpf.es/retirement-purpose-planner/es/weekly-planner-hours-calculator/index.md): Agenda semanal jubilados: horas por categoría
 

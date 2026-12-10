@@ -76,7 +76,6 @@ Kept guarda tu inventario del hogar en el móvil. No presenta reclamaciones ni s
 ## Calculadoras
 
 - [¿Cuánto vale en total mi inventario del hogar?](https://apps.schimpf.es/home-inventory-claims/es/home-inventory-total-calculator/index.md): Calculadora de inventario del hogar por habitación
-- [¿Cabe mi inventario del hogar en 50 objetos?](https://apps.schimpf.es/home-inventory-claims/es/how-many-items-in-a-home-inventory/index.md): ¿Cuántos objetos en un inventario del hogar? Contador
 - [¿Es mi contraseña del ZIP del inventario lo bastante larga y segura?](https://apps.schimpf.es/home-inventory-claims/es/zip-password-strength-checker/index.md): Inventario del hogar: seguridad de la contraseña del ZIP
 
 ## Guías

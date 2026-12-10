@@ -75,8 +75,6 @@ Type what you need, like "pills every 4h, nag every 10m", and your first reminde
 
 ## Calculators
 
-- [Gentle or strong escalation for my nag reminder?](https://apps.schimpf.es/persistent-reminder-pro/gentle-or-strong-escalating-reminder-calculator/index.md): Gentle or Strong Escalating Reminder Calculator
-- [How many times will a persistent reminder nag me before I answer?](https://apps.schimpf.es/persistent-reminder-pro/persistent-reminder-nag-count-calculator/index.md): Persistent Reminder Nag Count Calculator
 - [When does my nag reminder sound if quiet hours are on?](https://apps.schimpf.es/persistent-reminder-pro/quiet-hours-persistent-reminder-calculator/index.md): Quiet Hours Reminder Calculator for Nag Reminders
 
 ## Guides

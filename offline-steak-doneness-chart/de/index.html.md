@@ -79,7 +79,6 @@ Die App hat keine Internetberechtigung, kein Konto und keine Analyse. Die Werte 
 
 ## Rechner
 
-- [Liegt die Endtemperatur meines Fleischs über dem USDA-Mindestwert?](https://apps.schimpf.es/offline-steak-doneness-chart/de/meat-temp-usda-safe-check/index.md): Kerntemperatur Fleisch: USDA-Mindesttemperatur prüfen
 - [Welche Entnahmetemperatur brauche ich für mein Steak?](https://apps.schimpf.es/offline-steak-doneness-chart/de/pull-temp-calculator-for-steak/index.md): Kerntemperatur Steak: Entnahmetemperatur nach Garpunkt
 - [Wie lange muss mein Steak ruhen, und wann schneide ich an?](https://apps.schimpf.es/offline-steak-doneness-chart/de/steak-rest-time-calculator/index.md): Ruhezeit Fleisch: Steak ruhen lassen und Timer
 

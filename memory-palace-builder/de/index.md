@@ -76,8 +76,6 @@ Die App folgt dem hellen oder dunklen Design deines Systems und zeigt auf Tablet
 
 - [Wie viel weiß ich nach einer bestimmten Zahl von Tagen noch?](https://apps.schimpf.es/memory-palace-builder/de/forgetting-curve-calculator/index.md): Vergessenskurve Rechner für FSRS Spaced Repetition
 - [Welches Intervall ergeben Nochmal, Schwer, Gut und Leicht in FSRS?](https://apps.schimpf.es/memory-palace-builder/de/fsrs-interval-calculator/index.md): FSRS Rechner: Intervall für Nochmal, Schwer, Gut, Leicht
-- [Wie viele Wiederholungen pro Tag braucht mein Gedächtnispalast?](https://apps.schimpf.es/memory-palace-builder/de/memory-palace-daily-reviews-calculator/index.md): Gedächtnispalast: Wie viele Wiederholungen pro Tag?
-- [Wie viele Wiederholungen braucht eine Karte bis zum Meistern mit FSRS?](https://apps.schimpf.es/memory-palace-builder/de/spaced-repetition-schedule-calculator/index.md): Spaced Repetition Rechner: Wiederholungsplan mit FSRS
 
 ## Ratgeber
 

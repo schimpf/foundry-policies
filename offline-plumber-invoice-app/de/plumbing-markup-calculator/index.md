@@ -85,5 +85,3 @@ Offline Plumber Invoice App ist eine App für Installateure, die allein arbeiten
 4. Fügen Sie den Artikel einem Kostenvoranschlag hinzu. Die Position übernimmt den Verkaufspreis, und Sie können den Preis in der Position weiter ändern.
 
 Die App nutzt die Formel von oben mit ganzen Cent und rundet kaufmännisch. Der Aufschlag darf bis zu 1000 % betragen. Ein Artikel ohne Einkaufspreis hat keinen Preis, und der Kostenvoranschlag lässt sich erst unterschreiben, wenn jede Position einen hat.
-
-Arbeitszeit-Artikel sind als Arbeit markiert und standardmäßig nicht steuerpflichtig. Was danach passiert, steht unter [so rechnet ein Kostenvoranschlag Sales Tax und Anzahlung](../plumbing-quote-sales-tax-and-deposit/).

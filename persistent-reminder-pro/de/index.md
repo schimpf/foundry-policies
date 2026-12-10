@@ -75,8 +75,6 @@ Tipp ein, was du brauchst, etwa "Tabletten alle 4 Std, nerven alle 10 Min". Dein
 
 ## Rechner
 
-- [Sanft oder Stark für meine hartnäckige Erinnerung?](https://apps.schimpf.es/persistent-reminder-pro/de/gentle-or-strong-escalating-reminder-calculator/index.md): Sanft oder Stark: Eskalierende Erinnerung berechnen
-- [Wie oft meldet sich eine hartnäckige Erinnerung, bevor ich reagiere?](https://apps.schimpf.es/persistent-reminder-pro/de/persistent-reminder-nag-count-calculator/index.md): Hartnäckige Erinnerung: Wie oft meldet sie sich? Rechner
 - [Wann meldet sich meine hartnäckige Erinnerung bei aktiven Ruhezeiten?](https://apps.schimpf.es/persistent-reminder-pro/de/quiet-hours-persistent-reminder-calculator/index.md): Ruhezeiten und hartnäckige Erinnerung: Rechner
 
 ## Ratgeber

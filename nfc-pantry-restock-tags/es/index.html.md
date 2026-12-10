@@ -72,7 +72,6 @@ Todo se queda en tu móvil. No hay cuenta ni permiso de internet. La etiqueta gu
 
 - [¿Cuándo llegará mi stock al mínimo?](https://apps.schimpf.es/nfc-pantry-restock-tags/es/days-until-low-stock-alert-calculator/index.md): Calculadora: días hasta la alerta de stock bajo
 - [¿Qué productos de la despensa están bajos y cuánto debo comprar?](https://apps.schimpf.es/nfc-pantry-restock-tags/es/pantry-restock-list-calculator/index.md): Calculadora de lista de reposición para la despensa
-- [¿Cuántos toques NFC lleva una entrega con mi paso?](https://apps.schimpf.es/nfc-pantry-restock-tags/es/tap-to-restock-taps-calculator/index.md): Calculadora de toques NFC para reponer stock
 
 ## Guías
 

@@ -77,7 +77,6 @@ Die App bietet nur allgemeine Hilfe und ersetzt keine Rechts- oder medizinische 
 
 ## Rechner
 
-- [Wann kommen meine Erinnerungen zur Widerspruchsfrist?](https://apps.schimpf.es/chronic-illness-appeal-tracker/de/appeal-reminder-dates-calculator/index.md): Erinnerungstermine für die Widerspruchsfrist berechnen
 - [Wie viele Tage bleiben mir für den Widerspruch gegen die Ablehnung?](https://apps.schimpf.es/chronic-illness-appeal-tracker/de/insurance-appeal-deadline-calculator/index.md): Widerspruchsfrist Rechner für die verbleibenden Tage
 
 ## Ratgeber

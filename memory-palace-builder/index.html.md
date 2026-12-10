@@ -76,8 +76,6 @@ The app follows your system light or dark theme and uses a two-pane layout on ta
 
 - [How much will I still remember after a number of days?](https://apps.schimpf.es/memory-palace-builder/forgetting-curve-calculator/index.md): Forgetting Curve Calculator for FSRS Spaced Repetition
 - [What interval do Again, Hard, Good and Easy give in FSRS?](https://apps.schimpf.es/memory-palace-builder/fsrs-interval-calculator/index.md): FSRS Interval Calculator: Again, Hard, Good, Easy
-- [How many reviews a day will my memory palace need?](https://apps.schimpf.es/memory-palace-builder/memory-palace-daily-reviews-calculator/index.md): Memory Palace Daily Reviews Calculator
-- [How many reviews until a card is mastered with FSRS?](https://apps.schimpf.es/memory-palace-builder/spaced-repetition-schedule-calculator/index.md): Spaced Repetition Schedule Calculator for FSRS
 
 ## Guides
 

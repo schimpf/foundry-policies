@@ -80,8 +80,6 @@ Tus libros se quedan en tu móvil. La app no pide cuenta y no tiene permiso de i
 
 ## Calculadoras
 
-- [¿Cuánto más largo resulta un texto con espaciado para dislexia?](https://apps.schimpf.es/dyslexia-reader-android/es/dyslexia-font-size-spacing-calculator/index.md): Fuente para dislexia: calculadora de tamaño y espaciado
-- [¿Cuántas líneas debería cubrir mi regla de lectura?](https://apps.schimpf.es/dyslexia-reader-android/es/reading-ruler-height-calculator/index.md): Regla de lectura: calcula su altura según tu texto
 - [¿Escuchar el texto en voz alta es más rápido que leerlo yo mismo?](https://apps.schimpf.es/dyslexia-reader-android/es/text-to-speech-reading-time-calculator/index.md): Leer en voz alta o leer tú: calculadora de tiempo
 
 ## Guías

@@ -91,7 +91,6 @@ Die App funktioniert ohne Empfang, auch im Keller. Es gibt kein Konto und keinen
 ## Ratgeber
 
 - [Aufschlag berechnen: Preisliste Sanitär mit Rechner](https://apps.schimpf.es/offline-plumber-invoice-app/de/plumbing-markup-calculator/index.md): Verkaufspreis von Rohren, Fittings und Teilen aus Einkaufspreis und Aufschlag berechnen. Formel, Tabelle und Beispiel für die Preisliste Sanitär.
-- [Kostenvoranschlag Sanitär: Steuer und Anzahlung](https://apps.schimpf.es/offline-plumber-invoice-app/de/plumbing-quote-sales-tax-and-deposit/index.md): So rechnet ein Kostenvoranschlag Sanitär die Sales Tax auf steuerpflichtige Positionen, die Anzahlung und den offenen Betrag. Mit Beispiel.
 
 ## Häufige Fragen
 

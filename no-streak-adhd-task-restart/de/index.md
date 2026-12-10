@@ -82,12 +82,9 @@ Eine übersprungene Routine steht hier auf "Bereit zum Neustart". Du tippst auf 
 
 - [Wann ist meine Routine als Nächstes fällig, nachdem ich auf Erledigt tippe?](https://apps.schimpf.es/no-streak-adhd-task-restart/de/adhd-routine-next-due-calculator/index.md): ADHS Routine: Wann ist sie als Nächstes fällig?
 - [Verzögern die Ruhezeiten die Erinnerung an meine Routine?](https://apps.schimpf.es/no-streak-adhd-task-restart/de/reminder-quiet-hours-calculator/index.md): Ruhezeiten-Rechner für ADHS Erinnerungen
-- [Ist meine Routine jetzt bereit oder bereit zum Neustart?](https://apps.schimpf.es/no-streak-adhd-task-restart/de/routine-ready-to-restart-calculator/index.md): Routine neu starten: Jetzt bereit oder Bereit zum Neustart?
 
 ## Ratgeber
 
-- [ADHS Erinnerung nach Verpassen: Neustartzeit berechnen](https://apps.schimpf.es/no-streak-adhd-task-restart/de/adhd-restart-time-calculator/index.md): Wann kommt die ADHS Erinnerung nach einem Neustart wieder? Die vier Neustartzeiten, die 18-Uhr-Regel, Ruhezeiten und Rechenbeispiele.
-- [Verpasste Routine neu starten bei ADHS: So geht es](https://apps.schimpf.es/no-streak-adhd-task-restart/de/restart-missed-routine/index.md): So startest du eine verpasste Routine noch am selben Tag neu, ohne Streak und Schuldzähler. Vier Neustartzeiten, Mini-Schritt und ein Beispiel.
 
 ## Häufige Fragen
 

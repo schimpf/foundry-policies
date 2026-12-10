@@ -85,7 +85,6 @@ Pre-retirees enter their retirement date and get a retirement countdown. Retiree
 
 ## Calculators
 
-- [On what date do my first 90 days of retirement end?](https://apps.schimpf.es/retirement-purpose-planner/first-90-days-of-retirement-calculator/index.md): First 90 Days of Retirement: Day Dates Calculator
 - [How many volunteer hours will I log this year?](https://apps.schimpf.es/retirement-purpose-planner/volunteer-hours-log-calculator/index.md): Volunteer Hours Log: Yearly Total Calculator
 - [How many hours a week does my retirement routine fill?](https://apps.schimpf.es/retirement-purpose-planner/weekly-planner-hours-calculator/index.md): Weekly Planner for Retirees: Hours per Category
 

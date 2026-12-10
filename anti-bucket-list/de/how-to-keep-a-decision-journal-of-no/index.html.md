@@ -53,7 +53,6 @@ Wenn du das Entscheidungsdatum später änderst, verschieben sich beide Rücksch
 Nach einigen Monaten kannst du in den Antworten nach Mustern suchen. So funktioniert das als einfacher Reue-Tracker:
 
 - **Gründe, die tragen.** Zähle die Antworten pro Tag. Wenn die meisten deiner Energie-Neins als "froh" enden, ist dieser Grund für dich verlässlich.
-- **Wo Reue auftaucht.** Teile die bereuten Antworten durch alle beantworteten, pro Tag. Die Seite zum [Reuequote-Rechner](../regret-rate-calculator/) zeigt, wie das geht.
 - **Ersparnis.** Addiere das Geld und die Stunden, die du notiert hast. Behandle sie als Schätzungen.
 - **Erste Gefühle und Ergebnis.** Vergleiche das Gefühl, das du eingetragen hast, mit der späteren Antwort.
 

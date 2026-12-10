@@ -70,8 +70,6 @@ Die App enthält alle 78 Karten des Rider-Waite-Smith-Decks mit der Kartenbedeut
 
 ## Rechner
 
-- [Wie viele verschiedene Tarot Legungen sind möglich?](https://apps.schimpf.es/tarot-spread-journal/de/possible-tarot-spreads-calculator/index.md): Wie viele Tarot Legungen gibt es? Rechner
-- [Wie viele umgekehrte Karten sind in einer Tarot-Legung zu erwarten?](https://apps.schimpf.es/tarot-spread-journal/de/reversed-tarot-card-chance-calculator/index.md): Umgekehrte Tarotkarten: Wahrscheinlichkeit berechnen
 - [Wie wahrscheinlich ist es, dass eine Karte in meiner Tarot-Legung erscheint?](https://apps.schimpf.es/tarot-spread-journal/de/tarot-card-probability-calculator/index.md): Tarot Wahrscheinlichkeit: Karte in der Legung berechnen
 
 ## Ratgeber

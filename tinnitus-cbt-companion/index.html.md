@@ -83,7 +83,6 @@ The program teaches the ideas behind tinnitus habituation: how to notice the sou
 ## Calculators
 
 - [Will my tinnitus sound still play after I fall asleep?](https://apps.schimpf.es/tinnitus-cbt-companion/sleep-timer-for-tinnitus-sound-therapy/index.md): Sleep Timer for Tinnitus Sound Therapy Calculator
-- [When will I finish an 8 week tinnitus CBT program?](https://apps.schimpf.es/tinnitus-cbt-companion/tinnitus-8-week-program-finish-date-calculator/index.md): Tinnitus 8 Week Program Finish Date Calculator
 
 ## Guides
 

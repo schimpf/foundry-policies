@@ -76,8 +76,6 @@ La app sigue el tema claro u oscuro del sistema y muestra dos paneles en tableta
 
 - [¿Cuánto recordaré dentro de un número de días?](https://apps.schimpf.es/memory-palace-builder/es/forgetting-curve-calculator/index.md): Curva del olvido: calculadora de repetición espaciada FSRS
 - [¿Qué intervalo dan Otra vez, Difícil, Bien y Fácil en FSRS?](https://apps.schimpf.es/memory-palace-builder/es/fsrs-interval-calculator/index.md): Calculadora de intervalos FSRS: repetición espaciada
-- [¿Cuántos repasos al día necesitará mi palacio de la memoria?](https://apps.schimpf.es/memory-palace-builder/es/memory-palace-daily-reviews-calculator/index.md): Palacio de la memoria: repasos diarios con FSRS
-- [¿Cuántos repasos hacen falta para dominar una tarjeta con FSRS?](https://apps.schimpf.es/memory-palace-builder/es/spaced-repetition-schedule-calculator/index.md): Calendario de repaso espaciado con FSRS: calculadora
 
 ## Guías
 

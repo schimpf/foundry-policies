@@ -81,15 +81,10 @@ Der lauter werdende Wecker klingelt auf die Minute genau, auch über dem Sperrbi
 ## Rechner
 
 - [Wie viele Stunden sind es bis zum Klingeln meines Weckers?](https://apps.schimpf.es/alarm-clock/de/hours-until-alarm-rings-calculator/index.md): Wie lange noch bis der Wecker klingelt? Rechner
-- [Wie laut ist mein Wecker in den ersten Sekunden?](https://apps.schimpf.es/alarm-clock/de/loud-alarm-clock-volume-ramp-calculator/index.md): Lauter werdender Wecker: Lautstärke-Rechner
-- [Wie lange hält mich ein Rechenwecker wach?](https://apps.schimpf.es/alarm-clock/de/math-alarm-clock-time-calculator/index.md): Wecker mit Rechenaufgaben: Zeit-Rechner
-- [Schütteln oder Schritte: Welche Weck-Aufgabe dauert länger?](https://apps.schimpf.es/alarm-clock/de/shake-or-steps-wake-up-mission-calculator/index.md): Wecker schütteln oder Schritte zählen: Rechner
 
 ## Ratgeber
 
 - [Wecker klingelt nicht auf Android: Ursachen und Lösungen](https://apps.schimpf.es/alarm-clock/de/alarm-not-going-off-android/index.md): Der Android-Wecker bleibt stumm oder klingelt zu spät? Prüfe Lautstärke, genaue Wecker und Akku-Optimierung. Mit Tipps für Schwerschläfer.
-- [Wecker Mathe-Aufgabe: Beispiele von leicht bis schwer](https://apps.schimpf.es/alarm-clock/de/math-alarm-problems-examples/index.md): Wecker ausschalten per Aufgabe: leichte, mittlere und schwere Rechenaufgaben mit Lösungsweg. So wählst du die Stufe für Schwerschläfer.
-- [Schlummer-Rechner für Schwerschläfer](https://apps.schimpf.es/alarm-clock/de/snooze-time-calculator/index.md): Berechne, was Schlummern kostet und wann der letzte Wecker klingelt. Rechner, Beispiel und eine Weck-Aufgabe gegen Schlummern bei Schwerschläfern.
 
 ## Häufige Fragen
 

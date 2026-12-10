@@ -70,7 +70,6 @@ La app comprueba la tensión de string solar en el móvil: Voc en frío frente a
 
 - [¿Cuál es la Voc en frío de mi string?](https://apps.schimpf.es/solar-string-voltage-check/es/cold-voc-temperature-correction-calculator/index.md): Voc en frío: calculadora de corrección por temperatura
 - [¿Cuántos módulos puedo poner en un string?](https://apps.schimpf.es/solar-string-voltage-check/es/max-modules-per-string-calculator/index.md): Módulos por string: calculadora de máximo y mínimo
-- [¿Tabla NEC o coeficiente de la ficha para la Voc en frío?](https://apps.schimpf.es/solar-string-voltage-check/es/nec-table-or-coefficient-calculator/index.md): NEC 690.7: tabla o coeficiente de Voc en frío
 
 ## Guías
 

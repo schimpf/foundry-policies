@@ -70,7 +70,6 @@ The app runs the string voltage check on your phone: cold Voc against the invert
 
 - [What is the cold Voc of my string?](https://apps.schimpf.es/solar-string-voltage-check/cold-voc-temperature-correction-calculator/index.md): Cold Voc Calculator: Temperature Corrected Voc
 - [How many modules can I put in one string?](https://apps.schimpf.es/solar-string-voltage-check/max-modules-per-string-calculator/index.md): Max Modules per String Calculator (Voc Vmp MPPT)
-- [NEC table or datasheet coefficient for cold Voc?](https://apps.schimpf.es/solar-string-voltage-check/nec-table-or-coefficient-calculator/index.md): NEC 690.7 Table or Voc Coefficient: String Sizing
 
 ## Guides
 

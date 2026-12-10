@@ -78,7 +78,6 @@ Your plans stay on your device. The app has no account and sends your plans nowh
 ## Calculators
 
 - [How much of my day is planned in time blocks?](https://apps.schimpf.es/time-blocking/day-time-block-hours-calculator/index.md): 24 Hour Planner Calculator: Planned and Open Time
-- [Where does my time block land after I drag it?](https://apps.schimpf.es/time-blocking/drag-and-drop-planner-snap-calculator/index.md): Drag and Drop Planner Snap Calculator for Time Blocks
 - [How many hours will a repeating time block take?](https://apps.schimpf.es/time-blocking/repeating-time-block-hours-calculator/index.md): Time Block Schedule Calculator: Repeating Block Hours
 
 ## Guides

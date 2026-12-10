@@ -78,7 +78,6 @@ Tus planes se quedan en tu dispositivo. La app no tiene cuenta y no envía tus p
 ## Calculadoras
 
 - [¿Cuánto de mi día está planificado en bloques de tiempo?](https://apps.schimpf.es/time-blocking/es/day-time-block-hours-calculator/index.md): Bloques de tiempo: horas planificadas y libres del día
-- [¿Dónde queda mi bloque de tiempo después de arrastrarlo?](https://apps.schimpf.es/time-blocking/es/drag-and-drop-planner-snap-calculator/index.md): Mover un bloque de tiempo: calculadora del ajuste a 15 min
 - [¿Cuántas horas ocupará un bloque de tiempo repetido?](https://apps.schimpf.es/time-blocking/es/repeating-time-block-hours-calculator/index.md): Bloques de tiempo repetidos: calcula veces y horas
 
 ## Guías

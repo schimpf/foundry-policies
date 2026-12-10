@@ -74,9 +74,6 @@ Als Leistungstagebuch für die Arbeit hilft die App dir auch, eine Gehaltserhöh
 
 ## Rechner
 
-- [Soll ich meine Erfolge nach Quartal oder nach Tag gruppieren?](https://apps.schimpf.es/imposter-syndrome-brag-file/de/brag-file-pdf-grouping-calculator/index.md): Erfolgstagebuch als PDF: nach Quartal oder Tag gruppieren?
-- [Welche Daten deckt das letzte Quartal für mein Gespräch ab?](https://apps.schimpf.es/imposter-syndrome-brag-file/de/performance-review-quarter-calculator/index.md): Mitarbeitergespräch: Quartalsrechner für das letzte Quartal
-- [Wie lange dauert es, bis ich das Limit von 10 Screenshots erreiche?](https://apps.schimpf.es/imposter-syndrome-brag-file/de/praise-screenshot-limit-calculator/index.md): Lob Screenshots: Limit-Rechner fürs Erfolgstagebuch
 
 ## Ratgeber
 

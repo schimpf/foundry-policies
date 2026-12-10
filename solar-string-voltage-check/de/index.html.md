@@ -70,7 +70,6 @@ Die App prüft die Stringauslegung direkt auf dem Smartphone: Leerlaufspannung (
 
 - [Wie hoch ist die Leerlaufspannung meines Strings bei Kälte?](https://apps.schimpf.es/solar-string-voltage-check/de/cold-voc-temperature-correction-calculator/index.md): Voc Rechner: Leerlaufspannung bei Kälte berechnen
 - [Wie viele Module darf ein String haben?](https://apps.schimpf.es/solar-string-voltage-check/de/max-modules-per-string-calculator/index.md): Maximale Stringgröße: Module pro String berechnen
-- [NEC-Tabelle oder Datenblatt-Koeffizient für Voc bei Kälte?](https://apps.schimpf.es/solar-string-voltage-check/de/nec-table-or-coefficient-calculator/index.md): NEC 690.7: Tabelle oder Voc-Koeffizient im Vergleich
 
 ## Ratgeber
 

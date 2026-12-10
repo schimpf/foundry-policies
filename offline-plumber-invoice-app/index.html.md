@@ -91,7 +91,6 @@ As a plumber quote app and plumbing invoice maker it works in basements and craw
 ## Guides
 
 - [Plumbing Markup Calculator for Your Price Book](https://apps.schimpf.es/offline-plumber-invoice-app/plumbing-markup-calculator/index.md): Work out the sell price of pipe, fittings and parts from cost and markup %. Formula, table and worked example for a plumbing price book and quote.
-- [Plumbing Quote: Sales Tax and Deposit Calculator](https://apps.schimpf.es/offline-plumber-invoice-app/plumbing-quote-sales-tax-and-deposit/index.md): How a plumber estimate adds sales tax to taxable lines, sets a deposit % and finds the balance due. Worked example and calculator.
 
 ## Questions and answers
 

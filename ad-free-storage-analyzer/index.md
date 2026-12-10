@@ -71,7 +71,6 @@ The app is available in English.
 ## Calculators
 
 - [How much space do duplicate files take on my phone?](https://apps.schimpf.es/ad-free-storage-analyzer/duplicate-file-space-calculator/index.md): Duplicate File Space Calculator for Android
-- [Is my file old enough to count as an old file?](https://apps.schimpf.es/ad-free-storage-analyzer/old-file-age-calculator/index.md): Old File Age Calculator: Find Old Files on Android
 - [How much space will my phone have left after a cleanup?](https://apps.schimpf.es/ad-free-storage-analyzer/storage-space-after-cleanup-calculator/index.md): Storage Space After Cleanup Calculator for Android
 
 ## Guides

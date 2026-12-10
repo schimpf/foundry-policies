@@ -82,12 +82,9 @@ A routine you skip is "ready to restart". Tap Restart and the reminder comes bac
 
 - [When is my routine due next after I tap Done?](https://apps.schimpf.es/no-streak-adhd-task-restart/adhd-routine-next-due-calculator/index.md): ADHD Routine Schedule: When Is It Due Next?
 - [Will quiet hours delay my routine reminder?](https://apps.schimpf.es/no-streak-adhd-task-restart/reminder-quiet-hours-calculator/index.md): Reminder Quiet Hours Calculator for ADHD Routines
-- [Is my routine ready now or ready to restart?](https://apps.schimpf.es/no-streak-adhd-task-restart/routine-ready-to-restart-calculator/index.md): Restart Missed Routine: Ready Now or Ready to Restart?
 
 ## Guides
 
-- [ADHD Routine Reminder Time After a Miss: Formula](https://apps.schimpf.es/no-streak-adhd-task-restart/adhd-restart-time-calculator/index.md): How an ADHD routine reminder is rescheduled after a miss. The four restart delays, the 18:00 evening rule, quiet hours and worked examples.
-- [Restart a Missed Routine With ADHD: How to Do It](https://apps.schimpf.es/no-streak-adhd-task-restart/restart-missed-routine/index.md): How to restart a missed routine the same day without a streak or a guilt count. Four restart delays, a tiny step for hard days, and a worked example.
 
 ## Questions and answers
 

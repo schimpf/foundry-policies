@@ -79,7 +79,6 @@ La app registra inspecciones. No sustituye a un técnico cualificado ni a la nor
 ## Calculadoras
 
 - [¿Cuándo vence la prueba hidrostática de mi extintor?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/es/hydrostatic-test-fire-extinguisher-due-date/index.md): Prueba hidrostática de extintores: calcula el vencimiento
-- [¿Está vencida la inspección mensual de mi extintor?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/es/monthly-fire-extinguisher-inspection-due-date/index.md): Inspección mensual de extintores: ¿está vencida?
 - [¿Necesita mi extintor el mantenimiento de 6 años y cuándo?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/es/six-year-fire-extinguisher-maintenance-calculator/index.md): Mantenimiento de 6 años de extintores: calculadora
 
 ## Guías

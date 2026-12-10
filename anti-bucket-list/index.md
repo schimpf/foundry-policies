@@ -69,14 +69,10 @@ Every entry in this private journal stays on your phone. There is no account, an
 
 ## Calculators
 
-- [Which of my reasons for saying no do I regret most?](https://apps.schimpf.es/anti-bucket-list/reason-regret-rate-calculator/index.md): Regret Tracker: Regret Rate by Reason Calculator
-- [When is my regret check-in due after I said no?](https://apps.schimpf.es/anti-bucket-list/regret-check-in-date-calculator/index.md): Regret Check-In Date Calculator: 30 and 90 Days
-- [How much money and time did saying no save me?](https://apps.schimpf.es/anti-bucket-list/say-no-savings-calculator/index.md): Say No Tracker: Money and Hours Saved Calculator
 
 ## Guides
 
 - [Decision Journal: Keep a Journal of Your Nos](https://apps.schimpf.es/anti-bucket-list/how-to-keep-a-decision-journal-of-no/index.md): Keep a decision journal of things you said no to: what to write, a 30 and 90 day regret check-in schedule, and how to read your say no journal.
-- [Regret Tracker: Regret Rate Calculator for Nos](https://apps.schimpf.es/anti-bucket-list/regret-rate-calculator/index.md): Regret tracker for your nos: the regret rate formula, a worked example and a small calculator to see whether you are still glad you said no.
 
 ## Questions and answers
 

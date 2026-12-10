@@ -70,14 +70,10 @@ Todas las entradas se quedan en tu móvil. No hay cuenta y la app no tiene permi
 
 ## Calculadoras
 
-- [¿De cuáles de mis motivos para decir no me arrepiento más?](https://apps.schimpf.es/anti-bucket-list/es/reason-regret-rate-calculator/index.md): Tasa de arrepentimiento por motivo: calculadora
-- [¿Cuándo vence mi revisión después de decir no?](https://apps.schimpf.es/anti-bucket-list/es/regret-check-in-date-calculator/index.md): Calculadora de fecha de revisión: 30 y 90 días
-- [¿Cuánto dinero y tiempo me ha ahorrado decir no?](https://apps.schimpf.es/anti-bucket-list/es/say-no-savings-calculator/index.md): Dinero y horas ahorrados: calculadora para decir no
 
 ## Guías
 
 - [Diario de decisiones: cómo llevar un diario de noes](https://apps.schimpf.es/anti-bucket-list/es/how-to-keep-a-decision-journal-of-no/index.md): Cómo llevar un diario de decisiones para decir no: qué anotar, revisiones a los 30 y 90 días y cómo leer tu registro de decisiones.
-- [Tasa de arrepentimiento: calculadora para tus noes](https://apps.schimpf.es/anti-bucket-list/es/regret-rate-calculator/index.md): Registro de arrepentimientos para tus noes: la fórmula de la tasa, un ejemplo resuelto y una calculadora para saber si sigues contento de decir no.
 
 ## Preguntas frecuentes
 

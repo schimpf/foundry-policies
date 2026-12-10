@@ -77,7 +77,6 @@ You practice on your own with wired or USB headphones. The app and its texts are
 ## Calculators
 
 - [How long will my text take at a paced speech rate?](https://apps.schimpf.es/android-stutter-practice-offline/paced-speech-reading-time-calculator/index.md): Paced Speech Reading Time Calculator at Any SPM
-- [Does my daily stuttering practice count toward a streak?](https://apps.schimpf.es/android-stutter-practice-offline/stuttering-practice-streak-calculator/index.md): Stuttering Practice Streak Calculator: Does Today Count?
 - [How many syllables and beats does my sentence have?](https://apps.schimpf.es/android-stutter-practice-offline/syllable-counter-paced-speech/index.md): Syllable Counter for Paced Speech and Stuttering Practice
 
 ## Guides

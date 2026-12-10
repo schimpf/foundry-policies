@@ -53,7 +53,6 @@ If you change the decision date later, move both reviews by the same number of d
 After a few months, look for patterns in the answers. This works as a simple regret tracker:
 
 - **Reasons that hold up.** Count answers per tag. If most of your "energy" no's end as glad, that reason is reliable for you.
-- **Where regret shows up.** Divide regretted answers by all answered ones, per tag. The [regret rate calculator](../regret-rate-calculator/) page shows how.
 - **Savings.** Add up the money and hours you noted. Treat them as estimates.
 - **First feelings and outcomes.** Compare the feeling you logged with the later answer.
 

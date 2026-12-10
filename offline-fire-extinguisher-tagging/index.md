@@ -78,7 +78,6 @@ The app records inspections. It does not replace a qualified technician or the r
 ## Calculators
 
 - [When is my fire extinguisher's hydrostatic test due?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/hydrostatic-test-fire-extinguisher-due-date/index.md): Fire Extinguisher Hydrostatic Test Due Date Calculator
-- [Is my monthly fire extinguisher inspection overdue?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/monthly-fire-extinguisher-inspection-due-date/index.md): Monthly Fire Extinguisher Inspection Due Date
 - [Does my fire extinguisher need 6-year maintenance, and when?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/six-year-fire-extinguisher-maintenance-calculator/index.md): 6-Year Fire Extinguisher Maintenance Calculator
 
 ## Guides

@@ -70,8 +70,6 @@ The app includes all 78 Rider-Waite-Smith cards with upright and reversed meanin
 
 ## Calculators
 
-- [How many different tarot spreads are possible?](https://apps.schimpf.es/tarot-spread-journal/possible-tarot-spreads-calculator/index.md): How Many Tarot Spreads Are Possible? Calculator
-- [How many reversed cards should I expect in a tarot spread?](https://apps.schimpf.es/tarot-spread-journal/reversed-tarot-card-chance-calculator/index.md): Reversed Tarot Cards Calculator: How Many to Expect
 - [How likely is a card to show up in my tarot spread?](https://apps.schimpf.es/tarot-spread-journal/tarot-card-probability-calculator/index.md): Tarot Card Probability Calculator for Any Spread
 
 ## Guides

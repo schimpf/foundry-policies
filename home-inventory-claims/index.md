@@ -76,7 +76,6 @@ Kept stores your personal property inventory on your phone. It does not file cla
 ## Calculators
 
 - [What is the total value of my home inventory?](https://apps.schimpf.es/home-inventory-claims/home-inventory-total-calculator/index.md): Home Inventory Total Calculator by Room
-- [Will my home inventory fit in 50 items?](https://apps.schimpf.es/home-inventory-claims/how-many-items-in-a-home-inventory/index.md): How Many Items in a Home Inventory? Item Counter
 - [Is my inventory ZIP password long enough and strong?](https://apps.schimpf.es/home-inventory-claims/zip-password-strength-checker/index.md): Inventory ZIP Password Strength Checker
 
 ## Guides

@@ -77,7 +77,6 @@ Practicas por tu cuenta con auriculares con cable o USB. La app y sus textos est
 ## Calculadoras
 
 - [¿Cuánto tardará mi texto con habla pausada a un ritmo fijo?](https://apps.schimpf.es/android-stutter-practice-offline/es/paced-speech-reading-time-calculator/index.md): Habla pausada: tiempo de lectura según sílabas por minuto
-- [¿Cuenta mi práctica diaria de tartamudez para la racha?](https://apps.schimpf.es/android-stutter-practice-offline/es/stuttering-practice-streak-calculator/index.md): Racha de ejercicios de tartamudez: ¿cuenta hoy?
 - [¿Cuántas sílabas y pulsos tiene mi frase?](https://apps.schimpf.es/android-stutter-practice-offline/es/syllable-counter-paced-speech/index.md): Contador de sílabas para habla pausada y tartamudez
 
 ## Guías

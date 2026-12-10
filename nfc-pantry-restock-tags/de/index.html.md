@@ -72,7 +72,6 @@ Alles bleibt auf deinem Handy. Es gibt kein Konto und keine Internetberechtigung
 
 - [Wann erreicht mein Bestand den Mindestbestand?](https://apps.schimpf.es/nfc-pantry-restock-tags/de/days-until-low-stock-alert-calculator/index.md): Rechner: Tage bis zur Mindestbestand-Warnung
 - [Welche Artikel in der Speisekammer sind knapp und wie viel soll ich kaufen?](https://apps.schimpf.es/nfc-pantry-restock-tags/de/pantry-restock-list-calculator/index.md): Nachbestellliste berechnen für die Speisekammer
-- [Wie viele NFC-Tipps braucht eine Lieferung bei meiner Schrittweite?](https://apps.schimpf.es/nfc-pantry-restock-tags/de/tap-to-restock-taps-calculator/index.md): NFC Tipp-Rechner: Wie viele Tipps pro Lieferung?
 
 ## Ratgeber
 

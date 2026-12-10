@@ -83,7 +83,6 @@ El programa se basa en la terapia cognitivo conductual para acúfenos (TCC): apr
 ## Calculadoras
 
 - [¿Seguirá sonando mi sonido para acúfenos cuando me duerma?](https://apps.schimpf.es/tinnitus-cbt-companion/es/sleep-timer-for-tinnitus-sound-therapy/index.md): Temporizador de sueño para sonidos para acúfenos
-- [¿Cuándo terminaré el programa de 8 semanas de terapia cognitivo conductual para acúfenos?](https://apps.schimpf.es/tinnitus-cbt-companion/es/tinnitus-8-week-program-finish-date-calculator/index.md): Calculadora de fin del programa de 8 semanas de acúfenos
 
 ## Guías
 

@@ -76,13 +76,9 @@ Diese App ersetzt keine professionelle Hilfe. Wenn es dir schlecht geht, sprich 
 
 ## Rechner
 
-- [Was kommt zuerst, der Geburtstag oder der Todestag?](https://apps.schimpf.es/grief-letter-journal/de/birthday-or-death-anniversary-calculator/index.md): Geburtstag oder Todestag: Was kommt zuerst?
-- [Wann kommt meine Erinnerung zum Todestag?](https://apps.schimpf.es/grief-letter-journal/de/grief-anniversary-reminder-calculator/index.md): Erinnerung am Todestag: Datum und Uhrzeit berechnen
-- [Wie lange ist mein geliebter Mensch schon tot?](https://apps.schimpf.es/grief-letter-journal/de/how-long-since-death-calculator/index.md): Wie lange ist der Tod her? Rechner für Jahre, Monate, Tage
 
 ## Ratgeber
 
-- [Todestag berechnen: Jahrestag, Tage und Schalttag-Regel](https://apps.schimpf.es/grief-letter-journal/de/death-anniversary-date-calculator/index.md): Finde den nächsten Todestag oder Geburtstag eines Verstorbenen, zähle die Tage und sieh die Regel für den 29. Februar. Passt zum Trauertagebuch.
 - [Abschiedsbrief Trauer: Anregungen für Briefe an Verstorbene](https://apps.schimpf.es/grief-letter-journal/de/unsent-letter-prompts-for-grief/index.md): Abschiedsbrief in der Trauer schreiben: Anregungen für einen Brief an Verstorbene wie Eltern, Partner, Kind, Geschwister, Freunde oder Haustier.
 
 ## Häufige Fragen

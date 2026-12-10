@@ -71,8 +71,6 @@ Con tus registros la app calcula una puntuación diaria, para que veas qué sema
 
 ## Calculadoras
 
-- [¿Qué zonas del cuerpo me duelen más a menudo en mi diario de dolor?](https://apps.schimpf.es/body-pain-map-log/es/body-pain-heatmap-calculator/index.md): Mapa de calor del dolor: zonas más registradas
-- [¿Mi dolor es leve, moderado o intenso?](https://apps.schimpf.es/body-pain-map-log/es/pain-scale-0-to-10-calculator/index.md): Escala de dolor de 0 a 10: ¿leve, moderado o intenso?
 - [¿Mi dolor está mejor o peor que la semana pasada?](https://apps.schimpf.es/body-pain-map-log/es/weekly-pain-score-comparison-calculator/index.md): Comparar dolor semanal: esta semana y la anterior
 
 ## Guías

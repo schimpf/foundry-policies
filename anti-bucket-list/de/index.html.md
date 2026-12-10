@@ -70,14 +70,10 @@ Alle Einträge bleiben auf deinem Handy. Es gibt kein Konto, und die App hat kei
 
 ## Rechner
 
-- [Welchen meiner Gründe für ein Nein bereue ich am meisten?](https://apps.schimpf.es/anti-bucket-list/de/reason-regret-rate-calculator/index.md): Reue-Tracker: Reuequote nach Grund berechnen
-- [Wann ist mein Check-in fällig, nachdem ich Nein gesagt habe?](https://apps.schimpf.es/anti-bucket-list/de/regret-check-in-date-calculator/index.md): Check-in-Datum berechnen: 30 und 90 Tage nach dem Nein
-- [Wie viel Geld und Zeit hat mir Nein sagen gespart?](https://apps.schimpf.es/anti-bucket-list/de/say-no-savings-calculator/index.md): Gespartes Geld und Stunden: Rechner fürs Nein sagen
 
 ## Ratgeber
 
 - [Nein-Tagebuch führen: Entscheidungen festhalten](https://apps.schimpf.es/anti-bucket-list/de/how-to-keep-a-decision-journal-of-no/index.md): Nein-Tagebuch führen: was du aufschreibst, Check-ins nach 30 und 90 Tagen und wie du dein Entscheidungstagebuch auswertest.
-- [Reue-Tracker: Reuequote für deine Neins berechnen](https://apps.schimpf.es/anti-bucket-list/de/regret-rate-calculator/index.md): Berechne, wie oft du ein Nein bereust: Formel der Reuequote, Rechenbeispiel und ein kleiner Rechner für dein Nein-Tagebuch.
 
 ## Häufige Fragen
 

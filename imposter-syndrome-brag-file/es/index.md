@@ -75,9 +75,6 @@ Si un compañero te escribe un elogio en el chat, comparte la captura con la app
 
 ## Calculadoras
 
-- [¿Agrupo mis logros laborales por trimestre o por etiqueta?](https://apps.schimpf.es/imposter-syndrome-brag-file/es/brag-file-pdf-grouping-calculator/index.md): Diario de logros en PDF: ¿por trimestre o por etiqueta?
-- [¿Qué fechas cubre el último trimestre para mi evaluación?](https://apps.schimpf.es/imposter-syndrome-brag-file/es/performance-review-quarter-calculator/index.md): Evaluación de desempeño: calculadora del último trimestre
-- [¿Cuánto falta para llegar al límite de 10 capturas?](https://apps.schimpf.es/imposter-syndrome-brag-file/es/praise-screenshot-limit-calculator/index.md): Guardar elogios: calculadora del límite de capturas
 
 ## Guías
 

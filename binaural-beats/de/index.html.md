@@ -88,7 +88,6 @@ Die App eignet sich für binaurale Beats zum Schlafen, für binaurale Beats zur 
 
 - [Wie groß wird meine WAV-Datei mit binauralen Beats?](https://apps.schimpf.es/binaural-beats/de/binaural-beats-wav-file-size-calculator/index.md): Binaurale Beats: WAV-Dateigröße berechnen
 - [Welche Beat-Art passt zu meiner Beat-Rate und meinen Lautsprechern?](https://apps.schimpf.es/binaural-beats/de/isochronic-tones-or-binaural-beats-calculator/index.md): Isochrone Töne oder binaurale Beats? Beat-Art wählen
-- [Wie lange verbringt ein Beat-Verlauf in jedem Gehirnwellen-Band?](https://apps.schimpf.es/binaural-beats/de/sleep-binaural-beats-glide-calculator/index.md): Binaurale Beats zum Schlafen: Verlaufsrechner nach Band
 
 ## Ratgeber
 

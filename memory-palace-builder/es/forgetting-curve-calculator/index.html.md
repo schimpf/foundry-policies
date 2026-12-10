@@ -20,7 +20,6 @@ La curva baja rápido al principio y se aplana después. La probabilidad de recu
 
 ## Ejemplo resuelto
 
-Una estación tiene S = 10,7 días (la estabilidad tras el segundo repaso con Bien en la [calculadora de calendario de repaso](../spaced-repetition-schedule-calculator/)). La miras 11 días después del último repaso.
 
 - R = (1 + 19/81 × 11 / 10,7) ^ -0,5 = 0,898, es decir, un 89,8 % aproximadamente.
 - R llega al 90 % a los 10,7 días.

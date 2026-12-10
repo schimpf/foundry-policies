@@ -78,7 +78,6 @@ Deine Pläne bleiben auf deinem Gerät. Die App hat kein Konto und sendet nichts
 ## Rechner
 
 - [Wie viel meines Tages ist in Zeitblöcken verplant?](https://apps.schimpf.es/time-blocking/de/day-time-block-hours-calculator/index.md): Tagesplaner Zeitblöcke: Geplante und freie Zeit berechnen
-- [Wo landet mein Zeitblock, wenn ich ihn ziehe?](https://apps.schimpf.es/time-blocking/de/drag-and-drop-planner-snap-calculator/index.md): Zeitblock verschieben: Rechner für das 15-Minuten-Raster
 - [Wie viele Stunden braucht ein wiederkehrender Zeitblock?](https://apps.schimpf.es/time-blocking/de/repeating-time-block-hours-calculator/index.md): Wiederkehrende Zeitblöcke berechnen: Termine und Stunden
 
 ## Ratgeber

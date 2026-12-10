@@ -57,6 +57,5 @@ No esperes a mañana para averiguarlo. Programa una alarma de prueba para dentro
 - La alarma se programa con la API de reloj despertador del sistema, que Android trata como una alarma visible para el usuario.
 - Si mueves o borras tu propio archivo de sonido, suena un tono incluido en lugar del silencio.
 - Si abandonas una misión para despertar, la alarma vuelve a sonar al cabo de un minuto, y también después de un reinicio si estaba sonando.
-- Una misión para despertar mantiene la alarma sonando hasta que te levantas. Elige una alarma con matemáticas, agitar el móvil, una alarma con código QR (código QR o de barras) o pasos. Mira [problemas de matemáticas para la alarma](../math-alarm-problems-examples/).
 
 Alarm Clock no tiene permiso de internet, ni cuenta, ni análisis. Es de código abierto bajo la GNU GPL v3 o posterior. Abre la app, termina el asistente una vez y ejecuta la alarma de prueba.

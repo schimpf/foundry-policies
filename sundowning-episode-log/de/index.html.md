@@ -68,7 +68,6 @@ Das Verhaltensprotokoll nehmen Sie als CSV-Datei oder als PDF-Arztbericht mit zu
 ## Rechner
 
 - [Wird die abendliche Unruhe milder oder stärker?](https://apps.schimpf.es/sundowning-episode-log/de/agitation-severity-average-calculator/index.md): Demenz Unruhe Tagebuch: Durchschnitt Schweregrad
-- [Welche Maßnahme hilft beim Sundowning am meisten?](https://apps.schimpf.es/sundowning-episode-log/de/dementia-response-helped-calculator/index.md): Demenz Unruhe: Welche Maßnahme hilft am meisten?
 - [Wann beginnt die Unruhe am Abend am häufigsten?](https://apps.schimpf.es/sundowning-episode-log/de/evening-agitation-peak-time-calculator/index.md): Sundowning Tagebuch: Wann beginnt die Abendunruhe?
 
 ## Ratgeber

@@ -53,7 +53,6 @@ Si cambias después la fecha de la decisión, las dos revisiones se mueven el mi
 Pasados unos meses, busca patrones en las respuestas. Así funciona como un registro sencillo de arrepentimientos:
 
 - **Motivos que se sostienen.** Cuenta las respuestas por etiqueta. Si la mayoría de tus noes por energía terminan en "contento", ese motivo es fiable para ti.
-- **Dónde aparece el arrepentimiento.** Divide las respuestas de arrepentimiento entre todas las respondidas, por etiqueta. La página de la [calculadora de tasa de arrepentimiento](../regret-rate-calculator/) explica cómo.
 - **Ahorro.** Suma el dinero y las horas que anotaste. Trátalos como estimaciones.
 - **Primeras sensaciones y resultado.** Compara lo que sentiste al decidir con la respuesta posterior.
 

@@ -70,8 +70,6 @@ La app incluye las 78 cartas del tarot Rider Waite Smith con su significado al d
 
 ## Calculadoras
 
-- [¿Cuántas tiradas de tarot distintas son posibles?](https://apps.schimpf.es/tarot-spread-journal/es/possible-tarot-spreads-calculator/index.md): Cuántas tiradas de tarot hay: calculadora
-- [¿Cuántas cartas invertidas debo esperar en una tirada de tarot?](https://apps.schimpf.es/tarot-spread-journal/es/reversed-tarot-card-chance-calculator/index.md): Cartas invertidas del tarot: probabilidad en tu tirada
 - [¿Qué probabilidad hay de que una carta salga en mi tirada de tarot?](https://apps.schimpf.es/tarot-spread-journal/es/tarot-card-probability-calculator/index.md): Probabilidad en el tarot: calculadora de cartas
 
 ## Guías

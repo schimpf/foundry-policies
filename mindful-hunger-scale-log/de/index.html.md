@@ -76,10 +76,6 @@ Jeder Mahlzeiten Check-in braucht nur ein paar Fingertipps. Dein Nachher-Eintrag
 
 ## Rechner
 
-- [Wie oft lagen 6 Stunden oder mehr zwischen meinen Mahlzeiten?](https://apps.schimpf.es/mindful-hunger-scale-log/de/long-gap-between-meals-calculator/index.md): Rechner für lange Pausen zwischen Mahlzeiten
-- [Welche Hungerstufe ist bei mir am häufigsten?](https://apps.schimpf.es/mindful-hunger-scale-log/de/most-common-hunger-level-calculator/index.md): Häufigste Hungerstufe berechnen mit der Hungerskala
-- [Ist mein Hungermuster "manchmal" oder "oft"?](https://apps.schimpf.es/mindful-hunger-scale-log/de/often-or-sometimes-hunger-pattern-calculator/index.md): Rechner für "manchmal" oder "oft" im Hungertagebuch
-- [Beende ich Mahlzeiten seltener über satt hinaus?](https://apps.schimpf.es/mindful-hunger-scale-log/de/past-full-trend-calculator/index.md): Übervoll-Trend berechnen im Hunger Sättigung Tagebuch
 
 ## Ratgeber
 

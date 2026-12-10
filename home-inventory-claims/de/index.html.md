@@ -77,7 +77,6 @@ Kept speichert Ihr Hausratinventar auf dem Handy. Die App meldet keine Schäden 
 ## Rechner
 
 - [Wie hoch ist der Gesamtwert meines Hausrat Inventars?](https://apps.schimpf.es/home-inventory-claims/de/home-inventory-total-calculator/index.md): Hausrat Inventar Rechner: Summe pro Raum
-- [Passt mein Hausrat Inventar in 50 Gegenstände?](https://apps.schimpf.es/home-inventory-claims/de/how-many-items-in-a-home-inventory/index.md): Wie viele Gegenstände im Hausrat Inventar? Zähler
 - [Ist das Passwort für mein Inventar-ZIP lang und stark genug?](https://apps.schimpf.es/home-inventory-claims/de/zip-password-strength-checker/index.md): Hausrat Inventar: ZIP-Passwort Stärke prüfen
 
 ## Ratgeber

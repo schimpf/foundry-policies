@@ -20,7 +20,6 @@ The curve is steep at first and flat later. The chance of recall drops fastest r
 
 ## Worked example
 
-A station has S = 10.7 days (the stability after the second Good review in the [schedule calculator](../spaced-repetition-schedule-calculator/)). You look at it 11 days after the last review.
 
 - R = (1 + 19/81 × 11 / 10.7) ^ -0.5 = 0.898, so about 89.8%.
 - R reaches 90% after 10.7 days.

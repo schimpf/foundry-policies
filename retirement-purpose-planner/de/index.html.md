@@ -86,7 +86,6 @@ Wer noch arbeitet, trägt das Datum des Rentenbeginns ein und sieht die Tage bis
 
 ## Rechner
 
-- [An welchem Datum enden meine ersten 90 Tage als Rentner?](https://apps.schimpf.es/retirement-purpose-planner/de/first-90-days-of-retirement-calculator/index.md): Erste 90 Tage als Rentner: Datum für Tag 30, 60, 90
 - [Wie viele Ehrenamtsstunden werde ich dieses Jahr erfassen?](https://apps.schimpf.es/retirement-purpose-planner/de/volunteer-hours-log-calculator/index.md): Ehrenamt Stunden: Jahressumme berechnen
 - [Wie viele Stunden pro Woche füllt meine Tagesstruktur im Ruhestand?](https://apps.schimpf.es/retirement-purpose-planner/de/weekly-planner-hours-calculator/index.md): Wochenplaner Ruhestand: Stunden pro Kategorie
 

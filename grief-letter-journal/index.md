@@ -76,13 +76,9 @@ This app does not replace professional support. If you are struggling, please ta
 
 ## Calculators
 
-- [Which comes first, the birthday or the anniversary?](https://apps.schimpf.es/grief-letter-journal/birthday-or-death-anniversary-calculator/index.md): Birthday or Death Anniversary: Which Comes First?
-- [When will my anniversary reminder arrive?](https://apps.schimpf.es/grief-letter-journal/grief-anniversary-reminder-calculator/index.md): Grief Anniversary Reminder Time Calculator
-- [How long has it been since my loved one died?](https://apps.schimpf.es/grief-letter-journal/how-long-since-death-calculator/index.md): How Long Since Death Calculator for Grief Letters
 
 ## Guides
 
-- [Death Anniversary Date Calculator and Leap Day Rule](https://apps.schimpf.es/grief-letter-journal/death-anniversary-date-calculator/index.md): Find the next death anniversary or birthday of a loved one who died, count the days left, and see the 29 February rule. Pairs with a grief journal.
 - [Grief Letters: Unsent Letter Prompts by Relationship](https://apps.schimpf.es/grief-letter-journal/unsent-letter-prompts-for-grief/index.md): Write grief letters and unsent letters to a loved one who died. Prompts for a parent, partner, child, sibling, friend or pet, plus steps to start.
 
 ## Questions and answers

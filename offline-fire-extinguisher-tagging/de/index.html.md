@@ -79,7 +79,6 @@ Die App hält Prüfungen fest. Sie ersetzt weder eine Fachkraft noch die Vorgabe
 ## Rechner
 
 - [Wann ist die Druckprüfung meines Feuerlöschers fällig?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/de/hydrostatic-test-fire-extinguisher-due-date/index.md): Feuerlöscher Druckprüfung: Fälligkeit berechnen
-- [Ist die monatliche Kontrolle meines Feuerlöschers überfällig?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/de/monthly-fire-extinguisher-inspection-due-date/index.md): Feuerlöscher Kontrolle: Monatliche Prüfung fällig?
 - [Braucht mein Feuerlöscher eine 6-Jahres-Wartung, und wann?](https://apps.schimpf.es/offline-fire-extinguisher-tagging/de/six-year-fire-extinguisher-maintenance-calculator/index.md): 6-Jahres-Wartung Feuerlöscher: Fälligkeit berechnen
 
 ## Ratgeber

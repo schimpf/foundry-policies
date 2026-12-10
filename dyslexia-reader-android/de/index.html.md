@@ -80,8 +80,6 @@ Die App speichert alles auf deinem Handy. Sie braucht kein Konto und hat keine I
 
 ## Rechner
 
-- [Wie viel länger wird ein Text mit größerem Abstand für Legasthenie?](https://apps.schimpf.es/dyslexia-reader-android/de/dyslexia-font-size-spacing-calculator/index.md): Legasthenie Schrift: Schriftgröße und Abstand berechnen
-- [Wie viele Zeilen sollte mein Lineal zum Lesen abdecken?](https://apps.schimpf.es/dyslexia-reader-android/de/reading-ruler-height-calculator/index.md): Lesezeile hervorheben: Höhe des Lineals berechnen
 - [Geht Zuhören beim Vorlesen schneller als selbst zu lesen?](https://apps.schimpf.es/dyslexia-reader-android/de/text-to-speech-reading-time-calculator/index.md): Vorlesen-Rechner: Zuhören oder selbst lesen?
 
 ## Ratgeber

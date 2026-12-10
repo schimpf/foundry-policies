@@ -81,15 +81,10 @@ La alarma suena en punto, también sobre la pantalla de bloqueo y en modo silenc
 ## Calculadoras
 
 - [¿Cuántas horas faltan para que suene mi alarma?](https://apps.schimpf.es/alarm-clock/es/hours-until-alarm-rings-calculator/index.md): Calculadora: ¿cuántas horas faltan para mi alarma?
-- [¿Qué volumen tiene mi alarma en los primeros segundos?](https://apps.schimpf.es/alarm-clock/es/loud-alarm-clock-volume-ramp-calculator/index.md): Calculadora de volumen creciente de una alarma fuerte
-- [¿Cuánto tiempo me mantiene despierto una alarma con matemáticas?](https://apps.schimpf.es/alarm-clock/es/math-alarm-clock-time-calculator/index.md): Calculadora de tiempo de una alarma con matemáticas
-- [Agitar el móvil o pasos: ¿qué misión para despertar tarda más?](https://apps.schimpf.es/alarm-clock/es/shake-or-steps-wake-up-mission-calculator/index.md): Agitar el móvil o caminar: calculadora de misión
 
 ## Guías
 
 - [La alarma no suena en Android: causas y soluciones](https://apps.schimpf.es/alarm-clock/es/alarm-not-going-off-android/index.md): ¿La alarma de Android no suena o llega tarde? Revisa volumen, alarmas exactas y ahorro de batería. Con consejos para dormilones.
-- [Alarma con matemáticas: ejemplos de fácil a difícil](https://apps.schimpf.es/alarm-clock/es/math-alarm-problems-examples/index.md): Resuelve problemas para apagar la alarma: ejemplos fáciles, medios y difíciles con solución paso a paso. Elige el nivel si eres dormilón.
-- [Calculadora de posponer alarma para dormilones](https://apps.schimpf.es/alarm-clock/es/snooze-time-calculator/index.md): Calcula cuánto cuesta posponer la alarma y cuándo suena la última vez. Calculadora, ejemplo y una misión para despertar que frena a los dormilones.
 
 ## Preguntas frecuentes
 

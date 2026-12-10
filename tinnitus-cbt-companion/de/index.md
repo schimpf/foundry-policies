@@ -83,7 +83,6 @@ Das Programm erklärt, wie Tinnitus Gewöhnung funktioniert: Du lernst, das Ger�
 ## Rechner
 
 - [Läuft mein Tinnitus-Klang noch, wenn ich eingeschlafen bin?](https://apps.schimpf.es/tinnitus-cbt-companion/de/sleep-timer-for-tinnitus-sound-therapy/index.md): Einschlaf-Timer für Tinnitus Klangtherapie berechnen
-- [Wann habe ich das 8 Wochen Programm zur Tinnitus Verhaltenstherapie abgeschlossen?](https://apps.schimpf.es/tinnitus-cbt-companion/de/tinnitus-8-week-program-finish-date-calculator/index.md): Tinnitus 8 Wochen Programm Enddatum berechnen
 
 ## Ratgeber
 

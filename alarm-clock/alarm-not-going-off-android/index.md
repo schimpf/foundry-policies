@@ -57,6 +57,5 @@ Do not wait until tomorrow to find out. Set a test alarm one minute ahead and lo
 - The alarm is set through the system alarm clock API, which Android treats as a user-visible alarm.
 - If you move or delete your own sound file, a bundled tone plays instead of silence.
 - If you leave a wake-up mission, the alarm rings again after one minute, and it also rings again after a reboot while it was sounding.
-- A wake up mission keeps the alarm going until you are up. Pick a math alarm clock, shaking, a QR code alarm clock (QR code or barcode) or steps. See [math alarm problems](../math-alarm-problems-examples/).
 
 Alarm Clock has no internet permission, no account and no analytics. It is open source under the GNU GPL v3 or later. Open the app, finish the setup wizard once, and run the self-test.

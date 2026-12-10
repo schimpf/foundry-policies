@@ -79,7 +79,6 @@ La app no tiene permiso de internet, ni cuenta, ni analíticas. Las temperaturas
 
 ## Calculadoras
 
-- [¿Está la temperatura final de mi carne por encima del mínimo del USDA?](https://apps.schimpf.es/offline-steak-doneness-chart/es/meat-temp-usda-safe-check/index.md): Temperatura interna carne: comprobar mínimo USDA
 - [¿A qué temperatura debo retirar mi filete?](https://apps.schimpf.es/offline-steak-doneness-chart/es/pull-temp-calculator-for-steak/index.md): Temperatura de retirada carne: calculadora por punto
 - [¿Cuánto debo dejar reposar el filete y cuándo lo corto?](https://apps.schimpf.es/offline-steak-doneness-chart/es/steak-rest-time-calculator/index.md): Temporizador de reposo: tiempo de reposo de la carne
 

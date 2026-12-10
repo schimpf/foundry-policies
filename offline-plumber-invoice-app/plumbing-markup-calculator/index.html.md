@@ -83,5 +83,3 @@ Offline Plumber Invoice App is a solo plumber app and plumbing estimate app. Its
 4. Add the item to a quote. The line takes the sell price, and you can still change the price on the line.
 
 The app uses the formula above with whole cents and rounds half up. A markup can go up to 1000%. An item without a cost has no price, and the quote cannot be signed until every line has one.
-
-Labor items are marked as labor and are not taxable by default. See [how a quote adds sales tax and a deposit](../plumbing-quote-sales-tax-and-deposit/) for what happens after the price is set.

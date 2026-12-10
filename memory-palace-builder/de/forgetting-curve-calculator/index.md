@@ -20,7 +20,6 @@ Die Kurve fällt zuerst steil und verläuft später flach. Direkt nach einer Wie
 
 ## Rechenbeispiel
 
-Eine Station hat S = 10,7 Tage (die Stabilität nach der zweiten Wiederholung mit Gut im [Wiederholungsplan-Rechner](../spaced-repetition-schedule-calculator/)). Du siehst sie 11 Tage nach der letzten Wiederholung an.
 
 - R = (1 + 19/81 × 11 / 10,7) ^ -0,5 = 0,898, also etwa 89,8 %.
 - R erreicht 90 % nach 10,7 Tagen.

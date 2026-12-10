@@ -77,7 +77,6 @@ Du übst allein mit Kabel- oder USB-Kopfhörern. Die App und ihre Texte sind auf
 ## Rechner
 
 - [Wie lange dauert mein Text bei einem festen Sprechtempo?](https://apps.schimpf.es/android-stutter-practice-offline/de/paced-speech-reading-time-calculator/index.md): Sprechen im Takt: Lesezeit nach Silben pro Minute
-- [Zählt mein tägliches Stottern-Training für die Serie?](https://apps.schimpf.es/android-stutter-practice-offline/de/stuttering-practice-streak-calculator/index.md): Übungsserie beim Stottern berechnen: Zählt heute?
 - [Wie viele Silben und Schläge hat mein Satz?](https://apps.schimpf.es/android-stutter-practice-offline/de/syllable-counter-paced-speech/index.md): Silbenzähler für Sprechen im Takt und Stottern Übungen
 
 ## Ratgeber

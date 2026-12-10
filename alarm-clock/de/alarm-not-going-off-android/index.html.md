@@ -57,6 +57,5 @@ Warte nicht bis morgen, um es herauszufinden. Stelle einen Testwecker auf eine M
 - Der Wecker wird über die System-Schnittstelle für Weckeruhren gesetzt, die Android als sichtbaren Wecker für den Nutzer behandelt.
 - Verschiebst oder löschst du deine eigene Tondatei, spielt stattdessen ein mitgelieferter Ton.
 - Verlässt du eine Weck-Aufgabe, klingelt der Wecker nach einer Minute erneut, und er klingelt auch nach einem Neustart wieder, wenn er gerade geklingelt hat.
-- Eine Weck-Aufgabe hält den Wecker an, bis du auf den Beinen bist. Wähle einen Wecker mit Rechenaufgaben, Schütteln, einen Wecker mit QR-Code (QR-Code oder Barcode) oder Schritte. Siehe [Rechenaufgaben für den Wecker](../math-alarm-problems-examples/).
 
 Wecker hat keine Internet-Berechtigung, kein Konto und keine Analyse. Die App ist Open Source unter der GNU GPL v3 oder neuer. Öffne die App, schließe den Einrichtungsassistenten einmal ab und starte den Selbsttest.

@@ -71,8 +71,6 @@ Aus deinen Einträgen entsteht ein Tageswert. So siehst du, welche Wochen schlec
 
 ## Rechner
 
-- [Welche Körperbereiche schmerzen in meinem Schmerztagebuch am häufigsten?](https://apps.schimpf.es/body-pain-map-log/de/body-pain-heatmap-calculator/index.md): Schmerzkarte Heatmap: Häufigste Schmerzorte berechnen
-- [Ist meine Schmerzstärke leicht, mittel oder stark?](https://apps.schimpf.es/body-pain-map-log/de/pain-scale-0-to-10-calculator/index.md): Schmerzskala 0 bis 10: leicht, mittel oder stark?
 - [Sind meine Schmerzen besser oder schlechter als letzte Woche?](https://apps.schimpf.es/body-pain-map-log/de/weekly-pain-score-comparison-calculator/index.md): Schmerztagebuch Wochenvergleich: besser oder schlechter?
 
 ## Ratgeber

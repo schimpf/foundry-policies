@@ -68,7 +68,6 @@ Die App ersetzt den Okey Notizblock aus Papier. Bonuswerte und Strafpunkte folge
 ## Rechner
 
 - [Wer führt meine 101 Okey Partie nach diesen Runden?](https://apps.schimpf.es/okey-score-counter/de/101-okey-scoreboard-calculator/index.md): 101 Okey Spielstand: Wer führt nach den Runden?
-- [Ist es günstiger, bei 101 Okey zu öffnen oder die Strafe fürs Nichtöffnen zu nehmen?](https://apps.schimpf.es/okey-score-counter/de/closed-or-open-101-okey-calculator/index.md): 101 Okey Strafpunkte: Auslegen oder geschlossen bleiben?
 - [Wie viele Punkte bekommt jeder Spieler in einer Runde normales Okey?](https://apps.schimpf.es/okey-score-counter/de/okey-penalty-points-calculator/index.md): Okey Strafpunkte Rechner für normales Okey
 
 ## Ratgeber

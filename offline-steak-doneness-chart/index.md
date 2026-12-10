@@ -79,7 +79,6 @@ The app has no internet permission, no account and no analytics. Temperatures ar
 
 ## Calculators
 
-- [Is my meat's final temp above the USDA safe minimum?](https://apps.schimpf.es/offline-steak-doneness-chart/meat-temp-usda-safe-check/index.md): Meat Temperature Guide: USDA Safe Temp Check
 - [What pull temp should I use for my steak?](https://apps.schimpf.es/offline-steak-doneness-chart/pull-temp-calculator-for-steak/index.md): Pull Temp Calculator for Steak by Doneness
 - [How long should I rest my steak, and when do I slice?](https://apps.schimpf.es/offline-steak-doneness-chart/steak-rest-time-calculator/index.md): Steak Rest Timer: How Long to Rest Steak
 

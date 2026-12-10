@@ -81,15 +81,10 @@ The loud alarm clock rings on the minute, over the lock screen and in silent mod
 ## Calculators
 
 - [How many hours until my alarm rings?](https://apps.schimpf.es/alarm-clock/hours-until-alarm-rings-calculator/index.md): Hours Until My Alarm Rings Calculator
-- [How loud is my alarm after the first seconds?](https://apps.schimpf.es/alarm-clock/loud-alarm-clock-volume-ramp-calculator/index.md): Loud Alarm Clock Volume Ramp Calculator
-- [How long does a math alarm keep me awake?](https://apps.schimpf.es/alarm-clock/math-alarm-clock-time-calculator/index.md): Math Alarm Clock Time Calculator
-- [Shake or steps: which wake up mission takes longer?](https://apps.schimpf.es/alarm-clock/shake-or-steps-wake-up-mission-calculator/index.md): Shake or Steps Wake Up Mission Calculator
 
 ## Guides
 
 - [Alarm Not Going Off on Android: Heavy Sleeper Fixes](https://apps.schimpf.es/alarm-clock/alarm-not-going-off-android/index.md): Why an Android alarm stays silent or rings late, and how to set a loud alarm clock for heavy sleepers: exact alarms, battery limits.
-- [Math Alarm Clock Problems: Easy to Hard Examples](https://apps.schimpf.es/alarm-clock/math-alarm-problems-examples/index.md): Solve math to turn off alarm: see easy, medium and hard math alarm problems with worked examples, and pick a level for heavy sleepers.
-- [Snooze Time Calculator for Heavy Sleepers](https://apps.schimpf.es/alarm-clock/snooze-time-calculator/index.md): Work out what snoozing costs and when the last alarm rings. Calculator, worked example and a wake up mission to stop heavy sleeper snoozing.
 
 ## Questions and answers
 

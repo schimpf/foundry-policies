@@ -71,8 +71,6 @@ The app turns your entries into one daily score, so you can show your doctor whi
 
 ## Calculators
 
-- [Which body regions hurt most often in my pain log?](https://apps.schimpf.es/body-pain-map-log/body-pain-heatmap-calculator/index.md): Body Pain Heatmap Calculator for Your Pain Log
-- [Is my pain rating mild, moderate or severe?](https://apps.schimpf.es/body-pain-map-log/pain-scale-0-to-10-calculator/index.md): Pain Scale 0 to 10: Mild, Moderate or Severe?
 - [Is my pain better or worse than last week?](https://apps.schimpf.es/body-pain-map-log/weekly-pain-score-comparison-calculator/index.md): Weekly Pain Score Comparison for a Pain Log
 
 ## Guides

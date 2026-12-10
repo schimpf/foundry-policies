@@ -76,10 +76,6 @@ Mindful Hunger es una escala de hambre y saciedad para que lleves tu diario de h
 
 ## Calculadoras
 
-- [¿Cuántas veces pasé 6 horas o más entre comidas?](https://apps.schimpf.es/mindful-hunger-scale-log/es/long-gap-between-meals-calculator/index.md): Calculadora de pausas largas entre comidas
-- [¿Cuál es mi nivel de hambre más habitual?](https://apps.schimpf.es/mindful-hunger-scale-log/es/most-common-hunger-level-calculator/index.md): Calculadora del nivel de hambre más habitual
-- [¿Mi patrón de hambre es "a veces" o "a menudo"?](https://apps.schimpf.es/mindful-hunger-scale-log/es/often-or-sometimes-hunger-pattern-calculator/index.md): Calculadora de "a veces" o "a menudo" en tu diario
-- [¿Termino las comidas demasiado lleno con menos frecuencia?](https://apps.schimpf.es/mindful-hunger-scale-log/es/past-full-trend-calculator/index.md): Calculadora de tendencia de Demasiado lleno en tu diario
 
 ## Guías
 

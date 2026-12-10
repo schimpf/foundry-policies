@@ -90,7 +90,6 @@ HECHA PARA FONTANEROS DE EE. UU.
 ## Guías
 
 - [Calculadora de recargo para lista de precios fontanería](https://apps.schimpf.es/offline-plumber-invoice-app/es/plumbing-markup-calculator/index.md): Calcula el precio de venta de tubos, accesorios y piezas con el coste y el recargo %. Fórmula, tabla y ejemplo para la lista de precios fontanería.
-- [Presupuesto de fontanería: impuesto y depósito](https://apps.schimpf.es/offline-plumber-invoice-app/es/plumbing-quote-sales-tax-and-deposit/index.md): Cómo un presupuesto de fontanería aplica el impuesto sobre ventas a las líneas sujetas, fija el depósito en % y calcula el saldo. Con ejemplo.
 
 ## Preguntas frecuentes
 

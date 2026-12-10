@@ -82,12 +82,9 @@ Una rutina que saltas queda "lista para reiniciar". Tocas Reiniciar y el recorda
 
 - [¿Cuándo vence mi rutina otra vez después de tocar Hecho?](https://apps.schimpf.es/no-streak-adhd-task-restart/es/adhd-routine-next-due-calculator/index.md): Rutinas TDAH: ¿cuándo toca la siguiente vez?
 - [¿Retrasarán las horas de silencio el recordatorio de mi rutina?](https://apps.schimpf.es/no-streak-adhd-task-restart/es/reminder-quiet-hours-calculator/index.md): Horas de silencio: calculadora para recordatorios TDAH
-- [¿Mi rutina está lista ahora o lista para reiniciar?](https://apps.schimpf.es/no-streak-adhd-task-restart/es/routine-ready-to-restart-calculator/index.md): Reiniciar rutina: ¿Listo ahora o listo para reiniciar?
 
 ## Guías
 
-- [Recordatorios TDAH tras un olvido: hora de reinicio](https://apps.schimpf.es/no-streak-adhd-task-restart/es/adhd-restart-time-calculator/index.md): Cuándo vuelve un recordatorio TDAH al reiniciar una rutina. Las cuatro opciones de reinicio, la regla de las 18:00, horas de silencio y ejemplos.
-- [Reiniciar una rutina olvidada con TDAH: guía paso a paso](https://apps.schimpf.es/no-streak-adhd-task-restart/es/restart-missed-routine/index.md): Cómo reiniciar una rutina olvidada el mismo día, sin rachas ni contador de culpa. Cuatro opciones de reinicio, un paso mínimo y un ejemplo.
 
 ## Preguntas frecuentes
 

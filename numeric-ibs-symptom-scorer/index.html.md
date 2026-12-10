@@ -79,10 +79,8 @@ The app is also a bowel log and Bristol stool tracker, and it keeps a food log s
 ## Calculators
 
 - [How many bowel movements per day do I average?](https://apps.schimpf.es/numeric-ibs-symptom-scorer/bowel-movements-per-day-calculator/index.md): Bowel Movements Per Day Calculator for Your Bowel Log
-- [Which IBS subtype does my bowel log fit?](https://apps.schimpf.es/numeric-ibs-symptom-scorer/bristol-stool-subtype-calculator/index.md): Bristol Stool Subtype Calculator: IBS-C, IBS-D or IBS-M
 - [What is my IBS symptom score today?](https://apps.schimpf.es/numeric-ibs-symptom-scorer/ibs-symptom-score-calculator/index.md): IBS Symptom Score Calculator: Daily Average and Peak
 
 ## Guides
 
 - [Bristol Stool Chart: Types 1-7 for Your IBS Bowel Log](https://apps.schimpf.es/numeric-ibs-symptom-scorer/bristol-stool-chart/index.md): The seven Bristol stool types in a table, and how Rome IV uses them to sort IBS into constipation, diarrhea or mixed. Worked example for a bowel log.
-- [IBS Food Trigger Calculator for Your Symptom Diary](https://apps.schimpf.es/numeric-ibs-symptom-scorer/ibs-food-trigger-calculator/index.md): Find out if a food is followed by a higher IBS symptom score. Formula, worked example and a small calculator for your IBS symptom diary.

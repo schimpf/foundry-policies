@@ -71,7 +71,6 @@ La app está disponible en inglés.
 ## Calculadoras
 
 - [¿Cuánto espacio ocupan los archivos duplicados en mi móvil?](https://apps.schimpf.es/ad-free-storage-analyzer/es/duplicate-file-space-calculator/index.md): Calculadora de espacio de archivos duplicados Android
-- [¿Mi archivo es lo bastante antiguo para contar como archivo antiguo?](https://apps.schimpf.es/ad-free-storage-analyzer/es/old-file-age-calculator/index.md): Calculadora de antigüedad de archivos: archivos antiguos
 - [¿Cuánto espacio libre tendrá mi móvil después de limpiar?](https://apps.schimpf.es/ad-free-storage-analyzer/es/storage-space-after-cleanup-calculator/index.md): Espacio libre tras limpiar el móvil: calculadora
 
 ## Guías

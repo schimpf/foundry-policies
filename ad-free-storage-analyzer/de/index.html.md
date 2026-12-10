@@ -71,7 +71,6 @@ Die App ist auf Englisch verfügbar.
 ## Rechner
 
 - [Wie viel Platz belegen doppelte Dateien auf meinem Handy?](https://apps.schimpf.es/ad-free-storage-analyzer/de/duplicate-file-space-calculator/index.md): Rechner: Platz durch doppelte Dateien auf Android
-- [Ist meine Datei alt genug, um als alte Datei zu zählen?](https://apps.schimpf.es/ad-free-storage-analyzer/de/old-file-age-calculator/index.md): Alte Dateien finden: Rechner für das Alter einer Datei
 - [Wie viel Speicherplatz hat mein Handy nach dem Aufräumen noch frei?](https://apps.schimpf.es/ad-free-storage-analyzer/de/storage-space-after-cleanup-calculator/index.md): Speicherplatz nach dem Aufräumen berechnen: Android
 
 ## Ratgeber
