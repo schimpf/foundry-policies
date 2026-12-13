@@ -4,7 +4,7 @@
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/cabinet-door-size-calculator/
-- Coming soon to Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.cabinetdoorsizecalculator&hl=en
 - Privacy policy: https://apps.schimpf.es/cabinet-door-size-calculator/privacy/
 - Tools
 - Contact: apps@schimpf.es
