@@ -4,7 +4,7 @@
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/iep-goal-progress-logger/
-- Coming soon to Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.iepgoalprogresslogger&hl=en
 - Privacy policy: https://apps.schimpf.es/iep-goal-progress-logger/privacy/
 - Parenting
 - Contact: apps@schimpf.es
