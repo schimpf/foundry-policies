@@ -4,7 +4,7 @@
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/co-parent-exchange-log/de/
-- Bald bei Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.coparentexchangelog&hl=de
 - Datenschutz: https://apps.schimpf.es/co-parent-exchange-log/privacy/
 - Parenting
 - Kontakt: apps@schimpf.es
