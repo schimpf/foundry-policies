@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Small Club Dues Ledger</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  h1 { font-size: 1.7rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .meta { opacity: 0.75; margin-top: 0; }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: 0.4rem; }
+  a { color: #0F6B6B; }
+  @media (prefers-color-scheme: dark) { a { color: #7fd1d1; } }
+</style>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://apps.schimpf.es/small-club-dues-ledger/privacy/"></head>
+<body>
+<h1>Privacy Policy</h1>
+<p class="meta">Small Club Dues Ledger (es.schimpf.smallclubduesledger)<br>Effective 2026-12-13</p>
+
+<h2>Summary</h2>
+<p>Small Club Dues Ledger keeps your club's member, tier and payment records on your phone. The developer does not receive them. The app has no accounts, no analytics, no advertising and no internet permission.</p>
+
+<h2>Who is responsible</h2>
+<p>Developer: Gerrit Schimpf. Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a>.</p>
+
+<h2>What the app stores on your device</h2>
+<ul>
+  <li>Members (name, tier, optional phone, email and note, join date), dues tiers, fiscal years and payments (amount, date, method, note). You enter this data yourself.</li>
+  <li>Settings: currency, club name, reminder day and time, message template, lock mode, and a few flags such as whether onboarding is done and whether Pro is owned.</li>
+  <li>If you turn on the app lock: a salted hash of your PIN. The PIN itself is not stored.</li>
+</ul>
+<p>The member database is encrypted with SQLCipher. Its random key is protected by the Android Keystore. The database sits in the app's no-backup storage, and Android's automatic cloud backup and device-to-device transfer are switched off for the app. Everything is deleted when you uninstall the app.</p>
+
+<h2>Network use</h2>
+<p>The app does not declare the INTERNET permission and does not connect to any server of the developer or of third parties. It contains no analytics, crash reporting, advertising or tracking code.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li>Notifications (POST_NOTIFICATIONS): to show the overdue reminder you switch on. The lock screen version shows no names or amounts.</li>
+  <li>Biometrics (USE_BIOMETRIC): to let you open the app with your fingerprint instead of the PIN. Android handles the fingerprint check. The app never sees or stores biometric data.</li>
+  <li>Google Play Billing (com.android.vending.BILLING): to buy and check the Pro purchase.</li>
+</ul>
+
+<h2>Google Play services the app uses</h2>
+<ul>
+  <li>Google Play Billing: when you open the paywall or the app starts, the app asks the Google Play Store app about the Pro purchase. Payment is handled by Google Play. The developer does not receive your payment details. Google's own privacy policy applies to this.</li>
+  <li>Google Play In-App Review: after you have recorded several payments over several days, the app may ask Google Play to show a rating dialog. Google decides whether it appears, and the app does not receive your rating or any data from it.</li>
+</ul>
+
+<h2>Data you send out yourself</h2>
+<ul>
+  <li>Reports (PDF, CSV): created in a temporary folder in the app's cache and handed to the app you choose in the Android share sheet. The folder is cleared when the app starts and after sharing. What the receiving app does with the file is governed by that app.</li>
+  <li>Reminder messages: the text is passed to the messaging app you choose (text message, WhatsApp, email). The app does not send anything itself. Copying a reminder puts the text on the clipboard, which other apps may be able to read on older Android versions.</li>
+  <li>Backup file: created only when you tap "Save backup file". You choose where it is saved through the Android file picker. You can protect it with a passphrase (AES-GCM encryption). The passphrase is never stored and cannot be recovered. The file contains all your members, tiers and payments, so keep it somewhere safe.</li>
+  <li>"More apps" opens the developer's website (apps.schimpf.es) in your browser. The link carries a source tag (utm_source=small-club-dues-ledger). Once the browser opens, that website's own policy applies.</li>
+</ul>
+
+<h2>Other protections</h2>
+<ul>
+  <li>The recents screen thumbnail is hidden on Android 13 and later.</li>
+  <li>The home screen widget shows the overdue count and total outstanding. While the app lock is on, amounts are hidden unless you switch "Show amounts on widget" on.</li>
+  <li>CSV exports neutralise spreadsheet formulas in member names and notes.</li>
+</ul>
+
+<h2>Data about other people</h2>
+<p>The names, phone numbers and email addresses you enter belong to your club's members. You are responsible for having a reason to keep them and for following the data protection rules that apply to your club. Because the data never leaves your phone unless you export or share it, the developer holds no copy and cannot look up, change or delete it for you.</p>
+
+<h2>Retention and deletion</h2>
+<ul>
+  <li>Delete a payment inside the app, or archive a member to hide them from lists (history is kept).</li>
+  <li>Restoring a backup replaces everything in the app.</li>
+  <li>Uninstalling the app, or clearing its storage in Android settings, removes all app data. Backup and report files you saved or shared elsewhere stay where you put them, and you delete them yourself.</li>
+</ul>
+
+<h2>Children</h2>
+<p>The app is a tool for club treasurers and is not directed at children.</p>
+
+<h2>Changes</h2>
+<p>If the app starts handling data differently, this page will be updated and the effective date changed before the new version is released.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a>.</p>
+</body>
+</html>
