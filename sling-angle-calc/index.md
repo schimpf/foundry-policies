@@ -4,7 +4,7 @@
 
 - Android app, Gerrit Schimpf
 - Web: https://apps.schimpf.es/sling-angle-calc/
-- Coming soon to Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.slinganglecalc&hl=en
 - Privacy policy: https://apps.schimpf.es/sling-angle-calc/privacy/
 - Tools
 - Contact: apps@schimpf.es
