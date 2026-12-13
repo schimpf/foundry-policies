@@ -4,7 +4,7 @@
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/persistent-reminder-pro/de/
-- Bald bei Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.persistentreminderpro&hl=de
 - Datenschutz: https://apps.schimpf.es/persistent-reminder-pro/privacy/
 - Productivity
 - Kontakt: apps@schimpf.es
