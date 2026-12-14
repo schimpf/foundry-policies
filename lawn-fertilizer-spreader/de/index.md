@@ -4,7 +4,7 @@
 
 - Android-App, Gerrit Schimpf
 - Web: https://apps.schimpf.es/lawn-fertilizer-spreader/de/
-- Bald bei Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.lawnfertilizerspreader&hl=de
 - Datenschutz: https://apps.schimpf.es/lawn-fertilizer-spreader/privacy/
 - Tools
 - Kontakt: apps@schimpf.es
