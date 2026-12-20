@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calculadora de palés: cajas por palé, capas y peso</title><meta name="description" content="Calcula cuántas cajas caben en un palé con una altura máxima de carga: cajas por capa, capas, peso del palé y cubicaje."><meta name="theme-color" content="#0b5fa5"><meta name="author" content="Gerrit Schimpf"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://werkalio.com/pallet-freight-estimator/es/cases-per-pallet-calculator/"><link rel="alternate" hreflang="en" href="https://werkalio.com/pallet-freight-estimator/cases-per-pallet-calculator/"><link rel="alternate" hreflang="de-DE" href="https://werkalio.com/pallet-freight-estimator/de/cases-per-pallet-calculator/"><link rel="alternate" hreflang="es-ES" href="https://werkalio.com/pallet-freight-estimator/es/cases-per-pallet-calculator/"><link rel="alternate" hreflang="x-default" href="https://werkalio.com/pallet-freight-estimator/cases-per-pallet-calculator/"><link rel="alternate" type="text/markdown" href="index.md"><meta property="og:type" content="website"><meta property="og:site_name" content="werkalio"><meta property="og:locale" content="es_ES"><meta property="og:title" content="Calculadora de palés: cajas por palé, capas y peso"><meta property="og:description" content="Calcula cuántas cajas caben en un palé con una altura máxima de carga: cajas por capa, capas, peso del palé y cubicaje."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Calculadora de palés: cajas por palé, capas y peso"><meta name="twitter:description" content="Calcula cuántas cajas caben en un palé con una altura máxima de carga: cajas por capa, capas, peso del palé y cubicaje."><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:url" content="https://werkalio.com/pallet-freight-estimator/es/cases-per-pallet-calculator/"><meta property="og:image" content="https://werkalio.com/pallet-freight-estimator/feature.png"><meta name="twitter:image" content="https://werkalio.com/pallet-freight-estimator/feature.png"><meta property="og:image:width" content="1024"><meta property="og:image:height" content="500"><meta property="og:image:alt" content="Calculadora de palés"><link rel="icon" href="../../icon.png"><link rel="apple-touch-icon" href="../../icon.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Calculadora de palés: cajas por palé, capas y peso","description":"Calcula cuántas cajas caben en un palé con una altura máxima de carga: cajas por capa, capas, peso del palé y cubicaje.","datePublished":"2026-12-20","dateModified":"2026-12-20","inLanguage":"es","author":{"@type":"Person","name":"Gerrit Schimpf"},"publisher":{"@type":"Person","name":"Gerrit Schimpf"},"about":{"@type":"MobileApplication","name":"Calculadora de palés","operatingSystem":"Android","url":"https://werkalio.com/pallet-freight-estimator/es/"},"url":"https://werkalio.com/pallet-freight-estimator/es/cases-per-pallet-calculator/","mainEntityOfPage":"https://werkalio.com/pallet-freight-estimator/es/cases-per-pallet-calculator/","image":"https://werkalio.com/pallet-freight-estimator/feature.png"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Todas las apps","item":"https://werkalio.com/"},{"@type":"ListItem","position":2,"name":"Calculadora de palés","item":"https://werkalio.com/pallet-freight-estimator/es/"},{"@type":"ListItem","position":3,"name":"Calculadora de palés: cajas por palé, capas y peso","item":"https://werkalio.com/pallet-freight-estimator/es/cases-per-pallet-calculator/"}]}</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4b109ced8c534fad864090261d3eb430"}'></script><style>
+:root{--bg:#0b0d0c;--bg2:#111413;--card:#161a19;--fg:#f2f4f3;--muted:#a1a8a4;--line:#252b29;--accent:#0f766e;--on:#fff;
+--hi:color-mix(in srgb,var(--accent) 55%,#fff);--soft:color-mix(in srgb,var(--accent) 18%,transparent);
+--frame:#050606;--edge:#2c3230;--shadow:0 40px 80px -30px rgba(0,0,0,.75);--navbg:rgba(11,13,12,.8)}
+@media (prefers-color-scheme:light){:root{--bg:#f7f7f5;--bg2:#eeefec;--card:#fff;--fg:#151816;--muted:#5a615d;--line:#e2e5e1;
+--hi:color-mix(in srgb,var(--accent) 80%,#000);--soft:color-mix(in srgb,var(--accent) 12%,transparent);
+--frame:#101312;--edge:#1f2422;--shadow:0 30px 60px -30px rgba(20,30,25,.45);--navbg:rgba(247,247,245,.85)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--hi)}img{max-width:100%;height:auto}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,5vw,3.6rem);overflow-wrap:break-word;font-weight:800}h2{font-size:clamp(1.7rem,3.5vw,2.6rem);font-weight:750}
+h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}@media (max-width:640px){.wrap{padding:0 16px}}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 12px;z-index:9}.skip:focus{left:8px}
+.nav{position:sticky;top:0;z-index:5;background:var(--navbg);
+backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-weight:700;min-width:0}
+.brand img{border-radius:9px;flex:none}.brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.links{display:flex;gap:22px;margin-left:auto}.links a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.werkalio-home{display:inline-flex;align-items:center;gap:8px;flex:none;color:var(--fg);text-decoration:none;font-weight:700}
+.werkalio-home svg{display:block;width:32px;height:32px}
+.nav .werkalio-home+.brand{border-left:1px solid var(--line);padding-left:14px}
+@media (max-width:760px){.nav .werkalio-home+.brand span{display:none}}
+.links a:hover{color:var(--fg)}@media (max-width:760px){.links{display:none}.nav .btn{margin-left:auto}}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--on);padding:12px 22px;
+border-radius:999px;text-decoration:none;font-weight:650;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px -10px var(--accent)}.nav .btn{padding:8px 16px;font-size:.9rem}
+.chip{display:inline-block;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--soft);
+color:var(--hi);font-weight:600;font-size:.95rem}
+.band{padding:96px 0;position:relative}.band.alt{background:var(--bg2)}@media (max-width:640px){.band{padding:64px 0}}
+.eyebrow{display:block;color:var(--hi);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.lead{color:var(--muted);font-size:clamp(1.05rem,1.8vw,1.3rem);max-width:640px}
+.hero{overflow:hidden;padding:72px 0 40px;background:
+radial-gradient(55% 60% at 78% 30%,color-mix(in srgb,var(--accent) 38%,transparent),transparent 70%),
+radial-gradient(40% 50% at 5% 100%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero .icon{border-radius:24px;box-shadow:0 20px 40px -18px var(--accent);margin-bottom:24px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
+.hero .actions .badge img{display:block;height:60px;width:auto}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);text-align:center}.hero .lead{margin:0 auto}
+.hero .actions{justify-content:center}.hero .icon{margin:0 auto 20px}}
+.stack{display:flex;justify-content:center;align-items:flex-end;padding:20px 0 40px}
+.stack .phone{width:250px}.stack .phone:nth-child(2){width:280px;z-index:2}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(40px,30px)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-40px,30px)}
+@media (max-width:640px){.stack .phone{width:32vw;padding:6px;border-radius:26px}.stack .phone img{border-radius:21px}
+.stack .phone:nth-child(2){width:46vw}.stack .phone::before{top:12px;width:7px;height:7px;margin-left:-3.5px}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(9vw,4vw)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-9vw,4vw)}}
+.phone{position:relative;flex:none;margin:0;padding:9px;background:var(--frame);border-radius:42px;
+box-shadow:0 0 0 1.5px var(--edge),inset 0 0 0 1px #000,var(--shadow)}
+.phone::before{content:"";position:absolute;top:20px;left:50%;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;
+background:#000;box-shadow:0 0 0 2px #111;z-index:1}
+.phone picture,.tablet picture{display:block}.phone img{display:block;width:100%;height:auto;border-radius:33px;background:#000}
+.tablet{max-width:860px;margin:0 auto;padding:14px;background:var(--frame);border-radius:30px;
+box-shadow:0 0 0 1.5px var(--edge),var(--shadow)}.tablet img{display:block;width:100%;border-radius:18px}
+.tablets{display:grid;gap:32px}
+.gallery{display:flex;gap:32px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px max(24px,calc(50vw - 576px)) 40px;
+scrollbar-width:thin}.gallery figure{margin:0;flex:none;width:240px;scroll-snap-align:center;text-align:center}
+.gallery figcaption{margin-top:18px;color:var(--muted);font-size:.95rem;font-weight:500}
+@media (max-width:640px){.gallery{gap:20px;padding:16px 16px 32px}.gallery figure{width:200px}}
+.head{max-width:720px;margin-bottom:48px}.center{text-align:center;margin-left:auto;margin-right:auto}
+.about p{max-width:720px;color:var(--muted);font-size:1.1rem}
+.features{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;transition:transform .25s,border-color .25s}
+.fcard:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.num{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--soft);color:var(--hi);
+font-weight:800;margin-bottom:18px}.fcard p{color:var(--muted);margin:0 0 12px}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:9px}.checks li{position:relative;padding-left:28px;color:var(--muted);font-size:.97rem}
+.checks li::before{content:"";position:absolute;left:0;top:.42em;width:16px;height:16px;border-radius:50%;background:var(--soft);
+box-shadow:inset 0 0 0 1.5px var(--hi)}
+.checks li::after{content:"";position:absolute;left:5.5px;top:calc(.42em + 4px);width:4px;height:7px;border:solid var(--hi);
+border-width:0 2px 2px 0;transform:rotate(45deg)}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.cards li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;transition:transform .2s,border-color .2s}
+.cards li:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.cards a{color:var(--fg);font-weight:700;text-decoration:none;font-size:1.08rem}.cards a::after{content:"";position:absolute;inset:0}
+.cards small{display:block;color:var(--muted);margin-top:6px;font-size:.93rem}
+.apps li{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 16%,var(--card)),var(--card) 60%)}
+.apps img{border-radius:14px;flex:none}.apps small{margin-top:2px}
+.cta-band{border-radius:32px;padding:64px 32px;text-align:center;border:1px solid var(--line);background:
+radial-gradient(70% 90% at 50% 0%,color-mix(in srgb,var(--accent) 35%,transparent),transparent 70%),var(--card)}
+.cta-band img.icon{border-radius:22px;margin-bottom:20px}.cta-band .lead{margin:0 auto 28px}.cta-band .badge img{height:60px;width:auto}
+.foot{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.92rem}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between}.foot nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+.foot a{color:var(--muted)}.foot a:hover{color:var(--fg)}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 20px;font-size:.92rem;color:var(--muted)}
+.crumbs li+li::before{content:"›";margin-right:6px}.crumbs a{color:var(--muted)}
+.ghero{padding:64px 0 32px;background:radial-gradient(60% 80% at 85% 0%,color-mix(in srgb,var(--accent) 30%,transparent),transparent 70%)}
+.ghero h1{font-size:clamp(2rem,4.5vw,3.2rem);max-width:860px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start;padding-bottom:96px}
+@media (max-width:900px){.layout{grid-template-columns:1fr}}
+.guide{max-width:740px;font-size:1.06rem}.guide h2{font-size:1.7rem;margin-top:1.8em}.guide h3{margin-top:1.5em}
+.guide li{margin:.35em 0}.guide code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.9em}
+.table{overflow-x:auto;margin:20px 0;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;font-size:.96rem}th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--card);font-weight:700}tr:last-child td{border-bottom:0}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin:28px 0;box-shadow:var(--shadow)}
+.calc input,.calc select,.calc button{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.calc .ch{font-weight:700;font-size:1.1rem;margin:0 0 12px}.calc button{background:var(--accent);color:var(--on);border:0;font-weight:650;cursor:pointer}
+.tool-cta{display:flex;gap:16px;align-items:center;background:color-mix(in srgb,var(--accent) 10%,var(--card));border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));border-radius:20px;padding:18px 22px;margin:-12px 0 32px}
+.tool-cta img{border-radius:12px;flex:none}.tool-cta p{color:var(--muted);font-size:.95rem;margin:4px 0 8px}.tool-cta .badge img{height:48px;width:auto;display:block}
+.cta{position:sticky;top:88px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;text-align:center}
+.cta .phone{width:170px;margin:0 auto 20px}.cta img.icon{border-radius:14px}.cta p{color:var(--muted);font-size:.95rem;margin:6px 0 16px}
+.cta .badge img{height:52px;width:auto;margin:12px auto 0;display:block}
+.faq{max-width:820px;display:grid;gap:12px}.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.faq summary{cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--hi);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}.faq details p{color:var(--muted);margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+:root{--accent:#0b5fa5;--on:#ffffff;--hi:#79a7ce;--soft:rgba(11,95,165,.18)}@media (prefers-color-scheme:light){:root{--hi:#094c84;--soft:rgba(11,95,165,.12)}}</style></head><body><a class="skip" href="#main">Ir al contenido</a><header class="nav"><div class="wrap" data-werkalio-nav><a class="werkalio-home" href="../../../"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#4355b9"/><path d="m10 17 6.5 15L24 21l7.5 11L38 17" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>werkalio</a><a class="brand" href="../"><img src="../../icon.png" alt="" width="32" height="32"><span>Calculadora de palés</span></a><a class="btn" href="../">Más sobre la app</a></div></header><main id="main"><section class="ghero"><div class="wrap"><ol class="crumbs"><li><a href="../../../">Todas las apps</a></li><li><a href="../">Calculadora de palés</a></li><li>Calculadora de palés: cajas por palé, capas y peso</li></ol><h1>Calculadora de palés: cajas por palé, capas y peso</h1><p class="lead">Calcula cuántas cajas caben en un palé con una altura máxima de carga: cajas por capa, capas, peso del palé y cubicaje.</p></div></section><div class="wrap layout"><article class="guide"><div class="calc"><form id="cases-form" onsubmit="return false">
+  <p><label>Largo del palé (in) <input id="cases-pl" type="number" min="1" step="any" value="48"></label></p>
+  <p><label>Ancho del palé (in) <input id="cases-pw" type="number" min="1" step="any" value="40"></label></p>
+  <p><label>Altura máxima de carga, base incluida (in) <input id="cases-mh" type="number" min="1" step="any" value="72"></label></p>
+  <p><label>Largo de la caja (in) <input id="cases-cl" type="number" min="0.01" step="any" value="20"></label></p>
+  <p><label>Ancho de la caja (in) <input id="cases-cw" type="number" min="0.01" step="any" value="16"></label></p>
+  <p><label>Alto de la caja (in) <input id="cases-ch" type="number" min="0.01" step="any" value="12"></label></p>
+  <p><label>Peso de la caja (lb) <input id="cases-wt" type="number" min="0" step="any" value="30"></label></p>
+  <p><label>Tara del palé (lb) <input id="cases-tare" type="number" min="0" step="any" value="40"></label></p>
+  <div id="cases-out" aria-live="polite"></div>
+</form>
+<script>
+(function () {
+  var DECK = 6;
+  function v(id) { var x = parseFloat(document.getElementById(id).value); return isFinite(x) ? x : 0; }
+  function fit(p, s) { return s > 0 ? Math.floor(p / s) : 0; }
+  function run() {
+    var L = v('cases-pl'), W = v('cases-pw'), mh = v('cases-mh');
+    var cl = v('cases-cl'), cw = v('cases-cw'), ch = v('cases-ch'), wt = v('cases-wt'), tare = Math.max(v('cases-tare'), 0);
+    var out = document.getElementById('cases-out');
+    if (L <= 0 || W <= 0 || mh <= 0 || cl <= 0 || cw <= 0 || ch <= 0) { out.textContent = 'Introduce el tamaño del palé, la altura máxima y el tamaño de la caja.'; return; }
+    var a = fit(L, cl) * fit(W, cw), b = fit(L, cw) * fit(W, cl);
+    var perLayer = Math.max(1, a, b);
+    var layers = Math.floor((mh - DECK) / ch);
+    if (layers < 1) { out.innerHTML = '<p><strong>No cabe ninguna capa completa: la caja es demasiado alta para esta altura máxima.</strong></p><p>La base ocupa ' + DECK + ' in, así que quedan ' + Math.max(mh - DECK, 0) + ' in para las cajas.</p>'; return; }
+    var total = perLayer * layers;
+    var h = layers * ch + DECK;
+    var weight = total * wt + tare;
+    var cube = (L * W * h) / 1728;
+    var d = weight / cube;
+    var html = '<p><strong>Caben ' + total + ' cajas: ' + perLayer + ' por capa en ' + layers + ' capas.</strong></p><ul>';
+    html += '<li>Distribución: ' + a + ' por capa en una orientación, ' + b + ' en la otra' + (a === 0 && b === 0 ? ' (la caja es más grande que el palé, así que la app cuenta 1 por capa)' : '') + '</li>';
+    html += '<li>Altura: ' + (Math.round(h * 10) / 10) + ' in, base incluida</li>';
+    html += '<li>Peso: ' + Math.round(weight) + ' lb con el palé</li>';
+    html += '<li>Cubicaje: ' + cube.toFixed(1) + ' pies cúbicos, densidad ' + d.toFixed(1) + ' lb/pie³</li></ul>';
+    out.innerHTML = html;
+  }
+  var f = document.getElementById('cases-form');
+  f.addEventListener('input', run);
+  f.addEventListener('change', run);
+  run();
+})();
+</script>
+</div><div class="tool-cta"><img src="../../icon.png" alt="" width="48" height="48" loading="lazy"><div><b>Más cálculos en la app</b><p>Calcula peso de palé, cubicaje, densidad de carga y clase de flete NMFC</p><a ../>Más sobre la app</a></div></div><h2>Cómo se calcula la cantidad</h2>
+<p>La calculadora usa la misma regla de capas que la app:</p>
+<ol><li>Cajas por capa: prueba la caja en las dos orientaciones sobre la base del palé. En cada orientación toma cuántas cajas enteras caben a lo largo por cuántas caben a lo ancho. Se queda con el mejor resultado y nunca baja de una caja por capa.</li><li>Capas: la base del palé ocupa 6 in (15,2 cm) de la altura máxima. El resto se divide entre la altura de la caja y se redondea hacia abajo a capas completas.</li><li>Cajas en total = cajas por capa x capas.</li></ol>
+<p>El peso es cajas x peso de la caja más la tara del palé. El cubicaje usa la altura real de la pila (capas x altura de la caja más 6 in de base) y la densidad es peso / cubicaje.</p>
+<p>La calculadora de esta página trabaja con pulgadas y libras (1 in = 2,54 cm, 1 lb = 0,4536 kg). La app también calcula en cm y kg.</p>
+<h2>Ejemplo resuelto</h2>
+<p>Un palé de 48 x 40 in (122 x 102 cm) con una altura máxima de carga de 72 in (183 cm) y cajas de 20 x 16 x 12 in (51 x 41 x 30 cm) que pesan 30 lb (13,6 kg). La tara es de 40 lb (18,1 kg).</p>
+<ul><li>Una orientación: caben 2 cajas en 48 in y 2 en 40 in, es decir, 4 por capa.</li><li>Girada: caben 3 cajas en 48 in (lado de 16 in) y 2 en 40 in (lado de 20 in), es decir, 6 por capa.</li><li>El mejor ajuste es de 6 por capa.</li><li>Capas: (72 - 6) / 12 = 5,5, es decir, 5 capas completas.</li><li>Total: 6 x 5 = 30 cajas.</li></ul>
+<p>La carga mide 5 x 12 + 6 = 66 in de alto y pesa 30 x 30 + 40 = 940 lb (426 kg). El cubicaje es 48 x 40 x 66 / 1728 = 73,3 pies cúbicos (2,08 m³) y la densidad 12,8 lb por pie cúbico (205 kg/m³), clase 85.</p>
+<p>Ejemplo con europalé: 120 x 80 cm, tara de 25 kg, altura máxima de carga de 180 cm, cajas de 50 x 35 x 30 cm que pesan 12 kg.</p>
+<ul><li>Una orientación: 2 x 2 = 4 por capa. Girada: 3 x 1 = 3 por capa. Se queda en 4 por capa.</li><li>Capas: la base ocupa 15,2 cm, (180 - 15,2) / 30 = 5,49, es decir, 5 capas completas.</li><li>Total: 4 x 5 = 20 cajas.</li><li>Peso: 20 x 12 + 25 = 265 kg. Altura: 5 x 30 + 15,2 = 165,2 cm.</li><li>Cubicaje: 1,59 m³ (56,0 pies cúbicos). Densidad: 167 kg/m³ o 10,4 lb por pie cúbico, clase 100.</li></ul>
+<h2>Lo que la calculadora deja fuera</h2>
+<p>Esta página llena un palé con un solo tamaño de caja hasta el límite de altura. La app funciona al revés y cubre más:</p>
+<ul><li>Tú indicas el número de cajas de cada SKU, mezclas varios SKU en un palé y la altura sale de la pila más alta.</li><li>Guarda tus SKU, con unidades por caja y si se pueden apilar, y tus modelos de palé.</li><li>Avisa cuando la carga supera la altura máxima del modelo.</li><li>Muestra clase de flete, pies lineales y plazas de palé mientras cambias las cantidades.</li></ul>
+<p>Las cajas no se giran sobre otras caras y no se prueba ningún patrón entrelazado. Un palé real puede admitir más o menos cajas, y un saliente o un film flojo cambian la altura que mide el transportista. En la página de la <a href="../pallet-cube-calculator/">calculadora de cubicaje de palet</a> se explica cómo la altura decide el cubicaje.</p></article><aside class="cta"><div class="phone"><img src="../../screen-1.png" alt="Calculadora de palés" width="1080" height="2160" loading="lazy" decoding="async"></div><div><b>Calculadora de palés</b><p>Calcula peso de palé, cubicaje, densidad de carga y clase de flete NMFC</p><a href="../">Más sobre la app</a></div></aside></div><section class="band alt"><div class="wrap"><div class="head"><h2>Más guías</h2></div><ul class="cards"><li><a href="../density-to-freight-class-calculator/">Densidad de carga a clase de flete NMFC para palés LTL</a><small>Convierte el peso y el tamaño de un palé en densidad de carga y clase de flete NMFC, y mira cuánto peso o altura lo pasa a la clase siguiente.</small></li><li><a href="../freight-class-calculator/">Calculadora de clase de flete: densidad a clase NMFC</a><small>Calcula la densidad del palé y la clase de flete NMFC a partir del peso y las medidas. Incluye la tabla de las 18 clases y un ejemplo.</small></li><li><a href="../ltl-linear-feet-calculator/">Calculadora LTL de pies lineales y plazas de palé</a><small>Estima los pies lineales y las plazas de palé que ocupan tus palés en un remolque LTL según el tamaño, la altura de carga y si se apilan.</small></li><li><a href="../pallet-cube-calculator/">Cubicaje de palet: pies cúbicos, densidad y pies lineales</a><small>Calcula el cubicaje de un palet en pies cúbicos o metros cúbicos, la densidad de carga y los pies lineales y plazas de palé para presupuestos LTL.</small></li><li><a href="../pallet-weight-calculator/">Calculadora de peso de palé: peso total con tara</a><small>Cómo calcular el peso total de un palé cargado a partir del peso de las cajas, su número y la tara del palé, con ejemplo y conversión a libras.</small></li></ul></div></section><section class="band"><div class="wrap"><div class="head"><h2>Más apps</h2></div><ul class="cards apps"><li style="--accent:#4355b9"><img src="../../../alarm-clock/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../../alarm-clock/">Alarm Clock for Heavy Sleepers</a><small>Alarm clock for heavy sleepers: math alarm clock and QR code missions to get up</small></span></li><li style="--accent:#3a6a2a"><img src="../../../german-allotment-club-ledger/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../../german-allotment-club-ledger/">Allotment Club Ledger</a><small>Allotment club ledger for allotment treasurers: plot rent, dues, cash audit</small></span></li><li style="--accent:#006a63"><img src="../../../anti-bucket-list/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../../anti-bucket-list/">Anti-Bucket: Decision Journal</a><small>Decision journal, not to do list, say no journal: log your nos, check in later</small></span></li></ul></div></section></main><footer class="foot"><div class="wrap"><nav aria-label="Footer"><a href="../">Calculadora de palés</a><a href="../../privacy/">Privacidad</a><a href="../../../">Todas las apps</a><a href="https://werkalio.com/pallet-freight-estimator/cases-per-pallet-calculator/" hreflang="en">EN</a><a href="https://werkalio.com/pallet-freight-estimator/de/cases-per-pallet-calculator/" hreflang="de-DE">DE</a></nav><span>© 2026 werkalio</span></div></footer></body></html>

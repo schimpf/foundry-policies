@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frachtklasse berechnen: Dichte zur NMFC Frachtklasse</title><meta name="description" content="Frachtklasse berechnen: Frachtdichte aus Gewicht und Maßen, mit der Tabelle der 18 NMFC Klassen und einem Rechenbeispiel für LTL Paletten."><meta name="theme-color" content="#0b5fa5"><meta name="author" content="Gerrit Schimpf"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://werkalio.com/pallet-freight-estimator/de/freight-class-calculator/"><link rel="alternate" hreflang="en" href="https://werkalio.com/pallet-freight-estimator/freight-class-calculator/"><link rel="alternate" hreflang="de-DE" href="https://werkalio.com/pallet-freight-estimator/de/freight-class-calculator/"><link rel="alternate" hreflang="es-ES" href="https://werkalio.com/pallet-freight-estimator/es/freight-class-calculator/"><link rel="alternate" hreflang="x-default" href="https://werkalio.com/pallet-freight-estimator/freight-class-calculator/"><link rel="alternate" type="text/markdown" href="index.md"><meta property="og:type" content="website"><meta property="og:site_name" content="werkalio"><meta property="og:locale" content="de_DE"><meta property="og:title" content="Frachtklasse berechnen: Dichte zur NMFC Frachtklasse"><meta property="og:description" content="Frachtklasse berechnen: Frachtdichte aus Gewicht und Maßen, mit der Tabelle der 18 NMFC Klassen und einem Rechenbeispiel für LTL Paletten."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Frachtklasse berechnen: Dichte zur NMFC Frachtklasse"><meta name="twitter:description" content="Frachtklasse berechnen: Frachtdichte aus Gewicht und Maßen, mit der Tabelle der 18 NMFC Klassen und einem Rechenbeispiel für LTL Paletten."><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="es_ES"><meta property="og:url" content="https://werkalio.com/pallet-freight-estimator/de/freight-class-calculator/"><meta property="og:image" content="https://werkalio.com/pallet-freight-estimator/feature.png"><meta name="twitter:image" content="https://werkalio.com/pallet-freight-estimator/feature.png"><meta property="og:image:width" content="1024"><meta property="og:image:height" content="500"><meta property="og:image:alt" content="Paletten Frachtrechner"><link rel="icon" href="../../icon.png"><link rel="apple-touch-icon" href="../../icon.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Frachtklasse berechnen: Dichte zur NMFC Frachtklasse","description":"Frachtklasse berechnen: Frachtdichte aus Gewicht und Maßen, mit der Tabelle der 18 NMFC Klassen und einem Rechenbeispiel für LTL Paletten.","datePublished":"2026-12-20","dateModified":"2026-12-20","inLanguage":"de","author":{"@type":"Person","name":"Gerrit Schimpf"},"publisher":{"@type":"Person","name":"Gerrit Schimpf"},"about":{"@type":"MobileApplication","name":"Paletten Frachtrechner","operatingSystem":"Android","url":"https://werkalio.com/pallet-freight-estimator/de/"},"url":"https://werkalio.com/pallet-freight-estimator/de/freight-class-calculator/","mainEntityOfPage":"https://werkalio.com/pallet-freight-estimator/de/freight-class-calculator/","image":"https://werkalio.com/pallet-freight-estimator/feature.png"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Alle Apps","item":"https://werkalio.com/"},{"@type":"ListItem","position":2,"name":"Paletten Frachtrechner","item":"https://werkalio.com/pallet-freight-estimator/de/"},{"@type":"ListItem","position":3,"name":"Frachtklasse berechnen: Dichte zur NMFC Frachtklasse","item":"https://werkalio.com/pallet-freight-estimator/de/freight-class-calculator/"}]}</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4b109ced8c534fad864090261d3eb430"}'></script><style>
+:root{--bg:#0b0d0c;--bg2:#111413;--card:#161a19;--fg:#f2f4f3;--muted:#a1a8a4;--line:#252b29;--accent:#0f766e;--on:#fff;
+--hi:color-mix(in srgb,var(--accent) 55%,#fff);--soft:color-mix(in srgb,var(--accent) 18%,transparent);
+--frame:#050606;--edge:#2c3230;--shadow:0 40px 80px -30px rgba(0,0,0,.75);--navbg:rgba(11,13,12,.8)}
+@media (prefers-color-scheme:light){:root{--bg:#f7f7f5;--bg2:#eeefec;--card:#fff;--fg:#151816;--muted:#5a615d;--line:#e2e5e1;
+--hi:color-mix(in srgb,var(--accent) 80%,#000);--soft:color-mix(in srgb,var(--accent) 12%,transparent);
+--frame:#101312;--edge:#1f2422;--shadow:0 30px 60px -30px rgba(20,30,25,.45);--navbg:rgba(247,247,245,.85)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--hi)}img{max-width:100%;height:auto}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,5vw,3.6rem);overflow-wrap:break-word;font-weight:800}h2{font-size:clamp(1.7rem,3.5vw,2.6rem);font-weight:750}
+h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}@media (max-width:640px){.wrap{padding:0 16px}}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 12px;z-index:9}.skip:focus{left:8px}
+.nav{position:sticky;top:0;z-index:5;background:var(--navbg);
+backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-weight:700;min-width:0}
+.brand img{border-radius:9px;flex:none}.brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.links{display:flex;gap:22px;margin-left:auto}.links a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.werkalio-home{display:inline-flex;align-items:center;gap:8px;flex:none;color:var(--fg);text-decoration:none;font-weight:700}
+.werkalio-home svg{display:block;width:32px;height:32px}
+.nav .werkalio-home+.brand{border-left:1px solid var(--line);padding-left:14px}
+@media (max-width:760px){.nav .werkalio-home+.brand span{display:none}}
+.links a:hover{color:var(--fg)}@media (max-width:760px){.links{display:none}.nav .btn{margin-left:auto}}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--on);padding:12px 22px;
+border-radius:999px;text-decoration:none;font-weight:650;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px -10px var(--accent)}.nav .btn{padding:8px 16px;font-size:.9rem}
+.chip{display:inline-block;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--soft);
+color:var(--hi);font-weight:600;font-size:.95rem}
+.band{padding:96px 0;position:relative}.band.alt{background:var(--bg2)}@media (max-width:640px){.band{padding:64px 0}}
+.eyebrow{display:block;color:var(--hi);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.lead{color:var(--muted);font-size:clamp(1.05rem,1.8vw,1.3rem);max-width:640px}
+.hero{overflow:hidden;padding:72px 0 40px;background:
+radial-gradient(55% 60% at 78% 30%,color-mix(in srgb,var(--accent) 38%,transparent),transparent 70%),
+radial-gradient(40% 50% at 5% 100%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero .icon{border-radius:24px;box-shadow:0 20px 40px -18px var(--accent);margin-bottom:24px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
+.hero .actions .badge img{display:block;height:60px;width:auto}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);text-align:center}.hero .lead{margin:0 auto}
+.hero .actions{justify-content:center}.hero .icon{margin:0 auto 20px}}
+.stack{display:flex;justify-content:center;align-items:flex-end;padding:20px 0 40px}
+.stack .phone{width:250px}.stack .phone:nth-child(2){width:280px;z-index:2}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(40px,30px)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-40px,30px)}
+@media (max-width:640px){.stack .phone{width:32vw;padding:6px;border-radius:26px}.stack .phone img{border-radius:21px}
+.stack .phone:nth-child(2){width:46vw}.stack .phone::before{top:12px;width:7px;height:7px;margin-left:-3.5px}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(9vw,4vw)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-9vw,4vw)}}
+.phone{position:relative;flex:none;margin:0;padding:9px;background:var(--frame);border-radius:42px;
+box-shadow:0 0 0 1.5px var(--edge),inset 0 0 0 1px #000,var(--shadow)}
+.phone::before{content:"";position:absolute;top:20px;left:50%;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;
+background:#000;box-shadow:0 0 0 2px #111;z-index:1}
+.phone picture,.tablet picture{display:block}.phone img{display:block;width:100%;height:auto;border-radius:33px;background:#000}
+.tablet{max-width:860px;margin:0 auto;padding:14px;background:var(--frame);border-radius:30px;
+box-shadow:0 0 0 1.5px var(--edge),var(--shadow)}.tablet img{display:block;width:100%;border-radius:18px}
+.tablets{display:grid;gap:32px}
+.gallery{display:flex;gap:32px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px max(24px,calc(50vw - 576px)) 40px;
+scrollbar-width:thin}.gallery figure{margin:0;flex:none;width:240px;scroll-snap-align:center;text-align:center}
+.gallery figcaption{margin-top:18px;color:var(--muted);font-size:.95rem;font-weight:500}
+@media (max-width:640px){.gallery{gap:20px;padding:16px 16px 32px}.gallery figure{width:200px}}
+.head{max-width:720px;margin-bottom:48px}.center{text-align:center;margin-left:auto;margin-right:auto}
+.about p{max-width:720px;color:var(--muted);font-size:1.1rem}
+.features{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;transition:transform .25s,border-color .25s}
+.fcard:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.num{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--soft);color:var(--hi);
+font-weight:800;margin-bottom:18px}.fcard p{color:var(--muted);margin:0 0 12px}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:9px}.checks li{position:relative;padding-left:28px;color:var(--muted);font-size:.97rem}
+.checks li::before{content:"";position:absolute;left:0;top:.42em;width:16px;height:16px;border-radius:50%;background:var(--soft);
+box-shadow:inset 0 0 0 1.5px var(--hi)}
+.checks li::after{content:"";position:absolute;left:5.5px;top:calc(.42em + 4px);width:4px;height:7px;border:solid var(--hi);
+border-width:0 2px 2px 0;transform:rotate(45deg)}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.cards li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;transition:transform .2s,border-color .2s}
+.cards li:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.cards a{color:var(--fg);font-weight:700;text-decoration:none;font-size:1.08rem}.cards a::after{content:"";position:absolute;inset:0}
+.cards small{display:block;color:var(--muted);margin-top:6px;font-size:.93rem}
+.apps li{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 16%,var(--card)),var(--card) 60%)}
+.apps img{border-radius:14px;flex:none}.apps small{margin-top:2px}
+.cta-band{border-radius:32px;padding:64px 32px;text-align:center;border:1px solid var(--line);background:
+radial-gradient(70% 90% at 50% 0%,color-mix(in srgb,var(--accent) 35%,transparent),transparent 70%),var(--card)}
+.cta-band img.icon{border-radius:22px;margin-bottom:20px}.cta-band .lead{margin:0 auto 28px}.cta-band .badge img{height:60px;width:auto}
+.foot{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.92rem}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between}.foot nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+.foot a{color:var(--muted)}.foot a:hover{color:var(--fg)}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 20px;font-size:.92rem;color:var(--muted)}
+.crumbs li+li::before{content:"›";margin-right:6px}.crumbs a{color:var(--muted)}
+.ghero{padding:64px 0 32px;background:radial-gradient(60% 80% at 85% 0%,color-mix(in srgb,var(--accent) 30%,transparent),transparent 70%)}
+.ghero h1{font-size:clamp(2rem,4.5vw,3.2rem);max-width:860px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start;padding-bottom:96px}
+@media (max-width:900px){.layout{grid-template-columns:1fr}}
+.guide{max-width:740px;font-size:1.06rem}.guide h2{font-size:1.7rem;margin-top:1.8em}.guide h3{margin-top:1.5em}
+.guide li{margin:.35em 0}.guide code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.9em}
+.table{overflow-x:auto;margin:20px 0;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;font-size:.96rem}th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--card);font-weight:700}tr:last-child td{border-bottom:0}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin:28px 0;box-shadow:var(--shadow)}
+.calc input,.calc select,.calc button{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.calc .ch{font-weight:700;font-size:1.1rem;margin:0 0 12px}.calc button{background:var(--accent);color:var(--on);border:0;font-weight:650;cursor:pointer}
+.tool-cta{display:flex;gap:16px;align-items:center;background:color-mix(in srgb,var(--accent) 10%,var(--card));border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));border-radius:20px;padding:18px 22px;margin:-12px 0 32px}
+.tool-cta img{border-radius:12px;flex:none}.tool-cta p{color:var(--muted);font-size:.95rem;margin:4px 0 8px}.tool-cta .badge img{height:48px;width:auto;display:block}
+.cta{position:sticky;top:88px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;text-align:center}
+.cta .phone{width:170px;margin:0 auto 20px}.cta img.icon{border-radius:14px}.cta p{color:var(--muted);font-size:.95rem;margin:6px 0 16px}
+.cta .badge img{height:52px;width:auto;margin:12px auto 0;display:block}
+.faq{max-width:820px;display:grid;gap:12px}.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.faq summary{cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--hi);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}.faq details p{color:var(--muted);margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+:root{--accent:#0b5fa5;--on:#ffffff;--hi:#79a7ce;--soft:rgba(11,95,165,.18)}@media (prefers-color-scheme:light){:root{--hi:#094c84;--soft:rgba(11,95,165,.12)}}</style></head><body><a class="skip" href="#main">Zum Inhalt</a><header class="nav"><div class="wrap" data-werkalio-nav><a class="werkalio-home" href="../../../"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#4355b9"/><path d="m10 17 6.5 15L24 21l7.5 11L38 17" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>werkalio</a><a class="brand" href="../"><img src="../../icon.png" alt="" width="32" height="32"><span>Paletten Frachtrechner</span></a><a class="btn" href="../">Mehr zur App</a></div></header><main id="main"><section class="ghero"><div class="wrap"><ol class="crumbs"><li><a href="../../../">Alle Apps</a></li><li><a href="../">Paletten Frachtrechner</a></li><li>Frachtklasse berechnen: Dichte zur NMFC Frachtklasse</li></ol><h1>Frachtklasse berechnen: Dichte zur NMFC Frachtklasse</h1><p class="lead">Frachtklasse berechnen: Frachtdichte aus Gewicht und Maßen, mit der Tabelle der 18 NMFC Klassen und einem Rechenbeispiel für LTL Paletten.</p></div></section><div class="wrap layout"><article class="guide"><h2>Wie die Dichte die Frachtklasse bestimmt</h2>
+<p>LTL Frachtführer berechnen den Preis einer Palette nach ihrer Frachtklasse. Bei Gütern, die nach Dichte eingestuft werden, ergibt sich die Klasse aus einer einzigen Zahl: Pfund pro Kubikfuß (pcf). Du teilst das Gesamtgewicht der Palette durch ihr Volumen und suchst das Ergebnis in einer Tabelle.</p>
+<p>Die National Motor Freight Classification (NMFC), herausgegeben von der National Motor Freight Traffic Association (NMFTA), legt die Klassen fest. Sie gilt im US Frachtverkehr. Viele Waren haben in der NMFC außerdem eine artikelspezifische Klasse, die nicht von der Dichte abhängt. Prüfe im NMFC Verzeichnis oder frag deinen Frachtführer, ob dein Produkt eine hat, bevor du dich auf ein Dichteergebnis verlässt.</p>
+<h2>Die Formel</h2>
+<ol><li>Gesamtgewicht = (Anzahl Kartons x Kartongewicht) + Palettenleergewicht.</li><li>Höhe = die gestapelte Höhe der Kartons plus der Palettenboden (die App nimmt 6 in für den Palettenboden).</li><li>Volumen in Kubikfuß = Länge x Breite x Höhe in Zoll, geteilt durch 1.728.</li><li>Dichte = Gesamtgewicht in Pfund geteilt durch das Volumen in Kubikfuß.</li><li>Suche die Dichte in der Tabelle.</li></ol>
+<p>Nimm das Außenmaß der ganzen Palette einschließlich Überstand und den höchsten Punkt der Ladung.</p>
+<p>Für Maße in cm und kg: 1 in = 2,54 cm, 1 lb = 0,4536 kg, 1 cu ft = 0,0283 m³.</p>
+<h2>Tabelle: Dichte zur Frachtklasse</h2>
+<p>Eine Palette fällt in eine Klasse, wenn ihre Dichte mindestens dem unteren Wert entspricht und unter dem nächsthöheren liegt. Die Werte in kg/m³ sind gerundet.</p>
+<div class="table"><table><thead><tr><th>Dichte (lb pro cu ft)</th><th>Dichte (kg/m³)</th><th>Klasse</th></tr></thead><tbody><tr><td>50 oder mehr</td><td>801 oder mehr</td><td>50</td></tr><tr><td>35 bis unter 50</td><td>561 bis unter 801</td><td>55</td></tr><tr><td>30 bis unter 35</td><td>481 bis unter 561</td><td>60</td></tr><tr><td>22,5 bis unter 30</td><td>360 bis unter 481</td><td>65</td></tr><tr><td>15 bis unter 22,5</td><td>240 bis unter 360</td><td>70</td></tr><tr><td>13,5 bis unter 15</td><td>216 bis unter 240</td><td>77,5</td></tr><tr><td>12 bis unter 13,5</td><td>192 bis unter 216</td><td>85</td></tr><tr><td>10,5 bis unter 12</td><td>168 bis unter 192</td><td>92,5</td></tr><tr><td>9 bis unter 10,5</td><td>144 bis unter 168</td><td>100</td></tr><tr><td>8 bis unter 9</td><td>128 bis unter 144</td><td>110</td></tr><tr><td>7 bis unter 8</td><td>112 bis unter 128</td><td>125</td></tr><tr><td>6 bis unter 7</td><td>96 bis unter 112</td><td>150</td></tr><tr><td>5 bis unter 6</td><td>80 bis unter 96</td><td>175</td></tr><tr><td>4 bis unter 5</td><td>64 bis unter 80</td><td>200</td></tr><tr><td>3 bis unter 4</td><td>48 bis unter 64</td><td>250</td></tr><tr><td>2 bis unter 3</td><td>32 bis unter 48</td><td>300</td></tr><tr><td>1 bis unter 2</td><td>16 bis unter 32</td><td>400</td></tr><tr><td>unter 1</td><td>unter 16</td><td>500</td></tr></tbody></table></div>
+<p>Eine niedrigere Klassennummer bedeutet einen niedrigeren Preis. Dichte, schwere Fracht landet in Klasse 50 bis 70. Leichte, sperrige Fracht landet in Klasse 200 bis 500.</p>
+<h2>Rechenbeispiel</h2>
+<p>Eine Palette misst 48 x 40 in (122 x 102 cm) und hat ein Leergewicht von 40 lb (18 kg). Jeder Karton misst 20 x 16 x 12 in (51 x 41 x 30 cm) und wiegt 30 lb (13,6 kg). Du lädst 24 Kartons.</p>
+<ul><li>Auf die Fläche von 48 x 40 in passen 6 Kartons pro Lage, wenn die Kartons so gedreht sind, dass die 16 in Seite an der 48 in Kante liegt (3 x 2). In der anderen Richtung passen nur 4.</li><li>24 Kartons ergeben 4 Lagen von 12 in, das sind 48 in. Mit 6 in Palettenboden ist die Höhe 54 in (137 cm).</li><li>Gewicht: 24 x 30 lb + 40 lb = 760 lb (345 kg).</li><li>Volumen: 48 x 40 x 54 / 1.728 = 60 cu ft (1,70 m³).</li><li>Dichte: 760 / 60 = 12,67 pcf (203 kg/m³).</li></ul>
+<p>12,67 pcf liegt im Bereich von 12 bis unter 13,5, also ist die Schätzung Klasse 85.</p>
+<h2>Ausprobieren</h2>
+<div class="calc"><form id="fc-form" onsubmit="return false">
+  <p><label>Palettenlänge (in) <input id="fc-pl" type="number" min="1" step="any" value="48"></label></p>
+  <p><label>Palettenbreite (in) <input id="fc-pw" type="number" min="1" step="any" value="40"></label></p>
+  <p><label>Palettenleergewicht (lb) <input id="fc-tare" type="number" min="0" step="any" value="40"></label></p>
+  <p><label>Kartonlänge (in) <input id="fc-cl" type="number" min="0.01" step="any" value="20"></label></p>
+  <p><label>Kartonbreite (in) <input id="fc-cw" type="number" min="0.01" step="any" value="16"></label></p>
+  <p><label>Kartonhöhe (in) <input id="fc-ch" type="number" min="0.01" step="any" value="12"></label></p>
+  <p><label>Kartongewicht (lb) <input id="fc-wt" type="number" min="0" step="any" value="30"></label></p>
+  <p><label>Anzahl Kartons <input id="fc-n" type="number" min="1" step="1" value="24"></label></p>
+  <p><label>Stapelhöhe (in, optional) <input id="fc-sh" type="number" min="0" step="any" value=""></label></p>
+  <p><button id="fc-go" type="button">Berechnen</button></p>
+  <p id="fc-out" aria-live="polite"></p>
+</form>
+<script>
+(function () {
+  var TABLE = [[50,'50'],[35,'55'],[30,'60'],[22.5,'65'],[15,'70'],[13.5,'77.5'],[12,'85'],[10.5,'92.5'],[9,'100'],[8,'110'],[7,'125'],[6,'150'],[5,'175'],[4,'200'],[3,'250'],[2,'300'],[1,'400'],[0,'500']];
+  var DECK = 6;
+  function v(id) { var x = parseFloat(document.getElementById(id).value); return isFinite(x) ? x : 0; }
+  function fit(p, s) { return s > 0 ? Math.floor(p / s) : 0; }
+  function run() {
+    var L = v('fc-pl'), W = v('fc-pw'), tare = Math.max(v('fc-tare'), 0);
+    var cl = v('fc-cl'), cw = v('fc-cw'), ch = v('fc-ch'), wt = v('fc-wt'), n = v('fc-n'), sh = v('fc-sh');
+    var out = document.getElementById('fc-out');
+    if (n <= 0 || L <= 0 || W <= 0) { out.textContent = 'Gib eine Palettengröße und mindestens einen Karton ein.'; return; }
+    var perLayer = Math.max(1, fit(L, cl) * fit(W, cw), fit(L, cw) * fit(W, cl));
+    var computed = Math.ceil(n / perLayer) * ch + DECK;
+    var h = Math.max(sh, computed);
+    var weight = n * wt + tare;
+    var cube = (L * W * h) / 1728;
+    var density = weight / cube;
+    var cls = TABLE[TABLE.length - 1][1];
+    for (var i = 0; i < TABLE.length; i++) { if (density >= TABLE[i][0]) { cls = TABLE[i][1]; break; } }
+    out.textContent = 'Gewicht ' + Math.round(weight) + ' lb, Höhe ' + (Math.round(h * 10) / 10) + ' in, Volumen ' +
+      cube.toFixed(1) + ' cu ft, Dichte ' + density.toFixed(1) + ' lb/cu ft, geschätzte Frachtklasse ' + cls + '.';
+  }
+  document.getElementById('fc-go').addEventListener('click', run);
+  run();
+})();
+</script>
+</div>
+<p>Der Rechner oben nutzt dieselbe Lagenanordnung, dieselbe Palettenbodenhöhe und dieselbe Klassentabelle wie die App. Er behandelt eine SKU. Die App kombiniert mehrere SKUs auf einer Palette.</p>
+<h2>Warum der Frachtführer deine Klasse ändern kann</h2>
+<p>Das Ergebnis ist eine Schätzung. Der Frachtführer kann die Palette nachwiegen, nachmessen und neu einstufen, und ein Zoll Unterschied in der Höhe kann eine Palette über eine Klassengrenze schieben. Miss die Palette, nachdem sie in Folie gewickelt ist, und plane beim Angebot einen kleinen Puffer ein.</p>
+<p>Liegt die Dichte nahe an einer Grenze, prüfe, was bei der nächsthöheren Höhe passiert. Eine Palette mit 13,4 pcf ist Klasse 85, und mit 13,5 pcf ist sie Klasse 77,5.</p>
+<h2>Vom Smartphone aus rechnen</h2>
+<p>Der Paletten Frachtrechner speichert Kartonmaße, Kartongewicht und Stück pro Karton jeder SKU in einer Bibliothek. Du wählst SKUs, gibst Kartonanzahlen ein, wählst eine Palettenvorlage, und Gewicht, Volumen, Dichte und Frachtklasse aktualisieren sich bei der Eingabe. Die App zeigt auch Linear Feet und Palettenstellplätze für LTL Angebote und warnt, wenn die Ladung höher ist als die maximale Höhe der Vorlage.</p>
+<p>Sie arbeitet offline, braucht kein Konto und hat keine Internetberechtigung. Werte lassen sich in Zoll und Pfund oder in Zentimetern und Kilogramm anzeigen. Ein Pfund pro Kubikfuß sind 16,02 Kilogramm pro Kubikmeter.</p>
+<p>Für die Gewichtsseite der Rechnung siehe <a href="../pallet-weight-calculator/">Palettengewicht berechnen</a>. Für Volumen, Höhe und Linear Feet siehe <a href="../pallet-cube-calculator/">Palettenvolumen berechnen</a>.</p></article><aside class="cta"><div class="phone"><img src="../../screen-1.png" alt="Paletten Frachtrechner" width="1080" height="2160" loading="lazy" decoding="async"></div><div><b>Paletten Frachtrechner</b><p>Palettengewicht, Volumen, Dichte und NMFC Frachtklasse berechnen</p><a href="../">Mehr zur App</a></div></aside></div><section class="band alt"><div class="wrap"><div class="head"><h2>Weitere Ratgeber</h2></div><ul class="cards"><li><a href="../cases-per-pallet-calculator/">Kartons pro Palette berechnen: Lagen, Höhe, Gewicht</a><small>Berechne, wie viele Kartons bei maximaler Ladehöhe auf eine Palette passen, mit Kartons pro Lage, Lagen, Palettengewicht und Volumen.</small></li><li><a href="../density-to-freight-class-calculator/">Frachtdichte berechnen: Dichte zur Frachtklasse (LTL)</a><small>Rechne Gewicht und Maße einer Palette in Dichte und NMFC Frachtklasse um und sieh, wie viel Gewicht oder Höhe die nächste Klasse bringt.</small></li><li><a href="../ltl-linear-feet-calculator/">LTL Linear Feet berechnen: Linear Feet und Stellplätze</a><small>Schätze die Linear Feet und Palettenstellplätze deiner Paletten im LTL Auflieger aus Palettengröße, Ladehöhe und Stapelbarkeit.</small></li><li><a href="../pallet-cube-calculator/">Palettenvolumen berechnen: Kubikfuß, Dichte, Linear Feet</a><small>Palettenvolumen in Kubikfuß oder Kubikmetern berechnen, dazu Frachtdichte, Linear Feet und Palettenstellplätze, die ein LTL Frachtführer ansetzt.</small></li><li><a href="../pallet-weight-calculator/">Palettengewicht berechnen: Gesamtgewicht mit Leergewicht</a><small>So berechnest du das Palettengewicht einer beladenen Palette aus Kartongewicht, Kartonanzahl und Leergewicht, mit Beispiel und Umrechnung in lb.</small></li></ul></div></section><section class="band"><div class="wrap"><div class="head"><h2>Weitere Apps</h2></div><ul class="cards apps"><li style="--accent:#4355b9"><img src="../../../alarm-clock/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../../alarm-clock/">Alarm Clock for Heavy Sleepers</a><small>Alarm clock for heavy sleepers: math alarm clock and QR code missions to get up</small></span></li><li style="--accent:#3a6a2a"><img src="../../../german-allotment-club-ledger/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../../german-allotment-club-ledger/">Allotment Club Ledger</a><small>Allotment club ledger for allotment treasurers: plot rent, dues, cash audit</small></span></li><li style="--accent:#006a63"><img src="../../../anti-bucket-list/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../../anti-bucket-list/">Anti-Bucket: Decision Journal</a><small>Decision journal, not to do list, say no journal: log your nos, check in later</small></span></li></ul></div></section></main><footer class="foot"><div class="wrap"><nav aria-label="Footer"><a href="../">Paletten Frachtrechner</a><a href="../../privacy/">Datenschutz</a><a href="../../../">Alle Apps</a><a href="https://werkalio.com/pallet-freight-estimator/freight-class-calculator/" hreflang="en">EN</a><a href="https://werkalio.com/pallet-freight-estimator/es/freight-class-calculator/" hreflang="es-ES">ES</a></nav><span>© 2026 werkalio</span></div></footer></body></html>

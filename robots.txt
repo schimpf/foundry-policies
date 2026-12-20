@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://apps.schimpf.es/sitemap.xml
-# Markdown for AI agents: https://apps.schimpf.es/llms.txt
+Sitemap: https://werkalio.com/sitemap.xml
+# Markdown for AI agents: https://werkalio.com/llms.txt
