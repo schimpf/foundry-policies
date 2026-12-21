@@ -1,0 +1,104 @@
+# Lens FoV: Profundidad de campo
+
+> Calculadora de profundidad de campo, hiperfocal y campo de visión.
+
+- app para Android, Gerrit Schimpf
+- Web: https://werkalio.com/lens-field-of-view-calc/es/
+- Pronto en Google Play
+- Privacidad: https://werkalio.com/lens-field-of-view-calc/privacy/
+- Photography
+- Contacto: apps@schimpf.es
+- EN: https://werkalio.com/lens-field-of-view-calc/index.md
+- DE: https://werkalio.com/lens-field-of-view-calc/de/index.md
+
+## Acerca de la app
+
+Lens FoV Calc es una calculadora de profundidad de campo y de campo de visión del objetivo para fotógrafos, videógrafos y pilotos de dron. Elige tu cámara y tu objetivo, ajusta la apertura y la distancia, y los resultados cambian a medida que mueves los controles deslizantes.
+
+También calcula la distancia hiperfocal y el factor de recorte, para que sepas qué ve el objetivo y dónde enfocar antes de disparar.
+
+## Funciones
+
+### Calculadora
+
+- Campo de visión del objetivo: ángulo horizontal, vertical y diagonal, con diagrama
+- Profundidad de campo: límite cercano y lejano en una escala de distancia
+- Distancia hiperfocal para cualquier distancia focal y apertura
+- Factor de recorte y círculo de confusión de cada sensor, con tu propio valor si lo prefieres
+- Metros o pies
+
+### Base de datos de objetivos y sensores
+
+- 63 sensores de cámara y 286 objetivos de Sony, Canon, Nikon, Fujifilm, Panasonic, OM System, Leica, Pentax, DJI y más
+- Rango focal real y apertura máxima de cada objetivo, para que los controles se queden dentro de lo que el objetivo puede hacer
+- Búsqueda por nombre y filtros por montura, fijo o zoom
+- Añade un objetivo o sensor propio si falta el tuyo
+
+### Funciona en el campo
+
+- Todos los cálculos se hacen en tu móvil, sin cuenta ni inicio de sesión
+- Nada de lo que introduces sale del dispositivo
+- Funciona igual en una montaña sin cobertura
+
+### Widget para la pantalla de inicio
+
+- Muestra la distancia hiperfocal y el campo de visión de tu kit favorito
+- Si no hay favorito, muestra tu último cálculo
+
+### Cómo calcula
+
+- Campo de visión a partir del tamaño del sensor y la distancia focal
+- Distancia hiperfocal H = f² ÷ (N · c) + f
+- Círculo de confusión por defecto: diagonal del sensor ÷ 1500
+
+### Gratis y pro
+
+Funciona en móviles y tablets, en modo claro y oscuro y con TalkBack. Disponible en español, inglés, alemán, francés, italiano, japonés y portugués de Brasil.
+
+- Gratis: la calculadora, los 63 sensores, 132 objetivos, 3 entradas propias y compartir resultados como texto
+- Pro, un solo pago: los otros 154 objetivos, kits guardados con favorito, comparar dos configuraciones lado a lado, exportar la tabla hiperfocal en CSV o texto y objetivos y sensores propios sin límite
+
+## Capturas
+
+- [Screenshot 1](https://werkalio.com/lens-field-of-view-calc/screen-1.png)
+- [Screenshot 2](https://werkalio.com/lens-field-of-view-calc/screen-2.png)
+- [Screenshot 3](https://werkalio.com/lens-field-of-view-calc/screen-3.png)
+- [Screenshot 4](https://werkalio.com/lens-field-of-view-calc/screen-4.png)
+
+## Calculadoras
+
+- [¿Qué apertura mantiene enfocado todo mi sujeto?](https://werkalio.com/lens-field-of-view-calc/es/aperture-for-depth-of-field-calculator/index.md): Calculadora de apertura para profundidad de campo
+- [¿Qué objetivo da la misma vista en mi otra cámara?](https://werkalio.com/lens-field-of-view-calc/es/crop-factor-calculator/index.md): Calculadora de factor de recorte y focal equivalente
+- [¿Qué distancia focal encuadra mi sujeto a esta distancia?](https://werkalio.com/lens-field-of-view-calc/es/focal-length-calculator/index.md): Calculadora de distancia focal para encuadrar
+
+## Guías
+
+- [Calculadora de profundidad de campo: límites](https://werkalio.com/lens-field-of-view-calc/es/depth-of-field-calculator/index.md): Calcula el límite cercano, el límite lejano y la profundidad de campo según sensor, distancia focal, apertura y distancia. Fórmulas y ejemplos.
+- [Calculadora de hiperfocal y distancia hiperfocal](https://werkalio.com/lens-field-of-view-calc/es/hyperfocal-distance-calculator/index.md): Calcula la distancia hiperfocal según tu sensor, distancia focal y apertura. Fórmula, ejemplos resueltos, tabla hiperfocal y calculadora.
+- [Campo de visión del objetivo según la distancia focal](https://werkalio.com/lens-field-of-view-calc/es/lens-field-of-view/index.md): Cómo calcular el campo de visión horizontal, vertical y diagonal de un objetivo según el sensor y la distancia focal, con calculadora y tabla.
+
+## Preguntas frecuentes
+
+### ¿La app necesita conexión a internet?
+
+No. Todos los cálculos se hacen en tu móvil, la base de datos de objetivos y sensores va incluida y la versión de lanzamiento no declara el permiso INTERNET. Nada de lo que introduces sale del dispositivo.
+
+### ¿Qué objetivos y sensores incluye?
+
+63 sensores y 286 objetivos de Sony, Canon, Nikon, Fujifilm, Panasonic, OM System, Leica, Pentax, DJI y más. Si falta el tuyo, puedes añadir un objetivo o un sensor propio.
+
+### ¿Qué puedo calcular?
+
+Campo de visión (horizontal, vertical y diagonal), profundidad de campo con límite cercano y lejano, distancia hiperfocal y factor de recorte. Los resultados cambian al mover los controles deslizantes, en metros o pies.
+
+### ¿Qué es gratis y qué necesita Pro?
+
+La calculadora, los 63 sensores, 132 objetivos, 3 entradas propias y compartir resultados como texto son gratis. Pro es un solo pago y añade los otros 154 objetivos, kits guardados, comparar dos configuraciones, exportar la tabla hiperfocal y entradas propias sin límite.
+
+### ¿Hay anuncios, cuentas o seguimiento?
+
+No. La app no tiene anuncios, cuenta, analítica ni inicio de sesión. Los ajustes, los objetivos propios y los kits guardados se quedan en tu dispositivo.
+
+### ¿Hay un widget para la pantalla de inicio?
+
+Sí. Muestra la distancia hiperfocal y el campo de visión de tu kit favorito, o tu último cálculo si no tienes favorito.
