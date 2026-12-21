@@ -2,8 +2,8 @@
 
 > Comprueba si un socio figura como pagado, parcial, pendiente o vencido, cuántos días de retraso lleva y cuánto debe. Úsalo antes de reclamar la cuota.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/es/overdue-dues-days-late-calculator/
-- App: Dues Ledger: Cuotas de socios, https://apps.schimpf.es/small-club-dues-ledger/es/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/es/overdue-dues-days-late-calculator/
+- App: Dues Ledger: Cuotas de socios, https://werkalio.com/small-club-dues-ledger/es/index.md
 ## Cómo se calcula el resultado
 
 La calculadora usa las reglas de estado de Dues Ledger, comprobadas en este orden:
@@ -32,4 +32,4 @@ Si el socio hubiera pagado 40,00 € para entonces, el estado sería parcial con
 
 Esta página comprueba un socio cada vez. Dues Ledger comprueba toda la lista de socios de una vez, la filtra por estado y lista cada socio vencido con sus días de retraso. Pulsa un socio y el mensaje de recordatorio de cuotas pendientes se rellena con el nombre, la tarifa, el importe pendiente, el periodo y el nombre del club, listo para enviar por SMS, WhatsApp o correo. El tesorero recibe además una notificación local con el número de socios vencidos y el total pendiente.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/small-club-dues-ledger/es/overdue-dues-days-late-calculator/
+An interactive calculator is on the web page: https://werkalio.com/small-club-dues-ledger/es/overdue-dues-days-late-calculator/

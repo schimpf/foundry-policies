@@ -2,8 +2,8 @@
 
 > Qué incluye el informe anual de cuotas del tesorero de un club y cómo se calculan lo previsto, lo cobrado, lo pendiente y el porcentaje.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/es/annual-treasurer-report-example/
-- App: Dues Ledger: Cuotas de socios, https://apps.schimpf.es/small-club-dues-ledger/es/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/es/annual-treasurer-report-example/
+- App: Dues Ledger: Cuotas de socios, https://werkalio.com/small-club-dues-ledger/es/index.md
 ## Qué incluye el informe anual de cuotas del tesorero
 
 En la asamblea anual, la junta y los socios esperan que el tesorero muestre lo que ha entrado y lo que aún se debe. Para las cuotas de socios basta una tabla con una fila por socio y las mismas columnas cada año:

@@ -2,8 +2,8 @@
 
 > Beitragsübersicht für den Verein anlegen: die Spalten, die vier Status eines Mitglieds und ein Rechenbeispiel mit vollen und Teilzahlungen.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/de/club-dues-tracker-template/
-- App: Dues Ledger: Mitgliedsbeiträge, https://apps.schimpf.es/small-club-dues-ledger/de/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/de/club-dues-tracker-template/
+- App: Dues Ledger: Mitgliedsbeiträge, https://werkalio.com/small-club-dues-ledger/de/index.md
 ## Was die Beitragsverwaltung festhalten muss
 
 Eine Beitragsverwaltung beantwortet für den Kassenwart eine Frage: Wer hat gezahlt, und wie viel ist noch offen? Eine Tabelle oder ein Heft reicht dafür, wenn es für jedes Mitglied dieselben Angaben enthält. Führen Sie für jedes Mitglied und jedes Geschäftsjahr diese Spalten:

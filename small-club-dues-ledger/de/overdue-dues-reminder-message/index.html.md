@@ -2,8 +2,8 @@
 
 > So schreiben Sie einem Vereinsmitglied eine Zahlungserinnerung zum Beitrag, mit Mustertexten, Platzhaltern und der Zählung der überfälligen Tage.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/de/overdue-dues-reminder-message/
-- App: Dues Ledger: Mitgliedsbeiträge, https://apps.schimpf.es/small-club-dues-ledger/de/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/de/overdue-dues-reminder-message/
+- App: Dues Ledger: Mitgliedsbeiträge, https://werkalio.com/small-club-dues-ledger/de/index.md
 ## Wer als überfällig gilt
 
 Prüfen Sie vor der Zahlungserinnerung, ob das Mitglied wirklich im Rückstand ist. In Dues Ledger ist ein Mitglied überfällig, wenn zwei Dinge zutreffen: Für das Geschäftsjahr ist nichts gezahlt, und heute liegt nach dem Fälligkeitsdatum. Wer einen Teil des Beitrags gezahlt hat, steht als teilweise bezahlt in der Liste, und der offene Betrag wird weiter angezeigt. Wer noch nichts gezahlt hat, aber vor dem Fälligkeitsdatum steht, gilt als offen.

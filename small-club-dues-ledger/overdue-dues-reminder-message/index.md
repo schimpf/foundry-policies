@@ -2,8 +2,8 @@
 
 > How to write an overdue dues reminder to a club member, with sample messages, the placeholders to fill in and how days overdue are counted.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/overdue-dues-reminder-message/
-- App: Dues Ledger: Club Dues Tracker, https://apps.schimpf.es/small-club-dues-ledger/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/overdue-dues-reminder-message/
+- App: Dues Ledger: Club Dues Tracker, https://werkalio.com/small-club-dues-ledger/index.md
 ## Who counts as overdue
 
 Before you send an overdue dues reminder, check that the member is overdue. In Dues Ledger a member is overdue when two things are true: nothing has been paid for the fiscal year, and today is after the due date. A member who paid part of the dues is shown as partial, and the open amount is still listed. A member who has not paid but is still before the due date is shown as due.

@@ -2,8 +2,8 @@
 
 > What an annual treasurer report for club dues contains, and how expected, collected, outstanding and percent collected are worked out.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/annual-treasurer-report-example/
-- App: Dues Ledger: Club Dues Tracker, https://apps.schimpf.es/small-club-dues-ledger/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/annual-treasurer-report-example/
+- App: Dues Ledger: Club Dues Tracker, https://werkalio.com/small-club-dues-ledger/index.md
 ## What the annual treasurer report for club dues contains
 
 At the annual meeting, the board and members expect the treasurer to show what came in and what is still owed. For membership dues, one table covers it. It has one row per member and the same columns every year:

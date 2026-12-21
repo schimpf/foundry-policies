@@ -1,9 +1,9 @@
 # Next Year Club Dues Period and Due Date Calculator
 
-> Enter this year's club dues period and due date and get next year's dates and label, as a club dues tracker sets up the next fiscal year.
+> Enter this years club dues period and due date and get next years dates and label, as a club dues tracker sets up the next fiscal year.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/fiscal-year-dues-dates-calculator/
-- App: Dues Ledger: Club Dues Tracker, https://apps.schimpf.es/small-club-dues-ledger/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/fiscal-year-dues-dates-calculator/
+- App: Dues Ledger: Club Dues Tracker, https://werkalio.com/small-club-dues-ledger/index.md
 ## How the answer is worked out
 
 Dues Ledger sets up the next fiscal year by moving every date of the current period one year later: the start date, the end date and the due date. Each period then starts at zero, so last year's payments never count toward the new year.
@@ -28,4 +28,4 @@ The current label is 2026–2027 and the next label is 2027–2028. A member wit
 
 The calculator only moves the dates. In Dues Ledger the new period is created from the current one in the dues tiers and fiscal year setup, and the amounts of the family, student and honorary tiers carry over. The annual treasurer report for the closed year stays available, with income by member and outstanding dues, as PDF and CSV.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/small-club-dues-ledger/fiscal-year-dues-dates-calculator/
+An interactive calculator is on the web page: https://werkalio.com/small-club-dues-ledger/fiscal-year-dues-dates-calculator/

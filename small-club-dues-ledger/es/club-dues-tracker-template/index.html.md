@@ -2,8 +2,8 @@
 
 > Cómo montar un control de cuotas de socios: las columnas, los cuatro estados de cada socio y un ejemplo con pagos completos y parciales.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/es/club-dues-tracker-template/
-- App: Dues Ledger: Cuotas de socios, https://apps.schimpf.es/small-club-dues-ledger/es/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/es/club-dues-tracker-template/
+- App: Dues Ledger: Cuotas de socios, https://werkalio.com/small-club-dues-ledger/es/index.md
 ## Qué debe registrar un control de cuotas
 
 Un control de cuotas responde a una pregunta del tesorero: quién ha pagado y cuánto queda por pagar. Una hoja de cálculo o una libreta sirven si recogen los mismos datos de cada socio. Mantén estas columnas para cada socio y cada año fiscal:

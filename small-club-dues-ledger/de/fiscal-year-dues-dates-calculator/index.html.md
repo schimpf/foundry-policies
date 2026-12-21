@@ -2,8 +2,8 @@
 
 > Geben Sie Geschäftsjahr und Fälligkeitsdatum der Vereinsbeiträge ein und erhalten Sie die Daten und die Bezeichnung für das nächste Jahr.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/de/fiscal-year-dues-dates-calculator/
-- App: Dues Ledger: Mitgliedsbeiträge, https://apps.schimpf.es/small-club-dues-ledger/de/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/de/fiscal-year-dues-dates-calculator/
+- App: Dues Ledger: Mitgliedsbeiträge, https://werkalio.com/small-club-dues-ledger/de/index.md
 ## So wird das Ergebnis berechnet
 
 Dues Ledger richtet das nächste Geschäftsjahr ein, indem es jedes Datum des aktuellen Zeitraums um ein Jahr verschiebt: Beginn, Ende und Fälligkeitsdatum. Jedes Jahr beginnt danach bei null, die Zahlungen des Vorjahrs zählen also nie für das neue Jahr.
@@ -28,4 +28,4 @@ Die aktuelle Bezeichnung ist 2026–2027, die nächste 2027–2028. Ein Mitglied
 
 Der Rechner verschiebt nur die Daten. In Dues Ledger entsteht der neue Zeitraum aus dem aktuellen in der Einrichtung von Beitragssätzen und Geschäftsjahr, und die Beträge für Familie, Student und Ehrenmitglied bleiben erhalten. Der Jahresbericht des abgeschlossenen Jahres bleibt verfügbar, mit Einnahmen pro Mitglied und offenen Beiträgen, als PDF und CSV.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/small-club-dues-ledger/de/fiscal-year-dues-dates-calculator/
+An interactive calculator is on the web page: https://werkalio.com/small-club-dues-ledger/de/fiscal-year-dues-dates-calculator/

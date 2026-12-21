@@ -2,8 +2,8 @@
 
 > Was ein Jahresbericht des Kassenwarts für Mitgliedsbeiträge enthält und wie Soll, Eingang, offener Betrag und Quote berechnet werden.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/de/annual-treasurer-report-example/
-- App: Dues Ledger: Mitgliedsbeiträge, https://apps.schimpf.es/small-club-dues-ledger/de/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/de/annual-treasurer-report-example/
+- App: Dues Ledger: Mitgliedsbeiträge, https://werkalio.com/small-club-dues-ledger/de/index.md
 ## Was der Jahresbericht des Kassenwarts zu den Mitgliedsbeiträgen enthält
 
 Bei der Mitgliederversammlung erwarten Vorstand und Mitglieder vom Kassenwart, dass er zeigt, was eingegangen ist und was noch aussteht. Für Mitgliedsbeiträge genügt eine Tabelle mit einer Zeile pro Mitglied und jedes Jahr denselben Spalten:

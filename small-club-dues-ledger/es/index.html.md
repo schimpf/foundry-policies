@@ -3,13 +3,13 @@
 > Cuotas de socios y control de cuotas: el tesorero de club ve quién debe
 
 - app para Android, Gerrit Schimpf
-- Web: https://apps.schimpf.es/small-club-dues-ledger/es/
-- Pronto en Google Play
-- Privacidad: https://apps.schimpf.es/small-club-dues-ledger/privacy/
+- Web: https://werkalio.com/small-club-dues-ledger/es/
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.smallclubduesledger&hl=es
+- Privacidad: https://werkalio.com/small-club-dues-ledger/privacy/
 - Finance
 - Contacto: apps@schimpf.es
-- EN: https://apps.schimpf.es/small-club-dues-ledger/index.md
-- DE: https://apps.schimpf.es/small-club-dues-ledger/de/index.md
+- EN: https://werkalio.com/small-club-dues-ledger/index.md
+- DE: https://werkalio.com/small-club-dues-ledger/de/index.md
 
 ## Acerca de la app
 
@@ -61,25 +61,25 @@ Como app para el tesorero de club, guarda todas las cuotas de socios únicamente
 
 ## Capturas
 
-- [members](https://apps.schimpf.es/small-club-dues-ledger/screen-1.png)
-- [reports](https://apps.schimpf.es/small-club-dues-ledger/screen-2.png)
-- [reminders](https://apps.schimpf.es/small-club-dues-ledger/screen-3.png)
-- [member_detail](https://apps.schimpf.es/small-club-dues-ledger/screen-4.png)
-- [record_payment](https://apps.schimpf.es/small-club-dues-ledger/screen-5.png)
-- [setup](https://apps.schimpf.es/small-club-dues-ledger/screen-6.png)
-- [settings](https://apps.schimpf.es/small-club-dues-ledger/screen-7.png)
+- [Screenshot 1](https://werkalio.com/small-club-dues-ledger/screen-1.png)
+- [Screenshot 2](https://werkalio.com/small-club-dues-ledger/screen-2.png)
+- [Screenshot 3](https://werkalio.com/small-club-dues-ledger/screen-3.png)
+- [Screenshot 4](https://werkalio.com/small-club-dues-ledger/screen-4.png)
+- [Screenshot 5](https://werkalio.com/small-club-dues-ledger/screen-5.png)
+- [Screenshot 6](https://werkalio.com/small-club-dues-ledger/screen-6.png)
+- [Screenshot 7](https://werkalio.com/small-club-dues-ledger/screen-7.png)
 
 ## Calculadoras
 
-- [¿Cuánto hemos cobrado hasta ahora de las cuotas de socios?](https://apps.schimpf.es/small-club-dues-ledger/es/dues-collection-rate-calculator/index.md): Calculadora de cuotas de socios cobradas y pendientes
-- [¿Cuáles son las fechas del año de cuotas siguiente?](https://apps.schimpf.es/small-club-dues-ledger/es/fiscal-year-dues-dates-calculator/index.md): Fechas del año fiscal siguiente y vencimiento de cuotas
-- [¿Va este socio con retraso en la cuota y cuántos días?](https://apps.schimpf.es/small-club-dues-ledger/es/overdue-dues-days-late-calculator/index.md): Cuotas vencidas: calculadora de días de retraso y estado
+- [¿Cuánto hemos cobrado hasta ahora de las cuotas de socios?](https://werkalio.com/small-club-dues-ledger/es/dues-collection-rate-calculator/index.md): Calculadora de cuotas de socios cobradas y pendientes
+- [¿Cuáles son las fechas del año de cuotas siguiente?](https://werkalio.com/small-club-dues-ledger/es/fiscal-year-dues-dates-calculator/index.md): Fechas del año fiscal siguiente y vencimiento de cuotas
+- [¿Va este socio con retraso en la cuota y cuántos días?](https://werkalio.com/small-club-dues-ledger/es/overdue-dues-days-late-calculator/index.md): Cuotas vencidas: calculadora de días de retraso y estado
 
 ## Guías
 
-- [Informe anual de cuotas de un club: ejemplo y fórmulas](https://apps.schimpf.es/small-club-dues-ledger/es/annual-treasurer-report-example/index.md): Qué incluye el informe anual de cuotas del tesorero de un club y cómo se calculan lo previsto, lo cobrado, lo pendiente y el porcentaje.
-- [Control de cuotas de un club: plantilla, columnas y estados](https://apps.schimpf.es/small-club-dues-ledger/es/club-dues-tracker-template/index.md): Cómo montar un control de cuotas de socios: las columnas, los cuatro estados de cada socio y un ejemplo con pagos completos y parciales.
-- [Mensaje de recordatorio de cuotas pendientes: ejemplos](https://apps.schimpf.es/small-club-dues-ledger/es/overdue-dues-reminder-message/index.md): Cómo escribir a un socio un recordatorio de cuotas pendientes, con mensajes de ejemplo, los campos que se rellenan y cómo se cuentan los días de retraso.
+- [Informe anual de cuotas de un club: ejemplo y fórmulas](https://werkalio.com/small-club-dues-ledger/es/annual-treasurer-report-example/index.md): Qué incluye el informe anual de cuotas del tesorero de un club y cómo se calculan lo previsto, lo cobrado, lo pendiente y el porcentaje.
+- [Control de cuotas de un club: plantilla, columnas y estados](https://werkalio.com/small-club-dues-ledger/es/club-dues-tracker-template/index.md): Cómo montar un control de cuotas de socios: las columnas, los cuatro estados de cada socio y un ejemplo con pagos completos y parciales.
+- [Mensaje de recordatorio de cuotas pendientes: ejemplos](https://werkalio.com/small-club-dues-ledger/es/overdue-dues-reminder-message/index.md): Cómo escribir a un socio un recordatorio de cuotas pendientes, con mensajes de ejemplo, los campos que se rellenan y cómo se cuentan los días de retraso.
 
 ## Preguntas frecuentes
 

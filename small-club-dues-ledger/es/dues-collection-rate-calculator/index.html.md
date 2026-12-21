@@ -2,8 +2,8 @@
 
 > Calcula cuánto has cobrado de las cuotas de socios, cuánto queda pendiente y el porcentaje cobrado, por tarifa, como hace un control de cuotas.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/es/dues-collection-rate-calculator/
-- App: Dues Ledger: Cuotas de socios, https://apps.schimpf.es/small-club-dues-ledger/es/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/es/dues-collection-rate-calculator/
+- App: Dues Ledger: Cuotas de socios, https://werkalio.com/small-club-dues-ledger/es/index.md
 ## Cómo se calcula el resultado
 
 La calculadora sigue las mismas reglas que el informe anual de Dues Ledger. Cada tarifa tiene un número de socios y un importe por socio. Las cuotas previstas son socios por importe, sumadas todas las tarifas.
@@ -28,4 +28,4 @@ Lo previsto es 1.920,00 € y lo pendiente 420,00 €, así que se han cobrado 1
 
 La calculadora trabaja con totales por tarifa. Dues Ledger guarda cada pago con su fecha, forma de pago y nota, así que el control de cuotas muestra por nombre quién ha pagado, quién ha pagado una parte y quién va con retraso. Añade el año fiscal que elijas, los socios archivados que pagaron durante el año y el informe en PDF y CSV para la junta.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/small-club-dues-ledger/es/dues-collection-rate-calculator/
+An interactive calculator is on the web page: https://werkalio.com/small-club-dues-ledger/es/dues-collection-rate-calculator/

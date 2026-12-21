@@ -2,8 +2,8 @@
 
 > Check if a club member counts as paid, partial, due or overdue, how many days late the dues are and what is still owed. Use it before an overdue dues reminder.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/overdue-dues-days-late-calculator/
-- App: Dues Ledger: Club Dues Tracker, https://apps.schimpf.es/small-club-dues-ledger/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/overdue-dues-days-late-calculator/
+- App: Dues Ledger: Club Dues Tracker, https://werkalio.com/small-club-dues-ledger/index.md
 ## How the answer is worked out
 
 The calculator uses the status rules of Dues Ledger, checked in this order:
@@ -32,4 +32,4 @@ If the member had paid 40.00 by then, the status would be partial with 80.00 ope
 
 This page checks one member at a time. Dues Ledger checks the whole member list in one pass, filters it by status and lists every overdue member with the days late. Tap a member and the overdue dues reminder is filled with the first name, tier, open amount, period and club name, ready to send by text, WhatsApp or email. The treasurer also gets a local notification with the number of overdue members and the total outstanding.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/small-club-dues-ledger/overdue-dues-days-late-calculator/
+An interactive calculator is on the web page: https://werkalio.com/small-club-dues-ledger/overdue-dues-days-late-calculator/

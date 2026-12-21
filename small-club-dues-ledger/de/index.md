@@ -3,13 +3,13 @@
 > Mitgliedsbeiträge und Beitragsverwaltung: Der Kassenwart sieht, wer offen ist
 
 - Android-App, Gerrit Schimpf
-- Web: https://apps.schimpf.es/small-club-dues-ledger/de/
-- Bald bei Google Play
-- Datenschutz: https://apps.schimpf.es/small-club-dues-ledger/privacy/
+- Web: https://werkalio.com/small-club-dues-ledger/de/
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.smallclubduesledger&hl=de
+- Datenschutz: https://werkalio.com/small-club-dues-ledger/privacy/
 - Finance
 - Kontakt: apps@schimpf.es
-- EN: https://apps.schimpf.es/small-club-dues-ledger/index.md
-- ES: https://apps.schimpf.es/small-club-dues-ledger/es/index.md
+- EN: https://werkalio.com/small-club-dues-ledger/index.md
+- ES: https://werkalio.com/small-club-dues-ledger/es/index.md
 
 ## Über die App
 
@@ -61,25 +61,25 @@ Als Kassenwart-App speichert Dues Ledger alle Mitgliedsbeiträge nur auf Ihrem H
 
 ## Screenshots
 
-- [members](https://apps.schimpf.es/small-club-dues-ledger/screen-1.png)
-- [reports](https://apps.schimpf.es/small-club-dues-ledger/screen-2.png)
-- [reminders](https://apps.schimpf.es/small-club-dues-ledger/screen-3.png)
-- [member_detail](https://apps.schimpf.es/small-club-dues-ledger/screen-4.png)
-- [record_payment](https://apps.schimpf.es/small-club-dues-ledger/screen-5.png)
-- [setup](https://apps.schimpf.es/small-club-dues-ledger/screen-6.png)
-- [settings](https://apps.schimpf.es/small-club-dues-ledger/screen-7.png)
+- [Screenshot 1](https://werkalio.com/small-club-dues-ledger/screen-1.png)
+- [Screenshot 2](https://werkalio.com/small-club-dues-ledger/screen-2.png)
+- [Screenshot 3](https://werkalio.com/small-club-dues-ledger/screen-3.png)
+- [Screenshot 4](https://werkalio.com/small-club-dues-ledger/screen-4.png)
+- [Screenshot 5](https://werkalio.com/small-club-dues-ledger/screen-5.png)
+- [Screenshot 6](https://werkalio.com/small-club-dues-ledger/screen-6.png)
+- [Screenshot 7](https://werkalio.com/small-club-dues-ledger/screen-7.png)
 
 ## Rechner
 
-- [Wie viel unserer Mitgliedsbeiträge haben wir bisher eingenommen?](https://apps.schimpf.es/small-club-dues-ledger/de/dues-collection-rate-calculator/index.md): Beitragsquote berechnen: Rechner für Vereinsbeiträge
-- [Wie lauten die Daten des nächsten Beitragsjahres?](https://apps.schimpf.es/small-club-dues-ledger/de/fiscal-year-dues-dates-calculator/index.md): Geschäftsjahr und Beitragsfälligkeit fürs nächste Jahr
-- [Ist dieses Mitglied überfällig, und um wie viele Tage?](https://apps.schimpf.es/small-club-dues-ledger/de/overdue-dues-days-late-calculator/index.md): Beitrag überfällig? Rechner für Tage im Rückstand
+- [Wie viel unserer Mitgliedsbeiträge haben wir bisher eingenommen?](https://werkalio.com/small-club-dues-ledger/de/dues-collection-rate-calculator/index.md): Beitragsquote berechnen: Rechner für Vereinsbeiträge
+- [Wie lauten die Daten des nächsten Beitragsjahres?](https://werkalio.com/small-club-dues-ledger/de/fiscal-year-dues-dates-calculator/index.md): Geschäftsjahr und Beitragsfälligkeit fürs nächste Jahr
+- [Ist dieses Mitglied überfällig, und um wie viele Tage?](https://werkalio.com/small-club-dues-ledger/de/overdue-dues-days-late-calculator/index.md): Beitrag überfällig? Rechner für Tage im Rückstand
 
 ## Ratgeber
 
-- [Jahresbericht Verein: Kassenbericht Beispiel und Formeln](https://apps.schimpf.es/small-club-dues-ledger/de/annual-treasurer-report-example/index.md): Was ein Jahresbericht des Kassenwarts für Mitgliedsbeiträge enthält und wie Soll, Eingang, offener Betrag und Quote berechnet werden.
-- [Mitgliedsbeiträge verwalten: Vorlage mit Spalten und Status](https://apps.schimpf.es/small-club-dues-ledger/de/club-dues-tracker-template/index.md): Beitragsübersicht für den Verein anlegen: die Spalten, die vier Status eines Mitglieds und ein Rechenbeispiel mit vollen und Teilzahlungen.
-- [Mahnung Mitgliedsbeitrag: Vorlagen für den Verein](https://apps.schimpf.es/small-club-dues-ledger/de/overdue-dues-reminder-message/index.md): So schreiben Sie einem Vereinsmitglied eine Zahlungserinnerung zum Beitrag, mit Mustertexten, Platzhaltern und der Zählung der überfälligen Tage.
+- [Jahresbericht Verein: Kassenbericht Beispiel und Formeln](https://werkalio.com/small-club-dues-ledger/de/annual-treasurer-report-example/index.md): Was ein Jahresbericht des Kassenwarts für Mitgliedsbeiträge enthält und wie Soll, Eingang, offener Betrag und Quote berechnet werden.
+- [Mitgliedsbeiträge verwalten: Vorlage mit Spalten und Status](https://werkalio.com/small-club-dues-ledger/de/club-dues-tracker-template/index.md): Beitragsübersicht für den Verein anlegen: die Spalten, die vier Status eines Mitglieds und ein Rechenbeispiel mit vollen und Teilzahlungen.
+- [Mahnung Mitgliedsbeitrag: Vorlagen für den Verein](https://werkalio.com/small-club-dues-ledger/de/overdue-dues-reminder-message/index.md): So schreiben Sie einem Vereinsmitglied eine Zahlungserinnerung zum Beitrag, mit Mustertexten, Platzhaltern und der Zählung der überfälligen Tage.
 
 ## Häufige Fragen
 

@@ -2,8 +2,8 @@
 
 > Introduce el año fiscal y el vencimiento de las cuotas de socios y obtén las fechas y la etiqueta del año siguiente, como en un control de cuotas.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/es/fiscal-year-dues-dates-calculator/
-- App: Dues Ledger: Cuotas de socios, https://apps.schimpf.es/small-club-dues-ledger/es/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/es/fiscal-year-dues-dates-calculator/
+- App: Dues Ledger: Cuotas de socios, https://werkalio.com/small-club-dues-ledger/es/index.md
 ## Cómo se calcula el resultado
 
 Dues Ledger prepara el año fiscal siguiente moviendo un año cada fecha del periodo actual: la fecha de inicio, la de fin y la de vencimiento. Cada periodo empieza de cero, así que los pagos del año pasado nunca cuentan para el nuevo.
@@ -28,4 +28,4 @@ La etiqueta actual es 2026–2027 y la siguiente es 2027–2028. Un socio con sa
 
 La calculadora solo mueve las fechas. En Dues Ledger el periodo nuevo se crea a partir del actual en la configuración de tarifas y año fiscal, y los importes de las tarifas familiar, estudiante y honorario se mantienen. El informe anual del año cerrado sigue disponible, con ingresos por socio y cuotas pendientes, en PDF y CSV.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/small-club-dues-ledger/es/fiscal-year-dues-dates-calculator/
+An interactive calculator is on the web page: https://werkalio.com/small-club-dues-ledger/es/fiscal-year-dues-dates-calculator/

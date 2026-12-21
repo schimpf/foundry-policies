@@ -2,8 +2,8 @@
 
 > How to set up a club dues tracker and ledger: the columns to keep, the four member statuses, and a worked example with full and partial payments.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/club-dues-tracker-template/
-- App: Dues Ledger: Club Dues Tracker, https://apps.schimpf.es/small-club-dues-ledger/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/club-dues-tracker-template/
+- App: Dues Ledger: Club Dues Tracker, https://werkalio.com/small-club-dues-ledger/index.md
 ## What a club dues tracker needs to record
 
 A club dues tracker answers one question for the treasurer: who has paid, and how much is still open. A sheet or notebook can do that if it holds the same few facts for every member. Keep these columns for each member and each fiscal year:

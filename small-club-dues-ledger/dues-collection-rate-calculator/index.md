@@ -2,8 +2,8 @@
 
 > Work out how much of your club dues you have collected, what is still outstanding and the collected percent, per tier, the way a club dues tracker does.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/dues-collection-rate-calculator/
-- App: Dues Ledger: Club Dues Tracker, https://apps.schimpf.es/small-club-dues-ledger/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/dues-collection-rate-calculator/
+- App: Dues Ledger: Club Dues Tracker, https://werkalio.com/small-club-dues-ledger/index.md
 ## How the answer is worked out
 
 The calculator follows the same rules as the annual treasurer report in Dues Ledger. Each tier has a number of members and an amount per member. Expected dues are members times amount, added up over all tiers.
@@ -28,4 +28,4 @@ Expected is 1,920.00 and outstanding is 420.00, so 1,500.00 is collected. (1,920
 
 The calculator works with totals per tier. Dues Ledger keeps every payment with its date, method and note, so the club dues tracker shows who paid, who is partial and who is overdue by name. It adds the fiscal year you choose, the archived members who paid during the year, and the report as PDF and CSV for the board.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/small-club-dues-ledger/dues-collection-rate-calculator/
+An interactive calculator is on the web page: https://werkalio.com/small-club-dues-ledger/dues-collection-rate-calculator/

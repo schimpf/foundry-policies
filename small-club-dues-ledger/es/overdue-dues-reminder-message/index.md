@@ -2,8 +2,8 @@
 
 > Cómo escribir a un socio un recordatorio de cuotas pendientes, con mensajes de ejemplo, los campos que se rellenan y cómo se cuentan los días de retraso.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/es/overdue-dues-reminder-message/
-- App: Dues Ledger: Cuotas de socios, https://apps.schimpf.es/small-club-dues-ledger/es/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/es/overdue-dues-reminder-message/
+- App: Dues Ledger: Cuotas de socios, https://werkalio.com/small-club-dues-ledger/es/index.md
 ## Quién cuenta como vencido
 
 Antes de enviar un recordatorio, comprueba que el socio está vencido. En Dues Ledger un socio está vencido cuando se cumplen dos cosas: no ha pagado nada del año fiscal y hoy es posterior a la fecha de vencimiento. Quien ha pagado una parte de la cuota figura como parcial, y el importe pendiente se sigue mostrando. Quien no ha pagado pero aún está antes de la fecha de vencimiento figura como pendiente.

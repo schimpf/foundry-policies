@@ -2,8 +2,8 @@
 
 > Prüfen Sie, ob ein Vereinsmitglied bezahlt, teilweise bezahlt, offen oder überfällig ist, wie viele Tage der Beitrag im Rückstand ist und was fehlt.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/de/overdue-dues-days-late-calculator/
-- App: Dues Ledger: Mitgliedsbeiträge, https://apps.schimpf.es/small-club-dues-ledger/de/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/de/overdue-dues-days-late-calculator/
+- App: Dues Ledger: Mitgliedsbeiträge, https://werkalio.com/small-club-dues-ledger/de/index.md
 ## So wird das Ergebnis berechnet
 
 Der Rechner nutzt die Status-Regeln von Dues Ledger, in dieser Reihenfolge geprüft:
@@ -32,4 +32,4 @@ Hätte das Mitglied bis dahin 40,00 € gezahlt, wäre der Status teilweise beza
 
 Diese Seite prüft ein Mitglied nach dem anderen. Dues Ledger prüft die ganze Mitgliederliste auf einmal, filtert sie nach Status und listet jedes überfällige Mitglied mit den Tagen im Rückstand auf. Tippen Sie ein Mitglied an, und die Mahnung für überfällige Mitgliedsbeiträge ist mit Vorname, Beitragssatz, offenem Betrag, Zeitraum und Vereinsname gefüllt und bereit zum Senden per SMS, WhatsApp oder E-Mail. Der Kassenwart erhält außerdem eine lokale Benachrichtigung mit der Zahl der überfälligen Mitglieder und dem offenen Gesamtbetrag.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/small-club-dues-ledger/de/overdue-dues-days-late-calculator/
+An interactive calculator is on the web page: https://werkalio.com/small-club-dues-ledger/de/overdue-dues-days-late-calculator/

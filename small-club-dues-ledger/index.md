@@ -3,13 +3,13 @@
 > Club dues tracker with overdue dues reminders and an annual treasurer report
 
 - Android app, Gerrit Schimpf
-- Web: https://apps.schimpf.es/small-club-dues-ledger/
-- Coming soon to Google Play
-- Privacy policy: https://apps.schimpf.es/small-club-dues-ledger/privacy/
+- Web: https://werkalio.com/small-club-dues-ledger/
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.smallclubduesledger&hl=en
+- Privacy policy: https://werkalio.com/small-club-dues-ledger/privacy/
 - Finance
 - Contact: apps@schimpf.es
-- DE: https://apps.schimpf.es/small-club-dues-ledger/de/index.md
-- ES: https://apps.schimpf.es/small-club-dues-ledger/es/index.md
+- DE: https://werkalio.com/small-club-dues-ledger/de/index.md
+- ES: https://werkalio.com/small-club-dues-ledger/es/index.md
 
 ## About
 
@@ -61,25 +61,25 @@ As a club treasurer app it keeps the whole dues ledger on your phone. There is n
 
 ## Screenshots
 
-- [members](https://apps.schimpf.es/small-club-dues-ledger/screen-1.png)
-- [reports](https://apps.schimpf.es/small-club-dues-ledger/screen-2.png)
-- [reminders](https://apps.schimpf.es/small-club-dues-ledger/screen-3.png)
-- [member_detail](https://apps.schimpf.es/small-club-dues-ledger/screen-4.png)
-- [record_payment](https://apps.schimpf.es/small-club-dues-ledger/screen-5.png)
-- [setup](https://apps.schimpf.es/small-club-dues-ledger/screen-6.png)
-- [settings](https://apps.schimpf.es/small-club-dues-ledger/screen-7.png)
+- [Screenshot 1](https://werkalio.com/small-club-dues-ledger/screen-1.png)
+- [Screenshot 2](https://werkalio.com/small-club-dues-ledger/screen-2.png)
+- [Screenshot 3](https://werkalio.com/small-club-dues-ledger/screen-3.png)
+- [Screenshot 4](https://werkalio.com/small-club-dues-ledger/screen-4.png)
+- [Screenshot 5](https://werkalio.com/small-club-dues-ledger/screen-5.png)
+- [Screenshot 6](https://werkalio.com/small-club-dues-ledger/screen-6.png)
+- [Screenshot 7](https://werkalio.com/small-club-dues-ledger/screen-7.png)
 
 ## Calculators
 
-- [How much of our club dues have we collected so far?](https://apps.schimpf.es/small-club-dues-ledger/dues-collection-rate-calculator/index.md): Club Dues Collection Rate Calculator
-- [What are the dates of next year's club dues period?](https://apps.schimpf.es/small-club-dues-ledger/fiscal-year-dues-dates-calculator/index.md): Next Year Club Dues Period and Due Date Calculator
-- [Is this club member overdue, and by how many days?](https://apps.schimpf.es/small-club-dues-ledger/overdue-dues-days-late-calculator/index.md): Overdue Dues Calculator: Days Late and Status
+- [How much of our club dues have we collected so far?](https://werkalio.com/small-club-dues-ledger/dues-collection-rate-calculator/index.md): Club Dues Collection Rate Calculator
+- [What are the dates of next years club dues period?](https://werkalio.com/small-club-dues-ledger/fiscal-year-dues-dates-calculator/index.md): Next Year Club Dues Period and Due Date Calculator
+- [Is this club member overdue, and by how many days?](https://werkalio.com/small-club-dues-ledger/overdue-dues-days-late-calculator/index.md): Overdue Dues Calculator: Days Late and Status
 
 ## Guides
 
-- [Annual Treasurer Report for a Club: Example and Formulas](https://apps.schimpf.es/small-club-dues-ledger/annual-treasurer-report-example/index.md): What an annual treasurer report for club dues contains, and how expected, collected, outstanding and percent collected are worked out.
-- [Club Dues Tracker Template: Columns and Statuses](https://apps.schimpf.es/small-club-dues-ledger/club-dues-tracker-template/index.md): How to set up a club dues tracker and ledger: the columns to keep, the four member statuses, and a worked example with full and partial payments.
-- [Overdue Dues Reminder Message for Clubs: Samples](https://apps.schimpf.es/small-club-dues-ledger/overdue-dues-reminder-message/index.md): How to write an overdue dues reminder to a club member, with sample messages, the placeholders to fill in and how days overdue are counted.
+- [Annual Treasurer Report for a Club: Example and Formulas](https://werkalio.com/small-club-dues-ledger/annual-treasurer-report-example/index.md): What an annual treasurer report for club dues contains, and how expected, collected, outstanding and percent collected are worked out.
+- [Club Dues Tracker Template: Columns and Statuses](https://werkalio.com/small-club-dues-ledger/club-dues-tracker-template/index.md): How to set up a club dues tracker and ledger: the columns to keep, the four member statuses, and a worked example with full and partial payments.
+- [Overdue Dues Reminder Message for Clubs: Samples](https://werkalio.com/small-club-dues-ledger/overdue-dues-reminder-message/index.md): How to write an overdue dues reminder to a club member, with sample messages, the placeholders to fill in and how days overdue are counted.
 
 ## Questions and answers
 

@@ -2,8 +2,8 @@
 
 > Berechnen Sie, wie viel der Vereinsbeiträge eingegangen ist, was offen bleibt und wie hoch die Quote ist, aufgeteilt nach Beitragssatz.
 
-- Web: https://apps.schimpf.es/small-club-dues-ledger/de/dues-collection-rate-calculator/
-- App: Dues Ledger: Mitgliedsbeiträge, https://apps.schimpf.es/small-club-dues-ledger/de/index.md
+- Web: https://werkalio.com/small-club-dues-ledger/de/dues-collection-rate-calculator/
+- App: Dues Ledger: Mitgliedsbeiträge, https://werkalio.com/small-club-dues-ledger/de/index.md
 ## So wird das Ergebnis berechnet
 
 Der Rechner folgt denselben Regeln wie der Jahresbericht in Dues Ledger. Jeder Beitragssatz hat eine Zahl von Mitgliedern und einen Betrag je Mitglied. Der erwartete Beitrag ist Mitglieder mal Betrag, summiert über alle Sätze.
@@ -28,4 +28,4 @@ Erwartet werden 1.920,00 €, offen sind 420,00 €, also sind 1.500,00 € eing
 
 Der Rechner arbeitet mit Summen je Beitragssatz. Dues Ledger speichert jede Zahlung mit Datum, Zahlungsart und Notiz, sodass die Beitragsverwaltung namentlich zeigt, wer gezahlt hat, wer teilweise gezahlt hat und wer überfällig ist. Dazu kommen das Geschäftsjahr nach Ihrer Wahl, archivierte Mitglieder, die im Jahr gezahlt haben, und der Bericht als PDF und CSV für den Vorstand.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/small-club-dues-ledger/de/dues-collection-rate-calculator/
+An interactive calculator is on the web page: https://werkalio.com/small-club-dues-ledger/de/dues-collection-rate-calculator/
