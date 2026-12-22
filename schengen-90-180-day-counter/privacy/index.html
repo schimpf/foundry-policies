@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy: Schengen 90/180 Day Counter</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; color: #1b1f2a; background: #ffffff; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .meta { color: #55607a; margin-top: 0; }
+  a { color: #2b4aa2; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8ebf3; background: #121521; }
+    .meta { color: #a3adc4; }
+    a { color: #9db4ff; }
+  }
+</style>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://werkalio.com/schengen-90-180-day-counter/privacy/"></head>
+<body>
+<h1>Privacy Policy</h1>
+<p class="meta">Schengen 90/180 Day Counter (es.schimpf.schengen90180daycounter)<br>
+Developer: Gerrit Schimpf<br>
+Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
+Effective: 21 December 2026</p>
+
+<h2>Summary</h2>
+<p>The app does not collect your data. It has no account, no ads, no analytics and no tracking, and the release build has no internet permission. Your trips and settings stay on your phone. The developer receives nothing.</p>
+
+<h2>What the app stores on your device</h2>
+<ul>
+  <li>Your trips: entry date, exit date (or "still inside"), an optional country and an optional note of up to 200 characters. They are kept in a local SQLite database in the app's private storage.</li>
+  <li>Your settings: reminder choices, share card choices, language and a few counters the app needs (for example, which reminders were already shown and when the review prompt was last asked). They are kept in the app's local key-value store.</li>
+  <li>A cached copy of whether you own the premium unlock, so the app can work while Google Play cannot be reached.</li>
+  <li>The data for the home-screen widget: the number of days left for the next 90 days, so the widget stays correct without opening the app.</li>
+</ul>
+<p>Android backups are turned off for this app, so this data is not copied to Google Drive or to a new phone. Nothing is encrypted beyond Android's own app sandbox. The app holds no passwords or other secrets.</p>
+
+<h2>Network use</h2>
+<p>The app makes no network connections itself and has no internet permission in the release build. The services below are provided by Google Play on your device and are not part of the app's own code:</p>
+<ul>
+  <li><strong>Google Play Billing.</strong> If you buy the premium unlock, Google Play processes the payment under Google's own terms and privacy policy. The app only receives whether the purchase is active. The developer does not see your payment details.</li>
+  <li><strong>Google Play in-app review.</strong> After you have saved a few trips, the app may ask Google Play to show its rating dialog, at most every 60 days. Google handles that dialog.</li>
+</ul>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Notifications (POST_NOTIFICATIONS).</strong> Asked when you turn reminders on. Reminders are scheduled on the device and contain numbers only (days left). Nothing is sent to a server.</li>
+  <li><strong>Google Play Billing (com.android.vending.BILLING).</strong> Needed for the premium purchase.</li>
+  <li><strong>Wake lock, run at start-up, vibrate and network state.</strong> Added by the notification library so scheduled reminders can fire after a restart. The app does not use them to collect data.</li>
+</ul>
+<p>The app does not ask for storage, camera, microphone, location, contacts or account access.</p>
+
+<h2>Sharing, export and import</h2>
+<p>The share card (an image of your days left or days used) and the export files (JSON or CSV with your trips) leave the app only when you choose to share them. They are written to the app's cache and handed to Android's share sheet, and you pick where they go. Once a file is in another app or service, that app's or service's privacy policy applies. Import reads only a file you select, up to 1 MB and 5,000 rows.</p>
+
+<h2>Links to other sites</h2>
+<p>The "More apps" entry in Settings opens the developer's website, werkalio.com, in your browser. The website has its own privacy practices. The app sends no data when it opens the link.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children and collects no personal data from anyone.</p>
+
+<h2>Retention and deletion</h2>
+<p>You can delete a single trip in the app. Uninstalling the app, or clearing its storage in Android settings, removes all trips and settings. The developer holds no copy, so there is nothing to request from the developer.</p>
+
+<h2>Your rights</h2>
+<p>Because the developer processes no personal data about you, there is no data to access, correct or erase on the developer's side. If you have a question about this policy, write to <a href="mailto:apps@schimpf.es">apps@schimpf.es</a>.</p>
+
+<h2>Changes</h2>
+<p>If the app starts to handle data differently, this page will be updated before that release and the effective date above will change.</p>
+
+<h2>Disclaimer</h2>
+<p>The app counts days from the dates you enter. It is not legal or visa advice. Border authorities decide how your stay is counted.</p>
+</body>
+</html>

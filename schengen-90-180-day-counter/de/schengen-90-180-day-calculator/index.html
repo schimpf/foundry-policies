@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Schengen Tage Zähler: 90/180 und Tage übrig</title><meta name="description" content="So zählst du deine Schengen Tage im gleitenden 180-Tage-Fenster, mit Rechenbeispiel und einem Rechner, der dieselbe Formel nutzt wie die App."><meta name="theme-color" content="#2f4fa8"><meta name="author" content="Gerrit Schimpf"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://werkalio.com/schengen-90-180-day-counter/de/schengen-90-180-day-calculator/"><link rel="alternate" hreflang="en" href="https://werkalio.com/schengen-90-180-day-counter/schengen-90-180-day-calculator/"><link rel="alternate" hreflang="de-DE" href="https://werkalio.com/schengen-90-180-day-counter/de/schengen-90-180-day-calculator/"><link rel="alternate" hreflang="es-ES" href="https://werkalio.com/schengen-90-180-day-counter/es/schengen-90-180-day-calculator/"><link rel="alternate" hreflang="x-default" href="https://werkalio.com/schengen-90-180-day-counter/schengen-90-180-day-calculator/"><link rel="alternate" type="text/markdown" href="index.md"><meta property="og:type" content="website"><meta property="og:site_name" content="werkalio"><meta property="og:locale" content="de_DE"><meta property="og:title" content="Schengen Tage Zähler: 90/180 und Tage übrig"><meta property="og:description" content="So zählst du deine Schengen Tage im gleitenden 180-Tage-Fenster, mit Rechenbeispiel und einem Rechner, der dieselbe Formel nutzt wie die App."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Schengen Tage Zähler: 90/180 und Tage übrig"><meta name="twitter:description" content="So zählst du deine Schengen Tage im gleitenden 180-Tage-Fenster, mit Rechenbeispiel und einem Rechner, der dieselbe Formel nutzt wie die App."><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="es_ES"><meta property="og:url" content="https://werkalio.com/schengen-90-180-day-counter/de/schengen-90-180-day-calculator/"><meta property="og:image" content="https://werkalio.com/schengen-90-180-day-counter/feature.png"><meta name="twitter:image" content="https://werkalio.com/schengen-90-180-day-counter/feature.png"><meta property="og:image:width" content="1024"><meta property="og:image:height" content="500"><meta property="og:image:alt" content="Schengen Rechner: 90/180 Tage"><link rel="icon" href="../../icon.png"><link rel="apple-touch-icon" href="../../icon.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Schengen Tage Zähler: 90/180 und Tage übrig","description":"So zählst du deine Schengen Tage im gleitenden 180-Tage-Fenster, mit Rechenbeispiel und einem Rechner, der dieselbe Formel nutzt wie die App.","datePublished":"2026-12-23","dateModified":"2026-12-23","inLanguage":"de","author":{"@type":"Person","name":"Gerrit Schimpf"},"publisher":{"@type":"Person","name":"Gerrit Schimpf"},"about":{"@type":"MobileApplication","name":"Schengen Rechner: 90/180 Tage","operatingSystem":"Android","url":"https://werkalio.com/schengen-90-180-day-counter/de/"},"url":"https://werkalio.com/schengen-90-180-day-counter/de/schengen-90-180-day-calculator/","mainEntityOfPage":"https://werkalio.com/schengen-90-180-day-counter/de/schengen-90-180-day-calculator/","image":"https://werkalio.com/schengen-90-180-day-counter/feature.png"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Alle Apps","item":"https://werkalio.com/"},{"@type":"ListItem","position":2,"name":"Schengen Rechner: 90/180 Tage","item":"https://werkalio.com/schengen-90-180-day-counter/de/"},{"@type":"ListItem","position":3,"name":"Schengen Tage Zähler: 90/180 und Tage übrig","item":"https://werkalio.com/schengen-90-180-day-counter/de/schengen-90-180-day-calculator/"}]}</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4b109ced8c534fad864090261d3eb430"}'></script><style>
+:root{--bg:#0b0d0c;--bg2:#111413;--card:#161a19;--fg:#f2f4f3;--muted:#a1a8a4;--line:#252b29;--accent:#0f766e;--on:#fff;
+--hi:color-mix(in srgb,var(--accent) 55%,#fff);--soft:color-mix(in srgb,var(--accent) 18%,transparent);
+--frame:#050606;--edge:#2c3230;--shadow:0 40px 80px -30px rgba(0,0,0,.75);--navbg:rgba(11,13,12,.8)}
+@media (prefers-color-scheme:light){:root{--bg:#f7f7f5;--bg2:#eeefec;--card:#fff;--fg:#151816;--muted:#5a615d;--line:#e2e5e1;
+--hi:color-mix(in srgb,var(--accent) 80%,#000);--soft:color-mix(in srgb,var(--accent) 12%,transparent);
+--frame:#101312;--edge:#1f2422;--shadow:0 30px 60px -30px rgba(20,30,25,.45);--navbg:rgba(247,247,245,.85)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--hi)}img{max-width:100%;height:auto}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,5vw,3.6rem);overflow-wrap:break-word;font-weight:800}h2{font-size:clamp(1.7rem,3.5vw,2.6rem);font-weight:750}
+h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}@media (max-width:640px){.wrap{padding:0 16px}}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 12px;z-index:9}.skip:focus{left:8px}
+.nav{position:sticky;top:0;z-index:5;background:var(--navbg);
+backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-weight:700;min-width:0}
+.brand img{border-radius:9px;flex:none}.brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.links{display:flex;gap:22px;margin-left:auto}.links a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.werkalio-home{display:inline-flex;align-items:center;gap:8px;flex:none;color:var(--fg);text-decoration:none;font-weight:700}
+.werkalio-home svg{display:block;width:32px;height:32px}
+.nav .werkalio-home+.brand{border-left:1px solid var(--line);padding-left:14px}
+@media (max-width:760px){.nav .werkalio-home+.brand span{display:none}}
+.links a:hover{color:var(--fg)}@media (max-width:760px){.links{display:none}.nav .btn{margin-left:auto}}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--on);padding:12px 22px;
+border-radius:999px;text-decoration:none;font-weight:650;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px -10px var(--accent)}.nav .btn{padding:8px 16px;font-size:.9rem}
+.chip{display:inline-block;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--soft);
+color:var(--hi);font-weight:600;font-size:.95rem}
+.band{padding:96px 0;position:relative}.band.alt{background:var(--bg2)}@media (max-width:640px){.band{padding:64px 0}}
+.eyebrow{display:block;color:var(--hi);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.lead{color:var(--muted);font-size:clamp(1.05rem,1.8vw,1.3rem);max-width:640px}
+.hero{overflow:hidden;padding:72px 0 40px;background:
+radial-gradient(55% 60% at 78% 30%,color-mix(in srgb,var(--accent) 38%,transparent),transparent 70%),
+radial-gradient(40% 50% at 5% 100%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero .icon{border-radius:24px;box-shadow:0 20px 40px -18px var(--accent);margin-bottom:24px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
+.hero .actions .badge img{display:block;height:60px;width:auto}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);text-align:center}.hero .lead{margin:0 auto}
+.hero .actions{justify-content:center}.hero .icon{margin:0 auto 20px}}
+.stack{display:flex;justify-content:center;align-items:flex-end;padding:20px 0 40px}
+.stack .phone{width:250px}.stack .phone:nth-child(2){width:280px;z-index:2}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(40px,30px)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-40px,30px)}
+@media (max-width:640px){.stack .phone{width:32vw;padding:6px;border-radius:26px}.stack .phone img{border-radius:21px}
+.stack .phone:nth-child(2){width:46vw}.stack .phone::before{top:12px;width:7px;height:7px;margin-left:-3.5px}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(9vw,4vw)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-9vw,4vw)}}
+.phone{position:relative;flex:none;margin:0;padding:9px;background:var(--frame);border-radius:42px;
+box-shadow:0 0 0 1.5px var(--edge),inset 0 0 0 1px #000,var(--shadow)}
+.phone::before{content:"";position:absolute;top:20px;left:50%;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;
+background:#000;box-shadow:0 0 0 2px #111;z-index:1}
+.phone picture,.tablet picture{display:block}.phone img{display:block;width:100%;height:auto;border-radius:33px;background:#000}
+.tablet{max-width:860px;margin:0 auto;padding:14px;background:var(--frame);border-radius:30px;
+box-shadow:0 0 0 1.5px var(--edge),var(--shadow)}.tablet img{display:block;width:100%;border-radius:18px}
+.tablets{display:grid;gap:32px}
+.gallery{display:flex;gap:32px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px max(24px,calc(50vw - 576px)) 40px;
+scrollbar-width:thin}.gallery figure{margin:0;flex:none;width:240px;scroll-snap-align:center;text-align:center}
+.gallery figcaption{margin-top:18px;color:var(--muted);font-size:.95rem;font-weight:500}
+@media (max-width:640px){.gallery{gap:20px;padding:16px 16px 32px}.gallery figure{width:200px}}
+.head{max-width:720px;margin-bottom:48px}.center{text-align:center;margin-left:auto;margin-right:auto}
+.about p{max-width:720px;color:var(--muted);font-size:1.1rem}
+.features{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;transition:transform .25s,border-color .25s}
+.fcard:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.num{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--soft);color:var(--hi);
+font-weight:800;margin-bottom:18px}.fcard p{color:var(--muted);margin:0 0 12px}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:9px}.checks li{position:relative;padding-left:28px;color:var(--muted);font-size:.97rem}
+.checks li::before{content:"";position:absolute;left:0;top:.42em;width:16px;height:16px;border-radius:50%;background:var(--soft);
+box-shadow:inset 0 0 0 1.5px var(--hi)}
+.checks li::after{content:"";position:absolute;left:5.5px;top:calc(.42em + 4px);width:4px;height:7px;border:solid var(--hi);
+border-width:0 2px 2px 0;transform:rotate(45deg)}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.cards li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;transition:transform .2s,border-color .2s}
+.cards li:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.cards a{color:var(--fg);font-weight:700;text-decoration:none;font-size:1.08rem}.cards a::after{content:"";position:absolute;inset:0}
+.cards small{display:block;color:var(--muted);margin-top:6px;font-size:.93rem}
+.apps li{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 16%,var(--card)),var(--card) 60%)}
+.apps img{border-radius:14px;flex:none}.apps small{margin-top:2px}
+.cta-band{border-radius:32px;padding:64px 32px;text-align:center;border:1px solid var(--line);background:
+radial-gradient(70% 90% at 50% 0%,color-mix(in srgb,var(--accent) 35%,transparent),transparent 70%),var(--card)}
+.cta-band img.icon{border-radius:22px;margin-bottom:20px}.cta-band .lead{margin:0 auto 28px}.cta-band .badge img{height:60px;width:auto}
+.foot{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.92rem}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between}.foot nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+.foot a{color:var(--muted)}.foot a:hover{color:var(--fg)}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 20px;font-size:.92rem;color:var(--muted)}
+.crumbs li+li::before{content:"›";margin-right:6px}.crumbs a{color:var(--muted)}
+.ghero{padding:64px 0 32px;background:radial-gradient(60% 80% at 85% 0%,color-mix(in srgb,var(--accent) 30%,transparent),transparent 70%)}
+.ghero h1{font-size:clamp(2rem,4.5vw,3.2rem);max-width:860px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start;padding-bottom:96px}
+@media (max-width:900px){.layout{grid-template-columns:1fr}}
+.guide{max-width:740px;font-size:1.06rem}.guide h2{font-size:1.7rem;margin-top:1.8em}.guide h3{margin-top:1.5em}
+.guide li{margin:.35em 0}.guide code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.9em}
+.table{overflow-x:auto;margin:20px 0;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;font-size:.96rem}th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--card);font-weight:700}tr:last-child td{border-bottom:0}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin:28px 0;box-shadow:var(--shadow)}
+.calc input,.calc select,.calc button{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.calc .ch{font-weight:700;font-size:1.1rem;margin:0 0 12px}.calc button{background:var(--accent);color:var(--on);border:0;font-weight:650;cursor:pointer}
+.tool-cta{display:flex;gap:16px;align-items:center;background:color-mix(in srgb,var(--accent) 10%,var(--card));border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));border-radius:20px;padding:18px 22px;margin:-12px 0 32px}
+.tool-cta img{border-radius:12px;flex:none}.tool-cta p{color:var(--muted);font-size:.95rem;margin:4px 0 8px}.tool-cta .badge img{height:48px;width:auto;display:block}
+.cta{position:sticky;top:88px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;text-align:center}
+.cta .phone{width:170px;margin:0 auto 20px}.cta img.icon{border-radius:14px}.cta p{color:var(--muted);font-size:.95rem;margin:6px 0 16px}
+.cta .badge img{height:52px;width:auto;margin:12px auto 0;display:block}
+.faq{max-width:820px;display:grid;gap:12px}.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.faq summary{cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--hi);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}.faq details p{color:var(--muted);margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+:root{--accent:#2f4fa8;--on:#ffffff;--hi:#8d9ecf;--soft:rgba(47,79,168,.18)}@media (prefers-color-scheme:light){:root{--hi:#263f86;--soft:rgba(47,79,168,.12)}}</style></head><body><a class="skip" href="#main">Zum Inhalt</a><header class="nav"><div class="wrap" data-werkalio-nav><a class="werkalio-home" href="../../../"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#4355b9"/><path d="m10 17 6.5 15L24 21l7.5 11L38 17" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>werkalio</a><a class="brand" href="../"><img src="../../icon.png" alt="" width="32" height="32"><span>Schengen Rechner: 90/180 Tage</span></a><a class="btn" href="../">Mehr zur App</a></div></header><main id="main"><section class="ghero"><div class="wrap"><ol class="crumbs"><li><a href="../../../">Alle Apps</a></li><li><a href="../">Schengen Rechner: 90/180 Tage</a></li><li>Schengen Tage Zähler: 90/180 und Tage übrig</li></ol><h1>Schengen Tage Zähler: 90/180 und Tage übrig</h1><p class="lead">So zählst du deine Schengen Tage im gleitenden 180-Tage-Fenster, mit Rechenbeispiel und einem Rechner, der dieselbe Formel nutzt wie die App.</p></div></section><div class="wrap layout"><article class="guide"><h2>Die 90/180-Regel in einem Absatz</h2>
+<p>Wer aus einem visumfreien Land kommt, darf sich in einem beliebigen Zeitraum von 180 Tagen höchstens 90 Tage im Schengen-Raum aufhalten. Die Regel steht in Artikel 6 Absatz 1 des Schengener Grenzkodex, Verordnung (EU) 2016/399. Die Europäische Kommission bietet dazu einen Kurzaufenthaltsrechner und ein Handbuch für Grenzbeamte an, die erklären, wie Tage gezählt werden. Das Fenster wandert mit dir und folgt keinem Kalenderhalbjahr: Für jeden Tag schaust du auf diesen Tag und die 179 Tage davor und zählst die Tage, an denen du im Schengen-Raum warst.</p>
+<h2>So werden die Tage gezählt</h2>
+<ul><li><strong>Fenster.</strong> Für ein Datum reicht das Fenster von 179 Tagen davor bis einschließlich zu diesem Datum. Das sind 180 Tage.</li><li><strong>Ein- und Ausreisetag zählen.</strong> Der Tag der Einreise und der Tag der Ausreise zählen jeweils voll. Eine Reise vom 10. bis 12. Mai sind 3 Tage.</li><li><strong>Nur Tage im Schengen-Raum zählen.</strong> Tage außerhalb des Schengen-Raums verbrauchen nichts. Ein Wechsel zwischen Schengen-Ländern setzt nichts zurück.</li><li><strong>Überlappungen zählen einmal.</strong> Überlappen oder berühren sich zwei Reisen (die eine endet am 5. Juni, die nächste beginnt am 6. Juni), wird jeder Kalendertag nur einmal gezählt.</li><li><strong>Geplante Reisen zählen noch nicht.</strong> Eine Reise, die nach heute beginnt, gehört nicht zur heutigen Summe. Sie zählt erst, wenn ihre Tage im Fenster liegen.</li><li><strong>Verbleibende Tage.</strong> 90 minus die genutzten Tage im Fenster, nie weniger als 0. Liegst du über 90, ist der Unterschied die Überschreitung.</li></ul>
+<h2>Wann Tage wieder frei werden</h2>
+<p>Ein Tag, den du im Schengen-Raum verbracht hast, bleibt 180 Tage im Fenster. Ein Tag, der am Datum D gezählt wird, fällt am Datum D + 180 aus dem Fenster. Der früheste Tag in deinem aktuellen Fenster zeigt also, wann deine Zahl zum ersten Mal sinkt.</p>
+<h2>Rechenbeispiel</h2>
+<p>Reise A: 1. März 2026 bis 30. April 2026. März hat 31 Tage, April 30, zusammen 61 Tage. Reise B: 1. Juni 2026 bis 25. Juni 2026. Das sind 25 Tage.</p>
+<p>Am 30. Juni 2026 beginnt das Fenster am 2. Januar 2026, beide Reisen liegen darin.</p>
+<div class="table"><table><thead><tr><th>Wert</th><th>Ergebnis</th></tr></thead><tbody><tr><td>Genutzte Tage</td><td>61 + 25 = 86</td></tr><tr><td>Verbleibende Tage</td><td>90 - 86 = 4</td></tr><tr><td>Erster gezählter Tag</td><td>1. März 2026</td></tr><tr><td>Fällt heraus am</td><td>1. März 2026 + 180 Tage = 28. August 2026</td></tr></tbody></table></div>
+<p>Am 28. August 2026 beginnt das Fenster am 2. März, der 1. März ist draußen. Die genutzten Tage sinken auf 85, die verbleibenden steigen auf 5. An jedem weiteren Tag fällt ein Tag von Reise A heraus.</p>
+<h3>Den längsten Aufenthalt planen</h3>
+<p>Hast du keine genutzten Tage und reist am 1. Januar 2027 ein, kannst du 90 Tage bleiben, also bis zum 31. März 2027 (31 + 28 + 31). Wieder einreisen kannst du frühestens am 30. Juni 2027, das ist der 1. Januar + 180 Tage. An diesem Tag beginnt das Fenster am 2. Januar, es bleiben 89 alte Tage, und ein weiterer Tag passt.</p>
+<p>Hast du schon Tage genutzt, fällt der Aufenthalt kürzer aus. Die Prüfung ist für jeden Tag des Aufenthalts dieselbe: Zähle die Tage im 180-Tage-Fenster, das an diesem Tag endet, und höre auf, bevor die Zahl 91 erreicht.</p>
+<h2>Rechner</h2>
+<div class="calc"><form id="sc-form">
+  <p><label>Prüfdatum <input type="date" id="sc-today" required></label></p>
+  <div id="sc-rows"></div>
+  <p><button type="button" id="sc-add">Reise hinzufügen</button> <button type="submit">Berechnen</button></p>
+  <p id="sc-out" role="status" aria-live="polite"></p>
+</form>
+<script>
+(function () {
+  var LIMIT = 90, WINDOW = 180, DAY = 86400000;
+  var rows = document.getElementById('sc-rows');
+  var out = document.getElementById('sc-out');
+  var todayInput = document.getElementById('sc-today');
+  var now = new Date();
+  todayInput.value = now.getFullYear() + '-' + ('0' + (now.getMonth() + 1)).slice(-2) + '-' + ('0' + now.getDate()).slice(-2);
+
+  function toDay(s) {
+    if (!s) return null;
+    var p = s.split('-');
+    return Math.round(Date.UTC(+p[0], +p[1] - 1, +p[2]) / DAY);
+  }
+  function fmt(day) {
+    return new Date(day * DAY).toISOString().slice(0, 10);
+  }
+  function addRow() {
+    var p = document.createElement('p');
+    p.innerHTML = '<label>Einreise <input type="date" class="sc-in"></label> ' +
+      '<label>Ausreise (leer = noch im Land) <input type="date" class="sc-out"></label>';
+    rows.appendChild(p);
+  }
+  addRow();
+  document.getElementById('sc-add').addEventListener('click', addRow);
+
+  document.getElementById('sc-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var today = toDay(todayInput.value);
+    if (today === null) { out.textContent = 'Gib ein Prüfdatum ein.'; return; }
+    var ins = rows.querySelectorAll('.sc-in');
+    var outs = rows.querySelectorAll('.sc-out');
+    var ranges = [], skipped = 0, bad = 0;
+    for (var i = 0; i < ins.length; i++) {
+      var a = toDay(ins[i].value), b = toDay(outs[i].value);
+      if (a === null) continue;
+      if (b !== null && b < a) { bad++; continue; }
+      if (a > today) { skipped++; continue; }
+      ranges.push([a, b === null ? Math.max(a, today) : b]);
+    }
+    var start = today - (WINDOW - 1), used = 0, first = null;
+    for (var d = start; d <= today; d++) {
+      for (var k = 0; k < ranges.length; k++) {
+        if (ranges[k][0] <= d && d <= ranges[k][1]) {
+          used++;
+          if (first === null) first = d;
+          break;
+        }
+      }
+    }
+    var left = Math.max(0, LIMIT - used), over = Math.max(0, used - LIMIT);
+    var text = 'Fenster: ' + fmt(start) + ' bis ' + fmt(today) + '. Genutzte Tage: ' + used +
+      '. Verbleibende Tage: ' + left + '.';
+    if (over > 0) text += ' Überschreitung: ' + over + ' Tage.';
+    if (first !== null) text += ' Dein ältester gezählter Tag fällt am ' + fmt(first + WINDOW) + ' heraus.';
+    if (skipped > 0) text += ' Reisen, die nach dem Prüfdatum beginnen, wurden ignoriert: ' + skipped + '.';
+    if (bad > 0) text += ' Reisen mit einer Ausreise vor der Einreise wurden ignoriert: ' + bad + '.';
+    out.textContent = text;
+  });
+})();
+</script>
+</div>
+<p>Der Rechner zählt eine Reise ohne Ausreisedatum als noch im Land, sie läuft also bis zum Prüfdatum. Reisen, die nach dem Prüfdatum beginnen, werden wie in der App ignoriert. Das Ergebnis ist eine Schätzung aus den eingegebenen Daten. Grenzbeamte entscheiden nach den Stempeln im Pass und den Ein- und Ausreisedaten. Der Rechner ersetzt weder die Werkzeuge der Kommission noch eine Auskunft zu deinem Visumstatus.</p>
+<h2>Typische Fehler</h2>
+<ol><li>Ab dem 1. Januar zählen. Das Fenster endet immer an dem Datum, das du prüfst, und ändert sich täglich.</li><li>Den Ein- oder Ausreisetag weglassen. Beide zählen.</li><li>Überlappende Reisen doppelt addieren. Ein Tag im Land ist ein Tag, auch wenn zwei Einträge ihn abdecken.</li><li>Einen kurzen Aufenthalt außerhalb als Neustart sehen. Tage verlassen die Zählung erst, wenn sie älter als 180 Tage sind.</li><li>90 Tage mit drei Monaten gleichsetzen. Das Limit gilt in Tagen, drei Kalendermonate haben mal mehr, mal weniger als 90 Tage.</li></ol>
+<h2>In der App rechnen</h2>
+<p>Schengen 90/180 Day Counter übernimmt diese Rechnung auf deinem Handy. Du trägst jede Reise mit Einreisedatum und Ausreisedatum (oder "noch im Land") ein. Die Übersicht zeigt die verbleibenden Tage in einem Ring, die genutzten Tage, einen 180-Tage-Balken und das Datum, an dem die nächsten Tage frei werden. Die Berechnung listet, welche Reisen und Tage zählen, welche sich überlappen und welche Reisen außerhalb des Fensters liegen. Erinnerungen kommen bei 30, 14, 7 und 3 verbleibenden Tagen und am Limit. Der Planer, der den längsten Aufenthalt ab einem Einreisedatum und den ersten Tag für die Wiedereinreise nennt, gehört zum Premium-Kauf. Die App läuft offline und speichert deine Reisen nur auf dem Gerät.</p></article><aside class="cta"><div class="phone"><img src="../../screen-1.png" alt="Schengen Rechner: 90/180 Tage" width="1080" height="2160" loading="lazy" decoding="async"></div><div><b>Schengen Rechner: 90/180 Tage</b><p>Schengen Rechner und 90 180 Tage Rechner für verbleibende Tage Schengen</p><a href="../">Mehr zur App</a></div></aside></div><section class="band alt"><div class="wrap"><div class="head"><h2>Weitere Ratgeber</h2></div><ul class="cards"><li><a href="../calculadora-schengen-90-180/">90 180 Tage Rechner: Schengen Tage berechnen</a><small>So berechnest du die verbleibenden Tage Schengen nach der 90/180-Regel im gleitenden 180-Tage-Fenster, mit Rechenbeispiel und typischen Fehlern.</small></li><li><a href="../calculadora-viaje-schengen-90-180/">Schengen Reiseplaner: Passt die Reise in 90/180 Tage?</a><small>Trage bisherige und geplante Reisen ein und sieh, wie viele Schengen Tage du am Ende jeder Reise nach der 90/180-Regel genutzt hast.</small></li><li><a href="../maximum-stay-schengen-calculator/">Schengen Tage berechnen: längster Aufenthalt (90/180)</a><small>Trage frühere Reisen und ein Einreisedatum ein und sieh, wie viele Tage du in Schengen bleiben darfst und wann du wieder einreisen kannst.</small></li><li><a href="../schengen-rechner-90-180-tage/">Schengen Rechner: 90/180 Tage und verbleibende Tage</a><small>So berechnest du deine verbleibenden Tage Schengen im gleitenden 180-Tage-Fenster, mit Rechenbeispiel, Quellen und typischen Fehlern.</small></li><li><a href="../wann-schengen-tage-wieder-frei/">Wann werden Schengen Tage wieder frei? Rechner</a><small>Trage deine bisherigen Reisen ein und sieh, ab welchem Datum im 180-Tage-Fenster wieder so viele Schengen Tage übrig sind, wie du brauchst.</small></li></ul></div></section><section class="band"><div class="wrap"><div class="head"><h2>Weitere Apps</h2></div><ul class="cards apps"><li style="--accent:#4355b9"><img src="../../../alarm-clock/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../../alarm-clock/">Alarm Clock for Heavy Sleepers</a><small>Alarm clock for heavy sleepers: math alarm clock and QR code missions to get up</small></span></li><li style="--accent:#3a6a2a"><img src="../../../german-allotment-club-ledger/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../../german-allotment-club-ledger/">Allotment Club Ledger</a><small>Allotment club ledger for allotment treasurers: plot rent, dues, cash audit</small></span></li><li style="--accent:#006a63"><img src="../../../anti-bucket-list/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../../anti-bucket-list/">Anti-Bucket: Decision Journal</a><small>Decision journal, not to do list, say no journal: log your nos, check in later</small></span></li></ul></div></section></main><footer class="foot"><div class="wrap"><nav aria-label="Footer"><a href="../">Schengen Rechner: 90/180 Tage</a><a href="../../privacy/">Datenschutz</a><a href="../../../">Alle Apps</a><a href="https://werkalio.com/schengen-90-180-day-counter/schengen-90-180-day-calculator/" hreflang="en">EN</a><a href="https://werkalio.com/schengen-90-180-day-counter/es/schengen-90-180-day-calculator/" hreflang="es-ES">ES</a></nav><span>© 2026 werkalio</span></div></footer></body></html>
