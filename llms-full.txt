@@ -58,6 +58,7 @@ Sitemap: https://werkalio.com/sitemap.xml
 - [String Check: PV Calculator](https://werkalio.com/solar-string-voltage-check/index.md): PV String Calculator: Voc Vmp MPPT check and NEC 690.7 string sizing
 - [Stutter Practice: DAF](https://werkalio.com/android-stutter-practice-offline/index.md): Stutter practice DAF, DAF stuttering exercises and paced speech
 - [Sundowning Log: Dementia Care](https://werkalio.com/sundowning-episode-log/index.md): Sundowning Log: agitation tracker for dementia caregivers, evening patterns
+- [Tanklog: Aquarium Water Log](https://werkalio.com/aquarium-water-log/index.md): Log water tests, follow parameters on charts and set water change reminders
 - [Tarot Journal App: Spreads](https://werkalio.com/tarot-spread-journal/index.md): Tarot journal app: save tarot spreads, with a tarot card meanings guide
 - [TDS Section Calculator](https://werkalio.com/india-offline-tds-section-calc/index.md): TDS section calculator and TDS calculator app for non salary TDS payments
 - [Tekkno Rave DAW: Beat Maker](https://werkalio.com/tekkno-rave-daw/index.md): Hard techno and hardcore groovebox with pads, a pitch grid and a song view.
@@ -293,6 +294,11 @@ Sitemap: https://werkalio.com/sitemap.xml
 - [Sundowning Peak Time Calculator for Evening Agitation](https://werkalio.com/sundowning-episode-log/evening-agitation-peak-time-calculator/index.md): Sundowning Log: Dementia Care, Enter the start times from your sundowning log and see which three-hour block has the most episodes of evening agitation in dementia.
 - [Dementia Agitation Log for the Doctor Visit](https://werkalio.com/sundowning-episode-log/sundowning-doctor-report/index.md): Sundowning Log: Dementia Care, What to bring to a doctor about sundowning and evening agitation: the table, the numbers to calculate and how to share a CSV or PDF report.
 - [Sundowning Log: What to Write Down Each Time](https://werkalio.com/sundowning-episode-log/sundowning-log-what-to-record/index.md): Sundowning Log: Dementia Care, A sundowning log template for dementia caregivers. Seven things to record per episode, with a worked example and how to read the pattern.
+- [Next water change date calculator](https://werkalio.com/aquarium-water-log/aquarium-next-water-change-date-calculator/index.md): Tanklog: Aquarium Water Log, Find the date of your next water change from the last one, for an every-N-days or fixed weekday schedule, with the following dates.
+- [Aquarium water change reminder schedule](https://werkalio.com/aquarium-water-log/aquarium-water-change-reminder/index.md): Tanklog: Aquarium Water Log, How to set a water change reminder that repeats every N days or on fixed weekdays, and how to choose between the two for your tank.
+- [Aquarium water parameter range checker](https://werkalio.com/aquarium-water-log/aquarium-water-parameter-range-checker/index.md): Tanklog: Aquarium Water Log, Check whether a water test result is inside the target range for a freshwater, planted or reef tank, in dKH or ppm and °C or °F.
+- [Aquarium water test log: what to record](https://werkalio.com/aquarium-water-log/aquarium-water-test-log/index.md): Tanklog: Aquarium Water Log, What a water test log needs, which parameters to track for freshwater, planted and reef tanks, and how to judge each value against a target range.
+- [dKH to ppm converter for aquarium water](https://werkalio.com/aquarium-water-log/dkh-to-ppm-converter/index.md): Tanklog: Aquarium Water Log, Convert alkalinity and hardness between dKH and ppm, temperature between °C and °F, and tank volume between litres and gallons.
 - [Celtic Cross Spread: 10 Positions Explained](https://werkalio.com/tarot-spread-journal/celtic-cross-spread-positions/index.md): Tarot Journal App: Spreads, The 10 positions of the Celtic Cross tarot spread, what each one asks, and a worked example reading you can copy into your tarot journal.
 - [Tarot Card Probability Calculator for Any Spread](https://werkalio.com/tarot-spread-journal/tarot-card-probability-calculator/index.md): Tarot Journal App: Spreads, Work out the chance that a card, a suit or the major arcana shows up in your tarot spread, from a 1-card draw to a Celtic Cross.
 - [What to Write in a Tarot Reading Journal](https://werkalio.com/tarot-spread-journal/tarot-reading-journal-what-to-write/index.md): Tarot Journal App: Spreads, A simple format for a tarot reading log: what to note, how to track tarot readings over time, and a filled-in example for a three-card spread.
@@ -5965,6 +5971,122 @@ Yes. Export a CSV file for any date range, or buy the PDF doctor report with the
 ### Which Android versions does it run on?
 
 Android 8.0 (API 26) and newer, on phones and tablets.
+
+---
+
+# Tanklog: Aquarium Water Log
+
+> Log water tests, follow parameters on charts and set water change reminders
+
+- Android app, Gerrit Schimpf
+- Web: https://werkalio.com/aquarium-water-log/
+- Coming soon to Google Play
+- Privacy policy: https://werkalio.com/aquarium-water-log/privacy/
+- Tools
+- Contact: apps@schimpf.es
+- DE: https://werkalio.com/aquarium-water-log/de/index.md
+- ES: https://werkalio.com/aquarium-water-log/es/index.md
+
+## About
+
+Tanklog is an aquarium log app for freshwater, planted and reef tanks. Enter the values from your test kit, see which ones are outside their target range, and follow every parameter on a chart.
+
+Water tests, dosing and reminders live in one app. Each tank type starts with the usual parameters and ranges, and you can change all of them.
+
+## Features
+
+### Water test log
+
+- Save each test with date, time, values and a note, so the log of each tank stays in one place
+- Reef tanks start with calcium, alkalinity, magnesium, nitrate, phosphate, temperature and salinity
+- Freshwater tanks start with pH, general hardness, alkalinity, ammonia, nitrite, nitrate and temperature. Planted tanks add phosphate, iron, potassium and CO2
+- Add your own parameters with a name, a unit and a target range
+
+### Target ranges and status
+
+- Every value shows next to its target as in range, high or low
+- The tank list shows how many values are out of range
+- Out-of-range values are marked inside the app only, with color, icon and text. The app sends no alerts for them
+
+### Charts for every parameter
+
+- One chart per parameter, with the target range as a band
+- See how calcium, alkalinity and magnesium move between tests in a reef tank, or follow nitrate, phosphate, iron and CO2 in a planted tank
+- Choose 7, 30 or 90 days, or read the same values as a list
+- The latest value and its status sit below the chart
+
+### Dosing log
+
+- Save the products you dose for each tank with a default amount and unit
+- Log a dose in a few taps and see doses grouped by day
+- The dosing log sits next to your tests, so you can see what you added before a value changed
+- A product with logged doses is archived instead of deleted, so the log stays complete
+
+### Reminders for water changes
+
+- Set reminders for water changes, dosing and maintenance
+- Repeat every N days or on chosen weekdays, at the time you pick
+- Reminders are local notifications on your device. Every-N-days reminders are scheduled ahead whenever the app opens, so open it now and then
+
+### Home screen widget
+
+- Shows the latest values of the tank you pick
+- A shortcut opens the test form for that tank
+
+### Your data stays on your device
+
+- No account and no analytics
+- The app has no internet permission. Your data leaves the device only when you export it yourself
+- Import a CSV or JSON backup
+- English, German and Spanish, light and dark theme, phone and tablet layouts
+
+### What needs pro
+
+- Without Pro: 2 tanks, import, all logging and reminders, charts up to 90 days with one parameter
+- With Pro: unlimited tanks, export to CSV and JSON, charts longer than 90 days, up to 4 parameters on one chart
+- Pro is an in-app purchase through your Google account
+
+## Screenshots
+
+- [Screenshot 1](https://werkalio.com/aquarium-water-log/screen-1.png)
+- [Screenshot 2](https://werkalio.com/aquarium-water-log/screen-2.png)
+
+## Calculators
+
+- [When is my next water change due?](https://werkalio.com/aquarium-water-log/aquarium-next-water-change-date-calculator/index.md): Next water change date calculator
+- [Is my water test result inside the target range?](https://werkalio.com/aquarium-water-log/aquarium-water-parameter-range-checker/index.md): Aquarium water parameter range checker
+
+## Guides
+
+- [Aquarium water change reminder schedule](https://werkalio.com/aquarium-water-log/aquarium-water-change-reminder/index.md): How to set a water change reminder that repeats every N days or on fixed weekdays, and how to choose between the two for your tank.
+- [Aquarium water test log: what to record](https://werkalio.com/aquarium-water-log/aquarium-water-test-log/index.md): What a water test log needs, which parameters to track for freshwater, planted and reef tanks, and how to judge each value against a target range.
+- [dKH to ppm converter for aquarium water](https://werkalio.com/aquarium-water-log/dkh-to-ppm-converter/index.md): Convert alkalinity and hardness between dKH and ppm, temperature between °C and °F, and tank volume between litres and gallons.
+
+## Questions and answers
+
+### Do I need an account to use the app?
+
+No. The app has no account and no backend. Your tanks, tests, doses and reminders stay in a database on your phone.
+
+### Does the app work offline?
+
+Yes. The release build has no internet permission, so everything runs on the device. Your data leaves the phone only when you export it yourself.
+
+### What can I use without Pro?
+
+You get 2 tanks, import of CSV and JSON backups, all logging and reminders, and charts up to 90 days with one parameter. Pro adds unlimited tanks, export to CSV and JSON, charts longer than 90 days and up to 4 parameters on one chart.
+
+### Which tank types and parameters does it start with?
+
+You pick freshwater, planted or reef, and the usual parameters and target ranges are filled in. You can change every range and add your own parameters with a name, a unit and a range.
+
+### Does the app alert me when a value is out of range?
+
+No. Out-of-range values are marked inside the app with color, icon and text, and the app sends no alerts for them. Notifications exist only for the reminders you set for water changes, dosing and maintenance.
+
+### Which units and languages does it support?
+
+Each tank has its own units: litres or gallons, °C or °F, and dKH or ppm. The app is available in English, German and Spanish.
 
 ---
 

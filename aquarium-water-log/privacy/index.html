@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aquarium water log: Privacy policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; color: #1d1d1f; background: #fff; }
+  h1 { font-size: 1.7rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  @media (prefers-color-scheme: dark) { body { color: #e8e8ea; background: #181a1b; } a { color: #8ab4f8; } }
+</style>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://werkalio.com/aquarium-water-log/privacy/"></head>
+<body>
+<h1>Aquarium water log: Privacy policy</h1>
+<p>Effective 2026-12-19. App: Aquarium water log (package es.schimpf.aquariumwaterlog). Developer: Gerrit Schimpf. Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a>.</p>
+
+<h2>Short version</h2>
+<p>The app does not collect, send or share your data. It has no account, no server of its own, no analytics, no ads and no tracking. Everything you enter stays on your device.</p>
+
+<h2>Data you enter</h2>
+<p>Tanks, water test values, notes, dosing products and doses, and reminders are stored in a local SQLite database on your device. The developer cannot see them. A few settings are stored in the same database: your Pro status, the state of the review prompt and of special offers, the tank shown in the widget, and the planned reminder times.</p>
+<p>The data is excluded from Android cloud backup and from device-to-device transfer. If you uninstall the app or clear its storage, the data is deleted. If you move to a new phone, use the export and import functions to carry your data over. Export needs Pro, import is free.</p>
+
+<h2>Network use</h2>
+<p>The release build of the app does not request the INTERNET permission and does not contact any server of the developer or of third parties. The one exception is the "More apps" entry in Settings. It opens https://apps.schimpf.es in your browser only when you tap it. The address ends in campaign tags (utm_source=aquarium-water-log, utm_medium=app, utm_campaign=more_apps), so the website can tell that the visit came from this app. The app adds no other data to the address. The browser handles that visit under its own rules.</p>
+
+<h2>Purchases</h2>
+<p>The optional Pro purchase is handled by the Google Play Store app on your device through Google Play Billing. Google processes your payment and purchase records under its own privacy policy. The app asks Google Play only whether Pro is owned on your Google account. It does not receive your name, email address or payment details. The app keeps a local copy of the Pro status and uses it only when the Play Store cannot be reached.</p>
+<p>A reviewer code can switch Pro on for app review. The app compares a hash of the code with a hash built into the app, on the device. The code is not sent anywhere.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li>Notifications (POST_NOTIFICATIONS): shows your water change, dosing and maintenance reminders. Reminders are scheduled on the device and nothing is sent from a server. You can deny this permission and the rest of the app still works. The lock screen shows only a generic text, "Aquarium reminder" (translated into your app language), and no tank names or values.</li>
+  <li>Run at startup (RECEIVE_BOOT_COMPLETED): lets Android restore scheduled reminders after a restart.</li>
+  <li>Keep device awake (WAKE_LOCK): lets Android run the app briefly to show a reminder at its scheduled time. It does not read or send data.</li>
+  <li>Google Play Billing (com.android.vending.BILLING): lets the app start the Pro purchase through the Play Store.</li>
+  <li>An app-internal permission named after the package (DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION): added by a library so that only this app can receive its own internal broadcasts. It gives no access to your data.</li>
+</ul>
+<p>The app does not request access to your location, contacts, camera, microphone, photos, files, biometrics or phone state. It does not use an advertising ID.</p>
+
+<h2>Export and import</h2>
+<p>With Pro you can export your data as a CSV or JSON file. The app writes the file to its private cache folder, opens the Android share sheet and deletes the cache copy afterwards. The app or location you choose receives the file and handles it under its own rules. Import reads a file you pick with the system file picker (no storage permission). The app copies it to the cache, checks it (size limit 10 MB, format and version), imports it and deletes the copy. It does not run any code from the file.</p>
+
+<h2>Review prompt</h2>
+<p>After you have saved several water tests on different days, the app may ask Google Play to show its review dialog, at most once every 60 days. Google Play shows and handles that dialog. The app does not receive your rating or text.</p>
+
+<h2>Home-screen widget</h2>
+<p>The optional widget shows the latest values of a tank you choose. It reads them from data the app places on your device and sends nothing anywhere.</p>
+
+<h2>Children</h2>
+<p>The app does not collect personal data from anyone, including children.</p>
+
+<h2>Your rights and deletion</h2>
+<p>The developer holds no data about you, so there is nothing to access, correct or delete on a server. You can delete single tanks, tests, doses and reminders inside the app. You can delete everything by clearing the app's storage in Android settings or by uninstalling the app.</p>
+
+<h2>Changes</h2>
+<p>If the app starts to handle data differently, this page will be updated before the change ships, and the effective date above will change.</p>
+
+<h2>Contact</h2>
+<p>Gerrit Schimpf, <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>
+</body>
+</html>
