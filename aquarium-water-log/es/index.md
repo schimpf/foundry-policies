@@ -4,7 +4,7 @@
 
 - app para Android, Gerrit Schimpf
 - Web: https://werkalio.com/aquarium-water-log/es/
-- Pronto en Google Play
+- Google Play: https://play.google.com/store/apps/details?id=es.schimpf.aquariumwaterlog&hl=es
 - Privacidad: https://werkalio.com/aquarium-water-log/privacy/
 - Tools
 - Contacto: apps@schimpf.es
