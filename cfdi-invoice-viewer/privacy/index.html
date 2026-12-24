@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CFDI Invoice Viewer: Privacy Policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; color: #1b1b1b; background: #fff; }
+  h1 { font-size: 1.7rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  code { background: #f0f0f0; padding: 0 4px; border-radius: 3px; }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #121212; } code { background: #2a2a2a; } a { color: #8ecfb6; } }
+</style>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://werkalio.com/cfdi-invoice-viewer/privacy/"></head>
+<body>
+<h1>CFDI Invoice Viewer: Privacy Policy</h1>
+<p>App: CFDI Invoice Viewer (<code>es.schimpf.cfdiinvoiceviewer</code>) for Android.<br>
+Developer: Gerrit Schimpf. Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a>.<br>
+Effective date: 23 December 2026.</p>
+
+<h2>The short version</h2>
+<p>Your invoices stay on your phone. The app has no account, no ads, no analytics and no backend that stores your invoices. The only time it sends anything over the internet on its own is when you write a "This was hard to use" report and tap Send.</p>
+
+<h2>What the app stores on your phone</h2>
+<ul>
+  <li>The XML files you import, and the invoice data read from them (RFC, names, items, taxes, totals, UUID). The XML files and the library database are encrypted with keys kept in the Android Keystore.</li>
+  <li>Your own RFCs, the folders you create, and your settings (language, app lock, lock timeout, widget options).</li>
+  <li>A small summary of the current month's totals for the home-screen widget. It holds no RFC and no names. With app lock on, the widget hides the amounts by default.</li>
+  <li>Counters the app uses to decide when to ask for a Play rating (finished tasks, days used, time of the last request).</li>
+  <li>PDF and CSV files you export are written to the app's cache and deleted when the app starts and when it locks. What you do with a file after sharing it is up to you and the app you share it with.</li>
+</ul>
+<p>The app does not read your contacts, location, photos, microphone or camera. It asks for no storage permission: files are opened through the Android file picker, the share sheet or "open with".</p>
+<p>Android backup is turned off for the app, so this data is not copied to Google Drive or to another phone by Android's backup.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Biometric</strong> (<code>USE_BIOMETRIC</code>): for the optional app lock with fingerprint, face or device PIN. The biometric data stays with Android. The app only learns whether the unlock worked.</li>
+  <li><strong>Internet</strong> (<code>INTERNET</code>): used only to send a "This was hard to use" report after you tap Send.</li>
+  <li><strong>Billing</strong> (<code>com.android.vending.BILLING</code>): to buy and restore Pro through Google Play.</li>
+</ul>
+
+<h2 id="hard-to-use-reports">"This was hard to use" reports</h2>
+<p>In Settings you can open "This was hard to use" and describe a problem. A report is sent only when you tap Send. Nothing is sent while you type, and nothing is sent in the background. If sending fails, your text stays on the screen and nothing is retried on its own.</p>
+<p>A report holds:</p>
+<ul>
+  <li>What you typed: the problem (up to 1,000 characters) and, if you fill it in, what you were trying to do (up to 300 characters).</li>
+  <li>Your answer to "Did you manage to do it?" (no, yes but it was hard, or yes).</li>
+  <li>The screen you opened the form from.</li>
+  <li>The app version and release number, and the app's package name.</li>
+  <li>Your app language, the Android version, the text size setting, and whether a screen reader is on.</li>
+  <li>A random report ID created for that report.</li>
+</ul>
+<p>A report holds no name, no email, no account, no device ID and no invoice data. Please do not type personal details or invoice contents into it. The report goes over HTTPS to <code>reports.werkalio.com</code>, run by the developer, and is used to find and fix usability problems. As with any internet request, the server sees your IP address as part of the connection; the app does not add it to the report. To have a report deleted, write to <a href="mailto:apps@schimpf.es">apps@schimpf.es</a> and include the text you sent.</p>
+
+<h2>Google Play</h2>
+<p>Buying or restoring Pro and the Play rating prompt are handled by the Google Play Store app on your phone. Google processes purchase data under its own privacy policy. The developer sees purchases only through Google Play Console and receives no payment details from you.</p>
+
+<h2>Links that open your browser</h2>
+<p>"Check on SAT portal" opens the SAT verification page in your browser with the invoice's UUID in the address. "More apps" opens the developer's website. After the link opens, the SAT or the website handles your visit under its own policy. The app does not check the SAT on its own, and it does not ask for your e.firma, CSD (.cer/.key) or SAT password.</p>
+
+<h2>Backups you create</h2>
+<p>The Pro backup is a ZIP file encrypted with the password you choose. The app saves it where you tell it to. The developer cannot open it and cannot recover a lost password.</p>
+
+<h2>Sharing and selling</h2>
+<p>The developer does not sell your data, does not share it with advertisers, and uses no third-party analytics or advertising libraries.</p>
+
+<h2>Children</h2>
+<p>The app is a tool for invoices and is not aimed at children. It collects no personal data from anyone, apart from what a person chooses to type into a report.</p>
+
+<h2>Deleting your data</h2>
+<p>Uninstalling the app removes the invoices, folders and settings from your phone. Backup files you saved elsewhere stay until you delete them. Reports already sent can be deleted on request at <a href="mailto:apps@schimpf.es">apps@schimpf.es</a>.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version is published at this address with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Gerrit Schimpf, <a href="mailto:apps@schimpf.es">apps@schimpf.es</a></p>
+</body>
+</html>
