@@ -13,33 +13,31 @@
 
 ## About
 
-CFDI Invoice Viewer is a Mexico invoice viewer, CFDI viewer and CFDI reader. It opens CFDI 3.3 and CFDI 4.0 XML files on your phone and shows the whole invoice: issuer, receiver, line items, taxes, totals, payment method and UUID.
+CFDI Invoice Viewer opens CFDI 3.3 and CFDI 4.0 XML files on your phone and shows the whole invoice: issuer, receiver, line items, taxes, totals, payment method and UUID.
 
-It is made for freelancers under RESICO or honorarios, small businesses and their accountants, who get Mexican invoice XML files through WhatsApp, email or Downloads. Use it as an XML invoice viewer that needs no login.
+It is a CFDI reader and XML invoice viewer for freelancers under RESICO or honorarios, small businesses and their accountants in Mexico who get each Mexican invoice as an XML file by WhatsApp, email or download. No account is needed.
 
 ## Features
 
 ### Open xml invoices from anywhere
 
-- Share an XML from WhatsApp or email, open it from Downloads, or pick files in the app
-- SAT ZIP import: add a whole ZIP at once, duplicates are detected by UUID
+- Share an XML file from WhatsApp or email, open it from Downloads, or pick files in the app
+- SAT ZIP import adds a whole ZIP of XML files at once and detects duplicates by UUID
 - Every file gets a result: imported, already in your library, or why it could not be read
 
 ### Every detail of the invoice
 
 - Issuer and receiver with RFC, name, tax regime and CFDI use
 - Line items with SAT key, quantity, unit price and amount
-- IVA, ISR and IEPS, transferred and withheld
-- Payment complement 2.0 and payroll 1.2 shown in full
-- Any other complement in an expandable tree
-- A printable PDF of the invoice with the SAT verification QR code
-- A button that opens the SAT portal to check the UUID
+- IVA, ISR and IEPS, both transferred and withheld
+- Payment complement 2.0 and payroll 1.2 in full, other complements in an expandable tree
+- A printable PDF with the SAT verification QR code, and a button to check the invoice on the SAT portal
 
 ### Monthly totals
 
-- Set your RFC once and every invoice is split into issued and received
+- Set your RFC once and your invoices are split into issued and received
 - Subtotal, IVA and total for each month
-- Credit notes on their own line, payroll on its own line
+- Credit notes and payroll on separate lines
 - Each foreign currency on its own line, never converted
 - A home-screen widget with this month's totals
 
@@ -48,23 +46,22 @@ It is made for freelancers under RESICO or honorarios, small businesses and thei
 - Search by RFC, name, amount or date
 - Filter by issued or received, year and type
 
-### Private by design
+### Privacy on your phone
 
-- Your invoices stay on your phone: no account, no analytics, nothing sent unless you tap Send on a report
+- Your invoices are stored on your phone, with no account and no analytics
 - XML files and the library are encrypted with a key kept in the phone's secure hardware
 - Optional app lock with fingerprint, face or device PIN
 - Never asks for your e.firma, CSD (.cer/.key) or SAT password
 
-### Free and pro
+### Free library and pro
 
-Available in Spanish and English.
-
-CFDI Invoice Viewer reads files on your phone and does not validate invoices with the SAT. It is not affiliated with the SAT.
+The app is available in English and Spanish. This Mexico invoice viewer reads the file itself and does not validate invoices with the SAT. It is not affiliated with the SAT.
 
 - The free library holds up to 50 invoices, and all of them stay viewable
-- Pro removes the limit of 50 invoices
+- Pro removes the 50-invoice limit
 - Pro adds folders to sort invoices by client, year or topic
-- Pro adds batch export to CSV and PDF for your accountant, and an encrypted backup to move your library to a new phone
+- Pro adds batch export to CSV and PDF for your accountant
+- Pro adds an encrypted backup to move your library to a new phone
 
 ## Screenshots
 

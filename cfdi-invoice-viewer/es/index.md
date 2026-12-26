@@ -1,6 +1,6 @@
 # CFDI Viewer: Visor CFDI
 
-> Visor CFDI y lector XML CFDI para abrir XML de facturas con totales por mes
+> Visor CFDI y lector XML CFDI: abre tu XML de factura y ve totales por mes
 
 - app para Android, Gerrit Schimpf
 - Web: https://werkalio.com/cfdi-invoice-viewer/es/
@@ -13,33 +13,31 @@
 
 ## Acerca de la app
 
-Visor CFDI y lector XML CFDI para tu teléfono. La app abre archivos CFDI 3.3 y CFDI 4.0 y muestra toda la factura: emisor, receptor, conceptos, impuestos, totales, método de pago y UUID.
+Este visor CFDI abre archivos CFDI 3.3 y CFDI 4.0 en tu móvil y muestra toda la factura: emisor, receptor, conceptos, impuestos, totales, método de pago y UUID.
 
-Está pensada para personas en RESICO o con honorarios, pequeños negocios y sus contadores, que reciben los XML por WhatsApp, correo o Descargas y quieren abrir cada XML de factura sin complicaciones. No necesitas cuenta.
+Es un lector XML CFDI para personas en RESICO o que cobran por honorarios, pequeños negocios y sus contadores en México que reciben los XML por WhatsApp, correo o descarga. No necesitas cuenta.
 
 ## Funciones
 
-### Abre xml de factura desde cualquier lugar
+### Abre un xml de factura desde cualquier lugar
 
 - Comparte un XML desde WhatsApp o el correo, ábrelo desde Descargas o elige archivos en la app
-- Importar ZIP del SAT: añade un ZIP completo de una vez; los duplicados se detectan por UUID
-- Resultado claro de cada archivo: importado, ya estaba en tu biblioteca o por qué no se pudo leer
+- Importar un ZIP del SAT añade todos sus XML de una vez y detecta los duplicados por UUID
+- Cada archivo tiene su resultado: importado, ya estaba en tu biblioteca o por qué no se pudo leer
 
 ### Cada detalle de la factura
 
 - Emisor y receptor con RFC, nombre, régimen fiscal y uso del CFDI
 - Conceptos con clave SAT, cantidad, valor unitario e importe
 - IVA, ISR e IEPS, trasladados y retenidos
-- Complemento de pagos 2.0 y nómina 1.2 completos
-- Cualquier otro complemento en un árbol desplegable
-- Un PDF imprimible de la factura con el código QR de verificación del SAT
-- Un botón abre el portal del SAT para consultar el UUID
+- Complemento de pagos 2.0 y nómina 1.2 completos, y los demás complementos en un árbol desplegable
+- PDF imprimible con el código QR de verificación y un botón para consultar la factura en el portal del SAT
 
-### Totales mensuales de iva y más
+### Totales mensuales con iva
 
-- Escribe tu RFC una vez y el visor de facturas separa cada una en facturas recibidas y emitidas
+- Escribe tu RFC una vez y la app separa tus facturas recibidas y emitidas
 - Subtotal, IVA y total de cada mes
-- Notas de crédito y nómina en su propia línea
+- Notas de crédito y nómina en líneas propias
 - Cada moneda extranjera en su propia línea, sin conversiones
 - Un widget en la pantalla de inicio con los totales del mes
 
@@ -48,23 +46,22 @@ Está pensada para personas en RESICO o con honorarios, pequeños negocios y sus
 - Busca por RFC, nombre, importe o fecha
 - Filtra por emitidas o recibidas, año y tipo
 
-### Privada en tu teléfono
+### Privacidad en tu móvil
 
-- Tus facturas se quedan en tu teléfono: sin cuenta, sin analítica, nada se envía salvo que toques Enviar en un reporte
-- Los XML y la biblioteca se cifran con una llave guardada en el hardware seguro del teléfono
+- Tus facturas se guardan en tu móvil, sin cuenta y sin analítica
+- Los XML y la biblioteca se cifran con una clave guardada en el hardware seguro del móvil
 - Bloqueo opcional con huella, rostro o PIN del dispositivo
-- Nunca pide tu e.firma, CSD (.cer/.key) ni tu contraseña del SAT
+- Nunca pide tu e.firma, tu CSD (.cer/.key) ni tu contraseña del SAT
 
-### Gratis y pro
+### Biblioteca gratuita y pro
 
-Disponible en español e inglés.
-
-El visor CFDI lee los archivos en tu teléfono y no valida facturas con el SAT. No está afiliado al SAT.
+La app está en español e inglés. Este visor de facturas lee el propio archivo y no valida facturas con el SAT. No está afiliado al SAT.
 
 - La biblioteca gratuita guarda hasta 50 facturas y todas siguen visibles
 - Pro quita el límite de 50 facturas
 - Pro añade carpetas para organizar facturas por cliente, año o tema
-- Pro añade exportación en lote a CSV y PDF para tu contador y un respaldo cifrado para pasar tu biblioteca a un teléfono nuevo
+- Pro añade exportación en lote a CSV y PDF para tu contador
+- Pro añade una copia de seguridad cifrada para pasar tu biblioteca a un móvil nuevo
 
 ## Capturas
 

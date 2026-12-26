@@ -16,7 +16,7 @@
 <h1>CFDI Invoice Viewer: Privacy Policy</h1>
 <p>App: CFDI Invoice Viewer (<code>es.schimpf.cfdiinvoiceviewer</code>) for Android.<br>
 Developer: Gerrit Schimpf. Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a>.<br>
-Effective date: 23 December 2026.</p>
+Effective date: 26 December 2026.</p>
 
 <h2>The short version</h2>
 <p>Your invoices stay on your phone. The app has no account, no ads, no analytics and no backend that stores your invoices. The only time it sends anything over the internet on its own is when you write a "This was hard to use" report and tap Send.</p>
@@ -37,6 +37,7 @@ Effective date: 23 December 2026.</p>
   <li><strong>Biometric</strong> (<code>USE_BIOMETRIC</code>): for the optional app lock with fingerprint, face or device PIN. The biometric data stays with Android. The app only learns whether the unlock worked.</li>
   <li><strong>Internet</strong> (<code>INTERNET</code>): used only to send a "This was hard to use" report after you tap Send.</li>
   <li><strong>Billing</strong> (<code>com.android.vending.BILLING</code>): to buy and restore Pro through Google Play.</li>
+  <li><strong>Added by Android libraries</strong>: <code>USE_FINGERPRINT</code> (app lock), <code>WAKE_LOCK</code> and <code>RECEIVE_BOOT_COMPLETED</code> (background scheduling used by the home-screen widget). They give no access to your files or personal data.</li>
 </ul>
 
 <h2 id="hard-to-use-reports">"This was hard to use" reports</h2>
@@ -56,7 +57,7 @@ Effective date: 23 December 2026.</p>
 <p>Buying or restoring Pro and the Play rating prompt are handled by the Google Play Store app on your phone. Google processes purchase data under its own privacy policy. The developer sees purchases only through Google Play Console and receives no payment details from you.</p>
 
 <h2>Links that open your browser</h2>
-<p>"Check on SAT portal" opens the SAT verification page in your browser with the invoice's UUID in the address. "More apps" opens the developer's website. After the link opens, the SAT or the website handles your visit under its own policy. The app does not check the SAT on its own, and it does not ask for your e.firma, CSD (.cer/.key) or SAT password.</p>
+<p>"Check on SAT" opens the SAT verification page in your browser. The address holds the invoice's UUID, the issuer's and receiver's RFC, the total and the last characters of the digital seal, so the SAT receives these when you tap it. The QR code in an exported PDF holds the same address. "More apps" opens the developer's website. After the link opens, the SAT or the website handles your visit under its own policy. The app does not check the SAT on its own, and it does not ask for your e.firma, CSD (.cer/.key) or SAT password.</p>
 
 <h2>Backups you create</h2>
 <p>The Pro backup is a ZIP file encrypted with the password you choose. The app saves it where you tell it to. The developer cannot open it and cannot recover a lost password.</p>

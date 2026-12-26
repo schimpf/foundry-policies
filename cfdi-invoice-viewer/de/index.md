@@ -1,6 +1,6 @@
 # CFDI Viewer: CFDI Betrachter
 
-> CFDI Betrachter und CFDI Viewer für CFDI XML mit allen Details und Monatssummen
+> CFDI Betrachter für CFDI XML mit allen Details und Monatssummen
 
 - Android-App, Gerrit Schimpf
 - Web: https://werkalio.com/cfdi-invoice-viewer/de/
@@ -13,13 +13,13 @@
 
 ## Über die App
 
-CFDI Viewer und CFDI Betrachter für mexikanische Rechnungen. Die App öffnet CFDI 3.3 und CFDI 4.0 als XML Rechnung auf dem Handy und zeigt die ganze Factura electrónica: Aussteller, Empfänger, Positionen, Steuern, Summen, Zahlungsart und UUID.
+Der CFDI Viewer öffnet jede XML Rechnung im Format CFDI 3.3 oder CFDI 4.0 auf dem Handy und zeigt die ganze Factura electrónica: Aussteller, Empfänger, Positionen, Steuern, Summen, Zahlungsart und UUID.
 
-Sie ist für Freiberufler unter RESICO oder honorarios, kleine Firmen und ihre Buchhalter gedacht, die mexikanische Rechnungen als CFDI XML per WhatsApp, E-Mail oder aus Downloads bekommen. Ein Konto brauchen Sie nicht.
+Der CFDI Betrachter ist für Freiberufler im RESICO-Regime oder mit Honorareinkünften (honorarios), kleine Firmen und ihre Buchhalter gedacht, die eine mexikanische Rechnung als CFDI XML per WhatsApp, E-Mail oder Download bekommen. Ein Konto brauchen Sie nicht.
 
 ## Funktionen
 
-### Cfdi xml überall öffnen
+### Cfdi xml öffnen
 
 - XML aus WhatsApp oder E-Mail teilen, aus Downloads öffnen oder Dateien in der App auswählen
 - Eine ganze ZIP-Datei vom SAT Mexiko auf einmal importieren; Duplikate erkennt die App an der UUID
@@ -30,41 +30,38 @@ Sie ist für Freiberufler unter RESICO oder honorarios, kleine Firmen und ihre B
 - Aussteller und Empfänger mit RFC, Name, Steuerregime und CFDI-Verwendung
 - Positionen mit SAT-Schlüssel, Menge, Einzelpreis und Betrag
 - IVA, ISR und IEPS, übertragen und einbehalten
-- Zahlungskomplement 2.0 und Lohnabrechnung 1.2 vollständig
-- Jedes andere Komplement als aufklappbarer Baum
-- Ein druckbares PDF der Rechnung mit dem QR-Code zur SAT-Prüfung
-- Ein Button öffnet das SAT-Portal, um die UUID zu prüfen
+- Zahlungskomplement 2.0 und Lohnabrechnung 1.2 vollständig, andere Komplemente als aufklappbarer Baum
+- Druckbares PDF mit QR-Code zur SAT-Prüfung und eine Schaltfläche, die die Rechnung im SAT-Portal aufruft
 
 ### Monatssummen
 
-- RFC einmal eintragen, dann teilt die App jede Mexiko Rechnung in ausgestellt und erhalten
+- RFC einmal eintragen, dann ordnet die App jede Mexiko Rechnung als ausgestellt oder erhalten ein
 - Zwischensumme, IVA und Gesamtbetrag für jeden Monat
-- Gutschriften und Lohnabrechnungen in eigener Zeile
+- Gutschriften und Lohnabrechnungen in eigenen Zeilen
 - Jede Fremdwährung in eigener Zeile, ohne Umrechnung
 - Ein Widget für den Startbildschirm mit den Summen des Monats
 
-### Rechnung finden
+### Rechnungen finden
 
 - Suche nach RFC, Name, Betrag oder Datum
 - Filter nach ausgestellt oder erhalten, Jahr und Typ
 
-### Privat auf dem handy
+### Datenschutz auf dem handy
 
-- Ihre Rechnungen bleiben auf dem Handy: kein Konto, keine Analyse, nichts wird gesendet, außer Sie tippen bei einem Bericht auf Senden
+- Ihre Rechnungen werden auf dem Handy gespeichert, ohne Konto und ohne Analysedienste
 - XML-Dateien und Bibliothek sind mit einem Schlüssel aus der sicheren Hardware des Handys verschlüsselt
 - Optionale App-Sperre mit Fingerabdruck, Gesicht oder Geräte-PIN
-- Fragt nie nach Ihrer e.firma, dem CSD (.cer/.key) oder dem SAT-Passwort
+- Die App fragt nie nach Ihrer e.firma, dem CSD (.cer/.key) oder dem SAT-Passwort
 
-### Kostenlos und pro
+### Kostenlose bibliothek und pro
 
-Verfügbar auf Spanisch und Englisch.
-
-Der CFDI Viewer liest Dateien auf Ihrem Handy und prüft Rechnungen nicht beim SAT. Die App steht in keiner Verbindung zum SAT.
+Die App-Oberfläche gibt es auf Spanisch und Englisch. Der CFDI Viewer liest die Datei selbst und prüft Rechnungen nicht beim SAT. Die App steht in keiner Verbindung zum SAT.
 
 - Die kostenlose Bibliothek fasst bis zu 50 Rechnungen, alle bleiben ansehbar
 - Pro hebt die Grenze von 50 Rechnungen auf
 - Pro bringt Ordner, um Rechnungen nach Kunde, Jahr oder Thema zu sortieren
-- Pro bringt den Sammelexport als CSV und PDF für die Buchhaltung und ein verschlüsseltes Backup für den Umzug auf ein neues Handy
+- Pro bringt den Sammelexport als CSV und PDF für die Buchhaltung
+- Pro bringt ein verschlüsseltes Backup für den Umzug auf ein neues Handy
 
 ## Screenshots
 
