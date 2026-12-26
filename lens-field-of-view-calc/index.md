@@ -64,6 +64,8 @@ Works on phones and tablets, in light and dark mode, and with TalkBack. Availabl
 - [Screenshot 2](https://werkalio.com/lens-field-of-view-calc/screen-2.png)
 - [Screenshot 3](https://werkalio.com/lens-field-of-view-calc/screen-3.png)
 - [Screenshot 4](https://werkalio.com/lens-field-of-view-calc/screen-4.png)
+- [Screenshot 5](https://werkalio.com/lens-field-of-view-calc/screen-5.png)
+- [Screenshot 6](https://werkalio.com/lens-field-of-view-calc/screen-6.png)
 
 ## Calculators
 
