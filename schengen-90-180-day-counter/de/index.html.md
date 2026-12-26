@@ -66,8 +66,6 @@ Als 90 180 Tage Rechner enthält die App Reisen, Übersicht, Berechnung, Erinner
 - [Screenshot 2](https://werkalio.com/schengen-90-180-day-counter/screen-2.png)
 - [Screenshot 3](https://werkalio.com/schengen-90-180-day-counter/screen-3.png)
 - [Screenshot 4](https://werkalio.com/schengen-90-180-day-counter/screen-4.png)
-- [Screenshot 5](https://werkalio.com/schengen-90-180-day-counter/screen-5.png)
-- [Screenshot 6](https://werkalio.com/schengen-90-180-day-counter/screen-6.png)
 
 ## Rechner
 
