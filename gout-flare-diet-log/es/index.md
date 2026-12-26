@@ -67,6 +67,9 @@ Esta app no da consejos médicos ni diagnostica. Un patrón en tu diario no demu
 
 - [Screenshot 1](https://werkalio.com/gout-flare-diet-log/screen-1.png)
 - [Screenshot 2](https://werkalio.com/gout-flare-diet-log/screen-2.png)
+- [Screenshot 3](https://werkalio.com/gout-flare-diet-log/screen-3.png)
+- [Screenshot 4](https://werkalio.com/gout-flare-diet-log/screen-4.png)
+- [Screenshot 5](https://werkalio.com/gout-flare-diet-log/screen-5.png)
 
 ## Calculadoras
 
