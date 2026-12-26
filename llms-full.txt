@@ -14,6 +14,7 @@ Sitemap: https://werkalio.com/sitemap.xml
 - [Brag File: Work Wins Tracker](https://werkalio.com/imposter-syndrome-brag-file/index.md): Brag file and work wins tracker: performance review prep as a PDF
 - [Cabinet Door Calculator](https://werkalio.com/cabinet-door-size-calculator/index.md): Cabinet Door Calculator: cabinet cut list and drawer front size from an opening
 - [CFDI Invoice Viewer](https://werkalio.com/cfdi-invoice-viewer/index.md): CFDI invoice viewer and CFDI reader for XML invoices, with monthly totals.
+- [Deep Dive Calc: Base Power](https://werkalio.com/deep-sea-survival-calc-subnautica/index.md): Unofficial Subnautica calculator: base power calculator and oxygen calculator
 - [DevManager: Play Console Stats](https://werkalio.com/android-developer-manager/index.md): Play console stats, app revenue tracker and crash and ANR alerts for your apps
 - [Divorce Paperwork Checklist](https://werkalio.com/divorce-paperwork-checklist/index.md): Divorce paperwork checklist, documents and questions to ask a divorce lawyer
 - [Dog Training Log & Tally](https://werkalio.com/dog-training-log/index.md): Dog training log and tracker: puppy training log with tally buttons, streaks
@@ -109,6 +110,11 @@ Sitemap: https://werkalio.com/sitemap.xml
 - [CFDI monthly totals calculator: IVA, subtotal and total](https://werkalio.com/cfdi-invoice-viewer/cfdi-monthly-totals-calculator/index.md): CFDI Invoice Viewer, Free calculator for the monthly totals of CFDI 3.3 and 4.0 invoices. Enter issued and received invoices and get subtotal, IVA and total by type and currency.
 - [CFDI XML fields, invoice types and UUID check](https://werkalio.com/cfdi-invoice-viewer/cfdi-xml-fields-and-types/index.md): CFDI Invoice Viewer, What the main fields of a CFDI 3.3 or 4.0 XML mean, what the types I, E, P, N and T are, and how to check a UUID on the SAT portal.
 - [Open a CFDI XML invoice on Android](https://werkalio.com/cfdi-invoice-viewer/open-cfdi-xml-file-on-android/index.md): CFDI Invoice Viewer, How to open a CFDI 3.3 or 4.0 XML invoice on your phone, import a SAT ZIP in bulk and fix the files that will not open.
+- [Subnautica base power calculator](https://werkalio.com/deep-sea-survival-calc-subnautica/subnautica-base-power-calculator/index.md): Deep Dive Calc: Base Power, Add up solar, thermal, bioreactor and nuclear output against your bases power draw, for Subnautica and Below Zero.
+- [Subnautica oxygen calculator and dive planner](https://werkalio.com/deep-sea-survival-calc-subnautica/subnautica-oxygen-calculator/index.md): Deep Dive Calc: Base Power, Work out how long your air lasts by tank and depth, and whether a dive gets you back. For Subnautica and Below Zero.
+- [Subnautica oxygen tank calculator](https://werkalio.com/deep-sea-survival-calc-subnautica/subnautica-oxygen-tank-calculator/index.md): Deep Dive Calc: Base Power, Find the smallest O2 tank that gets you there and back with your reserve, for Subnautica and Below Zero.
+- [Subnautica solar panel calculator](https://werkalio.com/deep-sea-survival-calc-subnautica/subnautica-solar-panel-calculator/index.md): Deep Dive Calc: Base Power, Find how many solar panels your base needs at its depth and daylight, for Subnautica and Below Zero.
+- [Subnautica thermal plant and bioreactor calculator](https://werkalio.com/deep-sea-survival-calc-subnautica/subnautica-thermal-plant-calculator/index.md): Deep Dive Calc: Base Power, Find how many thermal plants, bioreactors or nuclear reactors your base needs at its water temperature.
 - [App Revenue Tracker: Net Revenue After Play Fees](https://werkalio.com/android-developer-manager/app-revenue-tracker-net-revenue/index.md): DevManager: Play Console Stats, How to work out net revenue for a Google Play app after tax, the service fee and currency conversion, with a worked example and a calculator.
 - [Crash and ANR Alerts: Google Play Rate Limits](https://werkalio.com/android-developer-manager/crash-and-anr-rate-alerts-play-limits/index.md): DevManager: Play Console Stats, The Play bad-behavior limits for crash rate (1.09%) and ANR rate (0.47%), how to read them and how to set crash and ANR alerts for your apps.
 - [Sales Spike Alerts: Percent Above the 7-Day Average](https://werkalio.com/android-developer-manager/sales-spike-alerts-percent-formula/index.md): DevManager: Play Console Stats, How a sales spike alert for installs and revenue is calculated against the 7-day average, with a worked example, defaults and a calculator.
@@ -1169,6 +1175,110 @@ No. The app reads the file offline and marks the invoice "Not verified". The Che
 ### Does it add up my monthly IVA?
 
 Yes. Enter your RFC once and the Monthly totals screen shows subtotal, IVA and total for each month, split into issued and received. Credit notes, payroll and each foreign currency get their own lines.
+
+---
+
+# Deep Dive Calc: Base Power
+
+> Unofficial Subnautica calculator: base power calculator and oxygen calculator
+
+- Android app, Gerrit Schimpf
+- Web: https://werkalio.com/deep-sea-survival-calc-subnautica/
+- Coming soon to Google Play
+- Privacy policy: https://werkalio.com/deep-sea-survival-calc-subnautica/privacy/
+- Tools
+- Contact: apps@schimpf.es
+- DE: https://werkalio.com/deep-sea-survival-calc-subnautica/de/index.md
+- ES: https://werkalio.com/deep-sea-survival-calc-subnautica/es/index.md
+
+## About
+
+Deep Dive Calc is an unofficial Subnautica calculator and Below Zero companion with two tools: a dive planner that works as an oxygen calculator, and a base power calculator. Keep your phone or tablet next to the game and enter your numbers.
+
+The app covers both games, and the calculators work without a connection.
+
+## Features
+
+### Dive planner and oxygen calculator
+
+- Build a dive from up to 20 legs, each with a depth in metres and a time in seconds.
+- Choose no tank or one of four O2 tanks, set the reserve to keep, and switch the rebreather on or off.
+- Tick the legs you swim again on the way back.
+- See the air left after every leg, the total dive time and how long a full tank lasts at your deepest point.
+- The result says if you are safe, dip into your reserve or run out of air.
+
+### Base power calculator
+
+- Keep several named bases for each game.
+- Add solar panels (depth and daylight), thermal plants (water temperature), bioreactors, nuclear reactors or a custom source.
+- Add water filtration, scanner room, chargers, moonpool, lights or a custom device.
+- Compare the power made with the power used and read the surplus or deficit per second.
+
+### Widget and saved plans
+
+- Put one base on your home screen and see its surplus or deficit.
+- Save dives and open them again later.
+- Undo removing a leg, or opening a saved dive over an unsaved one.
+
+### Made for both games
+
+- Switch between the original game and the arctic sequel, Below Zero.
+- Use it as a Subnautica oxygen calculator before a deep dive, or check your Subnautica base power before you add another charger.
+- Values come from community testing and may change with game updates.
+- Phone and tablet layouts, with light, dark and high contrast themes.
+
+### Your data
+
+Deep Dive Calc is an unofficial fan tool. It is not affiliated with or endorsed by Unknown Worlds Entertainment or KRAFTON. Subnautica and Subnautica: Below Zero are trademarks of their respective owners.
+
+- Bases and dive plans stay on your device and in your Android backup.
+- No account is needed.
+- The app shows banner ads.
+
+## Screenshots
+
+- [Screenshot 1](https://werkalio.com/deep-sea-survival-calc-subnautica/screen-1.png)
+- [Screenshot 2](https://werkalio.com/deep-sea-survival-calc-subnautica/screen-2.png)
+- [Screenshot 3](https://werkalio.com/deep-sea-survival-calc-subnautica/screen-3.png)
+- [Screenshot 4](https://werkalio.com/deep-sea-survival-calc-subnautica/screen-4.png)
+- [Screenshot 5](https://werkalio.com/deep-sea-survival-calc-subnautica/screen-5.png)
+
+## Calculators
+
+- [Which O2 tank do I need for this dive?](https://werkalio.com/deep-sea-survival-calc-subnautica/subnautica-oxygen-tank-calculator/index.md): Subnautica oxygen tank calculator
+- [How many solar panels does my base need?](https://werkalio.com/deep-sea-survival-calc-subnautica/subnautica-solar-panel-calculator/index.md): Subnautica solar panel calculator
+- [How many thermal plants or bioreactors does my base need?](https://werkalio.com/deep-sea-survival-calc-subnautica/subnautica-thermal-plant-calculator/index.md): Subnautica thermal plant and bioreactor calculator
+
+## Guides
+
+- [Subnautica base power calculator](https://werkalio.com/deep-sea-survival-calc-subnautica/subnautica-base-power-calculator/index.md): Add up solar, thermal, bioreactor and nuclear output against your bases power draw, for Subnautica and Below Zero.
+- [Subnautica oxygen calculator and dive planner](https://werkalio.com/deep-sea-survival-calc-subnautica/subnautica-oxygen-calculator/index.md): Work out how long your air lasts by tank and depth, and whether a dive gets you back. For Subnautica and Below Zero.
+
+## Questions and answers
+
+### Which games does the app cover?
+
+It covers Subnautica and Subnautica: Below Zero, and you switch between them in the app. The values come from community testing and may change with game updates.
+
+### Does it work without an internet connection?
+
+Yes, the dive planner and the power planner work offline. When you are online, the app can download updated game tables and show ads.
+
+### Which language is the app in?
+
+The app is in English.
+
+### Which Android devices can run it?
+
+You need Android 10 or newer. The app has layouts for phones and tablets.
+
+### Do I need an account, and does the app show ads?
+
+You need no account, and your bases and dive plans stay on your device and in your Android backup. The app shows banner ads from Google AdMob, which may collect device data such as the IP address.
+
+### Is this an official Subnautica app?
+
+No, it is an unofficial fan tool. It is not affiliated with or endorsed by Unknown Worlds Entertainment or KRAFTON.
 
 ---
 
