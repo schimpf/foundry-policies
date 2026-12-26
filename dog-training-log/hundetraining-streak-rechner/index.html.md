@@ -3,7 +3,7 @@
 > Kreuze deine Trainingstage der letzten zwei Wochen an und sieh, wie lang deine aktuelle und deine längste Hundetraining-Serie ist.
 
 - Web: https://werkalio.com/dog-training-log/hundetraining-streak-rechner/
-- App: Dog Training Log & Tally, https://werkalio.com/dog-training-log/index.md
+- App: Dog Training Log & Tracker, https://werkalio.com/dog-training-log/index.md
 ## So wird gerechnet
 
 Eine Serie ist die Zahl der Kalendertage in Folge, an denen du mindestens eine Trainingseinheit gespeichert hast. Wie lang die Einheit war, spielt keine Rolle. Zwei Einheiten am selben Tag zählen als ein Tag.

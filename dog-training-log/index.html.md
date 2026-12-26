@@ -1,6 +1,6 @@
-# Dog Training Log & Tally
+# Dog Training Log & Tracker
 
-> Dog training log and tracker: puppy training log with tally buttons, streaks
+> Tap to count: a dog training log, puppy training log and dog training tracker
 
 - Android app, Gerrit Schimpf
 - Web: https://werkalio.com/dog-training-log/
@@ -13,59 +13,62 @@
 
 ## About
 
-Dog Training Log is a dog training log for owners who practise outside, at the park, in the forest or on the street, often with one hand on the leash and no signal. It works as a dog training tracker and a puppy training log: pick a cue, train, and save the session.
+Dog Training Log is for owners who practice outside, at the park, in the forest or on the street, often with one hand on the leash. Pick a cue, tap while you train and save the session. Logging needs no signal and no account.
 
-Every saved session goes into your dog training journal with notes, place and weather, so you can follow dog training progress week by week.
+Use it as a puppy training log for the first recall, or as a dog training tracker for an adult dog's scent work. Each saved session goes into your dog training journal with its time, place, weather and notes.
 
 ## Features
 
 ### One-tap training sessions
 
-- Pick a cue and start. A dog training timer runs while you train.
-- Three large buttons count treats, successes and misses, sized for one hand.
-- Every tap is saved with its time. You can undo the last tap.
-- The screen stays on during a session, and a session in progress can be resumed from Home.
+- A dog training timer runs while you train.
+- Three large buttons count successes, misses and treats.
+- Every tap is saved with its time, and you can undo it right away.
+- The screen stays on, and you can return to a running session from Home.
 
 ### Skills and cues
 
-- Templates for recall, loose-leash walking, stay and scent work, so the app also serves as a scent work training log.
-- Add your own cues.
+- Templates for recall, loose-leash walking, stay and scent work.
+- Add your own cues, such as Spin or Paw.
+- Filter your history by scent work to use it as a scent work training log.
 
 ### Notes, place and weather
 
-- Add dog training notes when you save a session.
-- Use an optional coarse place name (location is requested only when you tap the button) or type the place yourself.
-- Pick the weather from a short list: sunny, cloudy, rain, wind, snow, hot or cold.
+- Add dog training notes when you save, then search them in your dog training journal.
+- Type the place, or tap "Use my location" to fill in an approximate place name. The location permission is optional.
+- Pick the weather: sunny, cloudy, rain, wind, snow, hot or cold.
 
 ### Dog training progress
 
-- Success rate per skill over the last weeks, with a table view for screen readers.
-- Sessions per week and a streak that counts every day you saved a session.
-- A searchable training session log with filters by skill and time.
+- Success rate per skill over the last 8 weeks, also shown as a table for screen readers.
+- Sessions per week and a streak of days with a saved session.
+- A training session log you can filter by skill and time.
+- The same charts make it a puppy training tracker for a young dog.
 
-### Reminders and goals
+### Reminders, goals and widget
 
 - Reminders on the days and times you choose.
 - A weekly goal for the number of sessions.
-- A home-screen widget with your streak and your last session.
+- A home screen widget with your streak and last session.
 
-### Share milestones
+### Share cards
 
-- Create a share card for a streak, a session count or a success rate.
-- Choose which values appear on the card.
+- Share your dog training progress as a card with your streak, session count or success rate.
+- Choose which values appear, including your dog's name.
 
-### Pro, one-time purchase
+### Pro features
 
-- Several dogs, each with its own history and progress. The free version has one dog.
-- Export to CSV and PDF.
-- Password-protected backup file you can restore on a new phone.
-- Extra share card backgrounds.
+- These need the Pro purchase. Without it, the app holds one dog.
+- Add more dogs, each with its own history and progress.
+- Export your dog training log as CSV or PDF.
+- Make a password-protected backup file you can restore on a new phone.
+- Get two more share card backgrounds, Meadow and Trail.
 
-### Private and offline
+### Your data
 
-- No account, no analytics, no tracking. Your training data stays on your phone.
-- The app uses the internet only when you tap Send on a "This was hard to use" report.
-- Available in English, German and Spanish, with light and dark themes, phone and tablet layouts and screen reader support.
+- Your training data stays on your phone. No analytics and no tracking.
+- The app itself sends data only when you tap Send on a "This was hard to use" report. Google Play handles purchases.
+- The dog training tracker comes in English, German and Spanish, with light and dark themes, phone and tablet layouts and screen reader support.
 
 ## Screenshots
 

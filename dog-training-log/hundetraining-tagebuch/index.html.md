@@ -3,7 +3,7 @@
 > Was du in ein Trainingsprotokoll für deinen Hund einträgst, wie du Erfolgsquote und Serie ausrechnest, mit Beispiel zu Rückruf und Leinenführigkeit.
 
 - Web: https://werkalio.com/dog-training-log/hundetraining-tagebuch/
-- App: Dog Training Log & Tally, https://werkalio.com/dog-training-log/index.md
+- App: Dog Training Log & Tracker, https://werkalio.com/dog-training-log/index.md
 ## Warum ein Hundetraining Tagebuch sinnvoll ist
 
 Eine Trainingseinheit dauert oft nur ein paar Minuten. Eine Woche später weißt du kaum noch, wie die letzte lief. Ein Trainingsprotokoll gibt dir Zahlen zum Vergleichen. Du siehst, ob der Rückruf im Park besser klappt als auf der Straße, und ob dein Welpe nach drei Wochen weniger Leckerli braucht. Auch in der Hundeschule hilft es, wenn du zeigen kannst, was du geübt hast.

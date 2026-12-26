@@ -3,7 +3,7 @@
 > Enter the successes and misses from two periods of dog training and see both success rates and whether your dog is improving.
 
 - Web: https://werkalio.com/dog-training-log/dog-training-success-rate-calculator/
-- App: Dog Training Log & Tally, https://werkalio.com/dog-training-log/index.md
+- App: Dog Training Log & Tracker, https://werkalio.com/dog-training-log/index.md
 ## How the answer is worked out
 
 For each period, the calculator divides the successes by all counted attempts (successes plus misses) and rounds to a whole percent. A period with no counted attempts has no rate. The trend is the recent rate minus the earlier rate, shown in percentage points.

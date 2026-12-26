@@ -1,6 +1,6 @@
 # Hundetraining Tagebuch
 
-> Hundetraining Tagebuch & App: Trainingsprotokoll Hund mit Zähler und Serien
+> Hundetraining App: Hundetraining Tagebuch und Trainingsprotokoll Hund per Tipp
 
 - Android-App, Gerrit Schimpf
 - Web: https://werkalio.com/dog-training-log/de/
@@ -13,59 +13,62 @@
 
 ## Über die App
 
-Hundetraining Tagebuch ist ein Trainingsprotokoll für Hundehalter, die draußen üben: im Park, im Wald oder auf der Straße, oft mit einer Hand an der Leine und ohne Empfang. Die Hundetraining App ist Trainingstagebuch und Hundetagebuch in einem: Übung wählen, trainieren, Einheit speichern.
+Das Hundetraining Tagebuch ist für alle, die draußen mit ihrem Hund üben: im Park, im Wald oder auf der Straße, oft mit einer Hand an der Leine. Übung wählen, beim Trainieren tippen, Einheit speichern. Zum Protokollieren brauchst du weder Empfang noch Konto.
 
-Jede gespeicherte Einheit landet im Hundetraining Protokoll mit Notizen, Ort und Wetter. So siehst du den Trainingsfortschritt deines Hundes Woche für Woche.
+Trainingsprotokoll Hund: Vom ersten Rückruf bis zur Nasenarbeit hält die Hundetraining App deine Einheiten fest. Jede gespeicherte Einheit steht mit Uhrzeit, Ort, Wetter und Notizen im Verlauf.
 
 ## Funktionen
 
-### Training mit einem tipp starten
+### Zählen mit einem tipp
 
-- Übung wählen und loslegen. Ein Timer läuft, solange du trainierst.
-- Drei große Tasten zählen Leckerli, Erfolge und Fehlversuche und lassen sich mit einer Hand treffen.
-- Jeder Tipp wird mit Uhrzeit gespeichert. Den letzten Tipp kannst du rückgängig machen.
-- Der Bildschirm bleibt während der Einheit an. Eine laufende Einheit setzt du vom Startbildschirm aus fort.
+- Während du trainierst, läuft ein Timer.
+- Drei große Tasten zählen Erfolge, Fehler und Leckerlis.
+- Jeder Tipp wird mit Uhrzeit gespeichert und lässt sich direkt danach rückgängig machen.
+- Der Bildschirm bleibt an, und eine laufende Einheit öffnest du wieder über den Startbildschirm.
 
-### Übungen und signale
+### Rückruf, leinenführigkeit und mehr
 
 - Vorlagen für Rückruf, Leinenführigkeit, Bleib und Nasenarbeit.
-- Eigene Übungen und Signale legst du selbst an.
+- Eigene Signale wie Dreh oder Pfote legst du selbst an.
+- Filtere nach einer Übung, zum Beispiel Rückruf, und du siehst alle Einheiten dazu.
 
 ### Notizen, ort und wetter
 
-- Schreib beim Speichern Notizen zum Hundetraining auf.
-- Der ungefähre Ortsname ist optional (der Standort wird nur abgefragt, wenn du auf die Taste tippst). Den Ort kannst du auch selbst eintippen.
-- Das Wetter wählst du aus einer kurzen Liste: sonnig, bewölkt, Regen, Wind, Schnee, heiß oder kalt.
+- Schreib beim Speichern auf, was gut lief und was nicht.
+- Tippe den Ort ein oder lass über "Meinen Standort nutzen" einen ungefähren Ortsnamen eintragen. Die Standortfreigabe ist optional.
+- Wähle das Wetter: sonnig, bewölkt, Regen, Wind, Schnee, heiß oder kalt.
 
 ### Trainingsfortschritt hund
 
-- Erfolgsquote pro Übung über die letzten Wochen, mit Tabellenansicht für Screenreader.
-- Einheiten pro Woche und eine Serie, die jeden Tag zählt, an dem du eine Einheit gespeichert hast.
-- Durchsuchbarer Verlauf mit Filtern nach Übung und Zeitraum, als Hundetraining Statistik.
+- Hundetraining Statistik mit der Erfolgsquote pro Übung über die letzten 8 Wochen, auch als Tabelle für Screenreader.
+- Einheiten pro Woche und eine Serie der Tage mit gespeicherter Einheit.
+- Ein Verlauf mit Suche und Filtern zum Nachschlagen.
+- Ein Hundetagebuch fürs Training: Dein Trainingstagebuch Hund zeigt dir Zahlen, die du vergleichen kannst.
 
-### Erinnerungen und ziele
+### Erinnerungen, ziele und widget
 
 - Erinnerungen an den Tagen und Uhrzeiten, die du wählst.
 - Ein Wochenziel für die Zahl der Einheiten.
-- Ein Widget für den Startbildschirm mit deiner Serie und der letzten Einheit.
+- Ein Widget mit deiner Serie und der letzten Einheit.
 
 ### Erfolge teilen
 
-- Erstelle eine Karte für eine Serie, eine Zahl von Einheiten oder eine Erfolgsquote.
-- Du bestimmst, welche Werte auf der Karte stehen.
+- Erstelle eine Karte mit Serie, Zahl der Einheiten oder Erfolgsquote.
+- Du bestimmst, welche Werte darauf stehen, auch den Namen deines Hundes.
 
-### Pro, einmalkauf
+### Funktionen in pro
 
-- Mehrere Hunde, jeder mit eigenem Verlauf und Fortschritt. Die kostenlose Version hat einen Hund.
-- Export als CSV und PDF.
-- Passwortgeschützte Sicherungsdatei, die du auf einem neuen Handy wiederherstellen kannst.
-- Zusätzliche Hintergründe für die Teilen-Karte.
+- Dafür ist der Pro-Kauf nötig. Ohne Pro kannst du einen Hund anlegen.
+- Mehrere Hunde, jeder mit eigenem Verlauf und Fortschritt.
+- Export deines Hundetraining Protokolls als CSV oder PDF.
+- Eine passwortgeschützte Sicherung, die du auf einem neuen Handy wiederherstellen kannst.
+- Zwei weitere Kartenhintergründe, Wiese und Waldweg.
 
-### Privat und offline
+### Deine daten
 
-- Kein Konto, keine Analyse, kein Tracking. Deine Trainingsdaten bleiben auf deinem Handy.
-- Die App nutzt das Internet nur, wenn du bei einer Meldung "Das war schwer zu bedienen" auf Senden tippst.
-- Verfügbar auf Deutsch, Englisch und Spanisch, mit hellem und dunklem Design, Layouts für Handy und Tablet und Screenreader-Unterstützung.
+- Deine Trainingsdaten bleiben auf deinem Handy. Keine Analyse, kein Tracking.
+- Die App selbst sendet nur Daten, wenn du bei der Meldung "Das war schwer zu bedienen" auf Senden tippst. Käufe laufen über Google Play.
+- Auf Deutsch, Englisch und Spanisch, mit hellem und dunklem Design, Layouts für Handy und Tablet und Unterstützung für Screenreader.
 
 ## Screenshots
 

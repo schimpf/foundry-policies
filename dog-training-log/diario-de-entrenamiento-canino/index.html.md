@@ -3,7 +3,7 @@
 > Qué anotar en el registro de entrenamiento de tu perro, cómo calcular el porcentaje de aciertos y la racha, con un ejemplo de sesión de llamada.
 
 - Web: https://werkalio.com/dog-training-log/diario-de-entrenamiento-canino/
-- App: Dog Training Log & Tally, https://werkalio.com/dog-training-log/index.md
+- App: Dog Training Log & Tracker, https://werkalio.com/dog-training-log/index.md
 ## Para qué sirve un diario de entrenamiento canino
 
 Una sesión de adiestramiento dura pocos minutos, y una semana después cuesta recordar cómo fue la última. Un registro de entrenamiento te da números para comparar. Puedes ver si la llamada funciona mejor en el parque que en la calle, o si tu cachorro necesita menos premios que hace tres semanas. También ayuda con un adiestrador, porque le enseñas lo que has practicado en lugar de contarlo de memoria.

@@ -1,6 +1,6 @@
 # Diario de entrenamiento canino
 
-> Diario de entrenamiento canino: registro de entrenamiento perro y rachas
+> Diario de entrenamiento canino y registro de entrenamiento de perro con rachas
 
 - app para Android, Gerrit Schimpf
 - Web: https://werkalio.com/dog-training-log/es/
@@ -13,59 +13,62 @@
 
 ## Acerca de la app
 
-Diario de entrenamiento canino es un registro de entrenamiento para perros pensado para quien practica al aire libre, en el parque, en el bosque o en la calle, a menudo con una mano en la correa y sin cobertura. Sirve para el entrenamiento de perros y el adiestramiento canino, como seguimiento de entrenamiento perro y cuaderno de adiestramiento: elige una orden, entrena y guarda la sesión.
+Este diario de entrenamiento canino es para quien practica al aire libre, en el parque, en el bosque o en la calle, a menudo con una mano en la correa. Elige una orden, toca mientras entrenas y guarda la sesión. Para registrar no necesitas cobertura ni cuenta.
 
-Cada sesión guardada pasa al registro de sesiones con notas, lugar y tiempo, para que veas el progreso del entrenamiento de tu perro semana a semana.
+Úsalo para el entrenamiento de perros, desde las primeras llamadas, o para el adiestramiento canino de olfato. Cada sesión queda en tu registro de sesiones con hora, lugar, tiempo y notas.
 
 ## Funciones
 
 ### Sesiones con un toque
 
-- Elige una orden y empieza. Un cronómetro corre mientras entrenas.
-- Tres botones grandes hacen de contador de premios perro y cuentan premios, aciertos y fallos. Se alcanzan con una sola mano.
-- Cada toque se guarda con su hora. Puedes deshacer el último toque.
-- La pantalla se mantiene encendida durante la sesión, y una sesión en curso se retoma desde Inicio.
+- Un cronómetro corre mientras entrenas.
+- Tres botones grandes cuentan aciertos, fallos y premios: un contador de premios para tu perro siempre a mano.
+- Cada toque se guarda con su hora y puedes deshacerlo al momento.
+- La pantalla sigue encendida y puedes volver a una sesión en curso desde Inicio.
 
 ### Habilidades y órdenes
 
-- Plantillas para la llamada, el paseo con correa suelta, el quieto y el trabajo de olfato.
-- Puedes añadir tus propias órdenes.
+- Plantillas para la llamada, el paseo con correa, el quieto y el trabajo de olfato.
+- Añade tus propias órdenes, como Gira o Pata.
+- Filtra por ejercicio para ver cuánto has practicado cada uno al adiestrar a tu perro.
 
 ### Notas, lugar y tiempo
 
-- Añade notas de entrenamiento al guardar la sesión.
-- El nombre aproximado del lugar es opcional (la ubicación solo se pide cuando pulsas el botón). También puedes escribir el lugar tú mismo.
-- Elige el tiempo en una lista corta: soleado, nublado, lluvia, viento, nieve, calor o frío.
+- Apunta al guardar qué salió bien y qué no, como en un cuaderno de adiestramiento.
+- Escribe el lugar o pulsa "Usar mi ubicación" para rellenar un nombre de lugar aproximado. El permiso de ubicación es opcional.
+- Elige el tiempo: soleado, nublado, lluvia, viento, nieve, calor o frío.
 
-### Estadísticas de entrenamiento perro
+### Estadísticas de entrenamiento
 
-- Porcentaje de aciertos por habilidad en las últimas semanas, con vista de tabla para lectores de pantalla.
-- Sesiones por semana y una racha que cuenta cada día en que guardaste una sesión.
-- Historial con búsqueda y filtros por habilidad y fecha.
+- Tasa de aciertos por habilidad en las últimas 8 semanas, también en una tabla para lectores de pantalla.
+- Sesiones por semana y una racha de días con sesión guardada.
+- Historial con búsqueda y filtros por ejercicio y fecha.
+- Un seguimiento de entrenamiento de tu perro que puedes comparar semana a semana.
 
-### Recordatorios y objetivos
+### Recordatorios, metas y widget
 
 - Recordatorios en los días y horas que elijas.
-- Un objetivo semanal de sesiones.
-- Un widget para la pantalla de inicio con tu racha y tu última sesión.
+- Una meta semanal de sesiones.
+- Un widget con tu racha y tu última sesión.
 
 ### Comparte tus logros
 
-- Crea una tarjeta para una racha, un número de sesiones o un porcentaje de aciertos.
-- Tú decides qué valores aparecen en la tarjeta.
+- Crea una tarjeta con tu racha, tus sesiones o tu tasa de aciertos.
+- Tú decides qué datos aparecen, incluido el nombre de tu perro.
 
-### Pro, compra única
+### Funciones pro
 
-- Varios perros, cada uno con su propio historial y progreso. La versión gratuita admite un perro.
-- Exportación a CSV y PDF.
-- Copia de seguridad protegida con contraseña que puedes restaurar en un móvil nuevo.
-- Fondos adicionales para la tarjeta para compartir.
+- Requieren la compra de Pro. Sin ella, la app admite un solo perro.
+- Varios perros, cada uno con su historial y su progreso.
+- Exportación del registro de sesiones a CSV y PDF.
+- Copia de seguridad protegida con contraseña para restaurar en un móvil nuevo.
+- Dos fondos más para las tarjetas, Pradera y Sendero.
 
-### Privado y sin conexión
+### Tus datos
 
-- Sin cuenta, sin analítica, sin rastreo. Tus datos de entrenamiento se quedan en tu móvil.
-- La app usa internet solo cuando pulsas Enviar en un informe de "Esto fue difícil de usar".
-- Disponible en español, inglés y alemán, con tema claro y oscuro, diseños para móvil y tableta y compatibilidad con lectores de pantalla.
+- Tus datos de entrenamiento se quedan en tu móvil. Sin analítica y sin rastreo.
+- La propia app solo envía datos cuando pulsas Enviar en un informe "Esto fue difícil de usar". Las compras se hacen a través de Google Play.
+- En español, inglés y alemán, con tema claro y oscuro, diseño para móvil y tableta y compatibilidad con lectores de pantalla.
 
 ## Capturas
 

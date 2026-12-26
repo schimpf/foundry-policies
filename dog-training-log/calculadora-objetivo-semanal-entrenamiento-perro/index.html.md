@@ -3,7 +3,7 @@
 > Indica cuántas sesiones de entrenamiento quieres hacer por semana y cuántas llevas. Verás el progreso y cuántas te faltan por día.
 
 - Web: https://werkalio.com/dog-training-log/calculadora-objetivo-semanal-entrenamiento-perro/
-- App: Dog Training Log & Tally, https://werkalio.com/dog-training-log/index.md
+- App: Dog Training Log & Tracker, https://werkalio.com/dog-training-log/index.md
 ## Cómo se calcula
 
 El progreso es el número de sesiones guardadas dividido entre el objetivo semanal. El resultado no pasa nunca del 100 %, aunque hagas más sesiones de las previstas. Un objetivo de 0 sesiones no tiene progreso.

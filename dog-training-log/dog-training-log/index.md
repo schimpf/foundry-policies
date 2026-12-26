@@ -3,7 +3,7 @@
 > What to write in a dog training log, how to work out a success rate and a streak, and a sample entry you can copy for puppies and adult dogs.
 
 - Web: https://werkalio.com/dog-training-log/dog-training-log/
-- App: Dog Training Log & Tally, https://werkalio.com/dog-training-log/index.md
+- App: Dog Training Log & Tracker, https://werkalio.com/dog-training-log/index.md
 ## Why keep a dog training log
 
 Most training sessions last a few minutes, and a week later it is hard to say how the last one went. A written log gives you numbers to compare. You can see whether recall works better at the park than on the street, or whether your puppy needs fewer treats than three weeks ago. It also helps when you work with a trainer, because you can show what you practised instead of describing it from memory.
