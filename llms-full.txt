@@ -54,6 +54,7 @@ Sitemap: https://werkalio.com/sitemap.xml
 - [Plumber Invoice: Estimate App](https://werkalio.com/offline-plumber-invoice-app/index.md): Plumber invoice app: plumbing estimate with quote signature, one-tap invoice
 - [Pool Chem: Pool Chemistry Log](https://werkalio.com/offline-pool-chemistry-log/index.md): Pool chemistry log with FC CYA calculator and pool dose calculator for spas too
 - [Purpose Planner: Retirement](https://werkalio.com/retirement-purpose-planner/index.md): Retirement planner: plan a retirement routine, see your retirement countdown
+- [Rental Property Profit Tracker](https://werkalio.com/rental-property-profit-tracker/index.md): Rental property tracker for rental income, expenses and rental cash flow
 - [Schengen Day Counter: 90/180](https://werkalio.com/schengen-90-180-day-counter/index.md): Schengen day counter and 90/180 calculator. See your Schengen days left.
 - [Slingr: Sling Angle Calculator](https://werkalio.com/sling-angle-calc/index.md): Sling angle calculator, sling tension calculator and WLL calculator
 - [Soap Lye Calculator](https://werkalio.com/soap-lye-calculator/index.md): Soap lye calculator and soap recipe calculator with lye, water and oil amounts
@@ -282,6 +283,12 @@ Sitemap: https://werkalio.com/sitemap.xml
 - [Retirement Schedule Template: Weekly Planner for Retirees](https://werkalio.com/retirement-purpose-planner/retirement-weekly-schedule-template/index.md): Purpose Planner: Retirement, A retirement schedule and retirement routine example for the first 90 days of retirement, with hours per category and how to adapt it.
 - [Volunteer Hours Log: Yearly Total Calculator](https://werkalio.com/retirement-purpose-planner/volunteer-hours-log-calculator/index.md): Purpose Planner: Retirement, Estimate your yearly volunteer hours from hours per shift and shifts per month, split by organization, before you start a volunteer hours log.
 - [Weekly Planner for Retirees: Hours per Category](https://werkalio.com/retirement-purpose-planner/weekly-planner-hours-calculator/index.md): Purpose Planner: Retirement, Add up the hours your retirement routine fills each week across six categories and see which one takes the biggest share.
+- [Calculadora de cash flow del alquiler si sube el tipo](https://werkalio.com/rental-property-profit-tracker/calculadora-cash-flow-alquiler/index.md): Rental Property Profit Tracker, Comprueba si el alquiler cubre gastos e hipoteca cuando cambia el tipo de interés, y hasta qué tipo el flujo de caja sigue en positivo.
+- [Cash on cash return calculator for rental property](https://werkalio.com/rental-property-profit-tracker/cash-on-cash-return-calculator/index.md): Rental Property Profit Tracker, Compare two down payments on a rental by yearly cash flow, cash on cash return and what the extra money you put down earns.
+- [Mieteinnahmen und Ausgaben erfassen als Vermieter](https://werkalio.com/rental-property-profit-tracker/mieteinnahmen-und-ausgaben/index.md): Rental Property Profit Tracker, Wie private Vermieter Mieteinnahmen und Ausgaben ordnen und daraus Cashflow, Betriebsergebnis und Mietrendite berechnen. Mit Rechenbeispiel.
+- [Mietrendite-Rechner für zwei Wohnungen im Vergleich](https://werkalio.com/rental-property-profit-tracker/mietrendite-rechner/index.md): Rental Property Profit Tracker, Vergleiche zwei Wohnungen nach Bruttomietrendite, Nettorendite und Cashflow, mit Darlehen, Zinsen und Tilgung im ersten Jahr.
+- [Calculadora de rentabilidad del alquiler y cash flow](https://werkalio.com/rental-property-profit-tracker/rentabilidad-alquiler/index.md): Rental Property Profit Tracker, Calcula la rentabilidad bruta y neta del alquiler, el cash flow, el cap rate y el cash on cash de un piso, con un ejemplo paso a paso.
+- [Rental income and expense tracker with cash flow formulas](https://werkalio.com/rental-property-profit-tracker/rental-income-and-expense-tracker/index.md): Rental Property Profit Tracker, How to track rental income and expenses, then work out cash flow, operating profit, rental yield, cap rate and cash on cash return.
 - [Calculadora Schengen 90/180: días restantes](https://werkalio.com/schengen-90-180-day-counter/calculadora-schengen-90-180/index.md): Schengen Day Counter: 90/180, Cómo calcular tus días restantes Schengen con la regla 90/180 en una ventana móvil de 180 días, con un ejemplo resuelto y los errores más comunes.
 - [Calculadora de viaje Schengen: ¿cabe en los 90/180?](https://werkalio.com/schengen-90-180-day-counter/calculadora-viaje-schengen-90-180/index.md): Schengen Day Counter: 90/180, Introduce tus viajes hechos y los previstos y mira cuántos días llevarás usados al terminar cada viaje según la regla 90/180.
 - [Schengen Maximum Stay Calculator: 90 Days in 180](https://werkalio.com/schengen-90-180-day-counter/maximum-stay-schengen-calculator/index.md): Schengen Day Counter: 90/180, Enter your earlier trips and a planned entry date to see how many days you can stay in Schengen and the first day you can come back.
@@ -5586,6 +5593,127 @@ Android 8.0 and later, on phones and tablets. The app is in English for now, wit
 ### Does it send reminders, and do they show my plans?
 
 You can switch on a reminder for any time block and for the Sunday 18:00 check-in. Notifications only say "Time for your next activity", so they never show what you planned.
+
+---
+
+# Rental Property Profit Tracker
+
+> Rental property tracker for rental income, expenses and rental cash flow
+
+- Android app, Gerrit Schimpf
+- Web: https://werkalio.com/rental-property-profit-tracker/
+- Coming soon to Google Play
+- Privacy policy: https://werkalio.com/rental-property-profit-tracker/privacy/
+- Finance
+- Contact: apps@schimpf.es
+- DE: https://werkalio.com/rental-property-profit-tracker/de/index.md
+- ES: https://werkalio.com/rental-property-profit-tracker/es/index.md
+
+## About
+
+Rental Property Profit Tracker is a rental property tracker for private landlords. See what each apartment or house earns after repairs, running costs and the mortgage. Enter your rent and bills to get the cash flow and operating profit of every rental property.
+
+There is no bank login and no sign-up form. You can try it with sample data first.
+
+## Features
+
+### Cash flow and rental profit
+
+- The dashboard shows this month's cash flow and key figures for the last 12 months
+- Rental yield (gross and net), cap rate, cash on cash return and vacancy
+- Tap a figure to see its formula with your own numbers
+- Compare the cash flow of your properties side by side
+
+### Rental income and rent payments
+
+- Keep tenancies with rent, due day, deposit and lease end
+- Record full or partial payments and see what is overdue
+- Get reminders on the day rent is due, when it is late and before a lease ends
+- Send a tenant a payment reminder through the messaging app you choose
+
+### Landlord expense tracker
+
+- Sort repairs, insurance, utilities and management fees, and keep improvements apart
+- Scan a receipt to fill in the amount, date and vendor. The photo is stored encrypted
+- Import a bank statement as CSV, with a duplicate check and undo
+- Use category presets for the US, UK, Germany, Spain and Australia, or add your own
+
+### Mortgage, interest and principal
+
+- Enter the loan once and each payment is split into interest and principal
+- Add a rate change from any date and the schedule is recalculated
+
+### Tax year reports
+
+- Reports by tax year, for one rental property or all of them
+- Save a PDF for your accountant or a CSV for your spreadsheet
+- Move your data to another phone with a full export file (not encrypted)
+
+### Easy to read and use
+
+- English, German and Spanish, on phones and tablets
+- Light, dark and high-contrast themes, with layouts for large text
+- A home screen widget shows this month's cash flow and overdue rent
+- Each property can have its own currency, with totals in your base currency
+
+### Your data
+
+- Your properties, tenants and figures are stored on your phone
+- Encrypted backups (Pro) can only be opened with your recovery code or passphrase
+- Delete your account and its server data in Settings
+
+### What needs pro
+
+This app helps you keep records. It does not give tax or financial advice, so check your figures with a tax professional.
+
+- Without Pro, you get the rental income and expense tracker for one property
+- Pro is a subscription that adds more properties, recurring rent and expenses, custom report ranges, year-by-year history and encrypted backups
+
+## Screenshots
+
+- [Screenshot 1](https://werkalio.com/rental-property-profit-tracker/screen-1.png)
+- [Screenshot 2](https://werkalio.com/rental-property-profit-tracker/screen-2.png)
+- [Screenshot 3](https://werkalio.com/rental-property-profit-tracker/screen-3.png)
+- [Screenshot 4](https://werkalio.com/rental-property-profit-tracker/screen-4.png)
+- [Screenshot 5](https://werkalio.com/rental-property-profit-tracker/screen-5.png)
+
+## Calculators
+
+- [¿El alquiler cubre la hipoteca si sube el tipo de interés?](https://werkalio.com/rental-property-profit-tracker/calculadora-cash-flow-alquiler/index.md): Calculadora de cash flow del alquiler si sube el tipo
+- [Should you put more money down on a rental property?](https://werkalio.com/rental-property-profit-tracker/cash-on-cash-return-calculator/index.md): Cash on cash return calculator for rental property
+- [Welche Wohnung bringt die höhere Mietrendite?](https://werkalio.com/rental-property-profit-tracker/mietrendite-rechner/index.md): Mietrendite-Rechner für zwei Wohnungen im Vergleich
+
+## Guides
+
+- [Mieteinnahmen und Ausgaben erfassen als Vermieter](https://werkalio.com/rental-property-profit-tracker/mieteinnahmen-und-ausgaben/index.md): Wie private Vermieter Mieteinnahmen und Ausgaben ordnen und daraus Cashflow, Betriebsergebnis und Mietrendite berechnen. Mit Rechenbeispiel.
+- [Calculadora de rentabilidad del alquiler y cash flow](https://werkalio.com/rental-property-profit-tracker/rentabilidad-alquiler/index.md): Calcula la rentabilidad bruta y neta del alquiler, el cash flow, el cap rate y el cash on cash de un piso, con un ejemplo paso a paso.
+- [Rental income and expense tracker with cash flow formulas](https://werkalio.com/rental-property-profit-tracker/rental-income-and-expense-tracker/index.md): How to track rental income and expenses, then work out cash flow, operating profit, rental yield, cap rate and cash on cash return.
+
+## Questions and answers
+
+### Do I need to sign up or connect my bank?
+
+No. There is no sign-up form and no bank login, and you can try the app with sample data first. You enter rent and bills yourself or import a bank statement as CSV.
+
+### What can I do without Pro?
+
+Without Pro you can track rental income and expenses for one property. Pro is a subscription that adds more properties, recurring rent and expenses, custom report ranges, year-by-year history and encrypted backups.
+
+### Where is my data stored?
+
+Your properties, tenants and figures are stored on your phone. Encrypted backups (Pro) can only be opened with your recovery code or passphrase.
+
+### Does the app work offline?
+
+Yes, you can record rent and expenses and see your figures without a connection. Backups, daily exchange rates and the feedback form need the internet.
+
+### Can I send the figures to my accountant?
+
+Yes. You can save a tax year report for one property or all of them as a PDF or CSV.
+
+### Which languages and currencies can I use?
+
+The app is in English, German and Spanish. Each property can have its own currency, with totals in your base currency.
 
 ---
 
