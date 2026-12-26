@@ -67,6 +67,9 @@ Die App-Oberfläche gibt es auf Spanisch und Englisch. Der CFDI Viewer liest die
 
 - [Screenshot 1](https://werkalio.com/cfdi-invoice-viewer/screen-1.png)
 - [Screenshot 2](https://werkalio.com/cfdi-invoice-viewer/screen-2.png)
+- [Screenshot 3](https://werkalio.com/cfdi-invoice-viewer/screen-3.png)
+- [Screenshot 4](https://werkalio.com/cfdi-invoice-viewer/screen-4.png)
+- [Screenshot 5](https://werkalio.com/cfdi-invoice-viewer/screen-5.png)
 
 ## Ratgeber
 
