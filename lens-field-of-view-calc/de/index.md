@@ -1,6 +1,6 @@
 # Lens FoV Calc: Schärfentiefe
 
-> Schärfentiefe-Rechner, Hyperfokaldistanz und Bildwinkel für jedes Objektiv.
+> Schärfentiefe-Rechner, Bildwinkel-Rechner und Hyperfokaldistanz für Fotos
 
 - Android-App, Gerrit Schimpf
 - Web: https://werkalio.com/lens-field-of-view-calc/de/
@@ -13,37 +13,38 @@
 
 ## Über die App
 
-Lens FoV Calc ist ein Schärfentiefe-Rechner und Bildwinkel-Rechner für Fotografen, Videografen und Drohnenpiloten. Wähle Kamera und Objektiv, stelle Blende und Entfernung ein, und die Werte ändern sich live mit den Schiebereglern.
+Lens FoV Calc ist ein Schärfentiefe-Rechner für Fotografie, Video und Drohnenaufnahmen. Wähle Sensor und Objektiv und stelle Brennweite, Blende und Entfernung ein. Die Werte ändern sich direkt mit den Schiebereglern.
 
-Die App berechnet auch die Hyperfokaldistanz und den Cropfaktor. So weißt du vor dem Auslösen, was das Objektiv erfasst und worauf du fokussieren musst.
+Die App zeigt dir außerdem Bildwinkel, Hyperfokaldistanz und Cropfaktor. So weißt du vor dem Auslösen, was dein Objektiv erfasst und wohin du fokussieren musst.
 
 ## Funktionen
 
-### Rechner
+### Schärfentiefe berechnen
 
-- Bildwinkel des Objektivs: horizontal, vertikal und diagonal, mit Diagramm
-- Schärfentiefe: Nahpunkt und Fernpunkt auf einer Entfernungsskala
-- Hyperfokaldistanz für jede Brennweite und Blende
-- Cropfaktor und Zerstreuungskreis für jeden Sensor, auf Wunsch mit eigenem Wert für den Zerstreuungskreis
-- Meter oder Fuß
+- Nahpunkt, Fernpunkt und Schärfentiefe auf einer Entfernungsskala
+- Hyperfokal-Rechner: Hyperfokaldistanz (hyperfokale Distanz) für jede Brennweite und Blende
+- Zerstreuungskreis passend zum Sensor oder mit eigenem Wert
+- Meter oder Fuß, Ergebnis als Text teilen
 
-### Objektiv- und sensordatenbank
+### Bildwinkel und cropfaktor
 
-- 63 Kamerasensoren und 286 Objektive von Sony, Canon, Nikon, Fujifilm, Panasonic, OM System, Leica, Pentax, DJI und weiteren
-- Echter Brennweitenbereich und größte Blende je Objektiv, damit die Regler im Rahmen dessen bleiben, was das Objektiv kann
+- Bildwinkel horizontal, vertikal und diagonal, mit Diagramm
+- Als Bildwinkel-Rechner zeigt die App, wie viel eine Brennweite an deinem Sensor erfasst
+- Cropfaktor für alle 63 Sensoren, berechnet aus der Sensordiagonale
+
+### Objektivdatenbank und sensoren
+
+- Objektivdatenbank mit 286 Objektiven, dazu 63 Kamerasensoren
+- Sony, Canon, Nikon, Fujifilm, Sigma, Tamron, Panasonic, OM System, Leica, Pentax, DJI und weitere
+- Brennweitenbereich und größte Blende je Objektiv begrenzen die Regler
 - Suche nach Name, Filter nach Bajonett, Festbrennweite oder Zoom
-- Eigene Objektive und Sensoren hinzufügen, falls deines fehlt
+- Fehlt etwas, legst du ein eigenes Objektiv oder einen eigenen Sensor an
 
-### Funktioniert unterwegs
+### Für unterwegs
 
-- Alle Berechnungen laufen auf deinem Handy, ohne Konto und ohne Anmeldung
-- Nichts, was du eingibst, verlässt das Gerät
-- Funktioniert auf dem Berg ohne Empfang genauso
-
-### Widget für den startbildschirm
-
-- Zeigt Hyperfokaldistanz und Bildwinkel deines Favoriten-Kits
-- Zeigt sonst deine letzte Berechnung
+- Alle Berechnungen laufen auf deinem Handy, auch ohne Empfang
+- Kein Konto, keine Anmeldung; Objektive, Kits und Einstellungen bleiben auf dem Gerät
+- Das Widget für den Startbildschirm zeigt Hyperfokaldistanz, horizontalen Bildwinkel und Fernpunkt deines Favoriten-Kits oder der letzten Berechnung
 
 ### So wird gerechnet
 
@@ -53,10 +54,15 @@ Die App berechnet auch die Hyperfokaldistanz und den Cropfaktor. So weißt du vo
 
 ### Kostenlos und pro
 
-Läuft auf Handys und Tablets, im hellen und dunklen Design und mit TalkBack. Verfügbar auf Deutsch, Englisch, Spanisch, Französisch, Italienisch, Japanisch und brasilianischem Portugiesisch.
-
 - Kostenlos: der Rechner, alle 63 Sensoren, 132 Objektive, 3 eigene Einträge und Ergebnisse als Text teilen
-- Pro, einmalige Zahlung: die übrigen 154 Objektive, gespeicherte Kits mit Favorit, zwei Aufbauten nebeneinander vergleichen, Hyperfokaltabelle als CSV oder Text exportieren und unbegrenzt eigene Objektive und Sensoren
+- Pro, einmalige Zahlung: 154 weitere Objektive, gespeicherte Kits mit Favorit, Vergleich zweier Aufbauten nebeneinander, Export der Hyperfokal-Tabelle als CSV oder Text und unbegrenzt eigene Objektive und Sensoren
+
+### Darstellung und sprachen
+
+- Helles, dunkles und kontrastreiches Design oder wie im System eingestellt
+- Läuft auf Handys und Tablets und unterstützt TalkBack
+- Hilfeseite mit den wichtigsten Schritten
+- Deutsch, Englisch, Spanisch, Französisch, Italienisch, Japanisch und brasilianisches Portugiesisch
 
 ## Screenshots
 
@@ -65,7 +71,6 @@ Läuft auf Handys und Tablets, im hellen und dunklen Design und mit TalkBack. Ve
 - [Screenshot 3](https://werkalio.com/lens-field-of-view-calc/screen-3.png)
 - [Screenshot 4](https://werkalio.com/lens-field-of-view-calc/screen-4.png)
 - [Screenshot 5](https://werkalio.com/lens-field-of-view-calc/screen-5.png)
-- [Screenshot 6](https://werkalio.com/lens-field-of-view-calc/screen-6.png)
 
 ## Rechner
 
@@ -83,7 +88,7 @@ Läuft auf Handys und Tablets, im hellen und dunklen Design und mit TalkBack. Ve
 
 ### Braucht die App eine Internetverbindung?
 
-Nein. Alle Berechnungen laufen auf deinem Handy, die Objektiv- und Sensordatenbank ist eingebaut, und die Release-Version deklariert keine INTERNET-Berechtigung. Nichts, was du eingibst, verlässt das Gerät.
+Nein. Alle Berechnungen laufen auf deinem Handy, die Objektiv- und Sensordatenbank ist eingebaut, und deine Objektive, Kits und Einstellungen bleiben auf dem Gerät. Die App geht nur online, wenn du einen Bericht „Das war schwer zu bedienen“ sendest.
 
 ### Welche Objektive und Sensoren sind enthalten?
 

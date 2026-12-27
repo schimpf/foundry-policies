@@ -1,6 +1,6 @@
 # Lens FoV: Profundidad de campo
 
-> Calculadora de profundidad de campo, hiperfocal y campo de visión.
+> Calculadora de profundidad de campo e hiperfocal, campo de visión del objetivo
 
 - app para Android, Gerrit Schimpf
 - Web: https://werkalio.com/lens-field-of-view-calc/es/
@@ -13,37 +13,38 @@
 
 ## Acerca de la app
 
-Lens FoV Calc es una calculadora de profundidad de campo y de campo de visión del objetivo para fotógrafos, videógrafos y pilotos de dron. Elige tu cámara y tu objetivo, ajusta la apertura y la distancia, y los resultados cambian a medida que mueves los controles deslizantes.
+Lens FoV Calc es una calculadora de profundidad de campo para fotografía, vídeo y drones. Elige el sensor y el objetivo y ajusta la distancia focal, la apertura y la distancia al sujeto. Los resultados cambian al mover los controles deslizantes.
 
-También calcula la distancia hiperfocal y el factor de recorte, para que sepas qué ve el objetivo y dónde enfocar antes de disparar.
+También muestra el campo de visión del objetivo, la distancia hiperfocal y el factor de recorte, para que sepas qué entra en el encuadre y dónde enfocar antes de disparar.
 
 ## Funciones
 
-### Calculadora
+### Calculadora de profundidad de campo
 
-- Campo de visión del objetivo: ángulo horizontal, vertical y diagonal, con diagrama
-- Profundidad de campo: límite cercano y lejano en una escala de distancia
-- Distancia hiperfocal para cualquier distancia focal y apertura
-- Factor de recorte y círculo de confusión de cada sensor, con tu propio valor si lo prefieres
-- Metros o pies
+- Límite cercano y lejano de enfoque y profundidad de campo en una escala de distancia
+- Calculadora de hiperfocal para cualquier distancia focal y apertura
+- Círculo de confusión según el sensor o con tu propio valor
+- Metros o pies, y resultado para compartir como texto
+
+### Campo de visión y factor de recorte
+
+- Campo de visión del objetivo en horizontal, vertical y diagonal, con diagrama
+- Calculadora de campo de visión para comparar distancias focales en tu sensor
+- Factor de recorte de los 63 sensores, calculado a partir de la diagonal
 
 ### Base de datos de objetivos y sensores
 
-- 63 sensores de cámara y 286 objetivos de Sony, Canon, Nikon, Fujifilm, Panasonic, OM System, Leica, Pentax, DJI y más
-- Rango focal real y apertura máxima de cada objetivo, para que los controles se queden dentro de lo que el objetivo puede hacer
-- Búsqueda por nombre y filtros por montura, fijo o zoom
-- Añade un objetivo o sensor propio si falta el tuyo
+- Base de datos de objetivos con 286 modelos, además de 63 sensores de cámara
+- Sony, Canon, Nikon, Fujifilm, Sigma, Tamron, Panasonic, OM System, Leica, Pentax, DJI y más
+- El rango focal y la apertura máxima de cada objetivo limitan los controles
+- Búsqueda por nombre y filtros por montura, focal fija o zoom
+- Si falta el tuyo, añade un objetivo o sensor propio
 
-### Funciona en el campo
+### Para salir a hacer fotos
 
-- Todos los cálculos se hacen en tu móvil, sin cuenta ni inicio de sesión
-- Nada de lo que introduces sale del dispositivo
-- Funciona igual en una montaña sin cobertura
-
-### Widget para la pantalla de inicio
-
-- Muestra la distancia hiperfocal y el campo de visión de tu kit favorito
-- Si no hay favorito, muestra tu último cálculo
+- Todos los cálculos se hacen en tu móvil, también sin cobertura
+- Sin cuenta ni inicio de sesión; objetivos, kits y ajustes se quedan en el dispositivo
+- El widget de la pantalla de inicio muestra la distancia hiperfocal, el campo de visión horizontal y el límite lejano de tu kit favorito o del último cálculo
 
 ### Cómo calcula
 
@@ -53,10 +54,15 @@ También calcula la distancia hiperfocal y el factor de recorte, para que sepas 
 
 ### Gratis y pro
 
-Funciona en móviles y tablets, en modo claro y oscuro y con TalkBack. Disponible en español, inglés, alemán, francés, italiano, japonés y portugués de Brasil.
-
 - Gratis: la calculadora, los 63 sensores, 132 objetivos, 3 entradas propias y compartir resultados como texto
-- Pro, un solo pago: los otros 154 objetivos, kits guardados con favorito, comparar dos configuraciones lado a lado, exportar la tabla hiperfocal en CSV o texto y objetivos y sensores propios sin límite
+- Pro, un solo pago: 154 objetivos más, kits guardados con favorito, comparación de dos configuraciones lado a lado, exportación de la tabla hiperfocal en CSV o texto y objetivos y sensores propios sin límite
+
+### Aspecto e idiomas
+
+- Tema claro, oscuro o de alto contraste, o el que use el sistema
+- Funciona en móviles y tablets y es compatible con TalkBack
+- Página de ayuda con los pasos principales
+- Español, inglés, alemán, francés, italiano, japonés y portugués de Brasil
 
 ## Capturas
 
@@ -65,7 +71,6 @@ Funciona en móviles y tablets, en modo claro y oscuro y con TalkBack. Disponibl
 - [Screenshot 3](https://werkalio.com/lens-field-of-view-calc/screen-3.png)
 - [Screenshot 4](https://werkalio.com/lens-field-of-view-calc/screen-4.png)
 - [Screenshot 5](https://werkalio.com/lens-field-of-view-calc/screen-5.png)
-- [Screenshot 6](https://werkalio.com/lens-field-of-view-calc/screen-6.png)
 
 ## Calculadoras
 
@@ -83,7 +88,7 @@ Funciona en móviles y tablets, en modo claro y oscuro y con TalkBack. Disponibl
 
 ### ¿La app necesita conexión a internet?
 
-No. Todos los cálculos se hacen en tu móvil, la base de datos de objetivos y sensores va incluida y la versión de lanzamiento no declara el permiso INTERNET. Nada de lo que introduces sale del dispositivo.
+No. Todos los cálculos se hacen en tu móvil, la base de datos de objetivos y sensores va incluida y tus objetivos, kits y ajustes se quedan en el dispositivo. La app solo se conecta cuando envías un informe «Esto fue difícil de usar».
 
 ### ¿Qué objetivos y sensores incluye?
 

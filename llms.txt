@@ -34,7 +34,7 @@ Sitemap: https://werkalio.com/sitemap.xml
 - [Job Loss Plan Layoff Checklist](https://werkalio.com/job-loss-12-week-plan/index.md): Layoff checklist, runway calculator and COBRA deadline reminder for 12 weeks
 - [Kept: Home Inventory Insurance](https://werkalio.com/home-inventory-claims/index.md): Home inventory for insurance: room by room inventory, insurance claim inventory
 - [Lawn Spreader Settings](https://werkalio.com/lawn-fertilizer-spreader/index.md): Spreader settings, spreader calibration and fertilizer rate calculator for lawns
-- [Lens FoV Calc: Field of View](https://werkalio.com/lens-field-of-view-calc/index.md): Field of view, depth of field and hyperfocal distance calculator for any lens.
+- [Lens FoV Calc: Field of View](https://werkalio.com/lens-field-of-view-calc/index.md): Lens field of view calculator and depth of field calculator, plus hyperfocal.
 - [Loan Payoff Calculator](https://werkalio.com/loan-payoff-calculator/index.md): Loan payoff calculator: extra payment calculator to pay off mortgage early
 - [Memory Palace Builder: Loci](https://werkalio.com/memory-palace-builder/index.md): Memory palace builder: method of loci and FSRS spaced repetition on your photos
 - [Metronome & Practice Log](https://werkalio.com/metronome-and-practice-log/index.md): Metronome practice log, tap tempo metronome and practice tracker

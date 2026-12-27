@@ -14,34 +14,51 @@ h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:1.8rem}
 <p>App: Lens Field-of-View Calc (package es.schimpf.lensfieldofviewcalc)<br>
 Developer: Gerrit Schimpf<br>
 Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
-Effective: 2026-12-20</p>
+Effective: 2026-12-27</p>
 
 <h2>Short version</h2>
-<p>The app does not collect, send or share any personal data. It has no accounts, no ads and no analytics, and it does not declare the INTERNET permission in its release build.</p>
+<p>Your lenses, kits and settings stay on your phone. The app has no accounts, no ads and no analytics. It sends something only when you fill in the "This was hard to use" page and tap Send. <a href="#hard-to-use-reports">What a report holds</a> is listed below.</p>
 
 <h2>What stays on your device</h2>
 <p>The app stores the following only on your phone:</p>
 <ul>
-<li>Your settings (units, onboarding state) and your last calculation.</li>
+<li>Your settings (units, theme, onboarding state) and your last calculation.</li>
 <li>Custom sensors, custom lenses and saved kits you create, in a local SQLite database.</li>
 <li>Whether Pro is owned (a cache used when the phone is offline), and counters used to decide when to ask for a Play Store review.</li>
 </ul>
 <p>This data is not encrypted by the app, because it contains only lens data and settings. Android keeps it in the app's private storage. Uninstalling the app or clearing its storage in Android settings deletes all of it.</p>
 
 <h2>Sharing and exports</h2>
-<p>When you share a result or export a hyperfocal table (Pro), the app hands a text or CSV file to the Android share sheet. You choose the target app. The app itself sends nothing anywhere. Temporary export files are cleared when the app starts.</p>
+<p>When you share a result or export a hyperfocal table (Pro), the app hands a text or CSV file to the Android share sheet. You choose the target app. The app itself does not send these files anywhere. Temporary export files are cleared when the app starts.</p>
+
+<section id="hard-to-use-reports">
+<h2>"This was hard to use" reports</h2>
+<p>The menu and the Help page open a page where you can tell us that something was hard to use. A report is sent only when you tap Send, over an encrypted connection to reports.werkalio.com. Nothing is sent in the background.</p>
+<p>A report holds:</p>
+<ul>
+<li>Your three answers: what was hard, what you were trying to do (optional), and whether you managed to do it.</li>
+<li>The page of the app you were on, such as "settings".</li>
+<li>The app's package name, version and version code, the app's language and your Android version.</li>
+<li>Your text size and whether a screen reader is on.</li>
+<li>A random number made for this one report, so it is not counted twice.</li>
+</ul>
+<p>Reports are used only to make the app easier to use. They are not shared with others. A report carries no name, no account and no device ID. Like any internet connection, sending one shows your IP address to the receiving server. Please leave personal details out of your answers. If you want a report you sent to be deleted, email <a href="mailto:apps@schimpf.es">apps@schimpf.es</a> with the date and what you wrote, so it can be found.</p>
+</section>
 
 <h2>Purchases</h2>
 <p>Pro is a one-time purchase handled by Google Play. Payment details go to Google, never to the developer or the app. The app only asks Google Play which purchases you own. Google's privacy policy applies to that process.</p>
 
 <h2>Permissions</h2>
-<p>The only permission the app declares is <code>com.android.vending.BILLING</code>, used for the Pro purchase. It does not use the camera, location, contacts, microphone, storage or network permissions.</p>
+<p>The app declares two permissions: <code>com.android.vending.BILLING</code> for the Pro purchase, and <code>android.permission.INTERNET</code> to send a "This was hard to use" report when you tap Send. It does not use the camera, location, contacts, microphone or storage permissions.</p>
+
+<h2>Links that open outside the app</h2>
+<p>"More apps" in Settings opens werkalio.com in your browser. The address says that you came from this app. The website then works under its own privacy terms. If the app asks you for a Play Store review, Google Play shows that dialog and handles what you write there.</p>
 
 <h2>Home-screen widget</h2>
 <p>The widget shows your favorite kit or last calculation. The data comes from the app on the same device and is not sent anywhere.</p>
 
 <h2>Children</h2>
-<p>The app collects no data from anyone, including children.</p>
+<p>The app has no accounts and collects nothing on its own, from children or anyone else. The only thing it can send is a report that someone writes and sends themselves.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version is published at this address with a new effective date.</p>

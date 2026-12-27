@@ -1,6 +1,6 @@
 # Lens FoV Calc: Field of View
 
-> Field of view, depth of field and hyperfocal distance calculator for any lens.
+> Lens field of view calculator and depth of field calculator, plus hyperfocal.
 
 - Android app, Gerrit Schimpf
 - Web: https://werkalio.com/lens-field-of-view-calc/
@@ -13,37 +13,38 @@
 
 ## About
 
-Lens FoV Calc is a field of view calculator and depth of field calculator for photographers, videographers and drone pilots. Pick your camera and lens, set aperture and distance, and the numbers update as you move the sliders.
+Lens FoV Calc is a lens field of view calculator and depth of field calculator for photographers, videographers and drone pilots. Pick your camera sensor and lens, then set focal length, aperture and subject distance. The numbers update as you move the sliders.
 
-It also works as a hyperfocal distance calculator and crop factor calculator, so you know what a lens sees and where to focus before you press the shutter.
+It is also a hyperfocal distance calculator and crop factor calculator, so you can check what a lens sees and where to focus before you press the shutter.
 
 ## Features
 
-### Calculator
+### Field of view calculator
 
-- Lens field of view: horizontal, vertical and diagonal angle, with a diagram
-- Depth of field: near and far limits on a distance scale
-- Hyperfocal distance for any focal length and aperture
-- Crop factor and circle of confusion for every sensor, with your own circle of confusion value if you want one
+- Lens field of view as horizontal, vertical and diagonal angle, with a diagram
+- Use it as an FOV or angle of view calculator to compare focal lengths on your sensor
+- Crop factor calculator for all 63 sensors, based on the sensor diagonal
 - Meters or feet
+
+### Depth of field calculator
+
+- DOF calculator with near limit, far limit and depth of field on a distance scale
+- Hyperfocal distance calculator for any focal length and aperture
+- Circle of confusion set per sensor, or enter your own value
+- Share the result as text
 
 ### Lens and sensor database
 
-- 63 camera sensors and 286 lenses from Sony, Canon, Nikon, Fujifilm, Panasonic, OM System, Leica, Pentax, DJI and more
-- Real focal range and widest aperture for each lens, so the sliders stay within what the lens can do
-- Search by name, filter by mount, prime or zoom
+- 63 camera sensors and 286 lenses from Sony, Canon, Nikon, Fujifilm, Sigma, Tamron, Panasonic, OM System, Leica, Pentax, DJI and more
+- Each lens has its focal range and widest aperture, so the sliders stay within what the lens can do
+- Search by name and filter by mount, prime or zoom
 - Add a custom lens or sensor if yours is missing
 
-### Works in the field
+### Ready for the field
 
-- All calculations run on your phone, with no account and no sign-in
-- Nothing you enter leaves the device
-- Works the same on a mountain with no signal
-
-### Home screen widget
-
-- Shows the hyperfocal distance and field of view of your favorite kit
-- Falls back to your last calculation
+- All calculations run on your phone, even with no signal
+- No account or sign-in; your lenses, kits and settings stay on the device
+- The home screen widget shows hyperfocal distance, horizontal field of view and far limit for your favorite kit or last calculation
 
 ### How it calculates
 
@@ -53,10 +54,15 @@ It also works as a hyperfocal distance calculator and crop factor calculator, so
 
 ### Free and pro
 
-Works on phones and tablets, in light and dark mode, and with TalkBack. Available in English, German, Spanish, French, Italian, Japanese and Brazilian Portuguese.
-
 - Free: the calculator, all 63 sensors, 132 lenses, 3 custom entries and sharing results as text
-- Pro, one payment: the other 154 lenses, saved kits with a favorite, compare two setups side by side, hyperfocal table export as CSV or text, and unlimited custom lenses and sensors
+- Pro, one payment: 154 more lenses, saved kits with a favorite, side-by-side comparison of two setups, hyperfocal table export as CSV or text, and unlimited custom lenses and sensors
+
+### Comfort and languages
+
+- Light, dark and high contrast themes, or follow your system setting
+- Works on phones and tablets and supports TalkBack
+- Help page with the main steps
+- English, German, Spanish, French, Italian, Japanese and Brazilian Portuguese
 
 ## Screenshots
 
@@ -65,7 +71,6 @@ Works on phones and tablets, in light and dark mode, and with TalkBack. Availabl
 - [Screenshot 3](https://werkalio.com/lens-field-of-view-calc/screen-3.png)
 - [Screenshot 4](https://werkalio.com/lens-field-of-view-calc/screen-4.png)
 - [Screenshot 5](https://werkalio.com/lens-field-of-view-calc/screen-5.png)
-- [Screenshot 6](https://werkalio.com/lens-field-of-view-calc/screen-6.png)
 
 ## Calculators
 
@@ -83,7 +88,7 @@ Works on phones and tablets, in light and dark mode, and with TalkBack. Availabl
 
 ### Does the app need an internet connection?
 
-No. All calculations run on your phone, the lens and sensor database is bundled, and the release build does not declare the INTERNET permission. Nothing you enter leaves the device.
+No. All calculations run on your phone, the lens and sensor database is bundled, and your lenses, kits and settings stay on the device. The app goes online only when you send a "This was hard to use" report.
 
 ### Which lenses and sensors are included?
 
