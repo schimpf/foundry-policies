@@ -3,7 +3,7 @@
 > Berechne, wie viele Zinsen eine Sondertilgung spart und um wie viele Monate sie deinen Kredit verkürzt. Mit Beispiel, Rechner und Rechtsquellen.
 
 - Web: https://werkalio.com/loan-payoff-calculator/de/tilgungsrechner-sondertilgung/
-- App: Tilgungsrechner Sondertilgung, https://werkalio.com/loan-payoff-calculator/de/index.md
+- App: Tilgungsrechner: Sondertilgung, https://werkalio.com/loan-payoff-calculator/de/index.md
 ## Was ein Tilgungsrechner mit Sondertilgung zeigt
 
 Ein Tilgungsrechner nimmt Restschuld, Zinssatz und Rate, legt eine Sondertilgung obendrauf und stellt das Ergebnis neben deinen aktuellen Plan. Drei Zahlen zählen: die Zinsersparnis, die gekürzten Monate und das neue Laufzeitende. Der Rechner unten liefert alle drei für einen Immobilienkredit, einen Autokredit oder jedes Darlehen mit fester Rate.

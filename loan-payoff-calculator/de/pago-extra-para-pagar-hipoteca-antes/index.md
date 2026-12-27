@@ -3,7 +3,7 @@
 > Sage, in wie vielen Jahren dein Immobilienkredit abbezahlt sein soll, und sieh die nötige monatliche Sondertilgung samt Zinsersparnis.
 
 - Web: https://werkalio.com/loan-payoff-calculator/de/pago-extra-para-pagar-hipoteca-antes/
-- App: Tilgungsrechner Sondertilgung, https://werkalio.com/loan-payoff-calculator/de/index.md
+- App: Tilgungsrechner: Sondertilgung, https://werkalio.com/loan-payoff-calculator/de/index.md
 ## So wird gerechnet
 
 Du gibst Restschuld, Zinssatz, deine aktuelle Rate und die Zeit ein, in der du fertig sein willst. Der Rechner sucht die kleinste monatliche Sondertilgung, auf den Cent genau, bei der die Zahl der Raten bis auf dein Ziel sinkt. Er probiert Beträge aus, baut für jeden den vollständigen Tilgungsplan und grenzt den Betrag ein, bis der Kredit rechtzeitig endet.

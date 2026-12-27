@@ -1,4 +1,4 @@
-# Tilgungsrechner Sondertilgung
+# Tilgungsrechner: Sondertilgung
 
 > Tilgungsrechner & Sondertilgung Rechner: Kredit vorzeitig tilgen
 
@@ -13,58 +13,58 @@
 
 ## Über die App
 
-Der Tilgungsrechner zeigt dir, wie viel Zinsen du mit einer Sondertilgung sparst und um wie viele Monate sich dein Kredit verkürzt. Gib Restschuld, Zinssatz und Rate ein, lege eine Sondertilgung fest und vergleiche das Ergebnis mit deinem aktuellen Plan.
+Dieser Tilgungsrechner zeigt dir, wie viel Zinsen du sparst und um wie viele Monate sich dein Kredit verkürzt, wenn du zusätzlich tilgst. Gib Restschuld, Zinssatz und Rate ein, lege eine Sondertilgung fest und vergleiche das Ergebnis mit deinem aktuellen Plan.
 
-Deine Kredite bleiben auf deinem Handy. Die App braucht kein Konto und zeigt keine Werbung.
+Deine Kredite bleiben auf deinem Handy, ein Konto brauchst du nicht. Die Ergebnisse sind Schätzungen für deine Planung. Verbindlich ist die Abrechnung deines Kreditgebers.
 
 ## Funktionen
 
-### Tilgungsrechner für darlehen und kredit
+### Tilgungsrechner und darlehensrechner
 
-- Gib Restschuld, Jahreszins und entweder die Monatsrate oder die Laufzeit in Monaten ein
+- Gib die heutige Restschuld, den Jahreszins und entweder die Monatsrate oder die Restlaufzeit in Monaten ein
 - Lege das Datum der nächsten Rate fest, ab dort beginnt der Tilgungsplan
-- Nutze den Darlehensrechner als Immobilienkredit Rechner, Autokredit Rechner oder für jeden Kredit mit festen Raten
+- Nutze die App als Immobilienkredit Rechner, Autokredit Rechner oder für einen anderen Kredit mit festen Raten
 - Auch ein Zinssatz von 0 % ist möglich
 
 ### Sondertilgung rechner
 
-- Trage eine monatliche Sondertilgung ein und sieh das Ergebnis schon beim Tippen
+- Trage einen monatlichen Zusatzbetrag ein und sieh das Ergebnis schon beim Tippen
 - Plane eine einmalige Sondertilgung zu der Ratennummer, die du wählst
-- Probiere zweiwöchentliche Zahlungen: die halbe Monatsrate alle 14 Tage, 26 Zahlungen im Jahr
-- Prüfe, wie du deinen Kredit vorzeitig tilgen und dein Darlehen schneller abbezahlen kannst
+- Rechne mit Zahlungen alle 2 Wochen: die halbe Monatsrate alle 14 Tage, 26 Zahlungen im Jahr
+- Prüfe, wie du deinen Kredit abbezahlen und vorzeitig tilgen kannst
 
 ### Zinsersparnis und zeitgewinn
 
+- Zinsersparnis, gewonnene Zeit und das neue Tilgungsdatum stehen ganz oben
 - Dein aktueller Plan und dein Szenario stehen nebeneinander
-- Zinsersparnis, gekürzte Monate und das neue Laufzeitende stehen ganz oben
-- Vergleiche Anzahl der Raten, Gesamtzinsen und Gesamtkosten
+- Vergleiche Anzahl der Raten, Gesamtzinsen und Gesamtbetrag
 - Beträge erscheinen in der Währung deines Geräts
 
 ### Tilgungsplan
 
 - Jeder Monat mit Datum, Zinsen, Tilgung und Restschuld
-- Nach Jahren gruppiert, damit auch ein 30-Jahres-Kredit übersichtlich bleibt
+- Nach Jahren gruppiert, damit auch ein Darlehen über 30 Jahre übersichtlich bleibt
 - Wechsle zwischen deinem aktuellen Plan und dem Szenario
 
-### Gespeicherte kredite, widget und teilen
+### Kredite, widget und teilen
 
-- Speichere Kredite auf deinem Gerät. Die kostenlose Version enthält 2 Kredite und ein Szenario pro Kredit
-- Hefte einen Kredit an das Widget auf dem Startbildschirm und sieh sein Laufzeitende. Das Widget zeigt nie Restschuld oder Zinsen
-- Teile eine Karte mit der gesparten Zeit (Story oder Quadrat, 3 Stile). Geldbeträge sind aus, bis du sie einschaltest
-- Sperre die App auf Wunsch mit Fingerabdruck, Gesicht oder Bildschirmsperre
+- Ohne Pro speicherst du 2 Kredite mit je einem Szenario
+- Wähle, welchen Kredit das Widget auf dem Startbildschirm zeigt. Es nennt Name und Tilgungsdatum, nie Restschuld oder Zinsen
+- Teile eine Karte mit der gesparten Zeit (Story oder Quadrat, 3 Stile). Die gesparten Zinsen erscheinen erst, wenn du sie einschaltest
 
-### Pro als einmalkauf
+### Pro (IN-APP-KAUF)
 
 - Speichere beliebig viele Kredite
 - Vergleiche pro Kredit bis zu 3 Szenarien nebeneinander
 - Exportiere den Tilgungsplan als PDF oder CSV
 - Stelle den Kauf auf einem neuen Handy mit deinem Google-Konto wieder her
 
-### Privat und gut lesbar
+### Privatsphäre und darstellung
 
-- Kein Konto, keine Werbung, keine Analyse
-- Das Internet wird nur genutzt, wenn du in „Das war schwer zu bedienen“ auf Senden tippst
-- Helles und dunkles Design, Layouts für Handy und Tablet, Beschriftungen für Screenreader
+- Sperre die App auf Wunsch mit Fingerabdruck, Gesicht oder Bildschirmsperre
+- Die App sendet nur dann einen Bericht über das Internet, wenn du in „Das war schwer zu bedienen“ auf Senden tippst
+- Helles, dunkles und kontrastreiches Design, Layouts für Handy und Tablet, Beschriftungen für Screenreader
+- Auf Deutsch, Englisch und Spanisch
 
 ## Screenshots
 
@@ -95,7 +95,7 @@ Nein. Die App hat kein Konto, keine Werbung und keine Analyse. Deine Kredite ble
 
 ### Braucht die App eine Internetverbindung?
 
-Nein. Kredite und Berechnungen funktionieren offline. Das Internet wird nur genutzt, wenn du in den Einstellungen bei „Das war schwer zu bedienen“ auf Senden tippst.
+Nein. Kredite und Berechnungen funktionieren offline. Das Internet wird nur genutzt, wenn du im Menü bei „Das war schwer zu bedienen“ auf Senden tippst.
 
 ### Welche Sondertilgungen kann ich ausprobieren?
 

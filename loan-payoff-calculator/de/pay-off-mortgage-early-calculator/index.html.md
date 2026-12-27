@@ -3,7 +3,7 @@
 > Gib an, in wie vielen Jahren dein Kredit abbezahlt sein soll, und sieh die monatliche Sondertilgung dafür samt Zinsersparnis.
 
 - Web: https://werkalio.com/loan-payoff-calculator/de/pay-off-mortgage-early-calculator/
-- App: Tilgungsrechner Sondertilgung, https://werkalio.com/loan-payoff-calculator/de/index.md
+- App: Tilgungsrechner: Sondertilgung, https://werkalio.com/loan-payoff-calculator/de/index.md
 ## So wird gerechnet
 
 Du gibst Restschuld, Zinssatz, deine aktuelle Monatsrate und die Zeit ein, in der du fertig sein willst. Der Rechner sucht den kleinsten monatlichen Zusatzbetrag, auf den Cent genau, bei dem die Zahl der Raten bis auf dein Ziel sinkt. Er probiert Beträge aus, baut für jeden den vollständigen Tilgungsplan und grenzt den Betrag ein, bis der Plan rechtzeitig endet.

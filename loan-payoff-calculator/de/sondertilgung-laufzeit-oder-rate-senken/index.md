@@ -3,7 +3,7 @@
 > Vergleiche nach einer Sondertilgung kürzere Laufzeit und niedrigere Rate. Du siehst Zinsersparnis, neue Rate und Laufzeitende deines Kredits.
 
 - Web: https://werkalio.com/loan-payoff-calculator/de/sondertilgung-laufzeit-oder-rate-senken/
-- App: Tilgungsrechner Sondertilgung, https://werkalio.com/loan-payoff-calculator/de/index.md
+- App: Tilgungsrechner: Sondertilgung, https://werkalio.com/loan-payoff-calculator/de/index.md
 ## So wird gerechnet
 
 Der Rechner legt deine Sondertilgung bei der gewählten Ratennummer in den Plan und stellt drei Varianten nebeneinander:

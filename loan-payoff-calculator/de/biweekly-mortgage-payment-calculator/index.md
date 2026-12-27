@@ -3,7 +3,7 @@
 > Vergleiche zweiwöchentliche Zahlungen mit einer monatlichen Sondertilgung von einem Zwölftel der Rate. Mit Zinsersparnis und gekürzten Monaten.
 
 - Web: https://werkalio.com/loan-payoff-calculator/de/biweekly-mortgage-payment-calculator/
-- App: Tilgungsrechner Sondertilgung, https://werkalio.com/loan-payoff-calculator/de/index.md
+- App: Tilgungsrechner: Sondertilgung, https://werkalio.com/loan-payoff-calculator/de/index.md
 ## So wird gerechnet
 
 Der Rechner legt drei Pläne für denselben Kredit nebeneinander:

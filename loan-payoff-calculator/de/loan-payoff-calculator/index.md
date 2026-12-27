@@ -3,7 +3,7 @@
 > Sieh, wie viele Zinsen eine Sondertilgung spart und wie viele Monate sie kürzt, bei Immobilienkredit oder Autokredit. Mit Beispiel.
 
 - Web: https://werkalio.com/loan-payoff-calculator/de/loan-payoff-calculator/
-- App: Tilgungsrechner Sondertilgung, https://werkalio.com/loan-payoff-calculator/de/index.md
+- App: Tilgungsrechner: Sondertilgung, https://werkalio.com/loan-payoff-calculator/de/index.md
 ## Was ein Darlehensrechner zeigt
 
 Ein Darlehensrechner nimmt deine Restschuld, deinen Zinssatz und deine Rate, legt Geld obendrauf und stellt das Ergebnis neben deinen aktuellen Plan. Drei Zahlen zählen: die Zinsersparnis, die gekürzten Monate und das neue Laufzeitende. Der Rechner unten liefert alle drei für einen Immobilienkredit, einen Autokredit oder jedes Darlehen mit fester Rate.

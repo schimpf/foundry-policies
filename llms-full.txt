@@ -3561,56 +3561,57 @@ Yes. It shows the hyperfocal distance and field of view of your favorite kit, or
 
 Loan Payoff Calculator shows how much interest you save and how many months you cut when you pay extra on a mortgage or car loan. Enter your balance, rate and payment, add an extra payment, and compare the result with your current plan.
 
-Your loans stay on your phone. The app has no account and no ads.
+Your loans stay on your phone, and there is no account to create. The results are estimates for planning, and your lender's statement is what counts.
 
 ## Features
 
 ### Loan payoff calculator
 
-- Enter the balance, the annual rate, and either the monthly payment or the term in months
+- Enter the balance today, the annual rate, and either the monthly payment or the months left
 - Set the date of your next payment, and the schedule starts there
-- Use it as a mortgage payoff calculator, a car loan payoff calculator, or for any loan with fixed payments
+- Use it as a mortgage payoff calculator, a car loan payoff calculator, or for another loan with fixed payments
 - A rate of 0% works too
 
 ### Extra payment calculator
 
-- Add an extra monthly payment and see the result while you type
+- Add an extra monthly amount and see the result while you type
 - Add a one-time lump sum at the payment number you choose
-- Try a biweekly mortgage payment: half the monthly payment every 14 days, 26 payments a year
-- Test how an extra mortgage payment helps you pay off a mortgage early or pay off a loan early
+- Use it as a biweekly payment calculator: half the monthly payment every 14 days, 26 payments a year
+- Test how a biweekly mortgage payment or an extra mortgage payment helps you pay off a mortgage early
+- See how much time you save when you pay off a loan early
 
-### Interest saved and time cut
+### Interest saved calculator
 
+- Read the interest saved, the time cut and the new payoff date at the top
 - See your current plan and your extra payment scenario side by side
-- Read interest saved, months cut and the new payoff date at the top
 - Compare the number of payments, total interest and total paid
 - Money uses your device currency
 
 ### Amortization schedule
 
 - Every month with its date, interest, principal and remaining balance
-- Grouped by year so a 30-year mortgage stays easy to scroll
+- Grouped by year, so a 30-year loan stays easy to scroll
 - Switch between your current plan and the scenario
 
 ### Saved loans, widget and sharing
 
-- Save loans on your device. The free version holds 2 loans and one scenario per loan
-- Pin a loan to the home-screen widget to see its payoff date. The widget never shows balances or interest
-- Share a card with the time you cut (Story or Square, 3 styles). Money values are off until you switch them on
-- Lock the app with your fingerprint, face or screen lock if you want
+- Without Pro you can save 2 loans with one scenario each
+- Choose which loan the home-screen widget shows. It displays the name and payoff date, never balances or interest
+- Share a card with the time you cut (Story or Square, 3 styles). The interest saved stays off until you switch it on
 
-### Pro as a one-time purchase
+### Pro (IN-APP PURCHASE)
 
 - Save as many loans as you like
 - Compare up to 3 scenarios per loan side by side
 - Export the schedule as PDF or CSV
 - Restore the purchase on a new phone with your Google account
 
-### Private and easy to read
+### Privacy and display
 
-- No account, no ads, no analytics
-- The internet is used only when you tap Send in "This was hard to use"
-- Light and dark theme, phone and tablet layouts, labels for screen readers
+- Lock the app with your fingerprint, face or screen lock if you want
+- The app sends a report over the internet only when you tap Send in "This was hard to use"
+- Light, dark and high contrast themes, phone and tablet layouts, labels for screen readers
+- Available in English, German and Spanish
 
 ## Screenshots
 
@@ -3641,7 +3642,7 @@ No. The app has no account, no ads and no analytics. Your loans stay on your pho
 
 ### Does the app need an internet connection?
 
-No. Loans and calculations work offline. The internet is used only when you tap Send in "This was hard to use" in Settings.
+No. Loans and calculations work offline. The internet is used only when you tap Send in "This was hard to use" in the menu.
 
 ### Which extra payments can I test?
 

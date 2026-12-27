@@ -13,58 +13,58 @@
 
 ## Acerca de la app
 
-Esta calculadora de amortización te muestra cuántos intereses ahorras y cuántos meses recortas cuando haces pagos extra en una hipoteca o en un préstamo de coche. Introduce el capital pendiente, el tipo de interés y la cuota, añade un pago extra y compara el resultado con tu plan actual.
+Esta calculadora de amortización te muestra cuántos intereses ahorras y cuánto tiempo recortas cuando haces pagos extra en una hipoteca o en un préstamo de coche. Introduce el capital pendiente, el tipo de interés y la cuota, añade un pago extra y compara el resultado con tu plan actual.
 
-Tus préstamos se quedan en tu móvil. La app no pide cuenta y no tiene anuncios.
+Tus préstamos se quedan en tu móvil y no hace falta crear una cuenta. Los resultados son estimaciones para planificar. Lo que vale es el extracto de tu entidad.
 
 ## Funciones
 
 ### Calculadora de amortización de préstamos
 
-- Introduce el capital pendiente, el tipo de interés anual y la cuota mensual o el plazo en meses
+- Introduce el capital pendiente hoy, el tipo de interés anual y la cuota mensual o los meses que quedan
 - Indica la fecha de tu próxima cuota y el cuadro de amortización empieza ahí
-- Úsala como simulador de amortización para tu hipoteca, para el préstamo del coche o para cualquier préstamo con cuotas fijas
-- También admite un tipo del 0 %
+- Úsala como simulador de amortización para tu hipoteca, el préstamo del coche u otro préstamo con cuotas fijas
+- También admite un tipo de interés del 0 %
 
-### Amortización anticipada y pago extra
+### Calculadora de amortización anticipada
 
-- Añade un pago extra mensual en tu préstamo y mira el resultado mientras escribes
+- Añade un pago extra al préstamo cada mes y mira el resultado mientras escribes
 - Añade una amortización parcial de la hipoteca en la cuota que elijas
-- Prueba los pagos cada 14 días: la mitad de la cuota mensual, 26 pagos al año
-- Simula cómo pagar tu hipoteca antes y cómo reducir el plazo de la hipoteca
+- Prueba los pagos cada 2 semanas: la mitad de la cuota mensual cada 14 días, 26 pagos al año
+- Comprueba cómo pagar tu hipoteca antes y reducir el plazo de la hipoteca
 
-### Ahorro de intereses y tiempo recortado
+### Ahorro de intereses y tiempo
 
+- Arriba ves el ahorro de intereses, el tiempo recortado y la nueva fecha de fin
 - Tu plan actual y tu escenario aparecen lado a lado
-- Arriba ves el ahorro de intereses, los meses recortados y la nueva fecha final
 - Compara el número de cuotas, el total de intereses y el total pagado
 - Los importes usan la moneda de tu dispositivo
 
 ### Cuadro de amortización
 
 - Cada mes con su fecha, intereses, capital amortizado y capital pendiente
-- Agrupado por años, para que una hipoteca a 30 años sea fácil de recorrer
+- Agrupado por años, para que un préstamo a 30 años sea fácil de recorrer
 - Cambia entre tu plan actual y el escenario
 
-### Préstamos guardados, widget y compartir
+### Préstamos, widget y compartir
 
-- Guarda préstamos en tu dispositivo. La versión gratuita incluye 2 préstamos y un escenario por préstamo
-- Fija un préstamo en el widget de la pantalla de inicio para ver su fecha final. El widget nunca muestra saldos ni intereses
-- Comparte una tarjeta con el tiempo recortado (Story o cuadrada, 3 estilos). Los importes en dinero están desactivados hasta que los actives
-- Bloquea la app con huella, cara o bloqueo de pantalla si quieres
+- Sin Pro puedes guardar 2 préstamos con un escenario cada uno
+- Elige qué préstamo muestra el widget de la pantalla de inicio. Enseña el nombre y la fecha de fin, nunca saldos ni intereses
+- Comparte una tarjeta con el tiempo recortado (Story o cuadrada, 3 estilos). El ahorro de intereses no aparece hasta que lo actives
 
-### Pro con pago único
+### Pro (COMPRA EN LA APP)
 
 - Guarda todos los préstamos que quieras
 - Compara hasta 3 escenarios por préstamo lado a lado
 - Exporta el cuadro de amortización en PDF o CSV
 - Recupera la compra en un móvil nuevo con tu cuenta de Google
 
-### Privada y fácil de leer
+### Privacidad y pantalla
 
-- Sin cuenta, sin anuncios, sin analítica
-- Internet solo se usa cuando pulsas Enviar en «Esto fue difícil de usar»
-- Tema claro y oscuro, diseños para móvil y tableta, etiquetas para lectores de pantalla
+- Bloquea la app con huella, cara o bloqueo de pantalla si quieres
+- La app envía un informe por internet solo cuando pulsas Enviar en «Esto fue difícil de usar»
+- Temas claro, oscuro y de alto contraste, diseños para móvil y tableta, etiquetas para lectores de pantalla
+- Disponible en español, inglés y alemán
 
 ## Capturas
 
@@ -95,7 +95,7 @@ No. La app no pide cuenta, no tiene anuncios ni analítica. Tus préstamos se qu
 
 ### ¿La app necesita conexión a internet?
 
-No. Los préstamos y los cálculos funcionan sin conexión. Internet solo se usa cuando pulsas Enviar en «Esto fue difícil de usar», en Ajustes.
+No. Los préstamos y los cálculos funcionan sin conexión. Internet solo se usa cuando pulsas Enviar en «Esto fue difícil de usar», en el menú.
 
 ### ¿Qué pagos extra puedo probar?
 
