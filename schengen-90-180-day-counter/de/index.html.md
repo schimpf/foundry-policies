@@ -1,6 +1,6 @@
 # Schengen Rechner: 90/180 Tage
 
-> Schengen Rechner und 90 180 Tage Rechner für verbleibende Tage Schengen
+> Schengen Rechner & 90 180 Tage Rechner: verbleibende Tage Schengen im Blick
 
 - Android-App, Gerrit Schimpf
 - Web: https://werkalio.com/schengen-90-180-day-counter/de/
@@ -13,52 +13,53 @@
 
 ## Über die App
 
-Schengen 90/180 Day Counter ist ein Schengen Rechner für digitale Nomaden, Langzeitreisende und Expats. Du trägst Einreise- und Ausreisedatum ein, und die App zeigt dir die verbleibenden Tage Schengen im gleitenden 180-Tage-Fenster, nach der 90/180-Regel.
+Schengen 90/180 Day Counter ist ein Schengen Rechner für digitale Nomaden, Langzeitreisende und Expats. Du trägst Einreise und Ausreise ein und siehst deine verbleibenden Tage Schengen im 180-Tage-Fenster nach der 90/180-Regel.
 
-Als 90 180 Tage Rechner enthält die App Reisen, Übersicht, Berechnung, Erinnerungen und Widget. Planer, Teilen-Karte, Export und Import schaltest du mit einem einmaligen Premium-Kauf frei.
+Der 90 180 Tage Rechner braucht kein Konto und zählt auch ohne Internet. Reisen, Übersicht, Berechnung, Erinnerungen und Widget sind enthalten. Für Planer, Teilen-Karte, Export und Import brauchst du den Premium-Kauf.
 
 ## Funktionen
 
-### Verbleibende tage schengen auf einen blick
+### Schengen tage übrig auf einen blick
 
-- Ein Ring zeigt, wie viele von 90 Tagen noch übrig sind.
-- Du siehst die genutzten Tage, das Datum, an dem die nächsten Tage frei werden, und einen 180-Tage-Balken.
+- Ein Ring zeigt, wie viele deiner 90 Tage übrig sind.
+- Du siehst die genutzten Tage, ab wann die nächsten Tage frei werden, und einen Balken über die letzten 180 Tage.
 - Geplante Reisen zeigen eine Prognose und zählen nicht zu den heute genutzten Tagen.
 
 ### Reisen erfassen
 
-- Trage Einreisedatum, Ausreisedatum oder "noch im Land" ein, dazu optional ein Land und eine Notiz bis 200 Zeichen.
+- Trage die Einreise und die Ausreise oder "Noch im Land" ein, dazu auf Wunsch ein Land und eine Notiz mit bis zu 200 Zeichen.
 - Ein- und Ausreisetag zählen mit. Überlappende und direkt anschließende Reisen werden zusammengefasst.
-- Du kannst Reisen bearbeiten oder löschen, nach dem Löschen mit Rückgängig.
+- Du kannst Reisen bearbeiten oder löschen und das Löschen rückgängig machen.
 
-### Schengen tage berechnen mit aufschlüsselung
+### Schengen tage berechnen und nachvollziehen
 
 - Du siehst, welche Reisen und Tage im 180-Tage-Fenster bis heute zählen.
-- Du siehst, welche Reisen sich überlappen und welche nicht zählen.
-- Der Schengen Tage Zähler zeigt, wann Tage wieder frei werden.
+- Du siehst, wo sich Reisen überlappen und welche nicht zählen.
+- Der Schengen Tage Zähler zeigt auch, wann Tage wieder frei werden.
 
 ### Schengen-planer (PREMIUM)
 
-- Wähle ein Einreisedatum und sieh den längsten Aufenthalt, der innerhalb von 90 Tagen bleibt.
+- Wähle ein Einreisedatum und sieh, wie lange du höchstens bleiben kannst, ohne die 90 Tage zu überschreiten.
 - Die App nennt den ersten Tag, an dem du wieder einreisen kannst.
-- Geplante Reisen bleiben außen vor, und der Planer weist darauf hin.
+- Geplante Reisen zählen hier nicht mit, und der Planer weist darauf hin.
 
 ### Erinnerungen und widget
 
-- Lokale Erinnerungen bei 30, 14, 7 und 3 verbleibenden Tagen und immer am Limit. Der Text enthält nur Zahlen.
-- Das Widget zeigt die verbleibenden Tage auf dem Startbildschirm, in größeren Formaten auch das nächste Datum, an dem Tage frei werden.
+- Schalte lokale Erinnerungen bei 30, 14, 7 und 3 übrigen Tagen ein. Am Limit kommt immer eine. Der Text nennt nur Zahlen.
+- Das Widget zeigt die übrigen Tage auf dem Startbildschirm, in größeren Formaten auch das nächste Datum, an dem Tage frei werden.
 
 ### Teilen, export und import (PREMIUM)
 
-- Teile verbleibende oder genutzte Tage als Bild im Story- oder Quadrat-Format, mit drei Hintergründen.
+- Teile übrige oder genutzte Tage als Bild im Story- oder Quadrat-Format, mit drei Hintergründen.
 - Exportiere deine Reisen als JSON oder CSV.
 - Importiere eine Datei, um Reisen hinzuzufügen oder die vorhandenen zu ersetzen.
 
-### Privat und offline
+### Datenschutz und darstellung
 
-- Der Schengen Rechner braucht kein Konto, keine Internetberechtigung und kein Tracking.
-- Er speichert deine Reisen nur auf dem Gerät.
-- Verfügbar auf Englisch, Deutsch, Spanisch und Französisch, hell und dunkel, für Handy und Tablet.
+- Kein Konto und kein Tracking. Die App selbst geht nur online, wenn du einen Bericht "Das war schwer zu bedienen" sendest.
+- Der Schengen Rechner speichert deine Reisen auf dem Gerät, Android-Sicherungen sind ausgeschaltet.
+- Auf Deutsch, Englisch, Spanisch und Französisch, hell, dunkel oder mit hohem Kontrast, für Handy und Tablet.
+- Die App zählt Tage anhand deiner Angaben. Sie ist keine Rechts- oder Visaberatung.
 
 ## Screenshots
 
@@ -83,7 +84,7 @@ Als 90 180 Tage Rechner enthält die App Reisen, Übersicht, Berechnung, Erinner
 
 ### Braucht die App ein Konto oder Internet?
 
-Nein. Sie hat kein Konto, keine Werbung und in der Release-Version keine Internetberechtigung. Deine Reisen bleiben im Speicher deines Handys.
+Nein. Sie hat kein Konto und keine Werbung und funktioniert offline. Sie geht nur online, wenn du einen Bericht „Das war schwer zu bedienen“ sendest. Deine Reisen bleiben im Speicher deines Handys.
 
 ### Wie zählt die App meine Schengen Tage?
 

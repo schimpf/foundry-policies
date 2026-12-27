@@ -13,40 +13,40 @@
 
 ## About
 
-Schengen 90/180 Day Counter is a Schengen day counter for digital nomads, long-stay tourists and expats. Enter your entry and exit dates and the app shows your Schengen days left, counted over the rolling 180 day window. It answers the simple question: how many of my 90 days in 180 days have I used?
+Schengen 90/180 Day Counter is a Schengen day counter for digital nomads, long-stay tourists and expats. Enter your entry and exit dates to see your Schengen days left in the rolling 180 day window, and how many of your 90 days in 180 days you have used.
 
-The 90/180 calculator works without an account and without internet access. Trips, the dashboard, the calculation breakdown, reminders and the widget are included. The Schengen stay planner, share card, export and import unlock with a single premium purchase.
+The 90/180 calculator needs no account and works without an internet connection. Trips, dashboard, calculation, reminders and widget are included. The Schengen stay planner, share card, export and import need the premium purchase.
 
 ## Features
 
-### Schengen days left at a glance
+### Schengen days left on one screen
 
 - A ring shows how many of your 90 days are left.
-- See days used, the date the next days free up and a 180 day bar.
+- See your days used, the date the next days free up and a bar of the last 180 days.
 - Upcoming trips show a projected total and never count toward today's days used.
 
 ### Trips
 
-- Add a trip with an entry date, an exit date or "still inside", an optional country and a note up to 200 characters.
-- Entry and exit days count. Overlapping and touching trips merge.
+- Add an entry date and an exit date or "still inside", with an optional country and a note of up to 200 characters.
+- Entry and exit days both count. Overlapping and touching trips are merged.
 - Edit or delete a trip, with Undo after a delete.
 
-### Calculation breakdown
+### Schengen calculator 90/180 with every step
 
 - See which trips and days count in the rolling 180 day window ending today.
-- See which trips overlap and which trips are not counted.
-- The Schengen stay calculator shows when days free up.
+- See where trips overlap and which trips are not counted.
+- This Schengen stay calculator also shows when days free up.
 
 ### Schengen stay planner (PREMIUM)
 
 - Pick an entry date and see the longest stay that keeps you within 90 days.
-- See the first day you can come back.
-- Upcoming trips are ignored, and the planner tells you so.
+- The Schengen stay planner also shows the first day you can come back.
+- Planned trips are not included, and the planner tells you so.
 
 ### Reminders and widget
 
-- Local reminders at 30, 14, 7 and 3 days left, and always at the limit. They contain numbers only.
-- The widget shows your Schengen days left on the home screen, and on larger sizes the next free date.
+- Turn on local reminders at 30, 14, 7 and 3 days left. You are always reminded at the limit. Reminders contain numbers only.
+- The home screen widget shows your Schengen days left and, in larger sizes, the next free date.
 
 ### Share, export and import (PREMIUM)
 
@@ -54,11 +54,12 @@ The 90/180 calculator works without an account and without internet access. Trip
 - Export your trips as JSON or CSV.
 - Import a file to add trips or replace the current ones.
 
-### Private and offline
+### Privacy and display
 
-- No account, no internet permission and no tracking.
-- This Schengen tracker keeps your trips only on your phone.
-- Available in English, German, Spanish and French, in light and dark, on phones and tablets.
+- No account and no tracking. The app itself goes online only when you send a "This was hard to use" report.
+- This Schengen tracker stores your trips on your phone, with Android backups turned off.
+- English, German, Spanish and French, in a light, dark or high contrast theme, on phones and tablets.
+- The app counts days from the dates you enter. It is not legal or visa advice.
 
 ## Screenshots
 
@@ -83,7 +84,7 @@ The 90/180 calculator works without an account and without internet access. Trip
 
 ### Does the app need an account or internet?
 
-No. It has no account, no ads and no internet permission in the release build. Your trips stay in storage on your phone.
+No. It has no account and no ads, and it works offline. It goes online only when you send a "This was hard to use" report. Your trips stay in storage on your phone.
 
 ### How does it count my Schengen days?
 

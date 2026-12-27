@@ -13,52 +13,53 @@
 
 ## Acerca de la app
 
-Schengen 90/180 Day Counter es una calculadora Schengen 90/180 para nómadas digitales, turistas de larga estancia y expatriados. Introduce tus fechas de entrada y salida y la app te muestra los días restantes Schengen según la regla 90/180, contados sobre una ventana móvil de 180 días. Así sabes cuántos de tus 90 días en 180 llevas usados.
+Schengen 90/180 Day Counter es una calculadora Schengen para nómadas digitales, turistas de larga estancia y expatriados. Introduce tus fechas de entrada y salida y verás los días restantes Schengen según la regla 90/180, contados en una ventana móvil de 180 días. Así sabes cuántos de tus 90 días en 180 llevas usados.
 
-Funciona como contador de días Schengen, sin cuenta y sin conexión a internet. Viajes, panel, desglose del cálculo, recordatorios y widget están incluidos. El planificador, la tarjeta para compartir, la exportación y la importación se desbloquean con una única compra premium.
+La calculadora 90/180 no pide registro y funciona sin conexión a internet. Viajes, resumen, cálculo, recordatorios y widget están incluidos. El planificador, la tarjeta para compartir, la exportación y la importación requieren la compra premium.
 
 ## Funciones
 
 ### Días restantes schengen de un vistazo
 
 - Un anillo muestra cuántos de tus 90 días te quedan.
-- Ves los días usados, la fecha en que se liberan los siguientes y una barra de 180 días.
-- Los viajes próximos muestran un total previsto y no cuentan en los días usados de hoy.
+- Ves los días usados, la fecha en que se liberan los siguientes y una barra de los últimos 180 días.
+- Los viajes próximos muestran un total previsto y no cuentan en los días usados a día de hoy.
 
 ### Tus viajes
 
-- Añade fecha de entrada, fecha de salida o "sigo dentro", y de forma opcional un país y una nota de hasta 200 caracteres.
+- Añade la fecha de entrada y la de salida o "Sigo dentro", y si quieres, un país y una nota de hasta 200 caracteres.
 - Cuentan el día de entrada y el de salida. Los viajes que se solapan o se tocan se unen.
 - Edita o borra un viaje, con Deshacer tras borrar.
 
 ### Calculadora de días schengen con desglose
 
 - Ves qué viajes y días cuentan en la ventana de 180 días que termina hoy.
-- Ves qué viajes se solapan y cuáles no cuentan.
-- La regla 90/180 se aplica sobre esa ventana, y la app indica cuándo se liberan días.
+- Ves dónde se solapan los viajes y cuáles no cuentan.
+- La app indica cuándo se liberan días según la regla 90/180.
 
 ### Planificador de viajes schengen (PREMIUM)
 
-- Elige una fecha de entrada y ve la estancia más larga que se queda dentro de los 90 días.
+- Elige una fecha de entrada y ve cuál es la estancia más larga sin superar los 90 días.
 - La app indica el primer día en que puedes volver.
-- Los viajes próximos se ignoran, y el planificador lo avisa.
+- Los viajes previstos no se incluyen, y el planificador lo avisa.
 
 ### Recordatorios y widget
 
-- Recordatorios locales con 30, 14, 7 y 3 días restantes, y siempre al llegar al límite. El texto lleva solo números.
-- El widget muestra tus días restantes Schengen en la pantalla de inicio y, en tamaños mayores, la próxima fecha en que se liberan días.
+- Activa recordatorios locales con 30, 14, 7 y 3 días restantes. Al llegar al límite se te avisa siempre. El texto lleva solo números.
+- El widget muestra tus días restantes en la pantalla de inicio y, en tamaños mayores, la próxima fecha en que se liberan días.
 
 ### Compartir, exportar e importar (PREMIUM)
 
-- Comparte los días restantes o usados como imagen en formato Story o cuadrado, con tres fondos.
+- Comparte los días restantes o usados como imagen en formato historia o cuadrado, con tres fondos.
 - Exporta tus viajes en JSON o CSV.
 - Importa un archivo para añadir viajes o reemplazar los actuales.
 
-### Privada y sin internet
+### Privacidad y pantalla
 
-- La calculadora Schengen no pide cuenta, permiso de internet ni seguimiento.
-- El contador de días Schengen guarda tus viajes solo en el teléfono.
-- Disponible en inglés, alemán, español y francés, con modo claro y oscuro, para móviles y tablets.
+- Sin cuenta ni seguimiento. La propia app solo se conecta cuando envías un aviso de "Esto fue difícil de usar".
+- Este contador de días Schengen guarda tus viajes en el teléfono, con las copias de seguridad de Android desactivadas.
+- En español, inglés, alemán y francés, con tema claro, oscuro o de alto contraste, en móviles y tablets.
+- La app cuenta días a partir de tus fechas. No es asesoramiento legal ni de visados.
 
 ## Capturas
 
@@ -83,7 +84,7 @@ Funciona como contador de días Schengen, sin cuenta y sin conexión a internet.
 
 ### ¿La app necesita una cuenta o internet?
 
-No. No tiene cuenta, ni anuncios, ni permiso de internet en la versión de lanzamiento. Tus viajes se quedan en el almacenamiento de tu teléfono.
+No. No tiene cuenta ni anuncios y funciona sin conexión. Solo se conecta cuando envías un mensaje «Esto fue difícil de usar». Tus viajes se quedan en el almacenamiento de tu teléfono.
 
 ### ¿Cómo cuenta la app mis días Schengen?
 
