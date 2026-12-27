@@ -2,8 +2,8 @@
 
 > Medidas de puerta shaker desde el hueco: largueros, travesaños y panel con fórmulas, ejemplo en milímetros, profundidad de ranura y holgura.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/es/shaker-door-size-calculator/
-- App: Calculadora puertas armario, https://apps.schimpf.es/cabinet-door-size-calculator/es/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/es/shaker-door-size-calculator/
+- App: Calculadora puertas armario, https://werkalio.com/cabinet-door-size-calculator/es/index.md
 ## Medidas de puerta shaker: los cuatro valores que necesitas
 
 Una puerta shaker es un marco de dos largueros y dos travesaños alrededor de un panel plano central. El panel entra en una ranura cortada en el canto interior del marco. Cuatro valores fijan la medida de cada pieza:

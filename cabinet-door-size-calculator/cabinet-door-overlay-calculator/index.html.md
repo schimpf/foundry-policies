@@ -2,8 +2,8 @@
 
 > Door overlay calculator: see the cabinet door size for full, half and inset overlay from your opening and reveal, in inches or mm.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/cabinet-door-overlay-calculator/
-- App: Cabinet Door Calculator, https://apps.schimpf.es/cabinet-door-size-calculator/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/cabinet-door-overlay-calculator/
+- App: Cabinet Door Calculator, https://werkalio.com/cabinet-door-size-calculator/index.md
 ## How the door size is worked out
 
 The overlay is how far the door covers the cabinet opening on each side. Cabinet door dimensions follow one rule for each direction:
@@ -39,4 +39,4 @@ Full overlay covers most of the face frame, so the reveal sets the look and a sm
 
 The calculator uses the same overlay and reveal on all four sides. The Cabinet Door Calculator app lets you set the reveal and the custom lip for each side separately. It also covers pair doors with a center gap, drawer front stacks, and shaker doors with rail, stile and panel sizes. Doors from several openings go into one cut list grouped by size with quantities, which you can export to PDF and CSV.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/cabinet-door-size-calculator/cabinet-door-overlay-calculator/
+An interactive calculator is on the web page: https://werkalio.com/cabinet-door-size-calculator/cabinet-door-overlay-calculator/

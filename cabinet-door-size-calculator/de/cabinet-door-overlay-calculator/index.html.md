@@ -2,8 +2,8 @@
 
 > Überlappung Schranktür berechnen: Türmaß für voll, halb und einliegend aus Öffnung und Fuge, in Millimetern oder Zoll.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/de/cabinet-door-overlay-calculator/
-- App: Schranktüren Rechner, https://apps.schimpf.es/cabinet-door-size-calculator/de/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/de/cabinet-door-overlay-calculator/
+- App: Schranktüren Rechner, https://werkalio.com/cabinet-door-size-calculator/de/index.md
 ## So wird das Türmaß berechnet
 
 Die Überlappung gibt an, wie weit die Tür die Öffnung des Korpus an jeder Seite abdeckt. Für die Schranktür Maße gilt in jeder Richtung dieselbe Regel:
@@ -39,4 +39,4 @@ Bei voller Überlappung liegt die Tür auf dem größten Teil des Rahmens auf. D
 
 Der Rechner nimmt dieselbe Überlappung und Fuge an allen vier Seiten. In der App Cabinet Door Calculator stellst du Fuge und eigene Überlappung für jede Seite getrennt ein. Sie rechnet auch Doppeltüren mit Mittelfuge, Schubladenfronten im Block und Shaker-Türen mit Stielen, Riegeln und Füllung. Türen aus mehreren Öffnungen landen in einer Zuschnittliste, nach Maß gruppiert und mit Stückzahl, die du als PDF und CSV exportieren kannst.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/cabinet-door-size-calculator/de/cabinet-door-overlay-calculator/
+An interactive calculator is on the web page: https://werkalio.com/cabinet-door-size-calculator/de/cabinet-door-overlay-calculator/

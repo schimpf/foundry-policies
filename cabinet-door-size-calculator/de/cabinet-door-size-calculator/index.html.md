@@ -2,8 +2,8 @@
 
 > Schranktür berechnen aus Öffnung, Überlappung und Fuge. Formel, Beispiel in Millimetern und ein Rechner für Zuschnittmaße von Schranktüren.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/de/cabinet-door-size-calculator/
-- App: Schranktüren Rechner, https://apps.schimpf.es/cabinet-door-size-calculator/de/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/de/cabinet-door-size-calculator/
+- App: Schranktüren Rechner, https://werkalio.com/cabinet-door-size-calculator/de/index.md
 ## Formel für das Schranktür Maß
 
 Das Maß einer Schranktür ist die Öffnung plus Überlappung auf jeder Seite, minus Fuge auf jeder Seite. Dieselbe Regel gilt für Breite und Höhe:
@@ -20,7 +20,7 @@ Eine einliegende Tür sitzt in der Öffnung und hat keine Überlappung. Ihr Maß
 
 Gib die Öffnung ein und wähle die Überlappung. Das Ergebnis wird auf 1/32 Zoll oder 0,5 mm gerundet.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/cabinet-door-size-calculator/de/cabinet-door-size-calculator/
+An interactive calculator is on the web page: https://werkalio.com/cabinet-door-size-calculator/de/cabinet-door-size-calculator/
 
 ## Rechenbeispiel: volle Überlappung
 

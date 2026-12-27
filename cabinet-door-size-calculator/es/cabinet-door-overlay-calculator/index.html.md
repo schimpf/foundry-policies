@@ -2,8 +2,8 @@
 
 > Calculadora de solape de puerta: medida de la puerta con solape completo, medio y empotrado a partir del hueco y la holgura, en mm o pulgadas.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/es/cabinet-door-overlay-calculator/
-- App: Calculadora puertas armario, https://apps.schimpf.es/cabinet-door-size-calculator/es/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/es/cabinet-door-overlay-calculator/
+- App: Calculadora puertas armario, https://werkalio.com/cabinet-door-size-calculator/es/index.md
 ## Cómo se calcula la medida de la puerta
 
 El solape es lo que la puerta cubre del hueco del mueble por cada lado. Las medidas de puertas de armario siguen una regla en cada dirección:
@@ -39,4 +39,4 @@ El solape completo cubre la mayor parte del marco, así que la holgura marca el 
 
 La calculadora usa el mismo solape y la misma holgura en los cuatro lados. En la app Cabinet Door Calculator ajustas la holgura y el labio propio por cada lado. También calcula puertas dobles con holgura central, columnas de frentes de cajón y puertas shaker con largueros, travesaños y panel. Las puertas de varios huecos van a una lista de corte agrupada por medida y con cantidades, que puedes exportar a PDF y CSV.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/cabinet-door-size-calculator/es/cabinet-door-overlay-calculator/
+An interactive calculator is on the web page: https://werkalio.com/cabinet-door-size-calculator/es/cabinet-door-overlay-calculator/

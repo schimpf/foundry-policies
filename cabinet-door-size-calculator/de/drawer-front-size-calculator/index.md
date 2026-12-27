@@ -2,8 +2,8 @@
 
 > Schubladenfronten Maße berechnen aus Öffnung, Überlappung, Fuge und Abstand. Formel, Beispiel und warum die unterste Schublade den Rest bekommt.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/de/drawer-front-size-calculator/
-- App: Schranktüren Rechner, https://apps.schimpf.es/cabinet-door-size-calculator/de/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/de/drawer-front-size-calculator/
+- App: Schranktüren Rechner, https://werkalio.com/cabinet-door-size-calculator/de/index.md
 ## So berechnest du das Maß der Schubladenfront
 
 Ein Block Schubladenfronten füllt eine Öffnung. Alle Fronten haben dieselbe Breite, und die Höhen ergeben zusammen die volle Türhöhe minus die Abstände zwischen den Fronten. Drei Schritte führen zum Frontmaß:

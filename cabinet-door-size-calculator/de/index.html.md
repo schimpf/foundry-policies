@@ -3,13 +3,13 @@
 > Schranktüren Rechner: Schubladenfront berechnen und Zuschnittliste erstellen
 
 - Android-App, Gerrit Schimpf
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/de/
+- Web: https://werkalio.com/cabinet-door-size-calculator/de/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.cabinetdoorsizecalculator&hl=de
-- Datenschutz: https://apps.schimpf.es/cabinet-door-size-calculator/privacy/
+- Datenschutz: https://werkalio.com/cabinet-door-size-calculator/privacy/
 - Tools
 - Kontakt: apps@schimpf.es
-- EN: https://apps.schimpf.es/cabinet-door-size-calculator/index.md
-- ES: https://apps.schimpf.es/cabinet-door-size-calculator/es/index.md
+- EN: https://werkalio.com/cabinet-door-size-calculator/index.md
+- ES: https://werkalio.com/cabinet-door-size-calculator/es/index.md
 
 ## Über die App
 
@@ -67,22 +67,22 @@ Die App richtet sich an Schreiner, Tischler und Heimwerker, die Küchen und Badm
 
 ## Screenshots
 
-- [door-size](https://apps.schimpf.es/cabinet-door-size-calculator/screen-1.png)
-- [cut-list](https://apps.schimpf.es/cabinet-door-size-calculator/screen-2.png)
-- [drawer-stack](https://apps.schimpf.es/cabinet-door-size-calculator/screen-3.png)
-- [projects](https://apps.schimpf.es/cabinet-door-size-calculator/screen-4.png)
+- [Screenshot 1](https://werkalio.com/cabinet-door-size-calculator/screen-1.png)
+- [Screenshot 2](https://werkalio.com/cabinet-door-size-calculator/screen-2.png)
+- [Screenshot 3](https://werkalio.com/cabinet-door-size-calculator/screen-3.png)
+- [Screenshot 4](https://werkalio.com/cabinet-door-size-calculator/screen-4.png)
 
 ## Rechner
 
-- [Welches Türmaß ergeben volle, halbe und einliegende Überlappung?](https://apps.schimpf.es/cabinet-door-size-calculator/de/cabinet-door-overlay-calculator/index.md): Überlappung Schranktür berechnen: voll, halb, einliegend
-- [Wie breit ist jede Tür bei einer Doppeltür?](https://apps.schimpf.es/cabinet-door-size-calculator/de/double-cabinet-door-size-calculator/index.md): Doppelte Schranktür berechnen: Breite jeder Tür
-- [Wie hoch sollte jede Schubladenfront in einem Block sein?](https://apps.schimpf.es/cabinet-door-size-calculator/de/drawer-front-height-calculator/index.md): Schubladenfront Höhe berechnen: gleich oder eigene Maße
+- [Welches Türmaß ergeben volle, halbe und einliegende Überlappung?](https://werkalio.com/cabinet-door-size-calculator/de/cabinet-door-overlay-calculator/index.md): Überlappung Schranktür berechnen: voll, halb, einliegend
+- [Wie breit ist jede Tür bei einer Doppeltür?](https://werkalio.com/cabinet-door-size-calculator/de/double-cabinet-door-size-calculator/index.md): Doppelte Schranktür berechnen: Breite jeder Tür
+- [Wie hoch sollte jede Schubladenfront in einem Block sein?](https://werkalio.com/cabinet-door-size-calculator/de/drawer-front-height-calculator/index.md): Schubladenfront Höhe berechnen: gleich oder eigene Maße
 
 ## Ratgeber
 
-- [Schranktüren Rechner: Türmaß mit Überlappung und Fuge](https://apps.schimpf.es/cabinet-door-size-calculator/de/cabinet-door-size-calculator/index.md): Schranktür berechnen aus Öffnung, Überlappung und Fuge. Formel, Beispiel in Millimetern und ein Rechner für Zuschnittmaße von Schranktüren.
-- [Schubladenfront berechnen: Maße für 1 bis 8 Schubladen](https://apps.schimpf.es/cabinet-door-size-calculator/de/drawer-front-size-calculator/index.md): Schubladenfronten Maße berechnen aus Öffnung, Überlappung, Fuge und Abstand. Formel, Beispiel und warum die unterste Schublade den Rest bekommt.
-- [Shaker-Tür berechnen: Stiele, Riegel und Füllung](https://apps.schimpf.es/cabinet-door-size-calculator/de/shaker-door-size-calculator/index.md): Shaker-Tür Maße aus der Öffnung: Zuschnitt für Stiele, Riegel und Füllung mit Formeln, Beispiel in Millimetern sowie Nuttiefe und Spiel.
+- [Schranktüren Rechner: Türmaß mit Überlappung und Fuge](https://werkalio.com/cabinet-door-size-calculator/de/cabinet-door-size-calculator/index.md): Schranktür berechnen aus Öffnung, Überlappung und Fuge. Formel, Beispiel in Millimetern und ein Rechner für Zuschnittmaße von Schranktüren.
+- [Schubladenfront berechnen: Maße für 1 bis 8 Schubladen](https://werkalio.com/cabinet-door-size-calculator/de/drawer-front-size-calculator/index.md): Schubladenfronten Maße berechnen aus Öffnung, Überlappung, Fuge und Abstand. Formel, Beispiel und warum die unterste Schublade den Rest bekommt.
+- [Shaker-Tür berechnen: Stiele, Riegel und Füllung](https://werkalio.com/cabinet-door-size-calculator/de/shaker-door-size-calculator/index.md): Shaker-Tür Maße aus der Öffnung: Zuschnitt für Stiele, Riegel und Füllung mit Formeln, Beispiel in Millimetern sowie Nuttiefe und Spiel.
 
 ## Häufige Fragen
 
@@ -92,7 +92,7 @@ Sie macht aus Öffnung, Überlappung und Fuge das Zuschnittmaß einer einzelnen 
 
 ### Braucht die App ein Konto oder eine Internetverbindung?
 
-Nein. Der Release hat keine Internet-Berechtigung und kein Konto, keine Analyse und keine Werbung. Berechnung und Zuschnittliste laufen auf dem Handy.
+Nein. Es gibt kein Konto, keine Analyse und keine Werbung, und Berechnung und Zuschnittliste laufen auf dem Handy. Die App nutzt das Internet nur für einen Bericht über "This was hard to use", wenn du auf Send tippst.
 
 ### Wo liegen meine Daten?
 

@@ -2,8 +2,8 @@
 
 > Work out cabinet door size from the opening, overlay and reveal. Formula, worked example in inches, and a calculator for cabinet door cut sizes.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/cabinet-door-size-calculator/
-- App: Cabinet Door Calculator, https://apps.schimpf.es/cabinet-door-size-calculator/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/cabinet-door-size-calculator/
+- App: Cabinet Door Calculator, https://werkalio.com/cabinet-door-size-calculator/index.md
 ## Cabinet door size formula
 
 A cabinet door size is the opening plus the overlay on each side, minus the reveal on each side. The same rule works for width and height:
@@ -20,7 +20,7 @@ For an inset door, the door sits inside the opening and has no overlay. The size
 
 Enter the opening and pick the overlay. The result is rounded to 1/32 inch or 0.5 mm.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/cabinet-door-size-calculator/cabinet-door-size-calculator/
+An interactive calculator is on the web page: https://werkalio.com/cabinet-door-size-calculator/cabinet-door-size-calculator/
 
 ## Worked example: full overlay
 

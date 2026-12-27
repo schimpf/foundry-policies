@@ -2,8 +2,8 @@
 
 > Find drawer front size for a stack of drawers from the opening, overlay, reveal and gap. Formula, worked example and how the bottom drawer takes the remainder.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/drawer-front-size-calculator/
-- App: Cabinet Door Calculator, https://apps.schimpf.es/cabinet-door-size-calculator/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/drawer-front-size-calculator/
+- App: Cabinet Door Calculator, https://werkalio.com/cabinet-door-size-calculator/index.md
 ## How to calculate drawer front size
 
 A stack of drawer fronts fills one opening. All fronts share the same width, and the heights add up to the full door height minus the gaps between fronts. Three steps give the drawer front size:

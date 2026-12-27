@@ -2,8 +2,8 @@
 
 > Schubladenfront berechnen: Höhe jeder Front aus Öffnung, Überlappung, Fuge und Abstand, mit gleichen oder eigenen Höhen.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/de/drawer-front-height-calculator/
-- App: Schranktüren Rechner, https://apps.schimpf.es/cabinet-door-size-calculator/de/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/de/drawer-front-height-calculator/
+- App: Schranktüren Rechner, https://werkalio.com/cabinet-door-size-calculator/de/index.md
 ## So wird das Maß der Schubladenfront berechnet
 
 Alle Fronten eines Blocks haben dieselbe Breite, und ihre Höhen füllen die Türhöhe minus die Abstände.
@@ -38,4 +38,4 @@ Der Abstand zwischen den Fronten und die Fuge rund um den Block sind zwei Werte.
 
 Dieser Rechner berechnet einen Block. Die App Cabinet Door Calculator speichert jeden Block als Öffnung in einem Projekt, stellt die Fuge pro Seite ein und fasst gleich große Fronten aus mehreren Schränken in einer Zeile der Zuschnittliste mit Stückzahl zusammen. Sie rechnet auch einzelne Türen, Doppeltüren und Shaker-Türen und exportiert die Zuschnittliste als PDF und CSV. Die Rundungsschritte der App sind 1/16 oder 1/32 Zoll sowie 1, 0,5 oder 0,1 mm.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/cabinet-door-size-calculator/de/drawer-front-height-calculator/
+An interactive calculator is on the web page: https://werkalio.com/cabinet-door-size-calculator/de/drawer-front-height-calculator/

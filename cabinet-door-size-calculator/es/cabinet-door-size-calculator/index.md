@@ -2,8 +2,8 @@
 
 > Calcular puertas de mueble a partir del hueco, el solape y la holgura. Fórmula, ejemplo en milímetros y calculadora de medidas de corte.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/es/cabinet-door-size-calculator/
-- App: Calculadora puertas armario, https://apps.schimpf.es/cabinet-door-size-calculator/es/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/es/cabinet-door-size-calculator/
+- App: Calculadora puertas armario, https://werkalio.com/cabinet-door-size-calculator/es/index.md
 ## Fórmula de la medida de una puerta de armario
 
 La medida de una puerta de armario es el hueco más el solape de cada lado, menos la holgura de cada lado. La misma regla vale para el ancho y el alto:
@@ -20,7 +20,7 @@ Una puerta empotrada queda dentro del hueco y no tiene solape. Su medida es el h
 
 Escribe el hueco y elige el solape. El resultado se redondea a 1/32 de pulgada o a 0,5 mm.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/cabinet-door-size-calculator/es/cabinet-door-size-calculator/
+An interactive calculator is on the web page: https://werkalio.com/cabinet-door-size-calculator/es/cabinet-door-size-calculator/
 
 ## Ejemplo resuelto: solape completo
 

@@ -2,8 +2,8 @@
 
 > Zwei Schranktüren berechnen: Öffnung, Überlappung, Fuge und Mittelfuge eingeben und Breite und Höhe jeder Tür ablesen.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/de/double-cabinet-door-size-calculator/
-- App: Schranktüren Rechner, https://apps.schimpf.es/cabinet-door-size-calculator/de/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/de/double-cabinet-door-size-calculator/
+- App: Schranktüren Rechner, https://werkalio.com/cabinet-door-size-calculator/de/index.md
 ## So wird die Breite jeder Tür berechnet
 
 Zwei Türen teilen sich eine Öffnung. Der Rechner bestimmt deshalb zuerst eine einzelne Tür, die die ganze Öffnung abdecken würde, und teilt sie dann.
@@ -39,4 +39,4 @@ Bei voller Überlappung liegt jede Tür mit 12,7 mm auf dem Rahmen auf, an ihren
 
 Dieser Rechner berechnet ein Paar in einer Öffnung. Die App Cabinet Door Calculator speichert das Paar als Öffnung in einem Projekt mit Stückzahl, zehn gleiche Paare sind also eine Zeile der Zuschnittliste mit der Anzahl 20. Sie stellt auch Fugen und eigene Überlappung pro Seite ein, rechnet Schubladenfronten und teilt Shaker-Türen in Stiele, Riegel und Füllung. Zuschnittlisten lassen sich als PDF und CSV exportieren.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/cabinet-door-size-calculator/de/double-cabinet-door-size-calculator/
+An interactive calculator is on the web page: https://werkalio.com/cabinet-door-size-calculator/de/double-cabinet-door-size-calculator/

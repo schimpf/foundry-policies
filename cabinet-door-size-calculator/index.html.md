@@ -3,13 +3,13 @@
 > Cabinet Door Calculator: cabinet cut list and drawer front size from an opening
 
 - Android app, Gerrit Schimpf
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/
+- Web: https://werkalio.com/cabinet-door-size-calculator/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.cabinetdoorsizecalculator&hl=en
-- Privacy policy: https://apps.schimpf.es/cabinet-door-size-calculator/privacy/
+- Privacy policy: https://werkalio.com/cabinet-door-size-calculator/privacy/
 - Tools
 - Contact: apps@schimpf.es
-- DE: https://apps.schimpf.es/cabinet-door-size-calculator/de/index.md
-- ES: https://apps.schimpf.es/cabinet-door-size-calculator/es/index.md
+- DE: https://werkalio.com/cabinet-door-size-calculator/de/index.md
+- ES: https://werkalio.com/cabinet-door-size-calculator/es/index.md
 
 ## About
 
@@ -67,22 +67,22 @@ The app is made for cabinet makers, woodworkers and DIY builders of kitchens and
 
 ## Screenshots
 
-- [door-size](https://apps.schimpf.es/cabinet-door-size-calculator/screen-1.png)
-- [cut-list](https://apps.schimpf.es/cabinet-door-size-calculator/screen-2.png)
-- [drawer-stack](https://apps.schimpf.es/cabinet-door-size-calculator/screen-3.png)
-- [projects](https://apps.schimpf.es/cabinet-door-size-calculator/screen-4.png)
+- [Screenshot 1](https://werkalio.com/cabinet-door-size-calculator/screen-1.png)
+- [Screenshot 2](https://werkalio.com/cabinet-door-size-calculator/screen-2.png)
+- [Screenshot 3](https://werkalio.com/cabinet-door-size-calculator/screen-3.png)
+- [Screenshot 4](https://werkalio.com/cabinet-door-size-calculator/screen-4.png)
 
 ## Calculators
 
-- [Which cabinet door size do full, half and inset overlay give?](https://apps.schimpf.es/cabinet-door-size-calculator/cabinet-door-overlay-calculator/index.md): Cabinet Door Overlay Calculator: Full, Half or Inset
-- [How wide is each door on a pair of cabinet doors?](https://apps.schimpf.es/cabinet-door-size-calculator/double-cabinet-door-size-calculator/index.md): Double Cabinet Door Size Calculator: Width of Each Door
-- [How tall should each drawer front be in a stack?](https://apps.schimpf.es/cabinet-door-size-calculator/drawer-front-height-calculator/index.md): Drawer Front Height Calculator: Equal or Custom Heights
+- [Which cabinet door size do full, half and inset overlay give?](https://werkalio.com/cabinet-door-size-calculator/cabinet-door-overlay-calculator/index.md): Cabinet Door Overlay Calculator: Full, Half or Inset
+- [How wide is each door on a pair of cabinet doors?](https://werkalio.com/cabinet-door-size-calculator/double-cabinet-door-size-calculator/index.md): Double Cabinet Door Size Calculator: Width of Each Door
+- [How tall should each drawer front be in a stack?](https://werkalio.com/cabinet-door-size-calculator/drawer-front-height-calculator/index.md): Drawer Front Height Calculator: Equal or Custom Heights
 
 ## Guides
 
-- [Cabinet Door Size Calculator: Overlay and Reveal](https://apps.schimpf.es/cabinet-door-size-calculator/cabinet-door-size-calculator/index.md): Work out cabinet door size from the opening, overlay and reveal. Formula, worked example in inches, and a calculator for cabinet door cut sizes.
-- [Drawer Front Size Calculator: Heights for 1 to 8 Drawers](https://apps.schimpf.es/cabinet-door-size-calculator/drawer-front-size-calculator/index.md): Find drawer front size for a stack of drawers from the opening, overlay, reveal and gap. Formula, worked example and how the bottom drawer takes the remainder.
-- [Shaker Door Size Calculator: Rail, Stile and Panel](https://apps.schimpf.es/cabinet-door-size-calculator/shaker-door-size-calculator/index.md): Shaker door size from the opening. Stile, rail and panel cut sizes with formulas, a worked example in inches and the groove and clearance values.
+- [Cabinet Door Size Calculator: Overlay and Reveal](https://werkalio.com/cabinet-door-size-calculator/cabinet-door-size-calculator/index.md): Work out cabinet door size from the opening, overlay and reveal. Formula, worked example in inches, and a calculator for cabinet door cut sizes.
+- [Drawer Front Size Calculator: Heights for 1 to 8 Drawers](https://werkalio.com/cabinet-door-size-calculator/drawer-front-size-calculator/index.md): Find drawer front size for a stack of drawers from the opening, overlay, reveal and gap. Formula, worked example and how the bottom drawer takes the remainder.
+- [Shaker Door Size Calculator: Rail, Stile and Panel](https://werkalio.com/cabinet-door-size-calculator/shaker-door-size-calculator/index.md): Shaker door size from the opening. Stile, rail and panel cut sizes with formulas, a worked example in inches and the groove and clearance values.
 
 ## Questions and answers
 
@@ -92,7 +92,7 @@ It turns an opening, an overlay and a reveal into the cut size of a single door,
 
 ### Does the app need an account or an internet connection?
 
-No. The release build has no internet permission and no account, analytics or ads. The calculations and the cut list run on the phone.
+No. There is no account, no analytics and no ads, and the calculations and the cut list run on the phone. The app uses the internet only to send a "This was hard to use" report, when you tap Send.
 
 ### Where is my data stored?
 

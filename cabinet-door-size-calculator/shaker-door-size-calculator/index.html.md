@@ -2,8 +2,8 @@
 
 > Shaker door size from the opening. Stile, rail and panel cut sizes with formulas, a worked example in inches and the groove and clearance values.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/shaker-door-size-calculator/
-- App: Cabinet Door Calculator, https://apps.schimpf.es/cabinet-door-size-calculator/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/shaker-door-size-calculator/
+- App: Cabinet Door Calculator, https://werkalio.com/cabinet-door-size-calculator/index.md
 ## Shaker door size: the four numbers you need
 
 A shaker door is a frame of two stiles and two rails around a flat center panel. The panel sits in a groove cut along the inside edge of the frame. Four values set every part size:

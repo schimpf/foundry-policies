@@ -2,8 +2,8 @@
 
 > Cabinet door size for a pair of doors: enter the opening, overlay, reveal and center gap to get the width and height of each door.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/double-cabinet-door-size-calculator/
-- App: Cabinet Door Calculator, https://apps.schimpf.es/cabinet-door-size-calculator/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/double-cabinet-door-size-calculator/
+- App: Cabinet Door Calculator, https://werkalio.com/cabinet-door-size-calculator/index.md
 ## How the width of each door is worked out
 
 Two doors share one opening, so the calculator first sizes a single door that would cover the whole opening and then splits it.
@@ -39,4 +39,4 @@ With full overlay each door covers 1/2" of the frame on its outer sides. The doo
 
 This tool sizes one pair in one opening. The Cabinet Door Calculator app saves the pair as an opening in a project with a quantity, so ten matching pairs become one cut list row with a count of 20. It also sets reveals and the custom lip per side, sizes drawer fronts, and splits shaker doors into stiles, rails and panel. Cut lists export to PDF and CSV.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/cabinet-door-size-calculator/double-cabinet-door-size-calculator/
+An interactive calculator is on the web page: https://werkalio.com/cabinet-door-size-calculator/double-cabinet-door-size-calculator/

@@ -3,13 +3,13 @@
 > Calculadora puertas armario: calculadora frentes de cajón y lista de corte
 
 - app para Android, Gerrit Schimpf
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/es/
+- Web: https://werkalio.com/cabinet-door-size-calculator/es/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.cabinetdoorsizecalculator&hl=es
-- Privacidad: https://apps.schimpf.es/cabinet-door-size-calculator/privacy/
+- Privacidad: https://werkalio.com/cabinet-door-size-calculator/privacy/
 - Tools
 - Contacto: apps@schimpf.es
-- EN: https://apps.schimpf.es/cabinet-door-size-calculator/index.md
-- DE: https://apps.schimpf.es/cabinet-door-size-calculator/de/index.md
+- EN: https://werkalio.com/cabinet-door-size-calculator/index.md
+- DE: https://werkalio.com/cabinet-door-size-calculator/de/index.md
 
 ## Acerca de la app
 
@@ -67,22 +67,22 @@ La app es para carpinteros, ebanistas y aficionados que montan cocinas y muebles
 
 ## Capturas
 
-- [door-size](https://apps.schimpf.es/cabinet-door-size-calculator/screen-1.png)
-- [cut-list](https://apps.schimpf.es/cabinet-door-size-calculator/screen-2.png)
-- [drawer-stack](https://apps.schimpf.es/cabinet-door-size-calculator/screen-3.png)
-- [projects](https://apps.schimpf.es/cabinet-door-size-calculator/screen-4.png)
+- [Screenshot 1](https://werkalio.com/cabinet-door-size-calculator/screen-1.png)
+- [Screenshot 2](https://werkalio.com/cabinet-door-size-calculator/screen-2.png)
+- [Screenshot 3](https://werkalio.com/cabinet-door-size-calculator/screen-3.png)
+- [Screenshot 4](https://werkalio.com/cabinet-door-size-calculator/screen-4.png)
 
 ## Calculadoras
 
-- [¿Qué medida de puerta dan el solape completo, medio y empotrado?](https://apps.schimpf.es/cabinet-door-size-calculator/es/cabinet-door-overlay-calculator/index.md): Solape de puerta de armario: completo, medio o empotrado
-- [¿Cuánto mide de ancho cada puerta en un armario de dos puertas?](https://apps.schimpf.es/cabinet-door-size-calculator/es/double-cabinet-door-size-calculator/index.md): Medidas de puertas dobles de armario: ancho de cada hoja
-- [¿Qué altura debe tener cada frente de cajón en una columna de cajones?](https://apps.schimpf.es/cabinet-door-size-calculator/es/drawer-front-height-calculator/index.md): Altura de frentes de cajón: iguales o a medida
+- [¿Qué medida de puerta dan el solape completo, medio y empotrado?](https://werkalio.com/cabinet-door-size-calculator/es/cabinet-door-overlay-calculator/index.md): Solape de puerta de armario: completo, medio o empotrado
+- [¿Cuánto mide de ancho cada puerta en un armario de dos puertas?](https://werkalio.com/cabinet-door-size-calculator/es/double-cabinet-door-size-calculator/index.md): Medidas de puertas dobles de armario: ancho de cada hoja
+- [¿Qué altura debe tener cada frente de cajón en una columna de cajones?](https://werkalio.com/cabinet-door-size-calculator/es/drawer-front-height-calculator/index.md): Altura de frentes de cajón: iguales o a medida
 
 ## Guías
 
-- [Calculadora puertas armario: solape y holgura](https://apps.schimpf.es/cabinet-door-size-calculator/es/cabinet-door-size-calculator/index.md): Calcular puertas de mueble a partir del hueco, el solape y la holgura. Fórmula, ejemplo en milímetros y calculadora de medidas de corte.
-- [Calculadora frentes de cajón: medidas de 1 a 8 cajones](https://apps.schimpf.es/cabinet-door-size-calculator/es/drawer-front-size-calculator/index.md): Medidas de frentes de cajones desde el hueco, el solape, la holgura y el espacio entre frentes. Fórmula, ejemplo y reparto del sobrante.
-- [Puerta shaker medidas: larguero, travesaño y panel](https://apps.schimpf.es/cabinet-door-size-calculator/es/shaker-door-size-calculator/index.md): Medidas de puerta shaker desde el hueco: largueros, travesaños y panel con fórmulas, ejemplo en milímetros, profundidad de ranura y holgura.
+- [Calculadora puertas armario: solape y holgura](https://werkalio.com/cabinet-door-size-calculator/es/cabinet-door-size-calculator/index.md): Calcular puertas de mueble a partir del hueco, el solape y la holgura. Fórmula, ejemplo en milímetros y calculadora de medidas de corte.
+- [Calculadora frentes de cajón: medidas de 1 a 8 cajones](https://werkalio.com/cabinet-door-size-calculator/es/drawer-front-size-calculator/index.md): Medidas de frentes de cajones desde el hueco, el solape, la holgura y el espacio entre frentes. Fórmula, ejemplo y reparto del sobrante.
+- [Puerta shaker medidas: larguero, travesaño y panel](https://werkalio.com/cabinet-door-size-calculator/es/shaker-door-size-calculator/index.md): Medidas de puerta shaker desde el hueco: largueros, travesaños y panel con fórmulas, ejemplo en milímetros, profundidad de ranura y holgura.
 
 ## Preguntas frecuentes
 
@@ -92,7 +92,7 @@ Convierte un hueco, un solape y una holgura en la medida de corte de una puerta,
 
 ### ¿La app necesita una cuenta o conexión a internet?
 
-No. La versión de lanzamiento no tiene permiso de internet ni cuenta, analíticas o anuncios. El cálculo y la lista de corte funcionan en el móvil.
+No. No hay cuenta, analíticas ni anuncios, y el cálculo y la lista de corte funcionan en el móvil. La app solo usa internet para enviar un informe de "This was hard to use", cuando tocas Send.
 
 ### ¿Dónde se guardan mis datos?
 

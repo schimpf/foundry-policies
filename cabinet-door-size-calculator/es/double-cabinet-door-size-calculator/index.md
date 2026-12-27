@@ -2,8 +2,8 @@
 
 > Calcula puertas dobles de armario: con el hueco, el solape, la holgura y la holgura central sale el ancho y el alto de cada puerta.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/es/double-cabinet-door-size-calculator/
-- App: Calculadora puertas armario, https://apps.schimpf.es/cabinet-door-size-calculator/es/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/es/double-cabinet-door-size-calculator/
+- App: Calculadora puertas armario, https://werkalio.com/cabinet-door-size-calculator/es/index.md
 ## Cómo se calcula el ancho de cada puerta
 
 Dos puertas comparten un hueco. Por eso la calculadora dimensiona primero una puerta sola que cubriría todo el hueco y luego la reparte.
@@ -39,4 +39,4 @@ Con solape completo cada puerta cubre 12,7 mm del marco en sus lados exteriores.
 
 Esta herramienta calcula un par en un hueco. La app Cabinet Door Calculator guarda el par como un hueco de un proyecto con su cantidad, así que diez pares iguales son una fila de la lista de corte con una cantidad de 20. También ajusta las holguras y el labio propio por lado, calcula frentes de cajón y divide las puertas shaker en largueros, travesaños y panel. Las listas de corte se exportan a PDF y CSV.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/cabinet-door-size-calculator/es/double-cabinet-door-size-calculator/
+An interactive calculator is on the web page: https://werkalio.com/cabinet-door-size-calculator/es/double-cabinet-door-size-calculator/

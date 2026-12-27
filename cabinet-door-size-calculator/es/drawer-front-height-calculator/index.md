@@ -2,8 +2,8 @@
 
 > Calculadora de frentes de cajón: altura de cada frente a partir del hueco, el solape, la holgura y el espacio entre frentes, iguales o a medida.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/es/drawer-front-height-calculator/
-- App: Calculadora puertas armario, https://apps.schimpf.es/cabinet-door-size-calculator/es/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/es/drawer-front-height-calculator/
+- App: Calculadora puertas armario, https://werkalio.com/cabinet-door-size-calculator/es/index.md
 ## Cómo se calcula la medida del frente de cajón
 
 Todos los frentes de una columna tienen el mismo ancho, y sus alturas llenan la altura de la puerta menos los espacios.
@@ -38,4 +38,4 @@ El espacio entre frentes y la holgura alrededor de la columna son dos valores. U
 
 Esta herramienta calcula una columna. La app Cabinet Door Calculator guarda cada columna como un hueco de un proyecto, deja ajustar la holgura por lado y junta en una fila de la lista de corte, con su cantidad, los frentes de igual medida de varios muebles. También calcula puertas simples, puertas dobles y puertas shaker, y exporta la lista de corte a PDF y CSV. Los pasos de redondeo de la app son 1/16 o 1/32 de pulgada, y 1, 0,5 o 0,1 mm.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/cabinet-door-size-calculator/es/drawer-front-height-calculator/
+An interactive calculator is on the web page: https://werkalio.com/cabinet-door-size-calculator/es/drawer-front-height-calculator/

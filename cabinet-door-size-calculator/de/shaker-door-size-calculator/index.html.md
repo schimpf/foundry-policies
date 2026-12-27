@@ -2,8 +2,8 @@
 
 > Shaker-Tür Maße aus der Öffnung: Zuschnitt für Stiele, Riegel und Füllung mit Formeln, Beispiel in Millimetern sowie Nuttiefe und Spiel.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/de/shaker-door-size-calculator/
-- App: Schranktüren Rechner, https://apps.schimpf.es/cabinet-door-size-calculator/de/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/de/shaker-door-size-calculator/
+- App: Schranktüren Rechner, https://werkalio.com/cabinet-door-size-calculator/de/index.md
 ## Shaker-Tür Maße: die vier Werte, die du brauchst
 
 Eine Shaker-Tür ist ein Rahmen aus zwei Stielen und zwei Riegeln um eine flache Füllung in der Mitte. Die Füllung sitzt in einer Nut an der Innenkante des Rahmens. Vier Werte legen jedes Teilmaß fest:

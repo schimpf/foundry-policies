@@ -2,8 +2,8 @@
 
 > Medidas de frentes de cajones desde el hueco, el solape, la holgura y el espacio entre frentes. Fórmula, ejemplo y reparto del sobrante.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/es/drawer-front-size-calculator/
-- App: Calculadora puertas armario, https://apps.schimpf.es/cabinet-door-size-calculator/es/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/es/drawer-front-size-calculator/
+- App: Calculadora puertas armario, https://werkalio.com/cabinet-door-size-calculator/es/index.md
 ## Cómo calcular la medida del frente de cajón
 
 Una columna de frentes de cajón llena un hueco. Todos los frentes tienen el mismo ancho, y las alturas suman el alto total de la puerta menos los espacios entre frentes. Tres pasos dan la medida del frente de cajón:

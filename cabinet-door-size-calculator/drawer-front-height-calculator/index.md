@@ -2,8 +2,8 @@
 
 > Drawer front calculator: get the height of each drawer front from the opening, overlay, reveal and gap, with equal or custom heights.
 
-- Web: https://apps.schimpf.es/cabinet-door-size-calculator/drawer-front-height-calculator/
-- App: Cabinet Door Calculator, https://apps.schimpf.es/cabinet-door-size-calculator/index.md
+- Web: https://werkalio.com/cabinet-door-size-calculator/drawer-front-height-calculator/
+- App: Cabinet Door Calculator, https://werkalio.com/cabinet-door-size-calculator/index.md
 ## How the drawer front size is worked out
 
 All fronts in a stack share one width, and their heights fill the door height minus the gaps.
@@ -38,4 +38,4 @@ The gap between fronts and the reveal around the stack are two values. Use the s
 
 This tool sizes one stack. The Cabinet Door Calculator app saves each stack as an opening in a project, lets you set the reveal per side, and merges fronts of equal size from several cabinets into one cut list row with a quantity. It also covers single doors, pair doors and shaker doors, and exports the cut list to PDF and CSV. Rounding steps in the app are 1/16" or 1/32", and 1, 0.5 or 0.1 mm.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/cabinet-door-size-calculator/drawer-front-height-calculator/
+An interactive calculator is on the web page: https://werkalio.com/cabinet-door-size-calculator/drawer-front-height-calculator/
