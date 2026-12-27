@@ -2,8 +2,8 @@
 
 > Abschiedsbrief in der Trauer schreiben: Anregungen für einen Brief an Verstorbene wie Eltern, Partner, Kind, Geschwister, Freunde oder Haustier.
 
-- Web: https://apps.schimpf.es/grief-letter-journal/de/unsent-letter-prompts-for-grief/
-- App: Unsent: Abschiedsbrief Trauer, https://apps.schimpf.es/grief-letter-journal/de/index.md
+- Web: https://werkalio.com/grief-letter-journal/de/unsent-letter-prompts-for-grief/
+- App: Unsent: Abschiedsbrief Trauer, https://werkalio.com/grief-letter-journal/de/index.md
 Ein Abschiedsbrief in der Trauer ist ein Brief, den du an einen verstorbenen Menschen schreibst und nicht abschickst. Ein ungesendeter Brief gibt dir einen Ort für das, was du nicht mehr sagen konntest. Niemand liest ihn, also kannst du nichts falsch machen.
 
 Diese Seite zeigt einen einfachen Anfang und danach Anregungen für jede Art von Beziehung. Sie passen für einen Brief an Verstorbene, ob du in ein Trauertagebuch, auf Papier oder in einer App schreibst.
@@ -92,7 +92,7 @@ Grief Letter Journal ist eine Android-App und ein privates Trauertagebuch für u
 - Kostenlose Anregungen stehen zuerst in der Liste, und Anregungen für eine Beziehung stehen vor allgemeinen.
 - 11 der 20 Anregungen sind von Anfang an dabei. Die anderen 9 gehören zur einmaligen Freischaltung, die kein Abo ist.
 - Keep, Seal und Release sind eingebaut. Seal lässt sich nach einer Bestätigung rückgängig machen. Release löscht den Brief nach einer Bestätigung endgültig.
-- Die App hat kein Konto, keine Cloud und keine Internetberechtigung. Deine Briefe bleiben auf deinem Handy, in einer verschlüsselten Datenbank.
+- Die App hat kein Konto und keine Cloud. Deine Briefe bleiben auf deinem Handy, in einer verschlüsselten Datenbank.
 - Es gibt keine Streaks und keine Zähler.
 
 Wenn du dein Handy teilst, kannst du eine App-Sperre mit Fingerabdruck, Gesicht oder Geräte-PIN einschalten.

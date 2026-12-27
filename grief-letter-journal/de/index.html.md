@@ -3,13 +3,13 @@
 > Abschiedsbrief Trauer: Brief an Verstorbene schreiben. Privates Trauertagebuch.
 
 - Android-App, Gerrit Schimpf
-- Web: https://apps.schimpf.es/grief-letter-journal/de/
+- Web: https://werkalio.com/grief-letter-journal/de/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.griefletterjournal&hl=de
-- Datenschutz: https://apps.schimpf.es/grief-letter-journal/privacy/
+- Datenschutz: https://werkalio.com/grief-letter-journal/privacy/
 - Health And Fitness
 - Kontakt: apps@schimpf.es
-- EN: https://apps.schimpf.es/grief-letter-journal/index.md
-- ES: https://apps.schimpf.es/grief-letter-journal/es/index.md
+- EN: https://werkalio.com/grief-letter-journal/index.md
+- ES: https://werkalio.com/grief-letter-journal/es/index.md
 
 ## Über die App
 
@@ -68,18 +68,22 @@ Diese App ersetzt keine professionelle Hilfe. Wenn es dir schlecht geht, sprich 
 
 ## Screenshots
 
-- [Write a letter](https://apps.schimpf.es/grief-letter-journal/screen-1.png)
-- [Gentle prompts](https://apps.schimpf.es/grief-letter-journal/screen-2.png)
-- [End of letter choices](https://apps.schimpf.es/grief-letter-journal/screen-3.png)
-- [Letters for one person](https://apps.schimpf.es/grief-letter-journal/screen-4.png)
-- [Settings](https://apps.schimpf.es/grief-letter-journal/screen-5.png)
+- [Screenshot 1](https://werkalio.com/grief-letter-journal/screen-1.png)
+- [Screenshot 2](https://werkalio.com/grief-letter-journal/screen-2.png)
+- [Screenshot 3](https://werkalio.com/grief-letter-journal/screen-3.png)
+- [Screenshot 4](https://werkalio.com/grief-letter-journal/screen-4.png)
+- [Screenshot 5](https://werkalio.com/grief-letter-journal/screen-5.png)
 
 ## Rechner
 
+- [Was kommt zuerst, der Geburtstag oder der Todestag?](https://werkalio.com/grief-letter-journal/de/birthday-or-death-anniversary-calculator/index.md): Geburtstag oder Todestag: Was kommt zuerst?
+- [Wann kommt meine Erinnerung zum Todestag?](https://werkalio.com/grief-letter-journal/de/grief-anniversary-reminder-calculator/index.md): Erinnerung am Todestag: Datum und Uhrzeit berechnen
+- [Wie lange ist mein geliebter Mensch schon tot?](https://werkalio.com/grief-letter-journal/de/how-long-since-death-calculator/index.md): Wie lange ist der Tod her? Rechner für Jahre, Monate, Tage
 
 ## Ratgeber
 
-- [Abschiedsbrief Trauer: Anregungen für Briefe an Verstorbene](https://apps.schimpf.es/grief-letter-journal/de/unsent-letter-prompts-for-grief/index.md): Abschiedsbrief in der Trauer schreiben: Anregungen für einen Brief an Verstorbene wie Eltern, Partner, Kind, Geschwister, Freunde oder Haustier.
+- [Todestag berechnen: Jahrestag, Tage und Schalttag-Regel](https://werkalio.com/grief-letter-journal/de/death-anniversary-date-calculator/index.md): Finde den nächsten Todestag oder Geburtstag eines Verstorbenen, zähle die Tage und sieh die Regel für den 29. Februar. Passt zum Trauertagebuch.
+- [Abschiedsbrief Trauer: Anregungen für Briefe an Verstorbene](https://werkalio.com/grief-letter-journal/de/unsent-letter-prompts-for-grief/index.md): Abschiedsbrief in der Trauer schreiben: Anregungen für einen Brief an Verstorbene wie Eltern, Partner, Kind, Geschwister, Freunde oder Haustier.
 
 ## Häufige Fragen
 
@@ -89,7 +93,7 @@ Es ist ein privates Trauertagebuch für ungesendete Briefe an Mutter, Vater, Par
 
 ### Verschickt die App meine Briefe irgendwohin?
 
-Nein. Die App hat keine Internetberechtigung, kein Konto und keine KI. Namen, Briefe und Fotos bleiben in einer verschlüsselten Datenbank auf deinem Handy.
+Nein. Die App verschickt deine Briefe nie und hat kein Konto und keine KI. Namen, Briefe und Fotos bleiben in einer verschlüsselten Datenbank auf deinem Handy.
 
 ### Kann jemand, der mein Handy mitnutzt, meine Briefe an Verstorbene lesen?
 

@@ -2,8 +2,8 @@
 
 > Escribe cartas de duelo y cartas no enviadas a un ser querido fallecido. Ideas para tu madre, padre, pareja, hijo, hermano, amigo o mascota.
 
-- Web: https://apps.schimpf.es/grief-letter-journal/es/unsent-letter-prompts-for-grief/
-- App: Unsent: Cartas de duelo, https://apps.schimpf.es/grief-letter-journal/es/index.md
+- Web: https://werkalio.com/grief-letter-journal/es/unsent-letter-prompts-for-grief/
+- App: Unsent: Cartas de duelo, https://werkalio.com/grief-letter-journal/es/index.md
 Las cartas de duelo son cartas que escribes a alguien que ha muerto y no envías. Una carta no enviada te da un lugar donde decir lo que no llegaste a decir. Nadie la lee, así que no hay nada que hacer mal.
 
 Esta página da una forma sencilla de empezar y después ideas para cada tipo de relación. Sirven para una carta a un ser querido fallecido, la escribas en un diario de duelo, en papel o en una app.
@@ -92,7 +92,7 @@ Grief Letter Journal es una app de Android y un diario de duelo privado para car
 - Las ideas gratuitas van primero en la lista, y las de una relación concreta van antes que las generales.
 - 11 de las 20 ideas están incluidas desde el principio. Las otras 9 forman parte del desbloqueo de pago único, que no es una suscripción.
 - Keep, Seal y Release vienen incluidos. Seal se puede deshacer tras confirmarlo. Release elimina la carta para siempre tras confirmarlo.
-- La app no tiene cuenta, ni nube, ni permiso de internet. Tus cartas se quedan en tu móvil, en una base de datos cifrada.
+- La app no tiene cuenta ni nube. Tus cartas se quedan en tu móvil, en una base de datos cifrada.
 - No hay rachas ni contadores.
 
 Si compartes el móvil, puedes activar un bloqueo de la app con tu huella, tu rostro o el PIN del dispositivo.

@@ -3,13 +3,13 @@
 > Cartas de duelo: cartas no enviadas a un ser querido fallecido. Privado.
 
 - app para Android, Gerrit Schimpf
-- Web: https://apps.schimpf.es/grief-letter-journal/es/
+- Web: https://werkalio.com/grief-letter-journal/es/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.griefletterjournal&hl=es
-- Privacidad: https://apps.schimpf.es/grief-letter-journal/privacy/
+- Privacidad: https://werkalio.com/grief-letter-journal/privacy/
 - Health And Fitness
 - Contacto: apps@schimpf.es
-- EN: https://apps.schimpf.es/grief-letter-journal/index.md
-- DE: https://apps.schimpf.es/grief-letter-journal/de/index.md
+- EN: https://werkalio.com/grief-letter-journal/index.md
+- DE: https://werkalio.com/grief-letter-journal/de/index.md
 
 ## Acerca de la app
 
@@ -68,18 +68,22 @@ Esta app no sustituye el apoyo profesional. Si lo estás pasando mal, habla con 
 
 ## Capturas
 
-- [Write a letter](https://apps.schimpf.es/grief-letter-journal/screen-1.png)
-- [Gentle prompts](https://apps.schimpf.es/grief-letter-journal/screen-2.png)
-- [End of letter choices](https://apps.schimpf.es/grief-letter-journal/screen-3.png)
-- [Letters for one person](https://apps.schimpf.es/grief-letter-journal/screen-4.png)
-- [Settings](https://apps.schimpf.es/grief-letter-journal/screen-5.png)
+- [Screenshot 1](https://werkalio.com/grief-letter-journal/screen-1.png)
+- [Screenshot 2](https://werkalio.com/grief-letter-journal/screen-2.png)
+- [Screenshot 3](https://werkalio.com/grief-letter-journal/screen-3.png)
+- [Screenshot 4](https://werkalio.com/grief-letter-journal/screen-4.png)
+- [Screenshot 5](https://werkalio.com/grief-letter-journal/screen-5.png)
 
 ## Calculadoras
 
+- [¿Qué llega antes, el cumpleaños o el aniversario?](https://werkalio.com/grief-letter-journal/es/birthday-or-death-anniversary-calculator/index.md): Cumpleaños o aniversario: ¿cuál llega primero?
+- [¿Cuándo llegará mi recordatorio de aniversario?](https://werkalio.com/grief-letter-journal/es/grief-anniversary-reminder-calculator/index.md): Calculadora de recordatorio de aniversario de duelo
+- [¿Cuánto tiempo hace que murió mi ser querido?](https://werkalio.com/grief-letter-journal/es/how-long-since-death-calculator/index.md): Cuánto tiempo hace del fallecimiento: calculadora
 
 ## Guías
 
-- [Cartas de duelo: ideas para cartas no enviadas](https://apps.schimpf.es/grief-letter-journal/es/unsent-letter-prompts-for-grief/index.md): Escribe cartas de duelo y cartas no enviadas a un ser querido fallecido. Ideas para tu madre, padre, pareja, hijo, hermano, amigo o mascota.
+- [Calculadora de aniversario de fallecimiento y año bisiesto](https://werkalio.com/grief-letter-journal/es/death-anniversary-date-calculator/index.md): Calcula el próximo aniversario de fallecimiento o cumpleaños de un ser querido, los días que faltan y la regla del 29 de febrero.
+- [Cartas de duelo: ideas para cartas no enviadas](https://werkalio.com/grief-letter-journal/es/unsent-letter-prompts-for-grief/index.md): Escribe cartas de duelo y cartas no enviadas a un ser querido fallecido. Ideas para tu madre, padre, pareja, hijo, hermano, amigo o mascota.
 
 ## Preguntas frecuentes
 
@@ -89,7 +93,7 @@ Es un diario de duelo privado para cartas no enviadas a tu madre, tu padre, tu p
 
 ### ¿La app envía mis cartas a alguna parte?
 
-No. La app no tiene permiso de internet, ni cuenta, ni IA. Los nombres, las cartas y las fotos se quedan en una base de datos cifrada en tu móvil.
+No. La app nunca envía tus cartas y no tiene cuenta ni IA. Los nombres, las cartas y las fotos se quedan en una base de datos cifrada en tu móvil.
 
 ### ¿Puede leer mis cartas de duelo alguien que comparte mi móvil?
 

@@ -3,13 +3,13 @@
 > Write unsent grief letters to a loved one who died. Private and encrypted.
 
 - Android app, Gerrit Schimpf
-- Web: https://apps.schimpf.es/grief-letter-journal/
+- Web: https://werkalio.com/grief-letter-journal/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.griefletterjournal&hl=en
-- Privacy policy: https://apps.schimpf.es/grief-letter-journal/privacy/
+- Privacy policy: https://werkalio.com/grief-letter-journal/privacy/
 - Health And Fitness
 - Contact: apps@schimpf.es
-- DE: https://apps.schimpf.es/grief-letter-journal/de/index.md
-- ES: https://apps.schimpf.es/grief-letter-journal/es/index.md
+- DE: https://werkalio.com/grief-letter-journal/de/index.md
+- ES: https://werkalio.com/grief-letter-journal/es/index.md
 
 ## About
 
@@ -68,18 +68,22 @@ This app does not replace professional support. If you are struggling, please ta
 
 ## Screenshots
 
-- [Write a letter](https://apps.schimpf.es/grief-letter-journal/screen-1.png)
-- [Gentle prompts](https://apps.schimpf.es/grief-letter-journal/screen-2.png)
-- [End of letter choices](https://apps.schimpf.es/grief-letter-journal/screen-3.png)
-- [Letters for one person](https://apps.schimpf.es/grief-letter-journal/screen-4.png)
-- [Settings](https://apps.schimpf.es/grief-letter-journal/screen-5.png)
+- [Screenshot 1](https://werkalio.com/grief-letter-journal/screen-1.png)
+- [Screenshot 2](https://werkalio.com/grief-letter-journal/screen-2.png)
+- [Screenshot 3](https://werkalio.com/grief-letter-journal/screen-3.png)
+- [Screenshot 4](https://werkalio.com/grief-letter-journal/screen-4.png)
+- [Screenshot 5](https://werkalio.com/grief-letter-journal/screen-5.png)
 
 ## Calculators
 
+- [Which comes first, the birthday or the anniversary?](https://werkalio.com/grief-letter-journal/birthday-or-death-anniversary-calculator/index.md): Birthday or Death Anniversary: Which Comes First?
+- [When will my anniversary reminder arrive?](https://werkalio.com/grief-letter-journal/grief-anniversary-reminder-calculator/index.md): Grief Anniversary Reminder Time Calculator
+- [How long has it been since my loved one died?](https://werkalio.com/grief-letter-journal/how-long-since-death-calculator/index.md): How Long Since Death Calculator for Grief Letters
 
 ## Guides
 
-- [Grief Letters: Unsent Letter Prompts by Relationship](https://apps.schimpf.es/grief-letter-journal/unsent-letter-prompts-for-grief/index.md): Write grief letters and unsent letters to a loved one who died. Prompts for a parent, partner, child, sibling, friend or pet, plus steps to start.
+- [Death Anniversary Date Calculator and Leap Day Rule](https://werkalio.com/grief-letter-journal/death-anniversary-date-calculator/index.md): Find the next death anniversary or birthday of a loved one who died, count the days left, and see the 29 February rule. Pairs with a grief journal.
+- [Grief Letters: Unsent Letter Prompts by Relationship](https://werkalio.com/grief-letter-journal/unsent-letter-prompts-for-grief/index.md): Write grief letters and unsent letters to a loved one who died. Prompts for a parent, partner, child, sibling, friend or pet, plus steps to start.
 
 ## Questions and answers
 
@@ -89,7 +93,7 @@ It is a private grief journal for unsent letters to a parent, partner, child, si
 
 ### Does the app send my letters anywhere?
 
-No. The app has no internet permission, no account and no AI. Names, letters and photos stay in an encrypted database on your phone.
+No. The app never sends your letters anywhere, and it has no account and no AI. Names, letters and photos stay in an encrypted database on your phone.
 
 ### Can someone who shares my phone read my grief letters?
 

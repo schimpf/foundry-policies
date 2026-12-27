@@ -400,6 +400,10 @@ Sitemap: https://werkalio.com/sitemap.xml
 - [Feed Your People Game: Grain Calculator for Der Monarch](https://werkalio.com/der-monarch/feed-your-people-game-grain-calculator/index.md): Turn Based Economic Strategy, How much grain should you feed in Der Monarch? Enter your people, taxes and justice and see births, deaths, starvation and migration for the year.
 - [Rise to Emperor War Calculator for Der Monarch](https://werkalio.com/der-monarch/rise-to-emperor-war-calculator/index.md): Turn Based Economic Strategy, Should you attack in Der Monarch? Enter your companies and the defender's soldiers to see the chance to win, the land gained and the soldiers lost.
 - [Turn Based Economic Strategy Harvest Calculator](https://werkalio.com/der-monarch/turn-based-economic-strategy-harvest-calculator/index.md): Turn Based Economic Strategy, Plan fields in Der Monarch, a turn based economic strategy game. See the lowest and highest harvest, the serf limit and next year's soil.
+- [Birthday or Death Anniversary: Which Comes First?](https://werkalio.com/grief-letter-journal/birthday-or-death-anniversary-calculator/index.md): Unsent: Grief Letters, Compare the next birthday and death anniversary of a loved one who died, see the days left for each, and plan a grief letter.
+- [Death Anniversary Date Calculator and Leap Day Rule](https://werkalio.com/grief-letter-journal/death-anniversary-date-calculator/index.md): Unsent: Grief Letters, Find the next death anniversary or birthday of a loved one who died, count the days left, and see the 29 February rule. Pairs with a grief journal.
+- [Grief Anniversary Reminder Time Calculator](https://werkalio.com/grief-letter-journal/grief-anniversary-reminder-calculator/index.md): Unsent: Grief Letters, See the day and hour your grief anniversary reminder arrives, how long until it, and when a 1-day snooze comes back. For unsent letters.
+- [How Long Since Death Calculator for Grief Letters](https://werkalio.com/grief-letter-journal/how-long-since-death-calculator/index.md): Unsent: Grief Letters, Count the years, months and days since a loved one died and find the next anniversary. Then write an unsent letter in a private grief journal.
 - [Grief Letters: Unsent Letter Prompts by Relationship](https://werkalio.com/grief-letter-journal/unsent-letter-prompts-for-grief/index.md): Unsent: Grief Letters, Write grief letters and unsent letters to a loved one who died. Prompts for a parent, partner, child, sibling, friend or pet, plus steps to start.
 - [Common Network Ports List and What They Mean](https://werkalio.com/wifi-manager-and-test-tool/common-network-ports-list/index.md): WiFi Scanner & Network Tools, A list of common TCP ports on home networks, what each service does, and how to check which ports a device has open on your own network.
 - [Ping Test Results Calculator (Is My Ping Good?)](https://werkalio.com/wifi-manager-and-test-tool/ping-test-results-calculator/index.md): WiFi Scanner & Network Tools, Paste your ping times to get the minimum, average, maximum and packet loss, and see each reply rated good, fair or poor.
@@ -8205,13 +8209,13 @@ Android 8.0 and newer, on phones and tablets. It follows the system light or dar
 > Write unsent grief letters to a loved one who died. Private and encrypted.
 
 - Android app, Gerrit Schimpf
-- Web: https://apps.schimpf.es/grief-letter-journal/
+- Web: https://werkalio.com/grief-letter-journal/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.griefletterjournal&hl=en
-- Privacy policy: https://apps.schimpf.es/grief-letter-journal/privacy/
+- Privacy policy: https://werkalio.com/grief-letter-journal/privacy/
 - Health And Fitness
 - Contact: apps@schimpf.es
-- DE: https://apps.schimpf.es/grief-letter-journal/de/index.md
-- ES: https://apps.schimpf.es/grief-letter-journal/es/index.md
+- DE: https://werkalio.com/grief-letter-journal/de/index.md
+- ES: https://werkalio.com/grief-letter-journal/es/index.md
 
 ## About
 
@@ -8270,18 +8274,22 @@ This app does not replace professional support. If you are struggling, please ta
 
 ## Screenshots
 
-- [Write a letter](https://apps.schimpf.es/grief-letter-journal/screen-1.png)
-- [Gentle prompts](https://apps.schimpf.es/grief-letter-journal/screen-2.png)
-- [End of letter choices](https://apps.schimpf.es/grief-letter-journal/screen-3.png)
-- [Letters for one person](https://apps.schimpf.es/grief-letter-journal/screen-4.png)
-- [Settings](https://apps.schimpf.es/grief-letter-journal/screen-5.png)
+- [Screenshot 1](https://werkalio.com/grief-letter-journal/screen-1.png)
+- [Screenshot 2](https://werkalio.com/grief-letter-journal/screen-2.png)
+- [Screenshot 3](https://werkalio.com/grief-letter-journal/screen-3.png)
+- [Screenshot 4](https://werkalio.com/grief-letter-journal/screen-4.png)
+- [Screenshot 5](https://werkalio.com/grief-letter-journal/screen-5.png)
 
 ## Calculators
 
+- [Which comes first, the birthday or the anniversary?](https://werkalio.com/grief-letter-journal/birthday-or-death-anniversary-calculator/index.md): Birthday or Death Anniversary: Which Comes First?
+- [When will my anniversary reminder arrive?](https://werkalio.com/grief-letter-journal/grief-anniversary-reminder-calculator/index.md): Grief Anniversary Reminder Time Calculator
+- [How long has it been since my loved one died?](https://werkalio.com/grief-letter-journal/how-long-since-death-calculator/index.md): How Long Since Death Calculator for Grief Letters
 
 ## Guides
 
-- [Grief Letters: Unsent Letter Prompts by Relationship](https://apps.schimpf.es/grief-letter-journal/unsent-letter-prompts-for-grief/index.md): Write grief letters and unsent letters to a loved one who died. Prompts for a parent, partner, child, sibling, friend or pet, plus steps to start.
+- [Death Anniversary Date Calculator and Leap Day Rule](https://werkalio.com/grief-letter-journal/death-anniversary-date-calculator/index.md): Find the next death anniversary or birthday of a loved one who died, count the days left, and see the 29 February rule. Pairs with a grief journal.
+- [Grief Letters: Unsent Letter Prompts by Relationship](https://werkalio.com/grief-letter-journal/unsent-letter-prompts-for-grief/index.md): Write grief letters and unsent letters to a loved one who died. Prompts for a parent, partner, child, sibling, friend or pet, plus steps to start.
 
 ## Questions and answers
 
@@ -8291,7 +8299,7 @@ It is a private grief journal for unsent letters to a parent, partner, child, si
 
 ### Does the app send my letters anywhere?
 
-No. The app has no internet permission, no account and no AI. Names, letters and photos stay in an encrypted database on your phone.
+No. The app never sends your letters anywhere, and it has no account and no AI. Names, letters and photos stay in an encrypted database on your phone.
 
 ### Can someone who shares my phone read my grief letters?
 

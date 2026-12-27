@@ -2,8 +2,8 @@
 
 > Write grief letters and unsent letters to a loved one who died. Prompts for a parent, partner, child, sibling, friend or pet, plus steps to start.
 
-- Web: https://apps.schimpf.es/grief-letter-journal/unsent-letter-prompts-for-grief/
-- App: Unsent: Grief Letters, https://apps.schimpf.es/grief-letter-journal/index.md
+- Web: https://werkalio.com/grief-letter-journal/unsent-letter-prompts-for-grief/
+- App: Unsent: Grief Letters, https://werkalio.com/grief-letter-journal/index.md
 Grief letters are letters you write to someone who has died, and do not send. An unsent letter gives you a place to say what you did not get to say. There is no reader, so there is nothing to get wrong.
 
 This page gives a simple way to begin, then prompts for each kind of relationship. They work for a letter to someone you lost, whether you write in a grief diary, on paper or in an app.
@@ -92,7 +92,7 @@ Grief Letter Journal is an Android app and private grief journal for unsent lett
 - Free prompts come first in the list, and prompts for one relation come before general ones.
 - 11 of the 20 prompts are included from the start. The other 9 are part of the one-time unlock, which is not a subscription.
 - Keep, Seal and Release are built in. Seal can be undone after you confirm. Release deletes the letter for good after you confirm.
-- The app has no account, no cloud and no internet permission. Your letters stay on your phone, in an encrypted database.
+- The app has no account and no cloud. Your letters stay on your phone, in an encrypted database.
 - There are no streaks and no counters.
 
 If you share your phone, you can turn on an app lock with your fingerprint, face or device PIN.
