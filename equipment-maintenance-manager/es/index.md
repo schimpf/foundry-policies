@@ -15,7 +15,7 @@
 
 Mantenimiento de Maquinaria es una app de control de mantenimiento para contratistas, empresas de jardinería y equipos pequeños. Pega una etiqueta QR en un cortacésped, una excavadora o un remolque, escanéala y verás el historial de esa máquina. Allí mismo anotas un mantenimiento o una lectura del horómetro, también sin cobertura.
 
-Cada máquina guarda su historial de mantenimiento con revisiones, reparaciones, inspecciones, piezas, costes y fotos. Los intervalos y las instrucciones los pones tú o el fabricante. La app no garantiza la seguridad ni el cumplimiento normativo.
+En el mantenimiento de maquinaria, cada máquina conserva su historial de mantenimiento con revisiones, reparaciones, inspecciones, piezas, costes y fotos. Los intervalos y las instrucciones los pones tú o el fabricante. La app no garantiza la seguridad ni el cumplimiento normativo.
 
 ## Funciones
 
@@ -25,7 +25,7 @@ Cada máquina guarda su historial de mantenimiento con revisiones, reparaciones,
 - Elige un aviso con antelación fija o calculado según el uso de los últimos 60 días
 - En la pantalla de inicio ves qué está vencido, qué vence pronto y qué está al día
 - Recibe un recordatorio diario en el móvil y, si quieres, un resumen por correo
-- Consulta los próximos trabajos en el calendario
+- Consulta en el calendario los próximos trabajos de mantenimiento preventivo
 
 ### Horómetro y control de horas de maquinaria
 
@@ -42,7 +42,7 @@ Cada máquina guarda su historial de mantenimiento con revisiones, reparaciones,
 
 ### Mantenimiento de equipos y máquinas
 
-- Tipos para cortacésped, excavadora, minicargadora, compresor, biotrituradora y remolque, con los intervalos que tú indiques
+- Tipos para cortacésped, excavadora, minicargadora, compresor, biotrituradora y remolque, con trabajos sugeridos y los intervalos que tú indiques
 - Organiza el mantenimiento de máquinas con una ubicación y un responsable para cada una
 - Mueve o traspasa una máquina entre ubicaciones y personas
 

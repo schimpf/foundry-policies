@@ -20,7 +20,7 @@ Sitemap: https://werkalio.com/sitemap.xml
 - [Dog Training Log & Tracker](https://werkalio.com/dog-training-log/index.md): Tap to count: a dog training log, puppy training log and dog training tracker
 - [Dues Ledger: Club Dues Tracker](https://werkalio.com/small-club-dues-ledger/index.md): Club dues tracker with overdue dues reminders and an annual treasurer report
 - [Dyslexia Reader: Reading Ruler](https://werkalio.com/dyslexia-reader-android/index.md): Dyslexia reader with dyslexia friendly font and reading ruler for your own books
-- [Equipment Maintenance Log](https://werkalio.com/equipment-maintenance-manager/index.md): Equipment maintenance log and equipment service log that shows what is due
+- [Equipment Maintenance Log](https://werkalio.com/equipment-maintenance-manager/index.md): Equipment service log and equipment maintenance tracker that shows what's due
 - [Exchange Log: Custody Log](https://werkalio.com/co-parent-exchange-log/index.md): Custody log and parenting time log for every handover, with locked times
 - [Field Forms: Job Sheet App](https://werkalio.com/offline-trades-field-forms/index.md): Job sheet app: inspection checklist, photos, signatures and quote to invoice
 - [Fire Extinguisher Inspection](https://werkalio.com/offline-fire-extinguisher-tagging/index.md): Fire extinguisher inspection: NFPA 10 checklist, extinguisher QR tag scanner

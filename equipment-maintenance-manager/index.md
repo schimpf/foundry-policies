@@ -1,6 +1,6 @@
 # Equipment Maintenance Log
 
-> Equipment maintenance log and equipment service log that shows what is due
+> Equipment service log and equipment maintenance tracker that shows what's due
 
 - Android app, Gerrit Schimpf
 - Web: https://werkalio.com/equipment-maintenance-manager/
@@ -13,9 +13,9 @@
 
 ## About
 
-Equipment Maintenance Log is an equipment maintenance app for owner-run contractors, landscapers and small crews. Put a QR label on a mower, excavator or trailer, scan it, and you see that machine's history. You can log a service or a meter reading right there, even without signal.
+Equipment Maintenance Log is an equipment maintenance app and equipment maintenance tracker for owner-run contractors, landscapers and small crews. Put a QR label on a mower, excavator or trailer, scan it, and you see that machine's history. You can log a service or a meter reading right there, even without signal.
 
-Use it as your equipment logbook or machine maintenance log. Each machine keeps its services, repairs, inspections, parts, costs and photos. Intervals and instructions come from you or the manufacturer, and the app gives no safety or compliance guarantee.
+Use it as your equipment logbook or machine maintenance log. Each machine's equipment service log keeps its services, repairs, inspections, parts, costs and photos. Intervals and instructions come from you or the manufacturer, and the app gives no safety or compliance guarantee.
 
 ## Features
 
@@ -37,7 +37,7 @@ Use it as your equipment logbook or machine maintenance log. Each machine keeps 
 
 - Scan your own QR labels or a barcode already on the machine
 - Tick the jobs you did and add parts, cost, a receipt photo or notes when you need them
-- An unsaved entry is kept as a draft
+- Unsaved entries are kept as drafts
 - Entries are saved on the phone first and upload to the app's server when you are online
 
 ### Lawn equipment maintenance and landscaping
@@ -45,7 +45,7 @@ Use it as your equipment logbook or machine maintenance log. Each machine keeps 
 - Pick a type for a mower, excavator, skid steer, compressor, chipper or trailer and enter your own intervals for the suggested jobs
 - Plan lawn equipment maintenance such as blade sharpening and oil changes
 - Use it as a landscaping equipment tracker with a location and responsible person for each machine
-- Move or hand over a machine between sites and people
+- Move or hand over machines between sites and people
 
 ### Reports from your equipment log
 

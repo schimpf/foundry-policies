@@ -20,7 +20,7 @@ Sitemap: https://werkalio.com/sitemap.xml
 - [Dog Training Log & Tracker](https://werkalio.com/dog-training-log/index.md): Tap to count: a dog training log, puppy training log and dog training tracker
 - [Dues Ledger: Club Dues Tracker](https://werkalio.com/small-club-dues-ledger/index.md): Club dues tracker with overdue dues reminders and an annual treasurer report
 - [Dyslexia Reader: Reading Ruler](https://werkalio.com/dyslexia-reader-android/index.md): Dyslexia reader with dyslexia friendly font and reading ruler for your own books
-- [Equipment Maintenance Log](https://werkalio.com/equipment-maintenance-manager/index.md): Equipment maintenance log and equipment service log that shows what is due
+- [Equipment Maintenance Log](https://werkalio.com/equipment-maintenance-manager/index.md): Equipment service log and equipment maintenance tracker that shows what's due
 - [Exchange Log: Custody Log](https://werkalio.com/co-parent-exchange-log/index.md): Custody log and parenting time log for every handover, with locked times
 - [Field Forms: Job Sheet App](https://werkalio.com/offline-trades-field-forms/index.md): Job sheet app: inspection checklist, photos, signatures and quote to invoice
 - [Fire Extinguisher Inspection](https://werkalio.com/offline-fire-extinguisher-tagging/index.md): Fire extinguisher inspection: NFPA 10 checklist, extinguisher QR tag scanner
@@ -1883,7 +1883,7 @@ Android 10 (API 29) and newer, on phones and tablets.
 
 # Equipment Maintenance Log
 
-> Equipment maintenance log and equipment service log that shows what is due
+> Equipment service log and equipment maintenance tracker that shows what's due
 
 - Android app, Gerrit Schimpf
 - Web: https://werkalio.com/equipment-maintenance-manager/
@@ -1896,9 +1896,9 @@ Android 10 (API 29) and newer, on phones and tablets.
 
 ## About
 
-Equipment Maintenance Log is an equipment maintenance app for owner-run contractors, landscapers and small crews. Put a QR label on a mower, excavator or trailer, scan it, and you see that machine's history. You can log a service or a meter reading right there, even without signal.
+Equipment Maintenance Log is an equipment maintenance app and equipment maintenance tracker for owner-run contractors, landscapers and small crews. Put a QR label on a mower, excavator or trailer, scan it, and you see that machine's history. You can log a service or a meter reading right there, even without signal.
 
-Use it as your equipment logbook or machine maintenance log. Each machine keeps its services, repairs, inspections, parts, costs and photos. Intervals and instructions come from you or the manufacturer, and the app gives no safety or compliance guarantee.
+Use it as your equipment logbook or machine maintenance log. Each machine's equipment service log keeps its services, repairs, inspections, parts, costs and photos. Intervals and instructions come from you or the manufacturer, and the app gives no safety or compliance guarantee.
 
 ## Features
 
@@ -1920,7 +1920,7 @@ Use it as your equipment logbook or machine maintenance log. Each machine keeps 
 
 - Scan your own QR labels or a barcode already on the machine
 - Tick the jobs you did and add parts, cost, a receipt photo or notes when you need them
-- An unsaved entry is kept as a draft
+- Unsaved entries are kept as drafts
 - Entries are saved on the phone first and upload to the app's server when you are online
 
 ### Lawn equipment maintenance and landscaping
@@ -1928,7 +1928,7 @@ Use it as your equipment logbook or machine maintenance log. Each machine keeps 
 - Pick a type for a mower, excavator, skid steer, compressor, chipper or trailer and enter your own intervals for the suggested jobs
 - Plan lawn equipment maintenance such as blade sharpening and oil changes
 - Use it as a landscaping equipment tracker with a location and responsible person for each machine
-- Move or hand over a machine between sites and people
+- Move or hand over machines between sites and people
 
 ### Reports from your equipment log
 

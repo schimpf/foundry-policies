@@ -15,7 +15,7 @@
 
 Maschinenwartung ist ein digitales Wartungsbuch für GaLaBau, Bauunternehmen und kleine Teams. Klebe ein QR-Etikett auf Mäher, Bagger oder Anhänger, scanne es und du siehst die Historie der Maschine. Wartung und Zählerstand trägst du direkt dort ein, auch ohne Empfang.
 
-Das Wartungsbuch dient dir auch als Maschinenlogbuch für Wartungen, Reparaturen, Prüfungen, Teile, Kosten und Fotos. Intervalle und Anleitungen kommen von dir oder vom Hersteller. Die App gibt keine Sicherheits- oder Konformitätsgarantie.
+Als Wartungsbuch für Maschinen und Maschinenlogbuch hält die App Wartungen, Reparaturen, Prüfungen, Teile, Kosten und Fotos fest. Intervalle und Anleitungen kommen von dir oder vom Hersteller. Die App gibt keine Sicherheits- oder Konformitätsgarantie.
 
 ## Funktionen
 
@@ -25,7 +25,7 @@ Das Wartungsbuch dient dir auch als Maschinenlogbuch für Wartungen, Reparaturen
 - Lass dich mit festem Vorlauf warnen oder nach einer Prognose aus der Nutzung der letzten 60 Tage
 - Auf der Startseite siehst du, was überfällig, bald fällig oder im Plan ist
 - Die Wartungserinnerung kommt täglich aufs Handy, auf Wunsch gibt es auch eine E-Mail-Übersicht
-- Der Kalender zeigt die anstehenden Arbeiten
+- Im Kalender des Wartungsplaners siehst du die anstehenden Arbeiten
 
 ### Betriebsstunden und zählerstände
 
