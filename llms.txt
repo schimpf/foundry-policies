@@ -26,7 +26,7 @@ Sitemap: https://werkalio.com/sitemap.xml
 - [Fire Extinguisher Inspection](https://werkalio.com/offline-fire-extinguisher-tagging/index.md): Fire extinguisher inspection: NFPA 10 checklist, extinguisher QR tag scanner
 - [Frost Dates: Planting Calendar](https://werkalio.com/frost-date-garden-calendar/index.md): Frost date calendar with a seed starting schedule and vegetable planting dates
 - [GLP Mate: GLP-1 Diary](https://werkalio.com/glp1/index.md): GLP-1 diary with injection site rotation and a food noise tracker.
-- [Gout Flare Tracker & Diet Log](https://werkalio.com/gout-flare-diet-log/index.md): Gout flare tracker, gout trigger tracker and gout food diary in one app.
+- [Gout Flare Tracker & Diet Log](https://werkalio.com/gout-flare-diet-log/index.md): Gout flare tracker, gout trigger tracker and gout food diary to spot patterns
 - [Hive Log: Hive Inspection Log](https://werkalio.com/beekeeping-hive-log/index.md): Hive inspection log, varroa tracker and beekeeping logbook for every hive
 - [Horse Care Log: Health Record](https://werkalio.com/horse-care-log/index.md): Horse care log: farrier reminder and horse vaccine tracker for all horses
 - [IEP Logger: IEP Goal Tracker](https://werkalio.com/iep-goal-progress-logger/index.md): IEP goal tracker with IEP progress report and 504 plan tracker for parents

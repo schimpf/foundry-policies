@@ -55,4 +55,4 @@ Finger-prick meters exist, but their accuracy varies. For a log you plan to show
 
 Diet changes the value less than many people expect, and medicine does more. This app does not give medical advice and cannot say whether your level is right for you. Your doctor sets the target and the treatment.
 
-Gout Flare Diet Log keeps the uric acid log on your phone, with no account and no internet access.
+Gout Flare Diet Log keeps the uric acid log on your phone, with no account, and it works without internet.

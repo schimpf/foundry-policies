@@ -55,4 +55,4 @@ Existen medidores de punción en el dedo, pero su precisión varía. Para un reg
 
 La dieta cambia el valor menos de lo que muchos esperan, y la medicación lo cambia más. Esta app no da consejos médicos y no puede decir si tu nivel es el adecuado para ti. Tu médico fija el objetivo y el tratamiento.
 
-Gout Flare Diet Log guarda el registro de ácido úrico en tu teléfono, sin cuenta y sin acceso a internet.
+Gout Flare Diet Log guarda el registro de ácido úrico en tu teléfono, sin cuenta, y funciona sin internet.

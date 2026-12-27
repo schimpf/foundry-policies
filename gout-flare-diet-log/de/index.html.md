@@ -6,62 +6,64 @@
 - Web: https://werkalio.com/gout-flare-diet-log/de/
 - Bald bei Google Play
 - Datenschutz: https://werkalio.com/gout-flare-diet-log/privacy/
-- Health & Fitness
+- Health And Fitness
 - Kontakt: apps@schimpf.es
 - EN: https://werkalio.com/gout-flare-diet-log/index.md
 - ES: https://werkalio.com/gout-flare-diet-log/es/index.md
 
 ## Über die App
 
-Gout Flare Diet Log ist ein Gicht Tagebuch für Menschen, die ihre eigenen Gichtanfall Auslöser finden wollen. Sie tragen Essen, Getränke und Anfälle ein und sehen, was oft vor einem Anfall auf dem Teller oder im Glas war.
+Gout Flare Diet Log ist ein Gicht Tagebuch, mit dem du nach deinem persönlichen Gichtanfall Auslöser suchen kannst. Du trägst Essen, Getränke und Anfälle ein und siehst, was oft vor einem Anfall auf dem Teller oder im Glas war.
 
-Die Gicht Tagebuch App ist zugleich ein Harnsäure Tagebuch, ein Gicht Ernährungstagebuch und ein Gicht Trigger Tracker. Ihre Einträge bleiben auf Ihrem Handy.
+Die Gicht Tagebuch App ist auch dein Gicht Ernährungstagebuch, Harnsäure Tagebuch und Gicht Trigger Tracker. Dein Tagebuch bleibt auf deinem Handy.
 
 ## Funktionen
 
 ### Gicht ernährungstagebuch in sekunden
 
-- Ein Tipp für Bier, Spirituosen, Limonade oder Wasser.
-- 65 Lebensmittel und Getränke mit Puringehalt sind eingebaut. Eigene Einträge lassen sich ergänzen.
+- Einmal tippen für Bier, Schnaps, Limo oder Wasser.
+- 65 Lebensmittel und Getränke mit Puringehalt sind eingebaut, eigene kannst du ergänzen.
 - Favoriten und zuletzt genutzte Einträge stehen oben.
 
 ### Gichtanfälle protokollieren
 
-- Das Gichtanfall Tagebuch speichert Gelenk, Stärke von 1 bis 10, Beginn und Ende, Medikament und Notizen.
-- Die Startseite zeigt die Tage seit dem letzten Anfall.
-- Der Verlauf ist nach Tagen gruppiert, mit Filtern für Essen, Getränke und Anfälle. So führen Sie Ihr Gichtschub Tagebuch an einem Ort.
+- Das Gichtanfall Tagebuch speichert Gelenk, Stärke von 1 bis 10, Beginn und Ende, Medikamente und Notizen.
+- Die Seite „Heute“ zeigt die Tage seit dem letzten Schub.
+- Der Verlauf ordnet dein Gichtschub Tagebuch nach Tagen, mit Filtern für Essen, Getränke und Schübe.
 
 ### Gicht auslöser finden (PRO)
 
-- Das Auslöser-Ranking zeigt Ihre persönlichen Auslöser: Es prüft, was Sie 0 bis 24, 24 bis 48 und 48 bis 72 Stunden vor jedem Anfall eingetragen haben.
-- Jeder Eintrag zeigt, vor wie vielen Anfällen er vorkam, wie das im Vergleich zu Ihren normalen Tagen aussieht und wie sicher das Ergebnis ist.
-- Bei zu wenigen Daten sagt die App das und zeigt, was noch fehlt. Nötig sind mindestens 3 Anfälle und 14 Tage mit Einträgen.
+- Das Ranking prüft, was du 0 bis 24, 24 bis 48 und 48 bis 72 Stunden vor jedem Anfall eingetragen hast.
+- Jeder Eintrag zeigt, vor wie vielen Anfällen er vorkam, wie das im Vergleich zu deinen üblichen Tagen aussieht und wie sicher das Ergebnis ist.
+- Nötig sind mindestens 3 Anfälle und 14 Tage mit Einträgen. Bis dahin zeigt die App, was noch fehlt.
 
 ### Harnsäure tagebuch
 
-- Laborwerte in mg/dL oder µmol/L eintragen.
-- Ein Diagramm zeigt den Verlauf im Vergleich zu Ihrer Zielwert-Linie.
+- Trag deine Laborwerte in mg/dl oder µmol/l ein.
+- Ein Diagramm zeigt den Verlauf im Vergleich zu deiner Ziellinie.
 
 ### Gicht arztbericht (PRO)
 
-- PDF oder CSV mit Anfällen, Harnsäurewerten und Mustern für 30 Tage, 90 Tage, 12 Monate oder alle Daten.
-- Die Datei entsteht auf Ihrem Handy. Sie bestimmen, wohin sie geht.
+- PDF oder CSV für 30 Tage, 90 Tage, 12 Monate oder alle Daten.
+- Das PDF fasst Anfälle, Harnsäurewerte und Muster zusammen.
+- Die Datei entsteht auf deinem Handy, und du entscheidest, wohin du sie schickst.
 
 ### Widget und erinnerung
 
-- Das Widget zeigt die Tage seit dem letzten Anfall und trägt Bier, Spirituosen oder Limonade mit einem Tipp ein.
-- Die tägliche Erinnerung ist aus, bis Sie sie einschalten.
+- Das Widget zeigt die Tage seit dem letzten Schub und trägt Bier, Schnaps oder Limo per Fingertipp ein.
+- Die tägliche Erinnerung ist aus, bis du sie einschaltest.
 
-### Privat entworfen
+### Privat und gut lesbar
 
-Pro ist ein einmaliger Kauf und schaltet das Auslöser-Ranking und den Arztbericht frei. Eintragen, Verlauf, Anfälle, Harnsäure, Widget und Erinnerung funktionieren ohne Pro.
+Das Auslöser-Ranking und der Gicht Arztbericht brauchen den Pro-Kauf. Das Eintragen von Essen, Getränken, Anfällen und Harnsäure sowie Verlauf, Widget und Erinnerung funktionieren ohne Pro.
 
-Diese App gibt keine medizinischen Ratschläge und stellt keine Diagnosen. Ein Muster in Ihrem Tagebuch beweist keine Ursache. Sprechen Sie mit Ihrem Arzt über Ihre Gicht und Ihre Behandlung.
+Diese App gibt keine medizinischen Ratschläge und stellt keine Diagnosen. Ein Muster in deinem Tagebuch beweist keine Ursache. Sprich mit deiner Ärztin oder deinem Arzt über deine Gicht und deine Behandlung.
 
-- Kein Konto und keine Anmeldung.
-- Die App hat keinen Internetzugriff und kein Tracking.
-- Ihr Gicht Tagebuch ist von Cloud-Backups ausgenommen.
-- Heller und dunkler Modus, Tablet-Layouts, Beschriftungen für Screenreader, Englisch, Spanisch und Deutsch.
+- Kein Konto, keine Anmeldung, kein Tracking.
+- Die App selbst geht nur online, wenn du einen Bericht „Das war schwer zu bedienen“ sendest.
+- Dein Tagebuch ist von Android-Backups ausgenommen.
+- Helles, dunkles und kontrastreiches Design, Tablet-Layouts und Beschriftungen für Screenreader.
+- Auf Deutsch, Englisch und Spanisch.
 
 ## Screenshots
 
@@ -87,7 +89,7 @@ Diese App gibt keine medizinischen Ratschläge und stellt keine Diagnosen. Ein M
 
 ### Brauche ich ein Konto, und braucht die App Internet?
 
-Nein, es gibt kein Konto und keine Anmeldung. Die App hat keinen Internetzugriff, Ihre Einträge bleiben auf Ihrem Handy und sind von Cloud-Backups ausgenommen.
+Nein, es gibt kein Konto und keine Anmeldung. Das Tagebuch funktioniert ohne Internet. Ihre Einträge bleiben auf Ihrem Handy und sind von Cloud-Backups ausgenommen.
 
 ### Was ist kostenlos und was braucht Pro?
 

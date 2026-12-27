@@ -55,4 +55,4 @@ Es gibt Messgeräte für den Fingerstich, ihre Genauigkeit schwankt aber. Für e
 
 Die Ernährung verändert den Wert weniger, als viele erwarten, und Medikamente verändern ihn stärker. Diese App gibt keine medizinischen Ratschläge und kann nicht sagen, ob Ihr Wert für Sie richtig ist. Ihr Arzt legt Zielwert und Behandlung fest.
 
-Gout Flare Diet Log führt das Harnsäure Tagebuch auf Ihrem Handy, ohne Konto und ohne Internetzugriff.
+Gout Flare Diet Log führt das Harnsäure Tagebuch auf Ihrem Handy, ohne Konto, und funktioniert ohne Internet.

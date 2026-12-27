@@ -1,67 +1,70 @@
 # Diario de gota y ácido úrico
 
-> Diario de gota: desencadenantes de gota y registro de ácido úrico
+> Diario de gota con registro de ácido úrico para ver desencadenantes de gota
 
 - app para Android, Gerrit Schimpf
 - Web: https://werkalio.com/gout-flare-diet-log/es/
 - Pronto en Google Play
 - Privacidad: https://werkalio.com/gout-flare-diet-log/privacy/
-- Health & Fitness
+- Health And Fitness
 - Contacto: apps@schimpf.es
 - EN: https://werkalio.com/gout-flare-diet-log/index.md
 - DE: https://werkalio.com/gout-flare-diet-log/de/index.md
 
 ## Acerca de la app
 
-Gout Flare Diet Log es un diario de gota para quien quiere descubrir sus propios desencadenantes de gota. Anotas comidas, bebidas y brotes de gota, y ves qué aparecía con frecuencia antes de cada crisis de gota o ataque de gota.
+Gout Flare Diet Log es un diario de gota para buscar tus propios desencadenantes de gota. Anotas comidas, bebidas y ataques, y ves qué aparecía a menudo antes de cada crisis de gota.
 
-También funciona como registro de ácido úrico, diario de ácido úrico y seguimiento de gota. Tus datos se quedan en el teléfono.
+Te sirve para el seguimiento de gota y como registro de ácido úrico. Tu diario se queda en el móvil.
 
 ## Funciones
 
 ### Diario de gota: comidas y bebidas en segundos
 
-- Un toque para cerveza, licores, refrescos o agua.
-- Busca entre 65 alimentos y bebidas con nivel de purinas incluidos, o añade los tuyos.
-- Los favoritos y los elementos recientes aparecen arriba.
+- Un toque para cerveza, licor, refresco o agua.
+- Busca entre 65 alimentos y bebidas incluidos, con su nivel de purinas, o añade los tuyos.
+- Los favoritos y los recientes aparecen arriba.
 
-### Registro de brotes
+### Registro de brotes de gota
 
-- El diario guarda articulación, intensidad del 1 al 10, inicio y fin, medicación y notas. Es tu registro de brotes en un solo lugar.
-- La pantalla Hoy muestra los días desde el último brote.
-- El historial agrupa todo por día, con filtros de comida, bebidas y brotes.
+- Cada ataque de gota se guarda con la articulación, la intensidad del 1 al 10, el inicio y el fin, la medicación y tus notas.
+- La pantalla Hoy muestra los días desde el último ataque.
+- El historial agrupa tu registro de brotes por día, con filtros de comida, bebidas y ataques.
 
 ### Desencadenantes de gota (PRO)
 
-- El ranking revisa lo que anotaste 0 a 24, 24 a 48 y 48 a 72 horas antes de cada brote de gota.
-- Cada elemento muestra ante cuántos brotes apareció, cómo se compara con tus días normales y qué fiable es el resultado.
-- Con pocos datos, la app lo dice y muestra cuánto falta. Hacen falta al menos 3 brotes y 14 días con registros.
+- La clasificación revisa lo que anotaste de 0 a 24, de 24 a 48 y de 48 a 72 horas antes de cada crisis de gota.
+- Cada elemento muestra antes de cuántos brotes de gota apareció, cómo se compara con tus días habituales y qué confianza tiene el resultado.
+- Hacen falta al menos 3 ataques y 14 días con registros. Hasta entonces, la app muestra cuánto falta.
 
 ### Registro de ácido úrico
 
-- Añade tus valores de laboratorio en mg/dL o µmol/L.
+- Añade tus resultados de laboratorio en mg/dL o µmol/L.
 - Un gráfico de ácido úrico muestra tu evolución frente a tu línea objetivo.
+- Puedes usarlo como diario de ácido úrico entre una analítica y otra.
 
 ### Informe para tu médico (PRO)
 
-- Crea un PDF o CSV con brotes, valores de ácido úrico y patrones de los últimos 30 días, 90 días, 12 meses o todos los datos.
-- El archivo se crea en tu teléfono. Tú decides adónde va.
+- Crea un PDF o CSV de los últimos 30 días, 90 días o 12 meses, o de todos los datos.
+- El PDF resume brotes, valores de ácido úrico y patrones.
+- El archivo se crea en tu móvil y tú decides adónde enviarlo.
 
 ### Widget y recordatorio
 
-- El widget muestra los días desde el último brote y registra cerveza, licores o refrescos con un toque.
+- El widget muestra los días desde el último ataque y registra cerveza, licor o refresco con un toque.
 - El recordatorio diario está desactivado hasta que lo actives.
 
-### Privada por diseño
+### Privada y fácil de leer
 
-Pro es una compra única que desbloquea el ranking de desencadenantes y el informe para el médico. Registrar, el historial, los brotes, el ácido úrico, el widget y el recordatorio funcionan sin Pro.
+La clasificación de desencadenantes y el informe para el médico requieren la compra de Pro. Anotar comidas, bebidas, ataques y ácido úrico, el historial, el widget y el recordatorio funcionan sin Pro.
 
 Esta app no da consejos médicos ni diagnostica. Un patrón en tu diario no demuestra una causa. Habla con tu médico sobre tu gota y tu tratamiento.
 
-- Sin cuenta y sin registro.
-- La app no tiene acceso a internet ni seguimiento.
-- Tu diario de gota queda fuera de las copias de seguridad en la nube.
-- Tema claro y oscuro, diseños para tableta, etiquetas para lector de pantalla, inglés, español y alemán.
+- Sin cuenta, sin registro de usuario y sin rastreo.
+- La app solo se conecta por sí misma cuando envías un informe desde «Esto fue difícil de usar».
+- Tu diario queda fuera de las copias de seguridad de Android.
+- Temas claro, oscuro y de alto contraste, diseño para tabletas y etiquetas para lector de pantalla.
+- En español, inglés y alemán.
 
 ## Capturas
 
@@ -87,7 +90,7 @@ Esta app no da consejos médicos ni diagnostica. Un patrón en tu diario no demu
 
 ### ¿Necesito una cuenta y la app necesita internet?
 
-No hay cuenta ni registro. La app no tiene acceso a internet, así que tus datos se quedan en el teléfono y quedan fuera de las copias de seguridad en la nube.
+No hay cuenta ni registro. El diario funciona sin internet. Tus datos se quedan en el teléfono y quedan fuera de las copias de seguridad en la nube.
 
 ### ¿Qué es gratis y qué necesita Pro?
 
