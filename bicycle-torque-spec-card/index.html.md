@@ -1,6 +1,6 @@
 # Torque Spec Card: Bike Torque
 
-> Bike torque specs, bike bolt torque and a bike maintenance checklist in one app
+> Find bike torque specs and bike bolt torque, with a bike maintenance checklist
 
 - Android app, Gerrit Schimpf
 - Web: https://werkalio.com/bicycle-torque-spec-card/
@@ -23,14 +23,14 @@ The bicycle torque specs are stored on your phone, so they open in a garage with
 
 - 218 entries with generic ranges for 23 part types and specs from 26 brands, including Shimano, SRAM and Campagnolo
 - Look up bike bolt torque for stems, seatposts, cranks, pedals, cassette lockrings, rotors, thru-axles and more
-- Find stem bolt torque, seatpost clamp torque and crank bolt torque by search
+- Search for stem bolt torque, seatpost clamp torque or crank bolt torque
 - Each card names its source and the date it was updated
 - A warning marks values that are unverified or where sources disagree
-- Carbon parts get a note on assembly paste, small steps and the lowest printed limit
 
 ### Your bike torque chart, close at hand
 
-- Pin the cards you use and see up to 4 of them on a home screen widget
+- Pin the cards you use and see up to 4 of them in a home screen widget
+- Carbon parts get a note on assembly paste, small steps and the lowest printed limit
 - Large text, with light, dark and high contrast themes
 - Works on phones and tablets, in English, German and Spanish
 

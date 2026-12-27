@@ -75,7 +75,7 @@ Sitemap: https://werkalio.com/sitemap.xml
 - [Tinag2: Icinga & Nagios Alerts](https://werkalio.com/tinag2/index.md): Watch Icinga 2 and Nagios problems, acknowledge them and get alerts.
 - [Tinnitus CBT Companion](https://werkalio.com/tinnitus-cbt-companion/index.md): Tinnitus CBT, tinnitus sound therapy and a tinnitus symptom log
 - [Tongue Weight: Boat Trailer](https://werkalio.com/offline-boat-trailer-tongue-weight/index.md): Boat trailer tongue weight calculator and trailer axle load check at the ramp
-- [Torque Spec Card: Bike Torque](https://werkalio.com/bicycle-torque-spec-card/index.md): Bike torque specs, bike bolt torque and a bike maintenance checklist in one app
+- [Torque Spec Card: Bike Torque](https://werkalio.com/bicycle-torque-spec-card/index.md): Find bike torque specs and bike bolt torque, with a bike maintenance checklist
 - [Turn Based Economic Strategy](https://werkalio.com/der-monarch/index.md): Turn based economic strategy with hotseat multiplayer. Rise to emperor by 1760.
 - [Unsent: Grief Letters](https://werkalio.com/grief-letter-journal/index.md): Write unsent grief letters to a loved one who died. Private and encrypted.
 - [WiFi Scanner & Network Tools](https://werkalio.com/wifi-manager-and-test-tool/index.md): See who is on your WiFi. Ping, traceroute, DNS lookup and port checks.

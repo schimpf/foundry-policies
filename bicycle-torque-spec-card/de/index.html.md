@@ -13,7 +13,7 @@
 
 ## Über die App
 
-Torque Spec Card ist eine Fahrrad Drehmoment Tabelle mit Suche für alle, die zu Hause selbst schrauben. Gib Marke, Teil oder Modell ein und du bekommst eine Karte mit dem Wert in Nm, in-lb und kgf-cm, groß genug zum Ablesen am Montageständer.
+Torque Spec Card ist eine durchsuchbare Fahrrad Drehmoment Tabelle für alle, die zu Hause selbst schrauben. Gib Marke, Teil oder Modell ein und du bekommst eine Karte mit dem Wert in Nm, in-lb und kgf-cm, groß genug zum Ablesen am Montageständer.
 
 Alle Werte sind auf deinem Telefon gespeichert und lassen sich auch in einer Werkstatt ohne Netz öffnen.
 
@@ -29,13 +29,13 @@ Alle Werte sind auf deinem Telefon gespeichert und lassen sich auch in einer Wer
 
 ### Carbon drehmoment: richtig klemmen
 
-- Carbonteile haben einen Hinweis zu Montagepaste und zum Anziehen in kleinen Schritten über Kreuz
+- Zu Carbonteilen gibt es einen Hinweis zu Montagepaste und zum Anziehen in kleinen Schritten über Kreuz
 - Es gilt immer der niedrigste aufgedruckte Höchstwert, etwa an Sattelstütze oder Lenker
 
 ### Deine fahrrad anzugsmomente griffbereit
 
 - Hefte Karten an und sieh bis zu 4 davon im Widget auf dem Startbildschirm
-- Große Schrift, helles und dunkles Design und hoher Kontrast
+- Große Schrift, helles und dunkles Design sowie hoher Kontrast
 - Für Handys und Tablets, auf Deutsch, Englisch und Spanisch
 
 ### Wartung mit checkliste
