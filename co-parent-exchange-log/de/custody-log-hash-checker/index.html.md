@@ -2,8 +2,8 @@
 
 > Prüfe, ob eine exportierte Umgangsprotokoll-CSV noch zur SHA-256-Zeile darin passt. Datei einfügen und den Hash des Textes vergleichen.
 
-- Web: https://apps.schimpf.es/co-parent-exchange-log/de/custody-log-hash-checker/
-- App: Exchange Log: Umgangsprotokoll, https://apps.schimpf.es/co-parent-exchange-log/de/index.md
+- Web: https://werkalio.com/co-parent-exchange-log/de/custody-log-hash-checker/
+- App: Exchange Log: Umgangsprotokoll, https://werkalio.com/co-parent-exchange-log/de/index.md
 ## So funktioniert die Prüfung
 
 Jeder CSV-Export aus dem Umgangsprotokoll von Exchange Log endet mit Kommentarzeilen, die mit # beginnen. Eine davon lautet Body SHA-256, gefolgt von 64 Hex-Zeichen. Dieser Wert ist der SHA-256-Hash des gesamten Textes über der ersten Zeile, die mit # Range beginnt.
@@ -36,4 +36,4 @@ Eine Übereinstimmung zeigt, dass der Text über der Zeile # Range derselbe ist,
 
 Der Rechner prüft den Kettenanfang nicht. In der App ist jede gespeicherte Fassung jedes Eintrags mit der davor verknüpft, und die App kann diese ganze Kette gegen die gespeicherten Einträge und Fotos prüfen. Der Export enthält den Kettenanfang außerdem in einer Zeile # Chain head, die der Prüfer nicht testet.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/co-parent-exchange-log/de/custody-log-hash-checker/
+An interactive calculator is on the web page: https://werkalio.com/co-parent-exchange-log/de/custody-log-hash-checker/

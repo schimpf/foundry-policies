@@ -16,19 +16,19 @@
     .meta { color: #9db3b5; }
   }
 </style>
-<meta name="robots" content="noindex"><link rel="canonical" href="https://apps.schimpf.es/co-parent-exchange-log/privacy/"></head>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://werkalio.com/co-parent-exchange-log/privacy/"></head>
 <body>
 <main>
 <h1>Privacy Policy</h1>
 <p class="meta">Co-Parent Exchange Log (package es.schimpf.coparentexchangelog)<br>
 Developer: Gerrit Schimpf<br>
 Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
-Effective: 2026-12-10</p>
+Effective: 2026-12-27</p>
 
 <h2>Short version</h2>
 <ul>
-  <li>The developer collects no data from you. The app has no server, no account and no analytics.</li>
-  <li>The release build has no INTERNET permission, so the app cannot send your entries anywhere.</li>
+  <li>The app has no account and no analytics, and it never sends your entries to the developer.</li>
+  <li>The app sends something to the developer only when you fill in "This was hard to use" and tap Send. <a href="#hard-to-use-reports">See what a report holds</a>.</li>
   <li>Your entries, children's names and photos stay on your phone, encrypted.</li>
 </ul>
 
@@ -48,15 +48,30 @@ Effective: 2026-12-10</p>
   <li>Location (fine and coarse): used only when you turn on the location stamp. The app does not read your location in the background.</li>
   <li>Google Play Billing: used for the one-time purchase.</li>
   <li>Fingerprint or screen lock: used for the optional app lock. The check is done by Android. The app never receives your fingerprint or PIN.</li>
-  <li>The app has no INTERNET permission, no camera, no microphone, no contacts and no storage permission. Photos are chosen with the Android photo picker.</li>
+  <li>Internet: used only to send a "This was hard to use" report when you tap Send.</li>
+  <li>The app has no camera, no microphone, no contacts and no storage permission. Photos are chosen with the Android photo picker.</li>
 </ul>
 
 <h2>Network use</h2>
-<p>The app makes no network requests of its own. Two things leave the app, and both start with your own action:</p>
+<p>The app sends nothing in the background. Three things use a connection, and the app sends data itself only for the first:</p>
 <ul>
+  <li>"This was hard to use": your report is sent when you tap Send, as described below.</li>
   <li>Purchase: the Google Play app handles the payment and tells the app whether you own the purchase. Google processes this under its own privacy policy. The app stores only the result on your phone, so it keeps working without a connection.</li>
   <li>"More apps" in Settings opens apps.schimpf.es in your browser. The link carries a source tag (co-parent-exchange-log). No entry data is part of it.</li>
 </ul>
+
+<section id="hard-to-use-reports">
+<h2>"This was hard to use" reports</h2>
+<p>The menu and the Help page open a form where you can tell the developer what was hard. Nothing is sent until you tap Send. A report holds:</p>
+<ul>
+  <li>your answers: what was hard, what you wanted to do, and whether you could finish;</li>
+  <li>the name of the page you were on, such as "settings", never an entry;</li>
+  <li>the app's package name, version and version code, and its language;</li>
+  <li>your Android version, your text size and whether a screen reader is on;</li>
+  <li>a random number made for this one report, so it is not counted twice.</li>
+</ul>
+<p>It goes over an encrypted connection to reports.werkalio.com and is used only to make the app easier to use. It carries no name and no account. Please do not type names or details about your children into it.</p>
+</section>
 
 <h2>Sharing, exports and backups</h2>
 <ul>
@@ -77,7 +92,7 @@ Effective: 2026-12-10</p>
 
 <h2>Your choices and deletion</h2>
 <ul>
-  <li>The developer holds none of your data, so there is nothing to request from the developer.</li>
+  <li>The developer never receives your entries. The only thing the developer can hold is a "This was hard to use" report you sent, which carries no name or account.</li>
   <li>Uninstalling the app, or clearing its storage in Android settings, deletes all entries, names, photos and settings from the phone. Backup files and exports you saved or shared stay where you put them. Delete them yourself.</li>
   <li>Inside the app, entries cannot be deleted, only voided. This is meant to keep the record consistent.</li>
   <li>You can turn off the location stamp and withdraw the location permission in Android settings at any time.</li>

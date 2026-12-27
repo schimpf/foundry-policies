@@ -3,13 +3,13 @@
 > Umgangsprotokoll: Übergabe Protokoll Kinder und Umgang dokumentieren
 
 - Android-App, Gerrit Schimpf
-- Web: https://apps.schimpf.es/co-parent-exchange-log/de/
+- Web: https://werkalio.com/co-parent-exchange-log/de/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.coparentexchangelog&hl=de
-- Datenschutz: https://apps.schimpf.es/co-parent-exchange-log/privacy/
+- Datenschutz: https://werkalio.com/co-parent-exchange-log/privacy/
 - Parenting
 - Kontakt: apps@schimpf.es
-- EN: https://apps.schimpf.es/co-parent-exchange-log/index.md
-- ES: https://apps.schimpf.es/co-parent-exchange-log/es/index.md
+- EN: https://werkalio.com/co-parent-exchange-log/index.md
+- ES: https://werkalio.com/co-parent-exchange-log/es/index.md
 
 ## Über die App
 
@@ -61,33 +61,33 @@ Alles bleibt auf deinem Handy. Es gibt kein Konto, keine Cloud und keine Analyse
 
 ## Screenshots
 
-- [Handover list](https://apps.schimpf.es/co-parent-exchange-log/screen-1.png)
-- [Handover detail](https://apps.schimpf.es/co-parent-exchange-log/screen-2.png)
-- [Late handovers](https://apps.schimpf.es/co-parent-exchange-log/screen-3.png)
-- [Export](https://apps.schimpf.es/co-parent-exchange-log/screen-4.png)
-- [Verify records](https://apps.schimpf.es/co-parent-exchange-log/screen-5.png)
-- [Paywall](https://apps.schimpf.es/co-parent-exchange-log/screen-6.png)
+- [Screenshot 1](https://werkalio.com/co-parent-exchange-log/screen-1.png)
+- [Screenshot 2](https://werkalio.com/co-parent-exchange-log/screen-2.png)
+- [Screenshot 3](https://werkalio.com/co-parent-exchange-log/screen-3.png)
+- [Screenshot 4](https://werkalio.com/co-parent-exchange-log/screen-4.png)
+- [Screenshot 5](https://werkalio.com/co-parent-exchange-log/screen-5.png)
+- [Screenshot 6](https://werkalio.com/co-parent-exchange-log/screen-6.png)
 
 ## Rechner
 
-- [Hat sich mein exportiertes Umgangsprotokoll als CSV seit dem Export geändert?](https://apps.schimpf.es/co-parent-exchange-log/de/custody-log-hash-checker/index.md): Umgangsprotokoll: CSV-Hash prüfen (SHA-256)
-- [Wie viele verspätete Übergaben und wie viele Minuten Verspätung stehen in meinem Umgangsprotokoll?](https://apps.schimpf.es/co-parent-exchange-log/de/late-handover-count-calculator/index.md): Verspätungen zählen: Rechner für Übergaben und Minuten
+- [Hat sich mein exportiertes Umgangsprotokoll als CSV seit dem Export geändert?](https://werkalio.com/co-parent-exchange-log/de/custody-log-hash-checker/index.md): Umgangsprotokoll: CSV-Hash prüfen (SHA-256)
+- [Wie viele verspätete Übergaben und wie viele Minuten Verspätung stehen in meinem Umgangsprotokoll?](https://werkalio.com/co-parent-exchange-log/de/late-handover-count-calculator/index.md): Verspätungen zählen: Rechner für Übergaben und Minuten
 
 ## Ratgeber
 
-- [Umgang dokumentieren: Export als CSV und PDF](https://apps.schimpf.es/co-parent-exchange-log/de/custody-documentation-export-csv-pdf/index.md): Umgangsprotokoll als CSV oder PDF exportieren: Spalten der Datei und was die SHA-256-Integritätszeile zeigt und was nicht.
-- [Umgangsprotokoll: Was du bei jeder Übergabe einträgst](https://apps.schimpf.es/co-parent-exchange-log/de/custody-log-what-to-write/index.md): Übergabe Protokoll Kinder führen: die Felder für Abholung und Abgabe, ein Beispieleintrag und Regeln für sachliche Formulierungen.
-- [Verspätung dokumentieren: Minuten bei der Abholung zählen](https://apps.schimpf.es/co-parent-exchange-log/de/late-pickup-log-minutes-late/index.md): Verspätung dokumentieren im Umgangsprotokoll: die Regel für Minuten, Beispiele und ein Rechner für erwartete und tatsächliche Zeit.
+- [Umgang dokumentieren: Export als CSV und PDF](https://werkalio.com/co-parent-exchange-log/de/custody-documentation-export-csv-pdf/index.md): Umgangsprotokoll als CSV oder PDF exportieren: Spalten der Datei und was die SHA-256-Integritätszeile zeigt und was nicht.
+- [Umgangsprotokoll: Was du bei jeder Übergabe einträgst](https://werkalio.com/co-parent-exchange-log/de/custody-log-what-to-write/index.md): Übergabe Protokoll Kinder führen: die Felder für Abholung und Abgabe, ein Beispieleintrag und Regeln für sachliche Formulierungen.
+- [Verspätung dokumentieren: Minuten bei der Abholung zählen](https://werkalio.com/co-parent-exchange-log/de/late-pickup-log-minutes-late/index.md): Verspätung dokumentieren im Umgangsprotokoll: die Regel für Minuten, Beispiele und ein Rechner für erwartete und tatsächliche Zeit.
 
 ## Häufige Fragen
 
 ### Braucht die App ein Konto oder eine Internetverbindung?
 
-Nein. Es gibt kein Konto und keine Cloud, und die Release-Version hat keine Internetberechtigung. Nur der Kauf bei Google Play und seine Prüfung brauchen eine Verbindung.
+Nein. Es gibt kein Konto und keine Cloud, und das Protokoll funktioniert ohne Verbindung. Nur der Kauf bei Google Play und seine Prüfung sowie eine Meldung, dass etwas schwer zu bedienen war, brauchen eine, und die Meldung sendest du nur selbst.
 
 ### Wo wird mein Umgangsprotokoll gespeichert?
 
-Nur auf deinem Handy. Namen, Orte, Notizen und Fotos sind mit einem Schlüssel im Android Keystore verschlüsselt. Nichts wird versendet, außer du teilst einen Export oder speicherst selbst eine Backup-Datei.
+Nur auf deinem Handy. Namen, Orte, Notizen und Fotos sind mit einem Schlüssel im Android Keystore verschlüsselt. Deine Einträge werden nicht versendet, außer du teilst einen Export oder speicherst selbst eine Backup-Datei.
 
 ### Was ist kostenlos und was braucht einen Kauf?
 

@@ -2,8 +2,8 @@
 
 > Introduce las horas de tu registro de entregas y cuenta los retrasos, las entregas a tiempo, las ausencias, los apuntes anulados y los minutos.
 
-- Web: https://apps.schimpf.es/co-parent-exchange-log/es/late-handover-count-calculator/
-- App: Exchange Log: Custodia, https://apps.schimpf.es/co-parent-exchange-log/es/index.md
+- Web: https://werkalio.com/co-parent-exchange-log/es/late-handover-count-calculator/
+- App: Exchange Log: Custodia, https://werkalio.com/co-parent-exchange-log/es/index.md
 ## Cómo se hace el recuento
 
 Introduce una entrega por línea: la hora prevista, la hora a la que ocurrió la entrega y, cuando corresponda, la palabra noshow o void. Cada línea se lee como el registro de custodia de Exchange Log lee un apunte.
@@ -40,4 +40,4 @@ El informe PDF cuenta retrasos, ausencias y apuntes anulados del periodo que eli
 
 [Retrasos en la recogida: cómo contar los minutos](../late-pickup-log-minutes-late/) explica la regla para una sola entrega.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/co-parent-exchange-log/es/late-handover-count-calculator/
+An interactive calculator is on the web page: https://werkalio.com/co-parent-exchange-log/es/late-handover-count-calculator/

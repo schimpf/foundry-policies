@@ -2002,13 +2002,13 @@ You can make a service history PDF for each machine and export your machine list
 > Custody log and parenting time log for every handover, with locked times
 
 - Android app, Gerrit Schimpf
-- Web: https://apps.schimpf.es/co-parent-exchange-log/
+- Web: https://werkalio.com/co-parent-exchange-log/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.coparentexchangelog&hl=en
-- Privacy policy: https://apps.schimpf.es/co-parent-exchange-log/privacy/
+- Privacy policy: https://werkalio.com/co-parent-exchange-log/privacy/
 - Parenting
 - Contact: apps@schimpf.es
-- DE: https://apps.schimpf.es/co-parent-exchange-log/de/index.md
-- ES: https://apps.schimpf.es/co-parent-exchange-log/es/index.md
+- DE: https://werkalio.com/co-parent-exchange-log/de/index.md
+- ES: https://werkalio.com/co-parent-exchange-log/es/index.md
 
 ## About
 
@@ -2060,33 +2060,33 @@ Everything stays on your phone. There is no account, no cloud and no analytics, 
 
 ## Screenshots
 
-- [Handover list](https://apps.schimpf.es/co-parent-exchange-log/screen-1.png)
-- [Handover detail](https://apps.schimpf.es/co-parent-exchange-log/screen-2.png)
-- [Late handovers](https://apps.schimpf.es/co-parent-exchange-log/screen-3.png)
-- [Export](https://apps.schimpf.es/co-parent-exchange-log/screen-4.png)
-- [Verify records](https://apps.schimpf.es/co-parent-exchange-log/screen-5.png)
-- [Paywall](https://apps.schimpf.es/co-parent-exchange-log/screen-6.png)
+- [Screenshot 1](https://werkalio.com/co-parent-exchange-log/screen-1.png)
+- [Screenshot 2](https://werkalio.com/co-parent-exchange-log/screen-2.png)
+- [Screenshot 3](https://werkalio.com/co-parent-exchange-log/screen-3.png)
+- [Screenshot 4](https://werkalio.com/co-parent-exchange-log/screen-4.png)
+- [Screenshot 5](https://werkalio.com/co-parent-exchange-log/screen-5.png)
+- [Screenshot 6](https://werkalio.com/co-parent-exchange-log/screen-6.png)
 
 ## Calculators
 
-- [Has my exported custody log CSV changed since I created it?](https://apps.schimpf.es/co-parent-exchange-log/custody-log-hash-checker/index.md): Custody Log CSV Hash Checker (SHA-256)
-- [How many late handovers and minutes late are in my custody log?](https://apps.schimpf.es/co-parent-exchange-log/late-handover-count-calculator/index.md): Custody Log Late Handover Count and Minutes Calculator
+- [Has my exported custody log CSV changed since I created it?](https://werkalio.com/co-parent-exchange-log/custody-log-hash-checker/index.md): Custody Log CSV Hash Checker (SHA-256)
+- [How many late handovers and minutes late are in my custody log?](https://werkalio.com/co-parent-exchange-log/late-handover-count-calculator/index.md): Custody Log Late Handover Count and Minutes Calculator
 
 ## Guides
 
-- [Custody Documentation: Export Your Records](https://apps.schimpf.es/co-parent-exchange-log/custody-documentation-export-csv-pdf/index.md): How to export custody records as CSV or PDF, what each column means, and what the SHA-256 integrity line does and does not show.
-- [Custody Log: What to Write at Each Handover](https://apps.schimpf.es/co-parent-exchange-log/custody-log-what-to-write/index.md): How to keep a custody handover log: the fields to record at each pick up and drop off, with a worked example entry and wording rules.
-- [Late Pickup Log: How to Count Minutes Late](https://apps.schimpf.es/co-parent-exchange-log/late-pickup-log-minutes-late/index.md): How to record a late pickup in a custody log: the minutes-late rule, worked examples and a calculator for expected versus actual time.
+- [Custody Documentation: Export Your Records](https://werkalio.com/co-parent-exchange-log/custody-documentation-export-csv-pdf/index.md): How to export custody records as CSV or PDF, what each column means, and what the SHA-256 integrity line does and does not show.
+- [Custody Log: What to Write at Each Handover](https://werkalio.com/co-parent-exchange-log/custody-log-what-to-write/index.md): How to keep a custody handover log: the fields to record at each pick up and drop off, with a worked example entry and wording rules.
+- [Late Pickup Log: How to Count Minutes Late](https://werkalio.com/co-parent-exchange-log/late-pickup-log-minutes-late/index.md): How to record a late pickup in a custody log: the minutes-late rule, worked examples and a calculator for expected versus actual time.
 
 ## Questions and answers
 
 ### Does the app need an account or an internet connection?
 
-No. There is no account and no cloud, and the release build has no internet permission. Only the Google Play purchase and its check need a connection.
+No. There is no account and no cloud, and logging works without a connection. Only the Google Play purchase and its check, and a "This was hard to use" report you choose to send, need one.
 
 ### Where is my custody log stored?
 
-Only on your phone. Names, places, notes and photos are encrypted with a key in the Android Keystore, and nothing is sent anywhere unless you share an export or save a backup file yourself.
+Only on your phone. Names, places, notes and photos are encrypted with a key in the Android Keystore, and your entries go nowhere unless you share an export or save a backup file yourself.
 
 ### What is free and what needs a purchase?
 

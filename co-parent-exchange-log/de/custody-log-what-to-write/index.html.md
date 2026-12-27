@@ -2,8 +2,8 @@
 
 > Übergabe Protokoll Kinder führen: die Felder für Abholung und Abgabe, ein Beispieleintrag und Regeln für sachliche Formulierungen.
 
-- Web: https://apps.schimpf.es/co-parent-exchange-log/de/custody-log-what-to-write/
-- App: Exchange Log: Umgangsprotokoll, https://apps.schimpf.es/co-parent-exchange-log/de/index.md
+- Web: https://werkalio.com/co-parent-exchange-log/de/custody-log-what-to-write/
+- App: Exchange Log: Umgangsprotokoll, https://werkalio.com/co-parent-exchange-log/de/index.md
 ## Was ein Umgangsprotokoll ist
 
 Ein Umgangsprotokoll ist deine eigene, datierte Aufzeichnung der Umgangszeiten. Jedes Mal, wenn die Kinder das Zuhause wechseln, hältst du fest, wann, wo und was passiert ist. Mediatoren, Jugendamt und Familiengerichte fragen oft nach Daten und Uhrzeiten. Ein Protokoll, das im Moment der Übergabe entsteht, ist daher verlässlicher als eines, das du später aus dem Gedächtnis rekonstruierst.
@@ -57,4 +57,4 @@ In Exchange Log ist die gespeicherte Zeit eines Eintrags gesperrt. Eine Bearbeit
 
 ## Das Protokoll privat halten
 
-Ein Umgangsprotokoll enthält Namen, Orte und Notizen über Kinder. Exchange Log speichert alles auf deinem Handy. Es gibt kein Konto und keine Cloud, und die Release-Version hat keine Internetberechtigung. Namen, Orte, Notizen und Fotos sind mit einem Schlüssel im Android Keystore verschlüsselt, und die App-Sperre öffnet mit Fingerabdruck oder Bildschirmsperre.
+Ein Umgangsprotokoll enthält Namen, Orte und Notizen über Kinder. Exchange Log speichert alles auf deinem Handy. Es gibt kein Konto und keine Cloud, und deine Einträge werden nie an uns gesendet. Namen, Orte, Notizen und Fotos sind mit einem Schlüssel im Android Keystore verschlüsselt, und die App-Sperre öffnet mit Fingerabdruck oder Bildschirmsperre.

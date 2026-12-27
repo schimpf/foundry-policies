@@ -2,8 +2,8 @@
 
 > Enter the times from your custody handover log and see how many handovers were late, on time, no-show or voided, and the total minutes late.
 
-- Web: https://apps.schimpf.es/co-parent-exchange-log/late-handover-count-calculator/
-- App: Exchange Log: Custody Log, https://apps.schimpf.es/co-parent-exchange-log/index.md
+- Web: https://werkalio.com/co-parent-exchange-log/late-handover-count-calculator/
+- App: Exchange Log: Custody Log, https://werkalio.com/co-parent-exchange-log/index.md
 ## How the count is worked out
 
 Enter one handover per line: the expected time, the time the handover happened, and the word noshow or void when it applies. Each line is read the way the Exchange Log custody log reads an entry.
@@ -40,4 +40,4 @@ The PDF report counts late handovers, no-shows and voided entries for the date r
 
 [Late pickup log: how to count minutes late](../late-pickup-log-minutes-late/) explains the rule for a single handover.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/co-parent-exchange-log/late-handover-count-calculator/
+An interactive calculator is on the web page: https://werkalio.com/co-parent-exchange-log/late-handover-count-calculator/

@@ -2,8 +2,8 @@
 
 > Exporta tu registro de custodia en CSV o PDF: qué significa cada columna y qué muestra y qué no muestra la línea de integridad SHA-256.
 
-- Web: https://apps.schimpf.es/co-parent-exchange-log/es/custody-documentation-export-csv-pdf/
-- App: Exchange Log: Custodia, https://apps.schimpf.es/co-parent-exchange-log/es/index.md
+- Web: https://werkalio.com/co-parent-exchange-log/es/custody-documentation-export-csv-pdf/
+- App: Exchange Log: Custodia, https://werkalio.com/co-parent-exchange-log/es/index.md
 ## Qué puedes entregar
 
 Exchange Log exporta tu documentación de custodia en un solo archivo de los últimos 30 días, de los últimos 90 días o de un periodo que elijas. Las opciones de 30 y 90 días incluyen hoy: "Últimos 30 días" cubre hoy y los 29 días anteriores.

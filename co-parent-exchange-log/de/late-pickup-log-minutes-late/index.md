@@ -2,8 +2,8 @@
 
 > Verspätung dokumentieren im Umgangsprotokoll: die Regel für Minuten, Beispiele und ein Rechner für erwartete und tatsächliche Zeit.
 
-- Web: https://apps.schimpf.es/co-parent-exchange-log/de/late-pickup-log-minutes-late/
-- App: Exchange Log: Umgangsprotokoll, https://apps.schimpf.es/co-parent-exchange-log/de/index.md
+- Web: https://werkalio.com/co-parent-exchange-log/de/late-pickup-log-minutes-late/
+- App: Exchange Log: Umgangsprotokoll, https://werkalio.com/co-parent-exchange-log/de/index.md
 ## Die Regel für Minuten Verspätung
 
 Ein Verspätungsprotokoll braucht eine Zahl, die jeder nachrechnen kann: die vollen Minuten zwischen der vereinbarten Zeit und der Zeit, zu der die Übergabe stattfand.
@@ -32,7 +32,7 @@ Die zweite und die dritte Zeile zeigen, warum die Regel abrundet. Eine Übergabe
 
 ## Rechner
 
-An interactive calculator is on the web page: https://apps.schimpf.es/co-parent-exchange-log/de/late-pickup-log-minutes-late/
+An interactive calculator is on the web page: https://werkalio.com/co-parent-exchange-log/de/late-pickup-log-minutes-late/
 
 ## Was du in den Eintrag schreibst
 

@@ -2,8 +2,8 @@
 
 > Cómo anotar retrasos en la recogida en un registro de custodia: la regla de los minutos, ejemplos y una calculadora de hora prevista y real.
 
-- Web: https://apps.schimpf.es/co-parent-exchange-log/es/late-pickup-log-minutes-late/
-- App: Exchange Log: Custodia, https://apps.schimpf.es/co-parent-exchange-log/es/index.md
+- Web: https://werkalio.com/co-parent-exchange-log/es/late-pickup-log-minutes-late/
+- App: Exchange Log: Custodia, https://werkalio.com/co-parent-exchange-log/es/index.md
 ## La regla de los minutos de retraso
 
 Un registro de retrasos en la recogida necesita un número que cualquiera pueda recalcular: los minutos completos entre la hora acordada y la hora en que ocurrió la entrega.
@@ -32,7 +32,7 @@ La segunda y la tercera fila muestran por qué la regla redondea hacia abajo. Un
 
 ## Calculadora
 
-An interactive calculator is on the web page: https://apps.schimpf.es/co-parent-exchange-log/es/late-pickup-log-minutes-late/
+An interactive calculator is on the web page: https://werkalio.com/co-parent-exchange-log/es/late-pickup-log-minutes-late/
 
 ## Qué escribir en el apunte
 

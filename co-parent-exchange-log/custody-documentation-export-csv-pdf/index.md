@@ -2,8 +2,8 @@
 
 > How to export custody records as CSV or PDF, what each column means, and what the SHA-256 integrity line does and does not show.
 
-- Web: https://apps.schimpf.es/co-parent-exchange-log/custody-documentation-export-csv-pdf/
-- App: Exchange Log: Custody Log, https://apps.schimpf.es/co-parent-exchange-log/index.md
+- Web: https://werkalio.com/co-parent-exchange-log/custody-documentation-export-csv-pdf/
+- App: Exchange Log: Custody Log, https://werkalio.com/co-parent-exchange-log/index.md
 ## What you can hand over
 
 Exchange Log exports your custody documentation as one file for the last 30 days, the last 90 days or a date range you pick. The 30 and 90 day options include today, so "last 30 days" covers today and the 29 days before it.

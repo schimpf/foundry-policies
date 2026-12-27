@@ -2,8 +2,8 @@
 
 > Gib die Zeiten aus deinem Umgangsprotokoll ein und zähle Verspätungen, pünktliche Übergaben, Ausfälle, stornierte Einträge und Minuten.
 
-- Web: https://apps.schimpf.es/co-parent-exchange-log/de/late-handover-count-calculator/
-- App: Exchange Log: Umgangsprotokoll, https://apps.schimpf.es/co-parent-exchange-log/de/index.md
+- Web: https://werkalio.com/co-parent-exchange-log/de/late-handover-count-calculator/
+- App: Exchange Log: Umgangsprotokoll, https://werkalio.com/co-parent-exchange-log/de/index.md
 ## So wird gezählt
 
 Gib eine Übergabe pro Zeile ein: die erwartete Zeit, die Zeit der Übergabe und, wenn es zutrifft, das Wort noshow oder void. Jede Zeile wird so gelesen, wie das Umgangsprotokoll von Exchange Log einen Eintrag liest.
@@ -40,4 +40,4 @@ Der PDF-Bericht zählt Verspätungen, Ausfälle und stornierte Einträge für de
 
 [Verspätung dokumentieren: Minuten richtig zählen](../late-pickup-log-minutes-late/) erklärt die Regel für eine einzelne Übergabe.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/co-parent-exchange-log/de/late-handover-count-calculator/
+An interactive calculator is on the web page: https://werkalio.com/co-parent-exchange-log/de/late-handover-count-calculator/

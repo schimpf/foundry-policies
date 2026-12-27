@@ -2,8 +2,8 @@
 
 > How to record a late pickup in a custody log: the minutes-late rule, worked examples and a calculator for expected versus actual time.
 
-- Web: https://apps.schimpf.es/co-parent-exchange-log/late-pickup-log-minutes-late/
-- App: Exchange Log: Custody Log, https://apps.schimpf.es/co-parent-exchange-log/index.md
+- Web: https://werkalio.com/co-parent-exchange-log/late-pickup-log-minutes-late/
+- App: Exchange Log: Custody Log, https://werkalio.com/co-parent-exchange-log/index.md
 ## The rule for minutes late
 
 A late pickup log needs one number that anyone can recompute: the whole minutes between the agreed time and the time the handover happened.
@@ -32,7 +32,7 @@ The second and third rows show why the rule rounds down. A handover 59 seconds a
 
 ## Calculator
 
-An interactive calculator is on the web page: https://apps.schimpf.es/co-parent-exchange-log/late-pickup-log-minutes-late/
+An interactive calculator is on the web page: https://werkalio.com/co-parent-exchange-log/late-pickup-log-minutes-late/
 
 ## What to write in the entry
 

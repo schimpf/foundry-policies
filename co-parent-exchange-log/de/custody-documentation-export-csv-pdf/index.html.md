@@ -2,8 +2,8 @@
 
 > Umgangsprotokoll als CSV oder PDF exportieren: Spalten der Datei und was die SHA-256-Integritätszeile zeigt und was nicht.
 
-- Web: https://apps.schimpf.es/co-parent-exchange-log/de/custody-documentation-export-csv-pdf/
-- App: Exchange Log: Umgangsprotokoll, https://apps.schimpf.es/co-parent-exchange-log/de/index.md
+- Web: https://werkalio.com/co-parent-exchange-log/de/custody-documentation-export-csv-pdf/
+- App: Exchange Log: Umgangsprotokoll, https://werkalio.com/co-parent-exchange-log/de/index.md
 ## Was du weitergeben kannst
 
 Exchange Log exportiert deine Umgangsdokumentation als eine Datei für die letzten 30 Tage, die letzten 90 Tage oder einen Zeitraum, den du wählst. Die Optionen 30 und 90 Tage schließen heute ein: "Letzte 30 Tage" umfasst heute und die 29 Tage davor.

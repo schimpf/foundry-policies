@@ -3,13 +3,13 @@
 > Registro de custodia y registro de entregas para padres separados con hora fija
 
 - app para Android, Gerrit Schimpf
-- Web: https://apps.schimpf.es/co-parent-exchange-log/es/
+- Web: https://werkalio.com/co-parent-exchange-log/es/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.coparentexchangelog&hl=es
-- Privacidad: https://apps.schimpf.es/co-parent-exchange-log/privacy/
+- Privacidad: https://werkalio.com/co-parent-exchange-log/privacy/
 - Parenting
 - Contacto: apps@schimpf.es
-- EN: https://apps.schimpf.es/co-parent-exchange-log/index.md
-- DE: https://apps.schimpf.es/co-parent-exchange-log/de/index.md
+- EN: https://werkalio.com/co-parent-exchange-log/index.md
+- DE: https://werkalio.com/co-parent-exchange-log/de/index.md
 
 ## Acerca de la app
 
@@ -61,33 +61,33 @@ Todo se queda en tu teléfono. No hay cuenta, ni nube, ni analítica, y la versi
 
 ## Capturas
 
-- [Handover list](https://apps.schimpf.es/co-parent-exchange-log/screen-1.png)
-- [Handover detail](https://apps.schimpf.es/co-parent-exchange-log/screen-2.png)
-- [Late handovers](https://apps.schimpf.es/co-parent-exchange-log/screen-3.png)
-- [Export](https://apps.schimpf.es/co-parent-exchange-log/screen-4.png)
-- [Verify records](https://apps.schimpf.es/co-parent-exchange-log/screen-5.png)
-- [Paywall](https://apps.schimpf.es/co-parent-exchange-log/screen-6.png)
+- [Screenshot 1](https://werkalio.com/co-parent-exchange-log/screen-1.png)
+- [Screenshot 2](https://werkalio.com/co-parent-exchange-log/screen-2.png)
+- [Screenshot 3](https://werkalio.com/co-parent-exchange-log/screen-3.png)
+- [Screenshot 4](https://werkalio.com/co-parent-exchange-log/screen-4.png)
+- [Screenshot 5](https://werkalio.com/co-parent-exchange-log/screen-5.png)
+- [Screenshot 6](https://werkalio.com/co-parent-exchange-log/screen-6.png)
 
 ## Calculadoras
 
-- [¿Ha cambiado mi registro de custodia exportado en CSV desde que lo creé?](https://apps.schimpf.es/co-parent-exchange-log/es/custody-log-hash-checker/index.md): Registro de custodia: verificador de hash CSV (SHA-256)
-- [¿Cuántas entregas tardías y cuántos minutos de retraso hay en mi registro de custodia?](https://apps.schimpf.es/co-parent-exchange-log/es/late-handover-count-calculator/index.md): Contador de retrasos en la entrega y minutos de retraso
+- [¿Ha cambiado mi registro de custodia exportado en CSV desde que lo creé?](https://werkalio.com/co-parent-exchange-log/es/custody-log-hash-checker/index.md): Registro de custodia: verificador de hash CSV (SHA-256)
+- [¿Cuántas entregas tardías y cuántos minutos de retraso hay en mi registro de custodia?](https://werkalio.com/co-parent-exchange-log/es/late-handover-count-calculator/index.md): Contador de retrasos en la entrega y minutos de retraso
 
 ## Guías
 
-- [Documentar custodia: exportar el registro en CSV y PDF](https://apps.schimpf.es/co-parent-exchange-log/es/custody-documentation-export-csv-pdf/index.md): Exporta tu registro de custodia en CSV o PDF: qué significa cada columna y qué muestra y qué no muestra la línea de integridad SHA-256.
-- [Registro de custodia: qué anotar en cada entrega](https://apps.schimpf.es/co-parent-exchange-log/es/custody-log-what-to-write/index.md): Cómo llevar un registro de entregas: los campos de cada recogida y entrega, un apunte de ejemplo y reglas para redactar con claridad.
-- [Retrasos en la recogida: cómo contar los minutos](https://apps.schimpf.es/co-parent-exchange-log/es/late-pickup-log-minutes-late/index.md): Cómo anotar retrasos en la recogida en un registro de custodia: la regla de los minutos, ejemplos y una calculadora de hora prevista y real.
+- [Documentar custodia: exportar el registro en CSV y PDF](https://werkalio.com/co-parent-exchange-log/es/custody-documentation-export-csv-pdf/index.md): Exporta tu registro de custodia en CSV o PDF: qué significa cada columna y qué muestra y qué no muestra la línea de integridad SHA-256.
+- [Registro de custodia: qué anotar en cada entrega](https://werkalio.com/co-parent-exchange-log/es/custody-log-what-to-write/index.md): Cómo llevar un registro de entregas: los campos de cada recogida y entrega, un apunte de ejemplo y reglas para redactar con claridad.
+- [Retrasos en la recogida: cómo contar los minutos](https://werkalio.com/co-parent-exchange-log/es/late-pickup-log-minutes-late/index.md): Cómo anotar retrasos en la recogida en un registro de custodia: la regla de los minutos, ejemplos y una calculadora de hora prevista y real.
 
 ## Preguntas frecuentes
 
 ### ¿La app necesita una cuenta o conexión a internet?
 
-No. No hay cuenta ni nube, y la versión de publicación no tiene permiso de internet. Solo la compra en Google Play y su comprobación necesitan conexión.
+No. No hay cuenta ni nube, y el registro funciona sin conexión. Solo la necesitan la compra en Google Play y su comprobación, y el aviso de que algo fue difícil de usar, que solo se envía si tú quieres.
 
 ### ¿Dónde se guarda mi registro de custodia?
 
-Solo en tu teléfono. Nombres, lugares, notas y fotos se cifran con una clave del Android Keystore. No se envía nada, salvo que compartas una exportación o guardes tú mismo un archivo de copia.
+Solo en tu teléfono. Nombres, lugares, notas y fotos se cifran con una clave del Android Keystore. Tus apuntes no se envían, salvo que compartas una exportación o guardes tú mismo un archivo de copia.
 
 ### ¿Qué es gratis y qué requiere una compra?
 

@@ -2,8 +2,8 @@
 
 > Check whether an exported custody log CSV still matches the SHA-256 line printed in it. Paste the file and compare the body hash.
 
-- Web: https://apps.schimpf.es/co-parent-exchange-log/custody-log-hash-checker/
-- App: Exchange Log: Custody Log, https://apps.schimpf.es/co-parent-exchange-log/index.md
+- Web: https://werkalio.com/co-parent-exchange-log/custody-log-hash-checker/
+- App: Exchange Log: Custody Log, https://werkalio.com/co-parent-exchange-log/index.md
 ## How the check works
 
 Every CSV export from the Exchange Log custody log ends with comment lines that start with #. One of them reads Body SHA-256 followed by 64 hex characters. That value is the SHA-256 hash of all text above the first line that starts with # Range.
@@ -36,4 +36,4 @@ A match shows that the text above the # Range line is the text the app hashed wh
 
 The calculator does not check the chain head. In the app, every saved revision of every entry is linked to the one before it, and the app can verify that whole chain against the stored entries and photos. The export also carries the chain head in a # Chain head line, which the checker does not test.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/co-parent-exchange-log/custody-log-hash-checker/
+An interactive calculator is on the web page: https://werkalio.com/co-parent-exchange-log/custody-log-hash-checker/

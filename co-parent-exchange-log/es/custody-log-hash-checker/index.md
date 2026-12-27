@@ -2,8 +2,8 @@
 
 > Comprueba si un CSV exportado de tu registro de custodia sigue coincidiendo con la línea SHA-256 impresa en él. Pega el archivo y compara el hash.
 
-- Web: https://apps.schimpf.es/co-parent-exchange-log/es/custody-log-hash-checker/
-- App: Exchange Log: Custodia, https://apps.schimpf.es/co-parent-exchange-log/es/index.md
+- Web: https://werkalio.com/co-parent-exchange-log/es/custody-log-hash-checker/
+- App: Exchange Log: Custodia, https://werkalio.com/co-parent-exchange-log/es/index.md
 ## Cómo funciona la comprobación
 
 Cada exportación CSV del registro de custodia de Exchange Log termina con líneas de comentario que empiezan por #. Una de ellas dice Body SHA-256 seguido de 64 caracteres hexadecimales. Ese valor es el hash SHA-256 de todo el texto que hay encima de la primera línea que empieza por # Range.
@@ -36,4 +36,4 @@ Una coincidencia muestra que el texto que hay encima de la línea # Range es el 
 
 La calculadora no comprueba el último eslabón de la cadena. En la app, cada revisión guardada de cada apunte está enlazada con la anterior, y la app puede verificar toda esa cadena contra los apuntes y las fotos guardados. La exportación incluye además ese último eslabón en una línea # Chain head, que el verificador no comprueba.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/co-parent-exchange-log/es/custody-log-hash-checker/
+An interactive calculator is on the web page: https://werkalio.com/co-parent-exchange-log/es/custody-log-hash-checker/

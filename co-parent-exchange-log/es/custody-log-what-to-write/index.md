@@ -2,8 +2,8 @@
 
 > Cómo llevar un registro de entregas: los campos de cada recogida y entrega, un apunte de ejemplo y reglas para redactar con claridad.
 
-- Web: https://apps.schimpf.es/co-parent-exchange-log/es/custody-log-what-to-write/
-- App: Exchange Log: Custodia, https://apps.schimpf.es/co-parent-exchange-log/es/index.md
+- Web: https://werkalio.com/co-parent-exchange-log/es/custody-log-what-to-write/
+- App: Exchange Log: Custodia, https://werkalio.com/co-parent-exchange-log/es/index.md
 ## Qué es un registro de custodia
 
 Un registro de custodia es tu propio apunte fechado del tiempo con los hijos. Cada vez que los niños cambian de casa, anotas cuándo, dónde y qué pasó. Mediadores y juzgados suelen pedir fechas y horas, así que un registro hecho en el momento de la entrega es más fiable que uno reconstruido de memoria.
@@ -57,4 +57,4 @@ En Exchange Log, la hora guardada de un apunte queda fija. Una edición añade u
 
 ## Mantén el registro privado
 
-Un registro de convivencia con los hijos contiene nombres, lugares y notas sobre menores. Exchange Log guarda todo en tu teléfono. No hay cuenta ni nube, y la versión de publicación no tiene permiso de internet. Nombres, lugares, notas y fotos se cifran con una clave del Android Keystore, y el bloqueo de la app se abre con tu huella o con el bloqueo de pantalla.
+Un registro de convivencia con los hijos contiene nombres, lugares y notas sobre menores. Exchange Log guarda todo en tu teléfono. No hay cuenta ni nube, y tus apuntes nunca se nos envían. Nombres, lugares, notas y fotos se cifran con una clave del Android Keystore, y el bloqueo de la app se abre con tu huella o con el bloqueo de pantalla.

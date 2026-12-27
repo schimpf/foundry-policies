@@ -2,8 +2,8 @@
 
 > How to keep a custody handover log: the fields to record at each pick up and drop off, with a worked example entry and wording rules.
 
-- Web: https://apps.schimpf.es/co-parent-exchange-log/custody-log-what-to-write/
-- App: Exchange Log: Custody Log, https://apps.schimpf.es/co-parent-exchange-log/index.md
+- Web: https://werkalio.com/co-parent-exchange-log/custody-log-what-to-write/
+- App: Exchange Log: Custody Log, https://werkalio.com/co-parent-exchange-log/index.md
 ## What a custody log is
 
 A custody log is your own dated record of parenting time. Each time the children change homes, you write down when, where and what happened. Mediators and courts often ask for dates and times, so a log kept at the moment of the handover is easier to rely on than one rebuilt from memory.
@@ -57,4 +57,4 @@ In Exchange Log, the saved time of an entry is locked. An edit adds a new revisi
 
 ## Keep the log private
 
-A parenting time log holds names, places and notes about children. Exchange Log keeps all of it on your phone. There is no account and no cloud, and the release build has no internet permission. Names, places, notes and photos are encrypted with a key in the Android Keystore, and the app lock opens with your fingerprint or screen lock.
+A parenting time log holds names, places and notes about children. Exchange Log keeps all of it on your phone. There is no account and no cloud, and your entries are never sent to us. Names, places, notes and photos are encrypted with a key in the Android Keystore, and the app lock opens with your fingerprint or screen lock.
