@@ -7996,7 +7996,7 @@ It does not calculate weight-distribution hitches or triple-axle trailers, and e
 
 Torque Spec Card is a searchable bicycle torque chart for the home bike mechanic. Type a brand, part or model and get one card with the value in Nm, in-lb and kgf-cm, in large type you can read at the workstand.
 
-The bicycle torque specs are stored on your phone, so they open in a garage with no signal.
+The bike torque specs are stored on your phone, so they open in a garage with no signal.
 
 ## Features
 
@@ -8004,13 +8004,13 @@ The bicycle torque specs are stored on your phone, so they open in a garage with
 
 - 218 entries with generic ranges for 23 part types and specs from 26 brands, including Shimano, SRAM and Campagnolo
 - Look up bike bolt torque for stems, seatposts, cranks, pedals, cassette lockrings, rotors, thru-axles and more
-- Search for stem bolt torque, seatpost clamp torque or crank bolt torque
+- Find the stem bolt torque, seatpost clamp torque or crank bolt torque you need
 - Each card names its source and the date it was updated
 - A warning marks values that are unverified or where sources disagree
 
 ### Your bike torque chart, close at hand
 
-- Pin the cards you use and see up to 4 of them in a home screen widget
+- Pin the bicycle torque specs you use and see up to 4 of them in a home screen widget
 - Carbon parts get a note on assembly paste, small steps and the lowest printed limit
 - Large text, with light, dark and high contrast themes
 - Works on phones and tablets, in English, German and Spanish
@@ -8018,12 +8018,12 @@ The bicycle torque specs are stored on your phone, so they open in a garage with
 ### Bike maintenance checklist for bike repair
 
 - The headset service checklist is included without a purchase
-- Its steps link to the matching torque spec, so you can check the value while you work
+- Its steps link to the matching torque spec, so you can check the bike torque while you work
 
 ### With a one-time purchase
 
 - 7 more checklists: brake bleed, bottom bracket install, crankset swap, cassette and chain, wheel and thru-axle, cockpit and stem setup, pre-ride safety check
-- Each bike maintenance checklist has tick boxes, so you keep your place during a bike repair
+- Each bike maintenance checklist has tick boxes, so you keep your place during a repair
 - My Bikes saves your bikes and their parts with notes, and opens the torque spec for each part
 
 ### Before you tighten

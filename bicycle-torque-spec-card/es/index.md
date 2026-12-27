@@ -1,6 +1,6 @@
 # Torque Spec Card: Apriete Bici
 
-> Par de apriete bici y listas de mantenimiento bicicleta para tu mecánica bici
+> Par de apriete bici, con listas de mantenimiento bicicleta y mecánica bici
 
 - app para Android, Gerrit Schimpf
 - Web: https://werkalio.com/bicycle-torque-spec-card/es/
@@ -15,14 +15,14 @@
 
 Torque Spec Card es una tabla de par de apriete con buscador para quien arregla su bici en casa. Escribe la marca, la pieza o el modelo y verás una ficha con el valor en Nm, in-lb y kgf-cm, en letra grande que se lee desde el soporte de taller.
 
-Los datos se guardan en el teléfono y se pueden abrir en un garaje sin cobertura.
+Los datos de par de apriete bicicleta se guardan en el teléfono, así que puedes abrirlos en un garaje sin cobertura.
 
 ## Funciones
 
 ### Par de apriete bici en una ficha
 
 - 218 fichas con rangos genéricos para 23 tipos de pieza y valores de 26 marcas, entre ellas Shimano, SRAM y Campagnolo
-- Consulta por pieza: par de apriete potencia, apriete manillar, apriete cierre de sillín y apriete bielas
+- Consulta el par de apriete de la potencia, el apriete del manillar, del cierre de sillín o de las bielas
 - También pedales, cassette, discos y ejes pasantes
 - Cada ficha indica su fuente y la fecha de actualización
 - Un aviso marca los valores sin verificar o contradictorios
@@ -30,9 +30,9 @@ Los datos se guardan en el teléfono y se pueden abrir en un garaje sin cobertur
 ### Apriete tija carbono y otras piezas
 
 - Las piezas de carbono incluyen una nota sobre la pasta de montaje y el apriete poco a poco, en cruz
-- Manda siempre el máximo impreso más bajo, por ejemplo en una tija de carbono
+- Respeta siempre el máximo impreso más bajo, por ejemplo en una tija de carbono
 
-### Tus pares de apriete bicicleta a mano
+### Tus pares de apriete a mano
 
 - Fija las fichas que uses y consulta hasta 4 en un widget en la pantalla de inicio
 - Letra grande y temas claro, oscuro y de alto contraste

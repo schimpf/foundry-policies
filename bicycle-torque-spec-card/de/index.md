@@ -1,6 +1,6 @@
 # Torque Spec Card: Drehmoment
 
-> Fahrrad Drehmoment Tabelle zum Nachschlagen und Checklisten für Fahrrad Wartung
+> Drehmoment Fahrrad nachschlagen: Tabelle und Checklisten zur Fahrrad Wartung
 
 - Android-App, Gerrit Schimpf
 - Web: https://werkalio.com/bicycle-torque-spec-card/de/
@@ -15,15 +15,16 @@
 
 Torque Spec Card ist eine durchsuchbare Fahrrad Drehmoment Tabelle für alle, die zu Hause selbst schrauben. Gib Marke, Teil oder Modell ein und du bekommst eine Karte mit dem Wert in Nm, in-lb und kgf-cm, groß genug zum Ablesen am Montageständer.
 
-Alle Werte sind auf deinem Telefon gespeichert und lassen sich auch in einer Werkstatt ohne Netz öffnen.
+Alle Werte sind auf deinem Telefon gespeichert, du kannst sie also auch in einer Werkstatt ohne Netz öffnen.
 
 ## Funktionen
 
 ### Drehmoment fahrrad auf einer karte
 
 - 218 Einträge mit allgemeinen Bereichen für 23 Teilearten und Werten von 26 Marken, darunter Shimano, SRAM und Campagnolo
-- Vorbau Drehmoment, Sattelklemme Drehmoment, Sattelstütze Drehmoment und Kurbel Drehmoment, dazu Pedale, Kassette, Bremsscheiben und Steckachsen
-- Rennrad Drehmoment und Werte fürs Mountainbike
+- Schlage Vorbau Drehmoment, Sattelklemme Drehmoment, Sattelstütze Drehmoment oder Kurbel Drehmoment nach
+- Auch Pedale, Kassette, Bremsscheiben und Steckachsen sind dabei
+- Rennrad Drehmoment ebenso wie Werte fürs Mountainbike
 - Jede Karte nennt ihre Quelle und den Stand
 - Ein Warnhinweis markiert ungeprüfte oder widersprüchliche Werte
 
@@ -38,7 +39,7 @@ Alle Werte sind auf deinem Telefon gespeichert und lassen sich auch in einer Wer
 - Große Schrift, helles und dunkles Design sowie hoher Kontrast
 - Für Handys und Tablets, auf Deutsch, Englisch und Spanisch
 
-### Wartung mit checkliste
+### Fahrrad wartung mit checkliste
 
 - Die Checkliste „Steuersatz warten“ ist ohne Kauf enthalten
 - Ihre Schritte führen direkt zum passenden Anzugsdrehmoment
