@@ -2,8 +2,8 @@
 
 > Compare IEP goal progress with the time used between start and target date. Enter baseline, target, latest result and dates to see if a goal is on track.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/iep-goal-on-track-calculator/
-- App: IEP Logger: IEP Goal Tracker, https://apps.schimpf.es/iep-goal-progress-logger/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/iep-goal-on-track-calculator/
+- App: IEP Logger: IEP Goal Tracker, https://werkalio.com/iep-goal-progress-logger/index.md
 ## How the answer is worked out
 
 The calculator makes two numbers and compares them.
@@ -29,4 +29,4 @@ Progress is 6 points below time used, and the latest result is about 3 points un
 
 A real goal rarely moves in a straight line, and a school may plan faster gains after a new support starts. The calculator uses one result, while the chart in IEP Logger shows every logged session against a dashed target line, so you see whether the last entries rise or move sideways. It also leaves out goals measured by a note, which have no percent, and the log history with dates and notes that you can put into an IEP progress report for the meeting. For trial results, the app turns correct answers and total trials into a percent first.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/iep-goal-progress-logger/iep-goal-on-track-calculator/
+An interactive calculator is on the web page: https://werkalio.com/iep-goal-progress-logger/iep-goal-on-track-calculator/

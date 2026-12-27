@@ -2,8 +2,8 @@
 
 > Find how many correct answers a session needs to reach an IEP goal target such as 8 of 10, even when the session has a different number of trials.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/target-trials-needed-calculator/
-- App: IEP Logger: IEP Goal Tracker, https://apps.schimpf.es/iep-goal-progress-logger/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/target-trials-needed-calculator/
+- App: IEP Logger: IEP Goal Tracker, https://werkalio.com/iep-goal-progress-logger/index.md
 ## How the answer is worked out
 
 An IEP target is often written as 8 of 10 correct, which is 80%. A session at school or at home may have 12 or 15 trials instead of 10. To reach the same percent, the number of correct answers is scaled to the new total and rounded up, because 9.6 correct answers cannot happen and 9 would fall short.
@@ -28,4 +28,4 @@ Many IEP goals ask for the target on several occasions, for example "in 4 of 5 s
 
 IEP Logger keeps every logged session with its date, shows the results on a chart with a dashed target line, and lists the baseline, latest result and distance to the target on the goal screen. The log history makes it possible to count how many sessions reached the target before the school meeting.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/iep-goal-progress-logger/target-trials-needed-calculator/
+An interactive calculator is on the web page: https://werkalio.com/iep-goal-progress-logger/target-trials-needed-calculator/

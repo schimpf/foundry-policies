@@ -2,8 +2,8 @@
 
 > Förderplan Fortschritt festhalten: was in den Fortschrittsbericht für das Förderplangespräch gehört, mit Beispiel und PDF Export aus deinen Einträgen.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/de/iep-progress-report/
-- App: IEP Logger: Förderziele, https://apps.schimpf.es/iep-goal-progress-logger/de/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/de/iep-progress-report/
+- App: IEP Logger: Förderziele, https://werkalio.com/iep-goal-progress-logger/de/index.md
 Ein IEP Fortschrittsbericht für Eltern ist deine eigene Aufzeichnung darüber, wie es deinem Kind bei jedem Förderziel geht. Die Schule schickt ihre eigenen Berichte. Deiner zeigt, was du zwischen diesen Berichten gesehen hast, mit Daten und Zahlen, damit du ihn zum Förderplangespräch mitbringen und auf einzelne Ergebnisse zeigen kannst.
 
 ## Was die Schule berichten muss
@@ -45,14 +45,14 @@ IEP Logger ist ein IEP Tracker und erstellt den IEP Fortschrittsbericht für Elt
 
 1. Übertrage jedes Ziel aus dem IEP mit Titel, Ausgangswert, Zielwert und Zieldatum in die App.
 2. Tippe nach jeder Übung oder Schulnotiz auf Log, gib die richtigen Antworten und die Gesamtversuche ein (oder einen Prozentwert oder eine kurze Notiz) und speichere. Das Datum ist heute, du kannst aber einen anderen Tag wählen.
-3. Tippe vor dem Gespräch auf dem Startbildschirm auf den Download Pfeil, um Export report zu öffnen.
+3. Tippe vor dem Gespräch auf dem Startbildschirm auf Export report.
 4. Wähle 30 Tage, 90 Tage, das Schuljahr oder einen eigenen Zeitraum.
 5. Ändere den Namen des Kindes für diesen Bericht, wenn auf dem Ausdruck ein anderer Name stehen soll. Die Änderung gilt nur für diesen Export.
 6. Prüfe die Vorschau, speichere die PDF in einem Ordner oder teile sie.
 
 Jedes Ziel in der PDF hat sein Diagramm mit gestrichelter Ziellinie, den Ausgangswert, das letzte Ergebnis und die eingetragenen Notizen. Ein Bericht ohne Pro trägt ein SAMPLE Wasserzeichen, das reicht, um das Layout zu prüfen. Eine PDF ohne Wasserzeichen braucht Pro.
 
-Alles bleibt auf deinem Handy. Die App hat kein Konto und keine Internetberechtigung, und niemand in der Schule sieht dein Protokoll, bis du die Datei teilst.
+Dein Protokoll bleibt auf deinem Handy. Die App hat kein Konto, und niemand in der Schule sieht dein Protokoll, bis du die Datei teilst.
 
 ## Vor dem Gespräch
 

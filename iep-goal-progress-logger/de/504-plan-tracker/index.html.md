@@ -2,8 +2,8 @@
 
 > Förderziele dokumentieren mit dem 504 Plan: was Section 504 regelt, welche Ergebnisse du festhältst und wie jeder Plan eine eigene Zielliste hat.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/de/504-plan-tracker/
-- App: IEP Logger: Förderziele, https://apps.schimpf.es/iep-goal-progress-logger/de/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/de/504-plan-tracker/
+- App: IEP Logger: Förderziele, https://werkalio.com/iep-goal-progress-logger/de/index.md
 Ein 504 Plan Tracker hilft dir festzuhalten, ob die Unterstützung im 504 Plan deines Kindes wirkt. Diese Seite erklärt, wie sich ein 504 Plan vom IEP unterscheidet, was du aufschreibst und wie du beide Pläne in einer App führst. Der 504 Plan ist ein US-Begriff. In Deutschland kommt ihm der Nachteilsausgleich am nächsten, der IEP entspricht in etwa dem individuellen Förderplan.
 
 ## 504 Plan und IEP im Überblick

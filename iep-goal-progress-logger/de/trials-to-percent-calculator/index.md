@@ -2,8 +2,8 @@
 
 > Rechne Versuche wie 7 von 12 richtig in Prozent um und vergleiche zwei Einheiten, bevor du den Förderplan Fortschritt in der App einträgst.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/de/trials-to-percent-calculator/
-- App: IEP Logger: Förderziele, https://apps.schimpf.es/iep-goal-progress-logger/de/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/de/trials-to-percent-calculator/
+- App: IEP Logger: Förderziele, https://werkalio.com/iep-goal-progress-logger/de/index.md
 ## So entsteht die Antwort
 
 Förderziele stehen oft als Versuche da, zum Beispiel "8 von 10 richtig". Für den Fortschritt brauchst du einen Prozentwert, und die Einheiten können verschiedene Gesamtzahlen haben, deshalb wird jede Einheit zuerst umgerechnet.
@@ -30,4 +30,4 @@ Der Rechner vergleicht zwei Einheiten. Er kennt den Zielwert des Förderziels ni
 
 In IEP Logger gibst du Ausgangswert und Zielwert einmal ein und trägst dann jede Einheit als richtige Antworten und Gesamtversuche ein. Die App speichert das Datum jedes Eintrags, zeichnet alle in einem Diagramm für das Ziel und übernimmt die Ergebnisse in eine PDF für das Förderplangespräch. Ziele nach einem Section 504 Plan funktionieren genauso, wie im [504 Plan Tracker](../504-plan-tracker/) beschrieben.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/iep-goal-progress-logger/de/trials-to-percent-calculator/
+An interactive calculator is on the web page: https://werkalio.com/iep-goal-progress-logger/de/trials-to-percent-calculator/

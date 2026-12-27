@@ -3,13 +3,13 @@
 > IEP goal tracker with IEP progress report and 504 plan tracker for parents
 
 - Android app, Gerrit Schimpf
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/
+- Web: https://werkalio.com/iep-goal-progress-logger/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.iepgoalprogresslogger&hl=en
-- Privacy policy: https://apps.schimpf.es/iep-goal-progress-logger/privacy/
+- Privacy policy: https://werkalio.com/iep-goal-progress-logger/privacy/
 - Parenting
 - Contact: apps@schimpf.es
-- DE: https://apps.schimpf.es/iep-goal-progress-logger/de/index.md
-- ES: https://apps.schimpf.es/iep-goal-progress-logger/es/index.md
+- DE: https://werkalio.com/iep-goal-progress-logger/de/index.md
+- ES: https://werkalio.com/iep-goal-progress-logger/es/index.md
 
 ## About
 
@@ -68,21 +68,21 @@ IEP for parents often means paper notes and memory. Before the school meeting, t
 
 ## Screenshots
 
-- [PDF report](https://apps.schimpf.es/iep-goal-progress-logger/screen-1.png)
-- [Reminders](https://apps.schimpf.es/iep-goal-progress-logger/screen-2.png)
-- [Backup](https://apps.schimpf.es/iep-goal-progress-logger/screen-3.png)
+- [Screenshot 1](https://werkalio.com/iep-goal-progress-logger/screen-1.png)
+- [Screenshot 2](https://werkalio.com/iep-goal-progress-logger/screen-2.png)
+- [Screenshot 3](https://werkalio.com/iep-goal-progress-logger/screen-3.png)
 
 ## Calculators
 
-- [Is my child on track to meet the IEP goal by the target date?](https://apps.schimpf.es/iep-goal-progress-logger/iep-goal-on-track-calculator/index.md): Is My Child On Track? IEP Goal Progress Calculator
-- [How many correct trials in the next session reach my IEP target?](https://apps.schimpf.es/iep-goal-progress-logger/target-trials-needed-calculator/index.md): How Many Correct Trials Reach the IEP Target?
-- [What percent is 7 of 12 correct trials, and how much did it change?](https://apps.schimpf.es/iep-goal-progress-logger/trials-to-percent-calculator/index.md): Trials to Percent Calculator for IEP Goal Tracking
+- [Is my child on track to meet the IEP goal by the target date?](https://werkalio.com/iep-goal-progress-logger/iep-goal-on-track-calculator/index.md): Is My Child On Track? IEP Goal Progress Calculator
+- [How many correct trials in the next session reach my IEP target?](https://werkalio.com/iep-goal-progress-logger/target-trials-needed-calculator/index.md): How Many Correct Trials Reach the IEP Target?
+- [What percent is 7 of 12 correct trials, and how much did it change?](https://werkalio.com/iep-goal-progress-logger/trials-to-percent-calculator/index.md): Trials to Percent Calculator for IEP Goal Tracking
 
 ## Guides
 
-- [504 Plan Tracker: Log Progress and Plan Results](https://apps.schimpf.es/iep-goal-progress-logger/504-plan-tracker/index.md): How parents can track a 504 plan next to an IEP: what Section 504 covers, which results to log, and how to keep a separate goal list per plan.
-- [IEP Goal Progress Calculator: Percent to Target](https://apps.schimpf.es/iep-goal-progress-logger/iep-goal-progress-calculator/index.md): How to work out how far your child is toward an IEP goal from baseline, target and latest result, with worked examples and a small calculator.
-- [IEP Progress Report for Parents: What to Include](https://apps.schimpf.es/iep-goal-progress-logger/iep-progress-report/index.md): What a parent's IEP progress report needs for the school meeting, with a worked example and steps to export one as a PDF from your logged results.
+- [504 Plan Tracker: Log Progress and Plan Results](https://werkalio.com/iep-goal-progress-logger/504-plan-tracker/index.md): How parents can track a 504 plan next to an IEP: what Section 504 covers, which results to log, and how to keep a separate goal list per plan.
+- [IEP Goal Progress Calculator: Percent to Target](https://werkalio.com/iep-goal-progress-logger/iep-goal-progress-calculator/index.md): How to work out how far your child is toward an IEP goal from baseline, target and latest result, with worked examples and a small calculator.
+- [IEP Progress Report for Parents: What to Include](https://werkalio.com/iep-goal-progress-logger/iep-progress-report/index.md): What a parents IEP progress report needs for the school meeting, with a worked example and steps to export one as a PDF from your logged results.
 
 ## Questions and answers
 
@@ -96,7 +96,7 @@ It has no teacher or therapist features, no cloud sync and no photo attachments.
 
 ### Where is my child's data stored?
 
-Only on your phone. The app has no account, no internet permission and no analytics, and a PDF or CSV file goes only where you save or share it. You can back up everything to one file encrypted with your password, and a forgotten password cannot be reset.
+Only on your phone. The app has no account and no analytics. It goes online only when you send a "This was hard to use" report, which holds none of your logs, and a PDF or CSV file goes only where you save or share it. You can back up everything to one file encrypted with your password, and a forgotten password cannot be reset.
 
 ### What is free and what needs Pro?
 

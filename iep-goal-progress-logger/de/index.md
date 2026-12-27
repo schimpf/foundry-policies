@@ -3,13 +3,13 @@
 > Förderziele dokumentieren, Förderplan Fortschritt, PDF Bericht für die Schule
 
 - Android-App, Gerrit Schimpf
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/de/
+- Web: https://werkalio.com/iep-goal-progress-logger/de/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.iepgoalprogresslogger&hl=de
-- Datenschutz: https://apps.schimpf.es/iep-goal-progress-logger/privacy/
+- Datenschutz: https://werkalio.com/iep-goal-progress-logger/privacy/
 - Parenting
 - Kontakt: apps@schimpf.es
-- EN: https://apps.schimpf.es/iep-goal-progress-logger/index.md
-- ES: https://apps.schimpf.es/iep-goal-progress-logger/es/index.md
+- EN: https://werkalio.com/iep-goal-progress-logger/index.md
+- ES: https://werkalio.com/iep-goal-progress-logger/es/index.md
 
 ## Über die App
 
@@ -67,21 +67,21 @@ Vor dem Förderplangespräch erstellst du daraus einen PDF Bericht für die Schu
 
 ## Screenshots
 
-- [PDF report](https://apps.schimpf.es/iep-goal-progress-logger/screen-1.png)
-- [Reminders](https://apps.schimpf.es/iep-goal-progress-logger/screen-2.png)
-- [Backup](https://apps.schimpf.es/iep-goal-progress-logger/screen-3.png)
+- [Screenshot 1](https://werkalio.com/iep-goal-progress-logger/screen-1.png)
+- [Screenshot 2](https://werkalio.com/iep-goal-progress-logger/screen-2.png)
+- [Screenshot 3](https://werkalio.com/iep-goal-progress-logger/screen-3.png)
 
 ## Rechner
 
-- [Erreicht mein Kind das Förderziel bis zum Zieldatum?](https://apps.schimpf.es/iep-goal-progress-logger/de/iep-goal-on-track-calculator/index.md): Ist mein Kind im Plan? Förderziel Fortschritt berechnen
-- [Wie viele richtige Versuche brauche ich in der nächsten Einheit, um das Förderziel zu erreichen?](https://apps.schimpf.es/iep-goal-progress-logger/de/target-trials-needed-calculator/index.md): Wie viele richtige Versuche erreichen das Förderziel?
-- [Wie viel Prozent sind 7 von 12 richtigen Versuchen, und wie stark hat sich der Wert geändert?](https://apps.schimpf.es/iep-goal-progress-logger/de/trials-to-percent-calculator/index.md): Versuche in Prozent umrechnen: Förderziele dokumentieren
+- [Erreicht mein Kind das Förderziel bis zum Zieldatum?](https://werkalio.com/iep-goal-progress-logger/de/iep-goal-on-track-calculator/index.md): Ist mein Kind im Plan? Förderziel Fortschritt berechnen
+- [Wie viele richtige Versuche brauche ich in der nächsten Einheit, um das Förderziel zu erreichen?](https://werkalio.com/iep-goal-progress-logger/de/target-trials-needed-calculator/index.md): Wie viele richtige Versuche erreichen das Förderziel?
+- [Wie viel Prozent sind 7 von 12 richtigen Versuchen, und wie stark hat sich der Wert geändert?](https://werkalio.com/iep-goal-progress-logger/de/trials-to-percent-calculator/index.md): Versuche in Prozent umrechnen: Förderziele dokumentieren
 
 ## Ratgeber
 
-- [504 Plan Tracker: Förderziele dokumentieren](https://apps.schimpf.es/iep-goal-progress-logger/de/504-plan-tracker/index.md): Förderziele dokumentieren mit dem 504 Plan: was Section 504 regelt, welche Ergebnisse du festhältst und wie jeder Plan eine eigene Zielliste hat.
-- [Förderziel Fortschritt berechnen: Prozent bis zum Ziel](https://apps.schimpf.es/iep-goal-progress-logger/de/iep-goal-progress-calculator/index.md): Förderplan Fortschritt berechnen: aus Ausgangswert, Zielwert und letztem Ergebnis den Prozentwert ermitteln, mit Rechenbeispielen und Rechner.
-- [PDF Bericht Schule: IEP Fortschrittsbericht für Eltern](https://apps.schimpf.es/iep-goal-progress-logger/de/iep-progress-report/index.md): Förderplan Fortschritt festhalten: was in den Fortschrittsbericht für das Förderplangespräch gehört, mit Beispiel und PDF Export aus deinen Einträgen.
+- [504 Plan Tracker: Förderziele dokumentieren](https://werkalio.com/iep-goal-progress-logger/de/504-plan-tracker/index.md): Förderziele dokumentieren mit dem 504 Plan: was Section 504 regelt, welche Ergebnisse du festhältst und wie jeder Plan eine eigene Zielliste hat.
+- [Förderziel Fortschritt berechnen: Prozent bis zum Ziel](https://werkalio.com/iep-goal-progress-logger/de/iep-goal-progress-calculator/index.md): Förderplan Fortschritt berechnen: aus Ausgangswert, Zielwert und letztem Ergebnis den Prozentwert ermitteln, mit Rechenbeispielen und Rechner.
+- [PDF Bericht Schule: IEP Fortschrittsbericht für Eltern](https://werkalio.com/iep-goal-progress-logger/de/iep-progress-report/index.md): Förderplan Fortschritt festhalten: was in den Fortschrittsbericht für das Förderplangespräch gehört, mit Beispiel und PDF Export aus deinen Einträgen.
 
 ## Häufige Fragen
 
@@ -95,7 +95,7 @@ Sie hat keine Funktionen für Lehrkräfte oder Therapeuten, keine Cloud Synchron
 
 ### Wo werden die Daten meines Kindes gespeichert?
 
-Nur auf deinem Handy. Die App hat kein Konto, keine Internetberechtigung und keine Analyse, und eine PDF oder CSV Datei landet nur dort, wo du sie speicherst oder teilst. Du kannst alles in einer Datei sichern, die mit deinem Passwort verschlüsselt ist. Ein vergessenes Passwort lässt sich nicht zurücksetzen.
+Nur auf deinem Handy. Die App hat kein Konto und keine Analyse. Sie geht nur online, wenn du eine Meldung über "This was hard to use" abschickst, und die enthält nichts aus deinem Protokoll, und eine PDF oder CSV Datei landet nur dort, wo du sie speicherst oder teilst. Du kannst alles in einer Datei sichern, die mit deinem Passwort verschlüsselt ist. Ein vergessenes Passwort lässt sich nicht zurücksetzen.
 
 ### Was ist kostenlos und was braucht Pro?
 

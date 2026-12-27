@@ -2,8 +2,8 @@
 
 > Berechne, wie viele richtige Antworten eine Einheit für ein Förderziel wie 8 von 10 braucht, auch bei einer anderen Zahl von Versuchen.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/de/target-trials-needed-calculator/
-- App: IEP Logger: Förderziele, https://apps.schimpf.es/iep-goal-progress-logger/de/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/de/target-trials-needed-calculator/
+- App: IEP Logger: Förderziele, https://werkalio.com/iep-goal-progress-logger/de/index.md
 ## So entsteht die Antwort
 
 Ein Förderziel steht oft als 8 von 10 richtig da, das sind 80 %. Eine Einheit in der Schule oder zu Hause kann aber 12 oder 15 Versuche haben statt 10. Um denselben Prozentwert zu erreichen, wird die Zahl der richtigen Antworten auf die neue Gesamtzahl hochgerechnet und aufgerundet, denn 9,6 richtige Antworten gibt es nicht, und 9 würden nicht reichen.
@@ -28,4 +28,4 @@ Viele Förderziele verlangen den Zielwert mehrfach, zum Beispiel "in 4 von 5 Ein
 
 IEP Logger speichert jede eingetragene Einheit mit Datum, zeigt die Ergebnisse in einem Diagramm mit gestrichelter Ziellinie und nennt auf dem Zielbildschirm Ausgangswert, letztes Ergebnis und Abstand zum Zielwert. Im Fortschrittsprotokoll kannst du vor dem Förderplangespräch zählen, in wie vielen Einheiten der Zielwert erreicht wurde.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/iep-goal-progress-logger/de/target-trials-needed-calculator/
+An interactive calculator is on the web page: https://werkalio.com/iep-goal-progress-logger/de/target-trials-needed-calculator/

@@ -2,8 +2,8 @@
 
 > Cómo llevar el seguimiento de un plan 504 junto al PEI: qué cubre la Sección 504, qué resultados anotar y cómo tener una lista de objetivos por plan.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/es/504-plan-tracker/
-- App: IEP Logger: Seguimiento PEI, https://apps.schimpf.es/iep-goal-progress-logger/es/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/es/504-plan-tracker/
+- App: IEP Logger: Seguimiento PEI, https://werkalio.com/iep-goal-progress-logger/es/index.md
 Un seguimiento del plan 504 te ayuda a anotar si los apoyos del plan 504 de tu hijo funcionan. Esta página explica en qué se diferencia un plan 504 de un PEI, qué conviene apuntar y cómo llevar los dos planes en una sola app. El plan 504 es un término de Estados Unidos. En España se parece a las medidas de atención a la diversidad del colegio. El PEI (plan educativo individualizado) es el IEP en inglés.
 
 ## Plan 504 y PEI en resumen

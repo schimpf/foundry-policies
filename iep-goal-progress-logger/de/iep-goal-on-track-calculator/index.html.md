@@ -2,8 +2,8 @@
 
 > Förderplan Fortschritt mit der verstrichenen Zeit vergleichen: Werte und Daten eingeben und sehen, ob das Förderziel im Plan liegt.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/de/iep-goal-on-track-calculator/
-- App: IEP Logger: Förderziele, https://apps.schimpf.es/iep-goal-progress-logger/de/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/de/iep-goal-on-track-calculator/
+- App: IEP Logger: Förderziele, https://werkalio.com/iep-goal-progress-logger/de/index.md
 ## So entsteht die Antwort
 
 Der Rechner bildet zwei Zahlen und vergleicht sie.
@@ -29,4 +29,4 @@ Der Fortschritt liegt 6 Punkte unter der verbrauchten Zeit, und das letzte Ergeb
 
 Ein echtes Ziel verläuft selten gerade, und eine Schule plant nach einer neuen Hilfe vielleicht schnellere Fortschritte. Der Rechner nutzt ein einziges Ergebnis. Das Diagramm in IEP Logger zeigt dagegen jeden eingetragenen Termin mit einer gestrichelten Ziellinie, und du siehst, ob die letzten Einträge steigen oder seitwärts laufen. Der Rechner lässt außerdem Ziele aus, die mit einer Notiz gemessen werden und keinen Prozentwert haben, und das Fortschrittsprotokoll mit Daten und Notizen, das du in einen IEP Fortschrittsbericht für das Gespräch übernehmen kannst. Bei Versuchen rechnet die App richtige Antworten und Gesamtversuche zuerst in Prozent um.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/iep-goal-progress-logger/de/iep-goal-on-track-calculator/
+An interactive calculator is on the web page: https://werkalio.com/iep-goal-progress-logger/de/iep-goal-on-track-calculator/

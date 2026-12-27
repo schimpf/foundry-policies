@@ -1,9 +1,9 @@
 # IEP Progress Report for Parents: What to Include
 
-> What a parent's IEP progress report needs for the school meeting, with a worked example and steps to export one as a PDF from your logged results.
+> What a parents IEP progress report needs for the school meeting, with a worked example and steps to export one as a PDF from your logged results.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/iep-progress-report/
-- App: IEP Logger: IEP Goal Tracker, https://apps.schimpf.es/iep-goal-progress-logger/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/iep-progress-report/
+- App: IEP Logger: IEP Goal Tracker, https://werkalio.com/iep-goal-progress-logger/index.md
 An IEP progress report for parents is your own record of how your child is doing on each IEP goal. The school sends its own reports. Yours shows what you saw between those reports, with dates and numbers, so you can bring it to the IEP meeting and point to specific results.
 
 ## What the school must report
@@ -45,14 +45,14 @@ IEP Logger is an IEP goal tracker and IEP progress report maker for parents. The
 
 1. Copy each goal from the IEP into the app with its title, baseline, target and target date.
 2. After each practice session or school note, tap Log, enter the correct answers and total trials (or a percent, or a short note), and save. The date is today unless you pick another day.
-3. Before the meeting, tap the download arrow on the home screen to open Export report.
+3. Before the meeting, tap Export report on the home screen.
 4. Choose 30 days, 90 days, the school year, or your own date range.
 5. Change the child's name for this report if you want a different name on the printout. The change applies to this export only.
 6. Check the preview, then save the PDF to a folder or share it.
 
 Each goal in the PDF has its chart with a dashed target line, the baseline, the latest result and the logged notes. A report made without Pro carries a SAMPLE watermark, which is enough to check the layout. A clean PDF needs Pro.
 
-Everything stays on your phone. The app has no account and no internet permission, and no one at the school sees your log until you share the file.
+Your log stays on your phone. The app has no account, and no one at the school sees your log until you share the file.
 
 ## Before the meeting
 

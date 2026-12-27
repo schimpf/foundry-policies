@@ -2,8 +2,8 @@
 
 > Calcula cuántos aciertos necesita una sesión para alcanzar la meta de un objetivo PEI, como 8 de 10, aunque la sesión tenga otro número de intentos.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/es/target-trials-needed-calculator/
-- App: IEP Logger: Seguimiento PEI, https://apps.schimpf.es/iep-goal-progress-logger/es/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/es/target-trials-needed-calculator/
+- App: IEP Logger: Seguimiento PEI, https://werkalio.com/iep-goal-progress-logger/es/index.md
 ## Cómo se calcula la respuesta
 
 La meta de un PEI suele escribirse como 8 de 10 correctos, es decir, 80 %. Una sesión en el colegio o en casa puede tener 12 o 15 intentos en lugar de 10. Para llegar al mismo porcentaje, el número de aciertos se escala al nuevo total y se redondea hacia arriba, porque 9,6 aciertos no existen y 9 no bastarían.
@@ -28,4 +28,4 @@ Muchos objetivos del PEI piden alcanzar la meta en varias ocasiones, por ejemplo
 
 IEP Logger guarda cada sesión registrada con su fecha, muestra los resultados en un gráfico con una línea discontinua para la meta y enumera en la pantalla del objetivo el valor inicial, el último resultado y la distancia a la meta. Con el historial de registro puedes contar cuántas sesiones alcanzaron la meta antes de la reunión del colegio.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/iep-goal-progress-logger/es/target-trials-needed-calculator/
+An interactive calculator is on the web page: https://werkalio.com/iep-goal-progress-logger/es/target-trials-needed-calculator/

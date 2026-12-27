@@ -2,8 +2,8 @@
 
 > Qué incluir en el informe de progreso del PEI para la reunión del colegio, con un ejemplo y los pasos para exportarlo en PDF desde tu registro.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/es/iep-progress-report/
-- App: IEP Logger: Seguimiento PEI, https://apps.schimpf.es/iep-goal-progress-logger/es/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/es/iep-progress-report/
+- App: IEP Logger: Seguimiento PEI, https://werkalio.com/iep-goal-progress-logger/es/index.md
 Un informe de progreso del PEI para padres es tu propio registro de cómo va tu hijo en cada objetivo del PEI. El colegio envía sus propios informes. El tuyo muestra lo que viste entre uno y otro, con fechas y cifras, para que lo lleves a la reunión del PEI y señales resultados concretos.
 
 ## Qué debe informar el colegio
@@ -45,14 +45,14 @@ IEP Logger es una app de seguimiento de objetivos PEI y genera el informe de pro
 
 1. Copia cada objetivo del PEI en la app con su título, valor inicial, meta y fecha límite.
 2. Después de cada sesión de práctica o nota del colegio, toca Log, introduce los aciertos y el total de intentos (o un porcentaje, o una nota breve) y guarda. La fecha es hoy, o la que elijas.
-3. Antes de la reunión, toca la flecha de descarga en la pantalla de inicio para abrir Export report.
+3. Antes de la reunión, toca Export report en la pantalla de inicio.
 4. Elige 30 días, 90 días, el curso escolar o tu propio rango de fechas.
 5. Cambia el nombre del niño para este informe si quieres otro nombre en la copia impresa. El cambio solo vale para esta exportación.
 6. Revisa la vista previa y guarda el PDF en una carpeta o compártelo.
 
 Cada objetivo del PDF tiene su gráfico con una línea discontinua para la meta, el valor inicial, el último resultado y las notas anotadas. Un informe hecho sin Pro lleva una marca de agua SAMPLE, que basta para comprobar el diseño. Un PDF limpio necesita Pro.
 
-Todo se queda en tu móvil. La app no tiene cuenta ni permiso de internet, y nadie del colegio ve tu registro hasta que compartes el archivo.
+Tu registro se queda en tu móvil. La app no tiene cuenta, y nadie del colegio ve tu registro hasta que compartes el archivo.
 
 ## Antes de la reunión
 

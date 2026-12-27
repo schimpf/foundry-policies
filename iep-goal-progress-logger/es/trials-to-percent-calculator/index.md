@@ -2,8 +2,8 @@
 
 > Convierte intentos como 7 de 12 aciertos en porcentaje y compara dos sesiones. Úsala para el progreso del PEI y el plan 504 antes de registrarlos.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/es/trials-to-percent-calculator/
-- App: IEP Logger: Seguimiento PEI, https://apps.schimpf.es/iep-goal-progress-logger/es/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/es/trials-to-percent-calculator/
+- App: IEP Logger: Seguimiento PEI, https://werkalio.com/iep-goal-progress-logger/es/index.md
 ## Cómo se calcula la respuesta
 
 Los objetivos del PEI se escriben a menudo en intentos, por ejemplo "8 de 10 correctos". Para medir el progreso hace falta un porcentaje, y las sesiones pueden tener totales distintos, así que cada sesión se convierte primero.
@@ -30,4 +30,4 @@ La calculadora compara dos sesiones. No conoce la meta del objetivo, así que no
 
 En IEP Logger introduces el valor inicial y la meta una vez y después registras cada sesión como aciertos y total de intentos. La app guarda la fecha de cada entrada, las dibuja todas en un gráfico del objetivo y pone los resultados en un PDF para la reunión del colegio. Los objetivos de un plan 504 funcionan igual, como se explica en [seguimiento del plan 504](../504-plan-tracker/).
 
-An interactive calculator is on the web page: https://apps.schimpf.es/iep-goal-progress-logger/es/trials-to-percent-calculator/
+An interactive calculator is on the web page: https://werkalio.com/iep-goal-progress-logger/es/trials-to-percent-calculator/

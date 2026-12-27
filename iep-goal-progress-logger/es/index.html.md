@@ -3,13 +3,13 @@
 > Seguimiento de objetivos PEI, registro de progreso escolar, informe PDF colegio
 
 - app para Android, Gerrit Schimpf
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/es/
+- Web: https://werkalio.com/iep-goal-progress-logger/es/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.iepgoalprogresslogger&hl=es
-- Privacidad: https://apps.schimpf.es/iep-goal-progress-logger/privacy/
+- Privacidad: https://werkalio.com/iep-goal-progress-logger/privacy/
 - Parenting
 - Contacto: apps@schimpf.es
-- EN: https://apps.schimpf.es/iep-goal-progress-logger/index.md
-- DE: https://apps.schimpf.es/iep-goal-progress-logger/de/index.md
+- EN: https://werkalio.com/iep-goal-progress-logger/index.md
+- DE: https://werkalio.com/iep-goal-progress-logger/de/index.md
 
 ## Acerca de la app
 
@@ -66,21 +66,21 @@ Antes de la reunión con el colegio, la app genera un informe PDF para el colegi
 
 ## Capturas
 
-- [PDF report](https://apps.schimpf.es/iep-goal-progress-logger/screen-1.png)
-- [Reminders](https://apps.schimpf.es/iep-goal-progress-logger/screen-2.png)
-- [Backup](https://apps.schimpf.es/iep-goal-progress-logger/screen-3.png)
+- [Screenshot 1](https://werkalio.com/iep-goal-progress-logger/screen-1.png)
+- [Screenshot 2](https://werkalio.com/iep-goal-progress-logger/screen-2.png)
+- [Screenshot 3](https://werkalio.com/iep-goal-progress-logger/screen-3.png)
 
 ## Calculadoras
 
-- [¿Va mi hijo según lo previsto para cumplir el objetivo PEI en la fecha límite?](https://apps.schimpf.es/iep-goal-progress-logger/es/iep-goal-on-track-calculator/index.md): ¿Va mi hijo según lo previsto? Objetivos PEI
-- [¿Cuántos aciertos necesito en la próxima sesión para alcanzar la meta del PEI?](https://apps.schimpf.es/iep-goal-progress-logger/es/target-trials-needed-calculator/index.md): ¿Cuántos aciertos hacen falta para la meta del PEI?
-- [¿Qué porcentaje es 7 aciertos de 12 intentos y cuánto ha cambiado?](https://apps.schimpf.es/iep-goal-progress-logger/es/trials-to-percent-calculator/index.md): De intentos a porcentaje: seguimiento de objetivos PEI
+- [¿Va mi hijo según lo previsto para cumplir el objetivo PEI en la fecha límite?](https://werkalio.com/iep-goal-progress-logger/es/iep-goal-on-track-calculator/index.md): ¿Va mi hijo según lo previsto? Objetivos PEI
+- [¿Cuántos aciertos necesito en la próxima sesión para alcanzar la meta del PEI?](https://werkalio.com/iep-goal-progress-logger/es/target-trials-needed-calculator/index.md): ¿Cuántos aciertos hacen falta para la meta del PEI?
+- [¿Qué porcentaje es 7 aciertos de 12 intentos y cuánto ha cambiado?](https://werkalio.com/iep-goal-progress-logger/es/trials-to-percent-calculator/index.md): De intentos a porcentaje: seguimiento de objetivos PEI
 
 ## Guías
 
-- [Seguimiento del plan 504 y de objetivos PEI](https://apps.schimpf.es/iep-goal-progress-logger/es/504-plan-tracker/index.md): Cómo llevar el seguimiento de un plan 504 junto al PEI: qué cubre la Sección 504, qué resultados anotar y cómo tener una lista de objetivos por plan.
-- [Calculadora de progreso de objetivos PEI en porcentaje](https://apps.schimpf.es/iep-goal-progress-logger/es/iep-goal-progress-calculator/index.md): Calcula cuánto ha avanzado tu hijo hacia un objetivo PEI con el valor inicial, la meta y el último resultado. Con ejemplos y una calculadora.
-- [Informe PDF para el colegio: progreso del PEI](https://apps.schimpf.es/iep-goal-progress-logger/es/iep-progress-report/index.md): Qué incluir en el informe de progreso del PEI para la reunión del colegio, con un ejemplo y los pasos para exportarlo en PDF desde tu registro.
+- [Seguimiento del plan 504 y de objetivos PEI](https://werkalio.com/iep-goal-progress-logger/es/504-plan-tracker/index.md): Cómo llevar el seguimiento de un plan 504 junto al PEI: qué cubre la Sección 504, qué resultados anotar y cómo tener una lista de objetivos por plan.
+- [Calculadora de progreso de objetivos PEI en porcentaje](https://werkalio.com/iep-goal-progress-logger/es/iep-goal-progress-calculator/index.md): Calcula cuánto ha avanzado tu hijo hacia un objetivo PEI con el valor inicial, la meta y el último resultado. Con ejemplos y una calculadora.
+- [Informe PDF para el colegio: progreso del PEI](https://werkalio.com/iep-goal-progress-logger/es/iep-progress-report/index.md): Qué incluir en el informe de progreso del PEI para la reunión del colegio, con un ejemplo y los pasos para exportarlo en PDF desde tu registro.
 
 ## Preguntas frecuentes
 
@@ -94,7 +94,7 @@ No tiene funciones para profesores ni terapeutas, ni sincronización en la nube,
 
 ### ¿Dónde se guardan los datos de mi hijo?
 
-Solo en tu móvil. La app no tiene cuenta, ni permiso de internet, ni analíticas, y un archivo PDF o CSV va solo adonde tú lo guardes o lo compartas. Puedes copiar todo en un archivo cifrado con tu contraseña, y una contraseña olvidada no se puede restablecer.
+Solo en tu móvil. La app no tiene cuenta ni analíticas. Solo se conecta cuando envías un aviso con "This was hard to use", que no incluye nada de tu registro, y un archivo PDF o CSV va solo adonde tú lo guardes o lo compartas. Puedes copiar todo en un archivo cifrado con tu contraseña, y una contraseña olvidada no se puede restablecer.
 
 ### ¿Qué es gratis y qué necesita Pro?
 

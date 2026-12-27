@@ -2,8 +2,8 @@
 
 > Förderplan Fortschritt berechnen: aus Ausgangswert, Zielwert und letztem Ergebnis den Prozentwert ermitteln, mit Rechenbeispielen und Rechner.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/de/iep-goal-progress-calculator/
-- App: IEP Logger: Förderziele, https://apps.schimpf.es/iep-goal-progress-logger/de/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/de/iep-goal-progress-calculator/
+- App: IEP Logger: Förderziele, https://werkalio.com/iep-goal-progress-logger/de/index.md
 Ein Förderziel im IEP hat meist einen Ausgangswert, einen Zielwert und ein Datum. Um zu sehen, wie weit dein Kind gekommen ist, vergleichst du das letzte Ergebnis mit diesen beiden Zahlen. Diese Seite zeigt die Formel, die ein IEP Tracker nutzt, drei Rechenbeispiele und einen Rechner zum Ausprobieren.
 
 ## Die Formel
@@ -20,7 +20,7 @@ IEP Logger nutzt dieselbe Formel für den Fortschrittsbalken auf jeder Zielkarte
 
 ## Ausprobieren
 
-An interactive calculator is on the web page: https://apps.schimpf.es/iep-goal-progress-logger/de/iep-goal-progress-calculator/
+An interactive calculator is on the web page: https://werkalio.com/iep-goal-progress-logger/de/iep-goal-progress-calculator/
 
 ## Rechenbeispiel 1: Versuche
 

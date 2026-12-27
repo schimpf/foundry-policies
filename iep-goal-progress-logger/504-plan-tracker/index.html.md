@@ -2,8 +2,8 @@
 
 > How parents can track a 504 plan next to an IEP: what Section 504 covers, which results to log, and how to keep a separate goal list per plan.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/504-plan-tracker/
-- App: IEP Logger: IEP Goal Tracker, https://apps.schimpf.es/iep-goal-progress-logger/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/504-plan-tracker/
+- App: IEP Logger: IEP Goal Tracker, https://werkalio.com/iep-goal-progress-logger/index.md
 A 504 plan tracker helps you record whether the supports in your child's 504 plan work. This page explains how a 504 plan differs from an IEP, what to write down, and how to keep both plans in one app.
 
 ## 504 plan and IEP in short

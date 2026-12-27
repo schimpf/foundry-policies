@@ -2,8 +2,8 @@
 
 > Compara el progreso del objetivo PEI con el tiempo transcurrido entre el inicio y la fecha límite y comprueba si el objetivo va según lo previsto.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/es/iep-goal-on-track-calculator/
-- App: IEP Logger: Seguimiento PEI, https://apps.schimpf.es/iep-goal-progress-logger/es/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/es/iep-goal-on-track-calculator/
+- App: IEP Logger: Seguimiento PEI, https://werkalio.com/iep-goal-progress-logger/es/index.md
 ## Cómo se calcula la respuesta
 
 La calculadora obtiene dos cifras y las compara.
@@ -29,4 +29,4 @@ El progreso queda 6 puntos por debajo del tiempo transcurrido, y el último resu
 
 Un objetivo real rara vez avanza en línea recta, y el colegio puede prever avances más rápidos cuando empieza un apoyo nuevo. La calculadora usa un solo resultado, mientras que el gráfico de IEP Logger muestra cada sesión registrada con una línea discontinua para la meta, y ves si las últimas entradas suben o se quedan planas. Tampoco incluye los objetivos medidos con una nota, que no tienen porcentaje, ni el historial de registro con fechas y notas que puedes poner en un informe de progreso del PEI para la reunión. Con intentos, la app convierte primero los aciertos y el total de intentos en un porcentaje.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/iep-goal-progress-logger/es/iep-goal-on-track-calculator/
+An interactive calculator is on the web page: https://werkalio.com/iep-goal-progress-logger/es/iep-goal-on-track-calculator/

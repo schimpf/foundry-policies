@@ -2,8 +2,8 @@
 
 > How to work out how far your child is toward an IEP goal from baseline, target and latest result, with worked examples and a small calculator.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/iep-goal-progress-calculator/
-- App: IEP Logger: IEP Goal Tracker, https://apps.schimpf.es/iep-goal-progress-logger/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/iep-goal-progress-calculator/
+- App: IEP Logger: IEP Goal Tracker, https://werkalio.com/iep-goal-progress-logger/index.md
 An IEP goal usually has a baseline, a target and a date. To see how far your child has come, you compare the latest result with those two numbers. This page shows the formula an IEP goal tracker uses, three worked examples, and a calculator you can try below.
 
 ## The formula
@@ -20,7 +20,7 @@ IEP Logger uses this same formula for the progress bar on each goal card and the
 
 ## Try it
 
-An interactive calculator is on the web page: https://apps.schimpf.es/iep-goal-progress-logger/iep-goal-progress-calculator/
+An interactive calculator is on the web page: https://werkalio.com/iep-goal-progress-logger/iep-goal-progress-calculator/
 
 ## Worked example 1: trials
 

@@ -17,21 +17,21 @@
     a { color: #7fd6cd; }
   }
 </style>
-<meta name="robots" content="noindex"><link rel="canonical" href="https://apps.schimpf.es/iep-goal-progress-logger/privacy/"></head>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://werkalio.com/iep-goal-progress-logger/privacy/"></head>
 <body>
 <main>
 <h1>Privacy Policy</h1>
 <p class="meta">IEP Goal Progress Logger (package es.schimpf.iepgoalprogresslogger)<br>
 Developer: Gerrit Schimpf<br>
 Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a><br>
-Effective: 2026-12-13 (December 13, 2026)</p>
+Effective: 2026-12-27 (December 27, 2026)</p>
 
 <h2>Short version</h2>
 <ul>
-  <li>The app has no account, no server and no cloud sync.</li>
-  <li>Everything you enter stays on your phone. The developer receives none of it.</li>
+  <li>The app has no account and no cloud sync.</li>
+  <li>Your child's name, goals, results and notes stay on your phone. The developer receives none of them.</li>
   <li>The app has no ads, no analytics and no crash reporting.</li>
-  <li>The app does not request the Android INTERNET permission, so it cannot send data over the network itself.</li>
+  <li>The app uses the internet for one thing: a "This was hard to use" report, sent only when you write one and tap Send.</li>
 </ul>
 
 <h2>What the app stores</h2>
@@ -40,16 +40,31 @@ Effective: 2026-12-13 (December 13, 2026)</p>
 <p>The database itself is not encrypted. It sits in the app's private storage, which other apps cannot read on a phone that is not rooted.</p>
 
 <h2>What the developer collects</h2>
-<p>Nothing. The developer has no server and cannot see your data, your child's name or your logs. There is nothing to request, correct or delete on the developer's side. You control all data in the app. To delete it, uninstall the app or clear its storage in Android settings.</p>
+<p>Only the "This was hard to use" reports you choose to send, described below. The developer cannot see your child's name, goals or logs. You control all data in the app. To delete it, uninstall the app or clear its storage in Android settings.</p>
+
+<section id="hard-to-use-reports">
+<h2>"This was hard to use" reports</h2>
+<p>The menu and the Help page have a "This was hard to use" button. It opens a form where you can tell us what was difficult. A report is sent only when you tap Send, over an encrypted connection to reports.werkalio.com. Nothing is sent in the background.</p>
+<p>A report holds:</p>
+<ul>
+  <li>your three answers: what was hard, what you were trying to do (optional) and whether you managed to do it</li>
+  <li>the name of the page you were on, such as "settings", never the goal you had open</li>
+  <li>the app's package name, version and version code, and the app language</li>
+  <li>the Android version, your text size setting and whether a screen reader is on</li>
+  <li>a random number made for that one report, so a repeated try is not counted twice</li>
+</ul>
+<p>It carries no name and no account, and the app adds nothing from your goals or logs. Please leave personal details, such as your child's name, out of your answers. The reports are used only to make the app easier to use.</p>
+</section>
 
 <h2>Permissions</h2>
 <ul>
   <li>Notifications (POST_NOTIFICATIONS): the app asks only when you turn on reminders. The reminder text is generic and never shows your child's name or goals.</li>
   <li>Boot completed and wake lock (RECEIVE_BOOT_COMPLETED, WAKE_LOCK): used by the notification library so reminders keep working after a restart.</li>
   <li>Biometric (USE_BIOMETRIC): used only if you turn on the app lock. Android checks your fingerprint, face or screen lock. The app never receives biometric data.</li>
+  <li>Internet (INTERNET): used only to send a "This was hard to use" report when you tap Send.</li>
   <li>Billing (com.android.vending.BILLING): lets the app ask Google Play whether you own Pro.</li>
 </ul>
-<p>The app does not ask for internet, camera, microphone, contacts, location or storage permissions.</p>
+<p>The app does not ask for camera, microphone, contacts, location or storage permissions.</p>
 
 <h2>Purchases</h2>
 <p>Pro is a one-time purchase handled by Google Play. Google processes the payment and tells the app whether you own Pro. The Google Play app on your phone talks to Google for this check, not the app itself. The developer does not see your payment details, name or Google account. Google's privacy policy applies to the purchase. The app keeps a local copy of the Pro status so it still works when Google Play cannot be reached.</p>
@@ -66,10 +81,10 @@ Effective: 2026-12-13 (December 13, 2026)</p>
 <p>Once a file is in another app, a cloud drive or an email, the privacy policy of that service applies to it.</p>
 
 <h2>Links</h2>
-<p>The "More apps" entry in Settings opens the developer's web page (apps.schimpf.es) in your browser, only when you tap it. The link carries a campaign tag with the app name. The app attaches no data from your logs. Your browser and the web page follow their own policies.</p>
+<p>The "More apps" entry in Settings opens the developer's web page (werkalio.com) in your browser, only when you tap it. The link carries a campaign tag with the app name. The app attaches no data from your logs. Your browser and the web page follow their own policies.</p>
 
 <h2>Children</h2>
-<p>The app is for parents and guardians. It is not for children to use. The child's name and goal data you enter is stored only on your device.</p>
+<p>The app is for parents and guardians. It is not for children to use. The child's name and goal data you enter are stored only on your device.</p>
 
 <h2>Security</h2>
 <p>Data stays in the app's private storage. You can add an app lock with your fingerprint, face or screen lock. The recent-apps preview is hidden on Android 13 and later. Keep your phone locked and your backup password safe.</p>

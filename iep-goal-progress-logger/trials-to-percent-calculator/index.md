@@ -2,8 +2,8 @@
 
 > Turn trials like 7 of 12 correct into a percent and compare two sessions. Use it for IEP goal progress and 504 plan data before you log them.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/trials-to-percent-calculator/
-- App: IEP Logger: IEP Goal Tracker, https://apps.schimpf.es/iep-goal-progress-logger/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/trials-to-percent-calculator/
+- App: IEP Logger: IEP Goal Tracker, https://werkalio.com/iep-goal-progress-logger/index.md
 ## How the answer is worked out
 
 IEP goals are often written as trials, for example "8 of 10 correct". Goal progress needs a percent, and the sessions may have different totals, so each session is converted first.
@@ -30,4 +30,4 @@ The calculator compares two sessions. It does not know the goal target, so it ca
 
 In IEP Logger you enter the baseline and target once, then log each session as correct answers and total trials. The app keeps the date of every entry, draws all of them on a chart for the goal, and puts the results into a PDF for the school meeting. Goals tracked under a Section 504 plan work the same way, as described in [504 plan tracker](../504-plan-tracker/).
 
-An interactive calculator is on the web page: https://apps.schimpf.es/iep-goal-progress-logger/trials-to-percent-calculator/
+An interactive calculator is on the web page: https://werkalio.com/iep-goal-progress-logger/trials-to-percent-calculator/

@@ -2,8 +2,8 @@
 
 > Calcula cuánto ha avanzado tu hijo hacia un objetivo PEI con el valor inicial, la meta y el último resultado. Con ejemplos y una calculadora.
 
-- Web: https://apps.schimpf.es/iep-goal-progress-logger/es/iep-goal-progress-calculator/
-- App: IEP Logger: Seguimiento PEI, https://apps.schimpf.es/iep-goal-progress-logger/es/index.md
+- Web: https://werkalio.com/iep-goal-progress-logger/es/iep-goal-progress-calculator/
+- App: IEP Logger: Seguimiento PEI, https://werkalio.com/iep-goal-progress-logger/es/index.md
 Un objetivo del PEI suele tener un valor inicial, una meta y una fecha. Para ver cuánto ha avanzado tu hijo, comparas el último resultado con esas dos cifras. Esta página muestra la fórmula que usa un seguimiento de objetivos PEI, tres ejemplos resueltos y una calculadora para probar.
 
 ## La fórmula
@@ -20,7 +20,7 @@ IEP Logger usa esta misma fórmula para la barra de progreso de cada tarjeta de 
 
 ## Pruébalo
 
-An interactive calculator is on the web page: https://apps.schimpf.es/iep-goal-progress-logger/es/iep-goal-progress-calculator/
+An interactive calculator is on the web page: https://werkalio.com/iep-goal-progress-logger/es/iep-goal-progress-calculator/
 
 ## Ejemplo 1: intentos
 
