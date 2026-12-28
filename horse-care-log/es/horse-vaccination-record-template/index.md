@@ -2,8 +2,8 @@
 
 > Plantilla de registro de vacunas del caballo: qué anotar (producto, lote, veterinario, próxima fecha), con ejemplo y calendario de vacunación.
 
-- Web: https://apps.schimpf.es/horse-care-log/es/horse-vaccination-record-template/
-- App: HorseCare: Cuidado de caballos, https://apps.schimpf.es/horse-care-log/es/index.md
+- Web: https://werkalio.com/horse-care-log/es/horse-vaccination-record-template/
+- App: HorseCare: Cuidado de caballos, https://werkalio.com/horse-care-log/es/index.md
 El registro de vacunas del caballo es el documento que muestra qué recibió tu caballo, cuándo y cuándo toca la próxima dosis. Los concursos, las cuadras de pensión, las empresas de transporte y los veterinarios nuevos suelen pedirlo. Un buen registro lleva un minuto en cada visita y ahorra mucha búsqueda después.
 
 Esta página explica qué anotar, ofrece una plantilla para copiar y muestra cómo calcular la próxima fecha.

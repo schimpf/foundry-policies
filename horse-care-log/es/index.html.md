@@ -3,13 +3,13 @@
 > Cuidado de caballos: herrado caballo, vacunas caballo y desparasitación
 
 - app para Android, Gerrit Schimpf
-- Web: https://apps.schimpf.es/horse-care-log/es/
+- Web: https://werkalio.com/horse-care-log/es/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.horsecarelog&hl=es
-- Privacidad: https://apps.schimpf.es/horse-care-log/privacy/
+- Privacidad: https://werkalio.com/horse-care-log/privacy/
 - Lifestyle
 - Contacto: apps@schimpf.es
-- EN: https://apps.schimpf.es/horse-care-log/index.md
-- DE: https://apps.schimpf.es/horse-care-log/de/index.md
+- EN: https://werkalio.com/horse-care-log/index.md
+- DE: https://werkalio.com/horse-care-log/de/index.md
 
 ## Acerca de la app
 
@@ -29,16 +29,21 @@ Funciona en móviles y tabletas, en modo claro y oscuro y con lectores de pantal
 
 ## Capturas
 
-- [Today dashboard](https://apps.schimpf.es/horse-care-log/screen-1.png)
-- [Care schedules](https://apps.schimpf.es/horse-care-log/screen-2.png)
-- [Vaccine record](https://apps.schimpf.es/horse-care-log/screen-3.png)
-- [Cost summary](https://apps.schimpf.es/horse-care-log/screen-4.png)
-- [Feed ration](https://apps.schimpf.es/horse-care-log/screen-5.png)
+- [Screenshot 1](https://werkalio.com/horse-care-log/screen-1.png)
+- [Screenshot 2](https://werkalio.com/horse-care-log/screen-2.png)
+- [Screenshot 3](https://werkalio.com/horse-care-log/screen-3.png)
+- [Screenshot 4](https://werkalio.com/horse-care-log/screen-4.png)
+- [Screenshot 5](https://werkalio.com/horse-care-log/screen-5.png)
+
+## Calculadoras
+
+- [¿Cuánto más cuesta herrar cada 6 semanas que cada 8?](https://werkalio.com/horse-care-log/es/farrier-cost-6-or-8-weeks-calculator/index.md): Herrado del caballo: ¿cada 6 u 8 semanas? Coste
+- [¿Cuánto cuesta mantener un caballo al mes?](https://werkalio.com/horse-care-log/es/horse-cost-per-month-calculator/index.md): Cuánto cuesta mantener un caballo al mes
 
 ## Guías
 
-- [Calculadora de herrado del caballo y recordatorio](https://apps.schimpf.es/horse-care-log/es/horse-farrier-schedule-calculator/index.md): Calcula el herrado del caballo, la desparasitación y las vacunas a partir de la última visita y el intervalo, con ejemplo resuelto y tabla.
-- [Vacunas caballo: plantilla de registro y calendario](https://apps.schimpf.es/horse-care-log/es/horse-vaccination-record-template/index.md): Plantilla de registro de vacunas del caballo: qué anotar (producto, lote, veterinario, próxima fecha), con ejemplo y calendario de vacunación.
+- [Calculadora de herrado del caballo y recordatorio](https://werkalio.com/horse-care-log/es/horse-farrier-schedule-calculator/index.md): Calcula el herrado del caballo, la desparasitación y las vacunas a partir de la última visita y el intervalo, con ejemplo resuelto y tabla.
+- [Vacunas caballo: plantilla de registro y calendario](https://werkalio.com/horse-care-log/es/horse-vaccination-record-template/index.md): Plantilla de registro de vacunas del caballo: qué anotar (producto, lote, veterinario, próxima fecha), con ejemplo y calendario de vacunación.
 
 ## Preguntas frecuentes
 
@@ -52,7 +57,7 @@ No tiene cuentas, sincronización en la nube ni acceso compartido para el veteri
 
 ### ¿Dónde se guardan mis datos?
 
-Solo en tu móvil. La app no tiene permiso de internet, ni análisis ni cuenta. Las copias y los PDF solo van donde tú los guardas o compartes.
+Los datos de tus caballos están solo en tu móvil. La app no tiene análisis ni cuenta, y usa internet solo si envías un aviso de que algo fue difícil de usar. Las copias y los PDF solo van donde tú los guardas o compartes.
 
 ### ¿Qué es gratis y qué necesita Pro?
 

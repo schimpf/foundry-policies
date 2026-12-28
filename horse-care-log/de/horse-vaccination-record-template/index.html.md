@@ -2,8 +2,8 @@
 
 > Impfpass Pferd führen: Was du einträgst (Impfstoff, Charge, Tierarzt, nächster Termin), mit Rechenbeispiel und Impfplan Pferd als Tabelle.
 
-- Web: https://apps.schimpf.es/horse-care-log/de/horse-vaccination-record-template/
-- App: Pferde Gesundheitsakte, https://apps.schimpf.es/horse-care-log/de/index.md
+- Web: https://werkalio.com/horse-care-log/de/horse-vaccination-record-template/
+- App: Pferde Gesundheitsakte, https://werkalio.com/horse-care-log/de/index.md
 Ein Impfpass Pferd belegt, was dein Pferd wann bekommen hat und wann die nächste Impfung fällig ist. Turniere, Einstellbetriebe, Transportunternehmen und neue Tierärzte fragen oft danach. Ein guter Eintrag dauert bei jedem Besuch eine Minute und erspart dir später langes Suchen.
 
 Diese Seite listet auf, was du eintragen solltest, bietet eine Vorlage zum Kopieren und zeigt, wie du den nächsten Termin ausrechnest.

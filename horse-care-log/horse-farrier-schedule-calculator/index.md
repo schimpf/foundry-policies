@@ -1,9 +1,9 @@
 # Horse Farrier Schedule Calculator and Reminder
 
-> Calculate your horse's farrier schedule, worming schedule and vaccine dates from the last visit and the interval, with a worked example and a table.
+> Calculate your horses farrier schedule, worming schedule and vaccine dates from the last visit and the interval, with a worked example and a table.
 
-- Web: https://apps.schimpf.es/horse-care-log/horse-farrier-schedule-calculator/
-- App: Horse Care Log: Health Record, https://apps.schimpf.es/horse-care-log/index.md
+- Web: https://werkalio.com/horse-care-log/horse-farrier-schedule-calculator/
+- App: Horse Care Log: Health Record, https://werkalio.com/horse-care-log/index.md
 Remembering when the next farrier visit is due, for every horse and every kind of care, takes more effort than booking it. This page shows how to work out the next due date from the last visit, with a calculator, a worked example and a table of common intervals.
 
 The same method works for worming, vaccines, dentist visits or anything else that repeats.
@@ -12,7 +12,7 @@ The same method works for worming, vaccines, dentist visits or anything else tha
 
 Enter the date of the last visit and how often it repeats.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/horse-care-log/horse-farrier-schedule-calculator/
+An interactive calculator is on the web page: https://werkalio.com/horse-care-log/horse-farrier-schedule-calculator/
 
 ## The formula
 

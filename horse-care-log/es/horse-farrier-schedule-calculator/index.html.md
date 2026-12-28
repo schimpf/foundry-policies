@@ -2,8 +2,8 @@
 
 > Calcula el herrado del caballo, la desparasitación y las vacunas a partir de la última visita y el intervalo, con ejemplo resuelto y tabla.
 
-- Web: https://apps.schimpf.es/horse-care-log/es/horse-farrier-schedule-calculator/
-- App: HorseCare: Cuidado de caballos, https://apps.schimpf.es/horse-care-log/es/index.md
+- Web: https://werkalio.com/horse-care-log/es/horse-farrier-schedule-calculator/
+- App: HorseCare: Cuidado de caballos, https://werkalio.com/horse-care-log/es/index.md
 Acordarse de cuándo toca la próxima visita del herrador, para cada caballo y cada tipo de cuidado, cuesta más que pedir la cita. Esta página explica cómo calcular la próxima fecha a partir de la última visita, con una calculadora, un ejemplo resuelto y una tabla de intervalos habituales.
 
 El mismo método sirve para la desparasitación, las vacunas, el dentista o cualquier otra cosa que se repita.
@@ -12,7 +12,7 @@ El mismo método sirve para la desparasitación, las vacunas, el dentista o cual
 
 Escribe la fecha de la última visita y cada cuánto se repite.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/horse-care-log/es/horse-farrier-schedule-calculator/
+An interactive calculator is on the web page: https://werkalio.com/horse-care-log/es/horse-farrier-schedule-calculator/
 
 ## La fórmula
 

@@ -3,13 +3,13 @@
 > Pferde Gesundheitsakte: Hufschmied Termine, Wurmkur Erinnerung, Impfungen
 
 - Android-App, Gerrit Schimpf
-- Web: https://apps.schimpf.es/horse-care-log/de/
+- Web: https://werkalio.com/horse-care-log/de/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.horsecarelog&hl=de
-- Datenschutz: https://apps.schimpf.es/horse-care-log/privacy/
+- Datenschutz: https://werkalio.com/horse-care-log/privacy/
 - Lifestyle
 - Kontakt: apps@schimpf.es
-- EN: https://apps.schimpf.es/horse-care-log/index.md
-- ES: https://apps.schimpf.es/horse-care-log/es/index.md
+- EN: https://werkalio.com/horse-care-log/index.md
+- ES: https://werkalio.com/horse-care-log/es/index.md
 
 ## Über die App
 
@@ -29,16 +29,21 @@ Läuft auf Handys und Tablets, im hellen und dunklen Design und mit Screenreader
 
 ## Screenshots
 
-- [Today dashboard](https://apps.schimpf.es/horse-care-log/screen-1.png)
-- [Care schedules](https://apps.schimpf.es/horse-care-log/screen-2.png)
-- [Vaccine record](https://apps.schimpf.es/horse-care-log/screen-3.png)
-- [Cost summary](https://apps.schimpf.es/horse-care-log/screen-4.png)
-- [Feed ration](https://apps.schimpf.es/horse-care-log/screen-5.png)
+- [Screenshot 1](https://werkalio.com/horse-care-log/screen-1.png)
+- [Screenshot 2](https://werkalio.com/horse-care-log/screen-2.png)
+- [Screenshot 3](https://werkalio.com/horse-care-log/screen-3.png)
+- [Screenshot 4](https://werkalio.com/horse-care-log/screen-4.png)
+- [Screenshot 5](https://werkalio.com/horse-care-log/screen-5.png)
+
+## Rechner
+
+- [Wie viel mehr kostet der Hufschmied alle 6 statt alle 8 Wochen?](https://werkalio.com/horse-care-log/de/farrier-cost-6-or-8-weeks-calculator/index.md): Hufschmied Kosten: alle 6 oder 8 Wochen?
+- [Was kostet ein Pferd im Monat?](https://werkalio.com/horse-care-log/de/horse-cost-per-month-calculator/index.md): Was kostet ein Pferd im Monat? Kostenrechner
 
 ## Ratgeber
 
-- [Hufschmied Termine berechnen: Rechner und Erinnerung](https://apps.schimpf.es/horse-care-log/de/horse-farrier-schedule-calculator/index.md): Hufschmied Termine und Wurmkur Erinnerung berechnen: nächster Termin aus letztem Besuch und Abstand, mit Rechenbeispiel und Tabelle.
-- [Impfpass Pferd: Vorlage und Impfplan zum Ausfüllen](https://apps.schimpf.es/horse-care-log/de/horse-vaccination-record-template/index.md): Impfpass Pferd führen: Was du einträgst (Impfstoff, Charge, Tierarzt, nächster Termin), mit Rechenbeispiel und Impfplan Pferd als Tabelle.
+- [Hufschmied Termine berechnen: Rechner und Erinnerung](https://werkalio.com/horse-care-log/de/horse-farrier-schedule-calculator/index.md): Hufschmied Termine und Wurmkur Erinnerung berechnen: nächster Termin aus letztem Besuch und Abstand, mit Rechenbeispiel und Tabelle.
+- [Impfpass Pferd: Vorlage und Impfplan zum Ausfüllen](https://werkalio.com/horse-care-log/de/horse-vaccination-record-template/index.md): Impfpass Pferd führen: Was du einträgst (Impfstoff, Charge, Tierarzt, nächster Termin), mit Rechenbeispiel und Impfplan Pferd als Tabelle.
 
 ## Häufige Fragen
 
@@ -52,7 +57,7 @@ Sie hat keine Konten, keine Cloud-Synchronisierung und keine Freigabe für Tiera
 
 ### Wo liegen meine Daten?
 
-Nur auf deinem Handy. Die App hat keine Internetberechtigung, keine Analyse und kein Konto. Sicherungen und PDFs landen nur dort, wo du sie speicherst oder teilst.
+Deine Pferdedaten liegen nur auf deinem Handy. Die App hat keine Analyse und kein Konto und nutzt das Internet nur, wenn du meldest, dass etwas schwer zu bedienen war. Sicherungen und PDFs landen nur dort, wo du sie speicherst oder teilst.
 
 ### Was ist kostenlos und was braucht Pro?
 

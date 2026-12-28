@@ -2,8 +2,8 @@
 
 > Horse vaccination record template: what to write down (product, batch number, vet, next due date), with a worked example and a horse vaccine tracker.
 
-- Web: https://apps.schimpf.es/horse-care-log/horse-vaccination-record-template/
-- App: Horse Care Log: Health Record, https://apps.schimpf.es/horse-care-log/index.md
+- Web: https://werkalio.com/horse-care-log/horse-vaccination-record-template/
+- App: Horse Care Log: Health Record, https://werkalio.com/horse-care-log/index.md
 A horse vaccination record is the paper trail that shows what your horse had, when, and when the next dose is due. Shows, boarding barns, transport companies and new vets often ask for it. A good record takes a minute to fill in at each visit and saves a lot of searching later.
 
 This page lists what to write down, gives a template you can copy and shows how to work out the next due date.

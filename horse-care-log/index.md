@@ -3,13 +3,13 @@
 > Horse care log: farrier reminder and horse vaccine tracker for all horses
 
 - Android app, Gerrit Schimpf
-- Web: https://apps.schimpf.es/horse-care-log/
+- Web: https://werkalio.com/horse-care-log/
 - Google Play: https://play.google.com/store/apps/details?id=es.schimpf.horsecarelog&hl=en
-- Privacy policy: https://apps.schimpf.es/horse-care-log/privacy/
+- Privacy policy: https://werkalio.com/horse-care-log/privacy/
 - Lifestyle
 - Contact: apps@schimpf.es
-- DE: https://apps.schimpf.es/horse-care-log/de/index.md
-- ES: https://apps.schimpf.es/horse-care-log/es/index.md
+- DE: https://werkalio.com/horse-care-log/de/index.md
+- ES: https://werkalio.com/horse-care-log/es/index.md
 
 ## About
 
@@ -29,16 +29,21 @@ The app runs on phones and tablets, in light and dark mode, and works with scree
 
 ## Screenshots
 
-- [Today dashboard](https://apps.schimpf.es/horse-care-log/screen-1.png)
-- [Care schedules](https://apps.schimpf.es/horse-care-log/screen-2.png)
-- [Vaccine record](https://apps.schimpf.es/horse-care-log/screen-3.png)
-- [Cost summary](https://apps.schimpf.es/horse-care-log/screen-4.png)
-- [Feed ration](https://apps.schimpf.es/horse-care-log/screen-5.png)
+- [Screenshot 1](https://werkalio.com/horse-care-log/screen-1.png)
+- [Screenshot 2](https://werkalio.com/horse-care-log/screen-2.png)
+- [Screenshot 3](https://werkalio.com/horse-care-log/screen-3.png)
+- [Screenshot 4](https://werkalio.com/horse-care-log/screen-4.png)
+- [Screenshot 5](https://werkalio.com/horse-care-log/screen-5.png)
+
+## Calculators
+
+- [How much more does a 6 week farrier cycle cost than 8 weeks?](https://werkalio.com/horse-care-log/farrier-cost-6-or-8-weeks-calculator/index.md): Farrier Cost Calculator: 6 or 8 Week Schedule
+- [How much does a horse cost per month?](https://werkalio.com/horse-care-log/horse-cost-per-month-calculator/index.md): Horse Cost per Month Calculator
 
 ## Guides
 
-- [Horse Farrier Schedule Calculator and Reminder](https://apps.schimpf.es/horse-care-log/horse-farrier-schedule-calculator/index.md): Calculate your horse's farrier schedule, worming schedule and vaccine dates from the last visit and the interval, with a worked example and a table.
-- [Horse Vaccination Record Template and Vaccine Tracker](https://apps.schimpf.es/horse-care-log/horse-vaccination-record-template/index.md): Horse vaccination record template: what to write down (product, batch number, vet, next due date), with a worked example and a horse vaccine tracker.
+- [Horse Farrier Schedule Calculator and Reminder](https://werkalio.com/horse-care-log/horse-farrier-schedule-calculator/index.md): Calculate your horses farrier schedule, worming schedule and vaccine dates from the last visit and the interval, with a worked example and a table.
+- [Horse Vaccination Record Template and Vaccine Tracker](https://werkalio.com/horse-care-log/horse-vaccination-record-template/index.md): Horse vaccination record template: what to write down (product, batch number, vet, next due date), with a worked example and a horse vaccine tracker.
 
 ## Questions and answers
 
@@ -52,7 +57,7 @@ It has no accounts, no cloud sync and no sharing with a vet or farrier. It does 
 
 ### Where is my data stored?
 
-On your phone only. The app has no internet permission, no analytics and no account. Backups and PDFs go only where you save or share them.
+Your horse records are on your phone only. The app has no analytics and no account, and uses the internet only if you send a "This was hard to use" report. Backups and PDFs go only where you save or share them.
 
 ### What is free and what needs Pro?
 

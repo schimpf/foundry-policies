@@ -2,8 +2,8 @@
 
 > Hufschmied Termine und Wurmkur Erinnerung berechnen: nächster Termin aus letztem Besuch und Abstand, mit Rechenbeispiel und Tabelle.
 
-- Web: https://apps.schimpf.es/horse-care-log/de/horse-farrier-schedule-calculator/
-- App: Pferde Gesundheitsakte, https://apps.schimpf.es/horse-care-log/de/index.md
+- Web: https://werkalio.com/horse-care-log/de/horse-farrier-schedule-calculator/
+- App: Pferde Gesundheitsakte, https://werkalio.com/horse-care-log/de/index.md
 Den nächsten Hufschmied Termin im Kopf zu behalten, für jedes Pferd und jede Art von Pflege, ist mehr Arbeit als ihn zu buchen. Diese Seite zeigt, wie du den nächsten Termin aus dem letzten Besuch ausrechnest, mit Rechner, Rechenbeispiel und einer Tabelle üblicher Abstände.
 
 Dieselbe Methode funktioniert für die Wurmkur, Impfungen, den Zahnarzt oder alles andere, was sich wiederholt.
@@ -12,7 +12,7 @@ Dieselbe Methode funktioniert für die Wurmkur, Impfungen, den Zahnarzt oder all
 
 Gib das Datum des letzten Besuchs ein und wie oft er sich wiederholt.
 
-An interactive calculator is on the web page: https://apps.schimpf.es/horse-care-log/de/horse-farrier-schedule-calculator/
+An interactive calculator is on the web page: https://werkalio.com/horse-care-log/de/horse-farrier-schedule-calculator/
 
 ## Die Formel
 
