@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobriety Tracker: Privacy policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, sans-serif; max-width: 44rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #10201F; background: #F4F8F7; overflow-wrap: anywhere; }
+  h1, h2 { color: #03434C; line-height: 1.25; }
+  h2 { margin-top: 2rem; }
+  a { color: #0A716C; }
+  table { border-collapse: collapse; width: 100%; }
+  td, th { text-align: left; vertical-align: top; padding: .5rem; border-bottom: 1px solid #DCE8E6; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #071C1F; color: #E8F3F1; }
+    h1, h2 { color: #8FD6CF; }
+    a { color: #4FD1C5; }
+    td, th { border-color: #1B3D41; }
+  }
+</style>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://werkalio.com/sobriety-tracker/privacy/"></head>
+<body>
+<h1>Sobriety Tracker: Privacy policy</h1>
+<p>Effective date: 29 December 2026</p>
+<p>This policy covers the Android app Sobriety Tracker (package <code>es.schimpf.sobrietytracker</code>).
+The developer is Gerrit Schimpf. Contact: <a href="mailto:apps@schimpf.es">apps@schimpf.es</a>.</p>
+<p>The app has no user accounts with a name, email or password, no ads and no analytics tools. What you track
+is stored on your phone. This page lists what can leave your phone, why, and how to delete it.</p>
+
+<h2>Data on your phone</h2>
+<p>The things you track, start times and daily cost, check-ins (mood, sleep, stress, craving), notes, slips and
+their triggers, awards and settings. The app is excluded from Android cloud backup.</p>
+<p>Notes are never synced and never sent to us. They are included in the CSV export, PDF report or backup file
+when you create one. Where that file goes is your choice. A share card holds only what you choose to show on it.
+The optional fingerprint or face lock is handled by Android, and the app never receives your biometric data.</p>
+
+<h2>Data on our server</h2>
+<p>Our server receives data when you use the support network, encrypted sync or Premium.</p>
+<table>
+  <tr><th scope="col">Data</th><th scope="col">Why</th></tr>
+  <tr><td>A random sign-in token (the server keeps only a hash of it)</td><td>Signs your phone in without a name, email or password.</td></tr>
+  <tr><td>Android ID, stored as a keyed hash</td><td>Prevents abuse, so a blocked phone stays blocked after the app is reinstalled.</td></tr>
+  <tr><td>Your group: substance type (alcohol, smoking or other), time zone band and language</td><td>Matches you with a group. The substance type can say something about your health.</td></tr>
+  <tr><td>Quiet hours, time difference to UTC, language and your notification choice</td><td>Sends notifications in your language and outside your quiet hours.</td></tr>
+  <tr><td>Push token (Firebase Cloud Messaging), after you join the support network with notifications allowed</td><td>Delivers support notifications.</td></tr>
+  <tr><td>Ready-made messages you send or receive, and "I need support" requests</td><td>Delivers them to group members. You cannot type your own text, and members do not see your name.</td></tr>
+  <tr><td>Reports and blocks</td><td>Keeps groups safe. We review reports. Three reports within 30 days mute a sender for 7 days.</td></tr>
+  <tr><td>Encrypted sync data</td><td>Copies your data between your phones. It is encrypted on your phone with a key we do not receive, so we cannot read it.</td></tr>
+  <tr><td>Subscription product, state and expiry, and a hash of the Google Play purchase token</td><td>Checks that Premium is active. The app sends the purchase token and our server checks it with Google.</td></tr>
+</table>
+<p>Like any internet server, ours sees your IP address. It is used to limit repeated requests and can appear in
+server logs. All connections are encrypted with HTTPS.</p>
+
+<h2>Google services and links</h2>
+<ul>
+  <li><strong>Firebase Cloud Messaging</strong> delivers notifications. Its component in the app can create an
+  installation identifier and a push token with Google, including before you join the support network.</li>
+  <li><strong>Google Play</strong> handles payments, subscriptions and the in-app rating prompt. We do not receive
+  your payment card details.</li>
+  <li>Links in the app (for example help lines, contact and more apps) open your browser or phone app. Links to
+  werkalio.com tell that website that you came from this app.</li>
+</ul>
+<p>Google handles data under the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We do not sell your data or share it
+for advertising.</p>
+
+<section id="hard-to-use-reports">
+<h2>"This was hard to use" reports</h2>
+<p>The app has a "This was hard to use" button in its menu and on its Help page. A report is sent only when you
+fill in the form and tap <strong>Send</strong>. It goes to <code>reports.werkalio.com</code>, the reports service
+of the people who make the app.</p>
+<p>A report holds what was hard and what you were trying to do (in your own words), whether you managed, the
+screen you came from, the app's package name and version, the app language, the Android version, the text size,
+whether a screen reader is on, and a random report id.</p>
+<p>It carries no name, account, device id, sign-in token, location or data from your tracking or notes. Please
+leave personal details out of what you type. We use reports to make the app easier to use.</p>
+</section>
+
+<h2>How long data is kept</h2>
+<ul>
+  <li>A device that has not connected for 24 months is deleted from our server, with the data linked to it.</li>
+  <li>Records of deleted sync entries are removed after 30 days.</li>
+  <li>If a device is blocked for abuse, hashes of its Android ID and purchase token are kept so the block holds,
+  also after account deletion.</li>
+</ul>
+
+<section id="delete">
+<h2>Delete your data</h2>
+<ul>
+  <li><strong>Synced data:</strong> open <strong>Settings &gt; Encrypted sync</strong> and tap
+  <strong>Delete synced data</strong>. If you sync, do this first. It removes the data of all your synced phones
+  from the server.</li>
+  <li><strong>Server account:</strong> open <strong>Settings &gt; Privacy</strong> and tap
+  <strong>Delete my account and data</strong>. This removes your device, group membership, messages, support
+  requests, reports, blocks, push token, subscription records and the sync entries this phone uploaded. The
+  exception for blocked devices is described above.</li>
+  <li><strong>Data on your phone:</strong> open <strong>Settings &gt; Export, backup and import</strong> and tap
+  <strong>Delete all local data</strong>, or uninstall the app. Files you exported stay where you saved them.</li>
+  <li><strong>Without the app, or for a report you sent:</strong> write to
+  <a href="mailto:apps@schimpf.es">apps@schimpf.es</a>.</li>
+</ul>
+<p>Deleting your data does not cancel a subscription. Cancel it in Google Play.</p>
+</section>
+
+<h2>Your rights</h2>
+<p>You can ask for a copy, correction or deletion of personal data about you, or object to its use, by writing to
+<a href="mailto:apps@schimpf.es">apps@schimpf.es</a>. You can also complain to your data protection authority.</p>
+
+<h2>Changes</h2>
+<p>When this policy changes, this page shows the new text and a new effective date.</p>
+
+<h2>Not a medical service</h2>
+<p>Sobriety Tracker is not a medical or crisis service. If you are in danger, call your local emergency number.</p>
+</body>
+</html>

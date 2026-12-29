@@ -61,6 +61,7 @@ Sitemap: https://werkalio.com/sitemap.xml
 - [Schengen Day Counter: 90/180](https://werkalio.com/schengen-90-180-day-counter/index.md): Schengen day counter and 90/180 calculator. See your Schengen days left.
 - [Slingr: Sling Angle Calculator](https://werkalio.com/sling-angle-calc/index.md): Sling angle calculator, sling tension calculator and WLL calculator
 - [Soap Lye Calculator](https://werkalio.com/soap-lye-calculator/index.md): Soap lye calculator and soap recipe calculator with lye, water and oil amounts
+- [Sobriety Tracker: Sober Days](https://werkalio.com/sobriety-tracker/index.md): Sobriety tracker and sober day counter. A private quit drinking tracker.
 - [Sourdough Journal: Hydration](https://werkalio.com/sourdough-hydration-journal/index.md): Sourdough hydration calculator, sourdough starter tracker, sourdough journal
 - [Spain Mortgage Calculator](https://werkalio.com/morgage-calc/index.md): Spain mortgage calculator for Euríbor mortgage payments, costs and taxes
 - [Steak Doneness Chart & Timer](https://werkalio.com/offline-steak-doneness-chart/index.md): Steak doneness chart and meat temperature guide with a steak rest timer
@@ -331,6 +332,11 @@ Sitemap: https://werkalio.com/sitemap.xml
 - [Soap Lye Calculator: Lye and Water for Your Recipe](https://werkalio.com/soap-lye-calculator/soap-lye-calculator/index.md): Soap Lye Calculator, Work out how much lye and water a cold process soap recipe needs from your oils, SAP values and superfat. Formulas, a worked example and a calculator.
 - [Soap Oil Quality Calculator: Hardness, Cleansing, INS](https://werkalio.com/soap-lye-calculator/soap-oil-quality-calculator/index.md): Soap Lye Calculator, Check an oil blend for hardness, cleansing, bubbly, creamy and INS against the usual ranges. Formula and two worked blends with real numbers.
 - [Superfat Calculator for Soap: Lye at Each Percentage](https://werkalio.com/soap-lye-calculator/superfat-calculator-soap/index.md): Soap Lye Calculator, How superfat changes the lye in a soap recipe. Formula, a table from 0% to 30% for one recipe, and the limits a soap calculator should warn about.
+- [Money saved by not drinking: calculator](https://werkalio.com/sobriety-tracker/money-saved-not-drinking/index.md): Sobriety Tracker: Sober Days, Work out how much money you have saved since you quit drinking or smoking, and what you keep in a week, a month and a year.
+- [Reset your sobriety date after a relapse? Calculator](https://werkalio.com/sobriety-tracker/reset-sobriety-date-after-relapse/index.md): Sobriety Tracker: Sober Days, Compare starting over with keeping your streak after a slip: current streak, longest streak, total sober days and next milestone.
+- [Savings goal calculator: quit drinking or smoking](https://werkalio.com/sobriety-tracker/savings-goal-quit-drinking-or-smoking/index.md): Sobriety Tracker: Sober Days, See the date when the money you no longer spend on drinking or smoking pays for your goal, and how much is still to save.
+- [Sober day counter: count your sober days and streak](https://werkalio.com/sobriety-tracker/sober-day-counter/index.md): Sobriety Tracker: Sober Days, Count your current sober streak, longest streak and total sober days, and see what a slip changes. With a calculator and a worked example.
+- [Sobriety milestones: calculator for your dates](https://werkalio.com/sobriety-tracker/sobriety-milestones/index.md): Sobriety Tracker: Sober Days, See the date of your 1, 7, 30, 90, 180 and 365 day sobriety milestones and beyond, and ideas for marking each one.
 - [Swap Sourdough Starter Hydration Without Changing Dough](https://werkalio.com/sourdough-hydration-journal/convert-sourdough-starter-hydration-calculator/index.md): Sourdough Journal: Hydration, Sourdough hydration calculator for swapping a 100 % starter for a stiff one. Get the new flour and water that keep true hydration the same.
 - [Baker's Percentage Calculator: Scale a Sourdough Recipe](https://werkalio.com/sourdough-hydration-journal/scale-sourdough-recipe-bakers-percentage/index.md): Sourdough Journal: Hydration, Use baker's percentages to scale a sourdough recipe to a target dough or flour weight. One factor, worked examples, and hydration stays the same.
 - [Sourdough Starter Feeding Chart: 1:1:1, 1:2:2, 1:5:5](https://werkalio.com/sourdough-hydration-journal/sourdough-feeding-ratio-chart/index.md): Sourdough Journal: Hydration, Starter feeding log chart of starter, flour and water weights for 1:1:1, 1:2:2 and 1:5:5 feedings, with worked examples and the hydration formula.
@@ -6447,6 +6453,122 @@ The calculator, the oil list and up to 5 saved recipes are free. Pro is a one-ti
 ### Can I move my recipes to a new phone?
 
 Yes. You can back up your recipes to a file and restore them on a new phone, with no account.
+
+---
+
+# Sobriety Tracker: Sober Days
+
+> Sobriety tracker and sober day counter. A private quit drinking tracker.
+
+- Android app, Gerrit Schimpf
+- Web: https://werkalio.com/sobriety-tracker/
+- Coming soon to Google Play
+- Privacy policy: https://werkalio.com/sobriety-tracker/privacy/
+- Health & Fitness
+- Contact: apps@schimpf.es
+- DE: https://werkalio.com/sobriety-tracker/de/index.md
+- ES: https://werkalio.com/sobriety-tracker/es/index.md
+
+## About
+
+Sobriety Tracker is a private sobriety tracker for quitting alcohol, smoking or something you name yourself. It is a sober day counter with a daily check-in, charts and anonymous support.
+
+Setup takes two screens. There is no account to create, and what you track stays on your phone unless you use support, sync or Premium.
+
+## Features
+
+### Sober day counter and streaks
+
+- See your current streak in days, hours and minutes
+- Keep your longest streak and total sober days, even after a slip
+- After a slip, choose to start a new streak or keep it going, and undo a wrong tap
+- Add a daily cost to see the money you save
+
+### Daily check-in
+
+- Rate how you feel from 1 to 10
+- Add sleep, stress, craving and a note if you want to
+- Notes are never synced or sent to us
+- Set a daily reminder and quiet hours
+
+### See your patterns
+
+- Follow mood, sleep and stress by week or month
+- After 7 check-ins, read plain sentences about how sleep, stress and mood move together in your entries
+- With Premium, see slip triggers, mood by weekday, yesterday's sleep against today's craving and a comparison with the period before
+
+### Anonymous support
+
+- Join a group matched by what you quit, your time zone and your language
+- Pick from 16 ready-made messages, with no typing, names or profiles
+- Tap "I need support" to notify a few members, outside their quiet hours
+- Report or block a member, and open help lines from Today
+
+### Quit drinking tracker on your home screen
+
+- Keep your streak and a check-in button in a widget
+- Earn milestones from the first day to five years, for check-ins and for money saved
+- Share a milestone card from your sober streak tracker. What you quit stays hidden unless you turn it on
+
+### Your data
+
+- Export check-ins and slips as CSV, or save a password-protected backup file
+- Use light, dark or high contrast, with screen reader labels
+- Use the app in English, German or Spanish
+
+### Premium
+
+Sobriety Tracker is not a medical or crisis service. If you are in danger, call your local emergency number.
+
+- A monthly or yearly subscription, managed in Google Play
+- Adds more than one tracked item, advanced insights, a PDF report, encrypted sync and sending support messages
+- Without Premium you can track one thing, check in, get support messages, use the widget and export CSV
+
+## Screenshots
+
+- [Screenshot 1](https://werkalio.com/sobriety-tracker/screen-1.png)
+- [Screenshot 2](https://werkalio.com/sobriety-tracker/screen-2.png)
+- [Screenshot 3](https://werkalio.com/sobriety-tracker/screen-3.png)
+- [Screenshot 4](https://werkalio.com/sobriety-tracker/screen-4.png)
+- [Screenshot 5](https://werkalio.com/sobriety-tracker/screen-5.png)
+- [Screenshot 6](https://werkalio.com/sobriety-tracker/screen-6.png)
+
+## Calculators
+
+- [Should I reset my sobriety date after a relapse?](https://werkalio.com/sobriety-tracker/reset-sobriety-date-after-relapse/index.md): Reset your sobriety date after a relapse? Calculator
+- [When will quitting drinking or smoking pay for my goal?](https://werkalio.com/sobriety-tracker/savings-goal-quit-drinking-or-smoking/index.md): Savings goal calculator: quit drinking or smoking
+
+## Guides
+
+- [Money saved by not drinking: calculator](https://werkalio.com/sobriety-tracker/money-saved-not-drinking/index.md): Work out how much money you have saved since you quit drinking or smoking, and what you keep in a week, a month and a year.
+- [Sober day counter: count your sober days and streak](https://werkalio.com/sobriety-tracker/sober-day-counter/index.md): Count your current sober streak, longest streak and total sober days, and see what a slip changes. With a calculator and a worked example.
+- [Sobriety milestones: calculator for your dates](https://werkalio.com/sobriety-tracker/sobriety-milestones/index.md): See the date of your 1, 7, 30, 90, 180 and 365 day sobriety milestones and beyond, and ideas for marking each one.
+
+## Questions and answers
+
+### Do I need an account?
+
+No, there is no account to create and setup takes two screens. Tracking and check-ins work offline.
+
+### What stays on my phone?
+
+What you track stays on your phone unless you use support, sync or Premium. Sync is end-to-end encrypted, and notes are never synced or sent to us.
+
+### What can I do without Premium?
+
+You can track one thing, check in daily, see basic charts, earn milestones, use the widget, receive support messages and export CSV. Premium adds more tracked items, sending support messages, encrypted sync, advanced insights and a PDF report.
+
+### What happens to my streak after a slip?
+
+You choose whether to start a new streak or keep it going, and you can undo a wrong tap. Your longest streak and total sober days are kept either way.
+
+### How does the anonymous support work?
+
+You join a group matched by what you quit, your time zone and your language. Members pick from 16 ready-made messages, so there is no typing, name or profile.
+
+### Is it a medical or crisis service?
+
+No. The app links to help lines, and if you are in danger, call your local emergency number.
 
 ---
 
