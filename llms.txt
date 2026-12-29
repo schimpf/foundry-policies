@@ -7,6 +7,7 @@ Sitemap: https://werkalio.com/sitemap.xml
 
 ## Apps
 
+- [ADHD Routine Timer](https://werkalio.com/adhd-routine-timer/index.md): ADHD routine timer with a visual timer for your morning routine, step by step
 - [Alarm Clock for Heavy Sleepers](https://werkalio.com/alarm-clock/index.md): Alarm clock for heavy sleepers: math alarm clock and QR code missions to get up
 - [Allotment Club Ledger](https://werkalio.com/german-allotment-club-ledger/index.md): Allotment club ledger for allotment treasurers: plot rent, dues, cash audit
 - [Anti-Bucket: Decision Journal](https://werkalio.com/anti-bucket-list/index.md): Decision journal, not to do list, say no journal: log your nos, check in later
@@ -89,6 +90,11 @@ Sitemap: https://werkalio.com/sitemap.xml
 
 ## Guides
 
+- [Leaving the house routine for ADHD, with times](https://werkalio.com/adhd-routine-timer/leaving-the-house-routine/index.md): ADHD Routine Timer, A 5 step, 9 minute leaving the house checklist, how to work out when to start it, and how to run it with a step by step timer.
+- [Morning routine timer for ADHD, step by step](https://werkalio.com/adhd-routine-timer/morning-routine-timer/index.md): ADHD Routine Timer, A 22 minute morning routine with a time for each step, how to adjust it to your own pace, and how to run it with a timer.
+- [Time blindness timer and how a visual timer helps](https://werkalio.com/adhd-routine-timer/time-blindness-timer/index.md): ADHD Routine Timer, What time blindness means, what research says about ADHD and time, and how to use a visual timer to plan with measured times.
+- [Time estimation calculator: planned vs actual](https://werkalio.com/adhd-routine-timer/time-estimation-calculator/index.md): ADHD Routine Timer, Compare the minutes you planned with the minutes each task took, and see which step runs furthest over.
+- [What time should I start getting ready?](https://werkalio.com/adhd-routine-timer/what-time-to-start-getting-ready/index.md): ADHD Routine Timer, Enter when you need to leave and how long each step takes. See your start time and the clock time for every step.
 - [Alarm Not Going Off on Android: Heavy Sleeper Fixes](https://werkalio.com/alarm-clock/alarm-not-going-off-android/index.md): Alarm Clock for Heavy Sleepers, Why an Android alarm stays silent or rings late, and how to set a loud alarm clock for heavy sleepers: exact alarms, battery limits.
 - [Hours Until My Alarm Rings Calculator](https://werkalio.com/alarm-clock/hours-until-alarm-rings-calculator/index.md): Alarm Clock for Heavy Sleepers, Find out how many hours you sleep before the next alarm rings, with repeat days and skip next. Useful for heavy sleepers who set several alarms.
 - [Allotment water meter cost: formula for treasurers](https://werkalio.com/german-allotment-club-ledger/allotment-water-meter-cost-calculation/index.md): Allotment Club Ledger, Allotment accounting for water and electricity: bill each plot from meter readings. Formula, base fee, worked example and checks for odd readings.
