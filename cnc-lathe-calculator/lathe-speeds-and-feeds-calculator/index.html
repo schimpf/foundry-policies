@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lathe speeds and feeds calculator: RPM and feed rate</title><meta name="description" content="Find the spindle speed and feed rate for a turning cut from diameter, cutting speed and feed per rev, with your spindle limit and Ra estimate."><meta name="theme-color" content="#c2410c"><meta name="author" content="Gerrit Schimpf"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://werkalio.com/cnc-lathe-calculator/lathe-speeds-and-feeds-calculator/"><link rel="alternate" hreflang="en" href="https://werkalio.com/cnc-lathe-calculator/lathe-speeds-and-feeds-calculator/"><link rel="alternate" hreflang="de-DE" href="https://werkalio.com/cnc-lathe-calculator/de/lathe-speeds-and-feeds-calculator/"><link rel="alternate" hreflang="es-ES" href="https://werkalio.com/cnc-lathe-calculator/es/lathe-speeds-and-feeds-calculator/"><link rel="alternate" hreflang="x-default" href="https://werkalio.com/cnc-lathe-calculator/lathe-speeds-and-feeds-calculator/"><link rel="alternate" type="text/markdown" href="index.md"><meta property="og:type" content="website"><meta property="og:site_name" content="werkalio"><meta property="og:locale" content="en_US"><meta property="og:title" content="Lathe speeds and feeds calculator: RPM and feed rate"><meta property="og:description" content="Find the spindle speed and feed rate for a turning cut from diameter, cutting speed and feed per rev, with your spindle limit and Ra estimate."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Lathe speeds and feeds calculator: RPM and feed rate"><meta name="twitter:description" content="Find the spindle speed and feed rate for a turning cut from diameter, cutting speed and feed per rev, with your spindle limit and Ra estimate."><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:url" content="https://werkalio.com/cnc-lathe-calculator/lathe-speeds-and-feeds-calculator/"><meta property="og:image" content="https://werkalio.com/cnc-lathe-calculator/feature.png"><meta name="twitter:image" content="https://werkalio.com/cnc-lathe-calculator/feature.png"><meta property="og:image:width" content="1024"><meta property="og:image:height" content="500"><meta property="og:image:alt" content="CNC Lathe Calculator"><link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../icon.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Lathe speeds and feeds calculator: RPM and feed rate","description":"Find the spindle speed and feed rate for a turning cut from diameter, cutting speed and feed per rev, with your spindle limit and Ra estimate.","datePublished":"2026-12-29","dateModified":"2026-12-29","inLanguage":"en","author":{"@type":"Person","name":"Gerrit Schimpf"},"publisher":{"@type":"Person","name":"Gerrit Schimpf"},"about":{"@type":"MobileApplication","name":"CNC Lathe Calculator","operatingSystem":"Android","url":"https://werkalio.com/cnc-lathe-calculator/"},"url":"https://werkalio.com/cnc-lathe-calculator/lathe-speeds-and-feeds-calculator/","mainEntityOfPage":"https://werkalio.com/cnc-lathe-calculator/lathe-speeds-and-feeds-calculator/","image":"https://werkalio.com/cnc-lathe-calculator/feature.png"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"All apps","item":"https://werkalio.com/"},{"@type":"ListItem","position":2,"name":"CNC Lathe Calculator","item":"https://werkalio.com/cnc-lathe-calculator/"},{"@type":"ListItem","position":3,"name":"Lathe speeds and feeds calculator: RPM and feed rate","item":"https://werkalio.com/cnc-lathe-calculator/lathe-speeds-and-feeds-calculator/"}]}</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4b109ced8c534fad864090261d3eb430"}'></script><style>
+:root{--bg:#0b0d0c;--bg2:#111413;--card:#161a19;--fg:#f2f4f3;--muted:#a1a8a4;--line:#252b29;--accent:#0f766e;--on:#fff;
+--hi:color-mix(in srgb,var(--accent) 55%,#fff);--soft:color-mix(in srgb,var(--accent) 18%,transparent);
+--frame:#050606;--edge:#2c3230;--shadow:0 40px 80px -30px rgba(0,0,0,.75);--navbg:rgba(11,13,12,.8)}
+@media (prefers-color-scheme:light){:root{--bg:#f7f7f5;--bg2:#eeefec;--card:#fff;--fg:#151816;--muted:#5a615d;--line:#e2e5e1;
+--hi:color-mix(in srgb,var(--accent) 80%,#000);--soft:color-mix(in srgb,var(--accent) 12%,transparent);
+--frame:#101312;--edge:#1f2422;--shadow:0 30px 60px -30px rgba(20,30,25,.45);--navbg:rgba(247,247,245,.85)}}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+@media (prefers-contrast:more){:root{--bg:#000;--bg2:#000;--card:#000;--fg:#fff;--muted:#fff;--line:#fff;--edge:#fff;--hi:#ffd60a;--soft:transparent;--navbg:#000}
+}
+@media (prefers-contrast:more) and (prefers-color-scheme:light){:root{--bg:#fff;--bg2:#fff;--card:#fff;--fg:#000;--muted:#000;--line:#000;--edge:#000;--hi:#0040c0;--navbg:#fff}
+:focus-visible{outline-color:#0040c0}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--hi)}img{max-width:100%;height:auto}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,5vw,3.6rem);overflow-wrap:break-word;font-weight:800}h2{font-size:clamp(1.7rem,3.5vw,2.6rem);font-weight:750}
+h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}@media (max-width:640px){.wrap{padding:0 16px}}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 12px;z-index:9}.skip:focus{left:8px}
+.nav{position:sticky;top:0;z-index:5;background:var(--navbg);
+backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-weight:700;min-width:0}
+.brand img{border-radius:9px;flex:none}.brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.links{display:flex;gap:22px;margin-left:auto}.links a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.werkalio-home{display:inline-flex;align-items:center;gap:8px;flex:none;color:var(--fg);text-decoration:none;font-weight:700}
+.werkalio-home svg{display:block;width:32px;height:32px}
+.nav .werkalio-home+.brand{border-left:1px solid var(--line);padding-left:14px}
+@media (max-width:760px){.nav .werkalio-home+.brand span{display:none}}
+.links a:hover{color:var(--fg)}@media (max-width:760px){.links{display:none}.nav .btn{margin-left:auto}}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--on);padding:12px 22px;
+border-radius:999px;text-decoration:none;font-weight:650;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px -10px var(--accent)}.nav .btn{padding:8px 16px;font-size:.9rem}
+.btn.ghost{background:transparent;color:var(--fg);box-shadow:inset 0 0 0 1px var(--soft)}
+.chip{display:inline-block;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--soft);
+color:var(--hi);font-weight:600;font-size:.95rem}
+.band{padding:96px 0;position:relative}.band.alt{background:var(--bg2)}@media (max-width:640px){.band{padding:64px 0}}
+.eyebrow{display:block;color:var(--hi);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.lead{color:var(--muted);font-size:clamp(1.05rem,1.8vw,1.3rem);max-width:640px}
+.hero{overflow:hidden;padding:72px 0 40px;background:
+radial-gradient(55% 60% at 78% 30%,color-mix(in srgb,var(--accent) 38%,transparent),transparent 70%),
+radial-gradient(40% 50% at 5% 100%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero .icon{border-radius:24px;box-shadow:0 20px 40px -18px var(--accent);margin-bottom:24px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
+.hero .actions .badge img{display:block;height:60px;width:auto}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);text-align:center}.hero .lead{margin:0 auto}
+.hero .actions{justify-content:center}.hero .icon{margin:0 auto 20px}}
+.stack{display:flex;justify-content:center;align-items:flex-end;padding:20px 0 40px}
+.stack .phone{width:250px}.stack .phone:nth-child(2){width:280px;z-index:2}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(40px,30px)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-40px,30px)}
+@media (max-width:640px){.stack .phone{width:32vw;padding:6px;border-radius:26px}.stack .phone img{border-radius:21px}
+.stack .phone:nth-child(2){width:46vw}.stack .phone::before{top:12px;width:7px;height:7px;margin-left:-3.5px}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(9vw,4vw)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-9vw,4vw)}}
+.phone{position:relative;flex:none;margin:0;padding:9px;background:var(--frame);border-radius:42px;
+box-shadow:0 0 0 1.5px var(--edge),inset 0 0 0 1px #000,var(--shadow)}
+.phone::before{content:"";position:absolute;top:20px;left:50%;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;
+background:#000;box-shadow:0 0 0 2px #111;z-index:1}
+.phone picture,.tablet picture{display:block}.phone img{display:block;width:100%;height:auto;border-radius:33px;background:#000}
+.tablet{max-width:860px;margin:0 auto;padding:14px;background:var(--frame);border-radius:30px;
+box-shadow:0 0 0 1.5px var(--edge),var(--shadow)}.tablet img{display:block;width:100%;border-radius:18px}
+.tablets{display:grid;gap:32px}
+.gallery{display:flex;gap:32px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px max(24px,calc(50vw - 576px)) 40px;
+scrollbar-width:thin}.gallery figure{margin:0;flex:none;width:240px;scroll-snap-align:center;text-align:center}
+.gallery figcaption{margin-top:18px;color:var(--muted);font-size:.95rem;font-weight:500}
+@media (max-width:640px){.gallery{gap:20px;padding:16px 16px 32px}.gallery figure{width:200px}}
+.head{max-width:720px;margin-bottom:48px}.center{text-align:center;margin-left:auto;margin-right:auto}
+.about p{max-width:720px;color:var(--muted);font-size:1.1rem}
+.features{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;transition:transform .25s,border-color .25s}
+.fcard:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.num{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--soft);color:var(--hi);
+font-weight:800;margin-bottom:18px}.fcard p{color:var(--muted);margin:0 0 12px}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:9px}.checks li{position:relative;padding-left:28px;color:var(--muted);font-size:.97rem}
+.checks li::before{content:"";position:absolute;left:0;top:.42em;width:16px;height:16px;border-radius:50%;background:var(--soft);
+box-shadow:inset 0 0 0 1.5px var(--hi)}
+.checks li::after{content:"";position:absolute;left:5.5px;top:calc(.42em + 4px);width:4px;height:7px;border:solid var(--hi);
+border-width:0 2px 2px 0;transform:rotate(45deg)}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.cards li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;transition:transform .2s,border-color .2s}
+.cards li:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.cards a{color:var(--fg);font-weight:700;text-decoration:none;font-size:1.08rem}.cards a::after{content:"";position:absolute;inset:0}
+.cards small{display:block;color:var(--muted);margin-top:6px;font-size:.93rem}
+.apps li{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 16%,var(--card)),var(--card) 60%)}
+.apps img{border-radius:14px;flex:none}.apps small{margin-top:2px}
+.cta-band{border-radius:32px;padding:64px 32px;text-align:center;border:1px solid var(--line);background:
+radial-gradient(70% 90% at 50% 0%,color-mix(in srgb,var(--accent) 35%,transparent),transparent 70%),var(--card)}
+.cta-band img.icon{border-radius:22px;margin-bottom:20px}.cta-band .lead{margin:0 auto 28px}.cta-band .badge img{height:60px;width:auto}
+.foot{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.92rem}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between}.foot nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+.foot a{color:var(--muted)}.foot a:hover{color:var(--fg)}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 20px;font-size:.92rem;color:var(--muted)}
+.crumbs li+li::before{content:"›";margin-right:6px}.crumbs a{color:var(--muted)}
+.ghero{padding:64px 0 32px;background:radial-gradient(60% 80% at 85% 0%,color-mix(in srgb,var(--accent) 30%,transparent),transparent 70%)}
+.ghero h1{font-size:clamp(2rem,4.5vw,3.2rem);max-width:860px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start;padding-bottom:96px}
+@media (max-width:900px){.layout{grid-template-columns:1fr}}
+.guide{max-width:740px;font-size:1.06rem}.guide h2{font-size:1.7rem;margin-top:1.8em}.guide h3{margin-top:1.5em}
+.guide li{margin:.35em 0}.guide code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.9em}
+.table{overflow-x:auto;margin:20px 0;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;font-size:.96rem}th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--card);font-weight:700}tr:last-child td{border-bottom:0}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin:28px 0;box-shadow:var(--shadow)}
+.calc input,.calc select,.calc button{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.calc .ch{font-weight:700;font-size:1.1rem;margin:0 0 12px}.calc button{background:var(--accent);color:var(--on);border:0;font-weight:650;cursor:pointer}
+.tool-cta{display:flex;gap:16px;align-items:center;background:color-mix(in srgb,var(--accent) 10%,var(--card));border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));border-radius:20px;padding:18px 22px;margin:-12px 0 32px}
+.tool-cta img{border-radius:12px;flex:none}.tool-cta p{color:var(--muted);font-size:.95rem;margin:4px 0 8px}.tool-cta .badge img{height:48px;width:auto;display:block}
+.cta{position:sticky;top:88px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;text-align:center}
+.cta .phone{width:170px;margin:0 auto 20px}.cta img.icon{border-radius:14px}.cta p{color:var(--muted);font-size:.95rem;margin:6px 0 16px}
+.cta .badge img{height:52px;width:auto;margin:12px auto 0;display:block}
+.faq{max-width:820px;display:grid;gap:12px}.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.faq summary{cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--hi);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}.faq details p{color:var(--muted);margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-contrast:more){a:not(.btn){text-decoration:underline}}
+:root{--accent:#c2410c;--on:#ffffff;--hi:#dd9779;--soft:rgba(194,65,12,.18)}@media (prefers-color-scheme:light){:root{--hi:#9b340a;--soft:rgba(194,65,12,.12)}}</style></head><body><a class="skip" href="#main">Skip to content</a><header class="nav"><div class="wrap" data-werkalio-nav><a class="werkalio-home" href="../../"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#4355b9"/><path d="m10 17 6.5 15L24 21l7.5 11L38 17" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>werkalio</a><a class="brand" href="../"><img src="../icon.png" alt="" width="32" height="32"><span>CNC Lathe Calculator</span></a><a class="btn" href="../">More about the app</a></div></header><main id="main"><section class="ghero"><div class="wrap"><ol class="crumbs"><li><a href="../../">All apps</a></li><li><a href="../">CNC Lathe Calculator</a></li><li>Lathe speeds and feeds calculator: RPM and feed rate</li></ol><h1>Lathe speeds and feeds calculator: RPM and feed rate</h1><p class="lead">Find the spindle speed and feed rate for a turning cut from diameter, cutting speed and feed per rev, with your spindle limit and Ra estimate.</p></div></section><div class="wrap layout"><article class="guide"><div class="calc"><form id="lathe-speeds">
+  <p><label>Units <select name="units"><option value="metric">Metric (mm, m/min)</option><option value="imperial">Inch (in, SFM)</option></select></label></p>
+  <p><label>Material (fills cutting speed and feed) <select name="material"><option value="">Own values</option></select></label></p>
+  <p><label>Diameter <input name="diameter" type="number" step="any" value="50"></label></p>
+  <p><label>Cutting speed (m/min or SFM) <input name="vc" type="number" step="any" value="200"></label></p>
+  <p><label>Feed per revolution <input name="feed" type="number" step="any" value="0.2"></label></p>
+  <p><label>Spindle limit in rpm (optional) <input name="maxRpm" type="number" step="any" value="3000"></label></p>
+  <p><label>Nose radius (optional) <input name="noseRadius" type="number" step="any" value="0.8"></label></p>
+  <pre aria-live="polite"></pre>
+</form>
+<script>
+(function () {
+  var form = document.getElementById('lathe-speeds');
+  var out = form.querySelector('pre');
+  // name, Vc min, Vc max (m/min), feed min, feed max (mm/rev): coated carbide, as in the app.
+  var materials = [
+    ['Free-cutting steel (1215, 11SMnPb30)', 200, 350, 0.1, 0.4],
+    ['Low-carbon steel (1018, S235)', 180, 300, 0.1, 0.4],
+    ['Medium-carbon steel (1045, C45)', 150, 250, 0.1, 0.4],
+    ['Alloy steel (4140, 42CrMo4)', 120, 220, 0.1, 0.35],
+    ['Alloy steel (4340, 34CrNiMo6)', 100, 200, 0.1, 0.3],
+    ['Bearing steel annealed (52100, 100Cr6)', 100, 180, 0.1, 0.3],
+    ['Tool steel annealed (O1, 1.2510)', 80, 150, 0.1, 0.3],
+    ['Tool steel annealed (D2, 1.2379)', 60, 120, 0.08, 0.25],
+    ['Cast steel (GS-45)', 100, 180, 0.1, 0.35],
+    ['Stainless steel 303 (1.4305)', 150, 220, 0.1, 0.3],
+    ['Stainless steel 304 (1.4301)', 120, 200, 0.1, 0.3],
+    ['Stainless steel 316 (1.4404)', 100, 180, 0.1, 0.3],
+    ['Stainless steel 17-4PH (1.4542)', 80, 150, 0.08, 0.25],
+    ['Duplex stainless 2205 (1.4462)', 70, 130, 0.08, 0.25],
+    ['Gray cast iron (GG25, EN-GJL-250)', 150, 300, 0.1, 0.4],
+    ['Ductile iron (GGG50, EN-GJS-500)', 120, 220, 0.1, 0.35],
+    ['Aluminum 6061 (AlMgSi1)', 300, 1000, 0.1, 0.4],
+    ['Aluminum 7075 (AlZnMgCu1.5)', 300, 800, 0.1, 0.35],
+    ['Cast aluminum (A356, AlSi7Mg)', 200, 500, 0.1, 0.35],
+    ['Free-cutting brass (C360, CuZn39Pb3)', 200, 400, 0.05, 0.3],
+    ['Bronze (C932, CuSn7ZnPb)', 150, 300, 0.05, 0.3],
+    ['Copper (C110, Cu-ETP)', 150, 350, 0.05, 0.25],
+    ['PEEK', 150, 300, 0.05, 0.2],
+    ['Acetal (POM, Delrin)', 200, 500, 0.05, 0.3],
+    ['Nylon (PA6)', 150, 400, 0.05, 0.3],
+    ['PTFE (Teflon)', 150, 400, 0.05, 0.25],
+    ['Titanium Ti-6Al-4V (grade 5)', 40, 80, 0.08, 0.25],
+    ['Inconel 718', 25, 60, 0.08, 0.2],
+    ['Hastelloy C-276', 20, 50, 0.08, 0.2],
+    ['Hardened steel 45–55 HRC', 70, 150, 0.05, 0.2],
+    ['Hardened steel 55–62 HRC', 50, 120, 0.05, 0.15]
+  ];
+  var select = form.elements.material;
+  materials.forEach(function (m, i) { select.add(new Option(m[0], String(i))); });
+  var units = 'metric';
+  // Metric value times the factor gives the value in the chosen units.
+  function factor(kind) {
+    if (units === 'metric') return 1;
+    return kind === 'speed' ? 1 / 0.3048 : 1 / 25.4;
+  }
+  var kinds = { diameter: 'length', vc: 'speed', feed: 'length', noseRadius: 'length' };
+  function put(name, value) {
+    form.elements[name].value = String(Number(value.toFixed(name === 'vc' ? 2 : 5)));
+  }
+  function read(name) {
+    var v = form.elements[name].value;
+    if (v === '') return null;
+    return kinds[name] ? Number(v) / factor(kinds[name]) : Number(v);
+  }
+  function show(value, metricDigits, inchDigits) {
+    return value.toFixed(units === 'metric' ? metricDigits : inchDigits);
+  }
+  function pick() {
+    if (select.value === '') return;
+    var m = materials[Number(select.value)];
+    put('vc', (m[1] + m[2]) / 2 * factor('speed'));
+    put('feed', (m[3] + m[4]) / 2 * factor('length'));
+  }
+  function switchUnits() {
+    var metric = {};
+    Object.keys(kinds).forEach(function (name) { metric[name] = read(name); });
+    units = form.elements.units.value;
+    Object.keys(kinds).forEach(function (name) {
+      if (metric[name] !== null) put(name, metric[name] * factor(kinds[name]));
+    });
+  }
+  function valid(v, max) { return v !== null && v > 0 && v <= max; }
+  function update() {
+    var D = read('diameter'), vc = read('vc'), f = read('feed');
+    var maxRpm = read('maxRpm'), r = read('noseRadius');
+    if (!valid(D, 5000) || !valid(vc, 3000) || !valid(f, 20) ||
+        (maxRpm !== null && !valid(maxRpm, 100000)) || (r !== null && !valid(r, 25))) {
+      out.textContent = 'Check the values. Diameter, cutting speed and feed must be above zero and within a real machine\'s range.';
+      return;
+    }
+    var metric = units === 'metric';
+    var len = metric ? ' mm' : ' in';
+    var rpm = vc * 1000 / (Math.PI * D);
+    var limited = maxRpm !== null && rpm > maxRpm;
+    var spindle = limited ? maxRpm : rpm;
+    var feedRate = spindle * f;
+    var lines = [
+      'Set the spindle to ' + spindle.toFixed(0) + ' rpm' + (limited ? ' (held at your limit).' : '.'),
+      'Feed rate: ' + show(feedRate * factor('length'), 0, 2) + (metric ? ' mm/min' : ' in/min')
+    ];
+    if (limited) {
+      var actual = Math.PI * D * spindle / 1000;
+      lines.push('Speed needed for your cutting speed: ' + rpm.toFixed(0) + ' rpm');
+      lines.push('Cutting speed actually reached: ' + (actual * factor('speed')).toFixed(0) + (metric ? ' m/min' : ' SFM'));
+    }
+    if (maxRpm !== null) {
+      var css = vc * 1000 / (Math.PI * maxRpm);
+      lines.push('Constant surface speed hits the limit below diameter ' + show(css * factor('length'), 3, 4) + len);
+    }
+    if (r !== null) {
+      var ra = f * f / (32 * r) * 1000;
+      lines.push('Theoretical Ra: ' + show(metric ? ra : ra * 1000 / 25.4, 2, 0) + (metric ? ' µm' : ' µin'));
+    }
+    if (select.value !== '') {
+      var m = materials[Number(select.value)];
+      lines.push('Material range: ' +
+        (m[1] * factor('speed')).toFixed(0) + '–' + (m[2] * factor('speed')).toFixed(0) + (metric ? ' m/min, ' : ' SFM, ') +
+        show(m[3] * factor('length'), 3, 4) + '–' + show(m[4] * factor('length'), 3, 4) + (metric ? ' mm/rev' : ' in/rev'));
+    }
+    out.textContent = lines.join('\n');
+  }
+  function onChange(e) {
+    var name = e.target.name;
+    if (name === 'units') switchUnits();
+    else if (name === 'material') pick();
+    else if (name === 'vc' || name === 'feed') select.value = '';
+    update();
+  }
+  form.addEventListener('input', onChange);
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  units = form.elements.units.value;
+  pick();
+  update();
+})();
+</script>
+</div><div class="tool-cta"><img src="../icon.png" alt="" width="48" height="48" loading="lazy"><div><b>More calculations in the app</b><p>CNC lathe calculator, lathe threading calculator, taper calculator and G-code</p><a ../>More about the app</a></div></div><p>Insert makers give a cutting speed, but the machine wants a spindle speed. The same cutting speed needs more revolutions on a small diameter than on a large one, until the spindle cannot go faster.</p>
+
+<h2>How it is worked out</h2>
+<div class="table" tabindex="0" role="region" aria-label="Value, Metric formula"><table><thead><tr><th>Value</th><th>Metric formula</th></tr></thead><tbody><tr><td>Spindle speed</td><td>rpm = Vc × 1000 ÷ (π × D)</td></tr><tr><td>Feed rate</td><td>mm/min = rpm × f</td></tr><tr><td>Cutting speed reached</td><td>Vc = π × D × rpm ÷ 1000</td></tr><tr><td>Diameter where the limit starts</td><td>D = Vc × 1000 ÷ (π × rpm limit)</td></tr><tr><td>Theoretical roughness</td><td>Ra = f² ÷ (32 × r) × 1000</td></tr></tbody></table></div>
+<p>Vc is in m/min, D and the nose radius r in mm, f in mm per revolution and Ra in µm. In inch units the first formula reads rpm = SFM × 12 ÷ (π × D).</p>
+<p>If the speed needed is above your spindle limit, the limit is used for the feed rate, and the cutting speed actually reached is shown.</p>
+<h2>Worked example</h2>
+<p>Medium-carbon steel (1045, C45), 20 mm diameter, 0.8 mm nose radius, spindle limit 3000 rpm. The material fills in the middle of its ranges: 200 m/min and 0.25 mm/rev.</p>
+<ol><li>Speed needed: 200 × 1000 ÷ (π × 20) = 3183 rpm</li><li>That is above the limit, so set 3000 rpm</li><li>Feed rate: 3000 × 0.25 = 750 mm/min</li><li>Cutting speed reached: π × 20 × 3000 ÷ 1000 = 188 m/min</li><li>Limit diameter: 200 × 1000 ÷ (π × 3000) = 21.221 mm</li><li>Ra: 0.25² ÷ (32 × 0.8) × 1000 = 2.44 µm</li></ol>
+<p>With constant surface speed (G96), set a spindle clamp (G50 on many Fanuc controls, LIMS on Siemens). Below the limit diameter the cutting speed falls.</p>
+<h2>About the material values</h2>
+<p>The ranges are starting values for coated carbide in general turning, sorted in the app by the ISO 513 material groups. Your insert maker's data comes first. HSS tools need much lower speeds.</p>
+<p>The calculator does not check depth of cut, spindle power, chatter, workholding or tool life.</p>
+<h2>In the app</h2>
+<p>The CNC Lathe Calculator app for Android has the same calculation for 31 materials. You can edit their ranges, add your own materials and copy the results. With the Pro purchase you can save jobs and tool presets.</p>
+<p>To see which feed suits a drawing's finish, use the <a href="../surface-finish-feed-calculator/">surface finish feed calculator</a>.</p></article><aside class="cta"><div class="phone"><img src="../screen-1.png" alt="CNC Lathe Calculator" width="1080" height="2160" loading="lazy" decoding="async"></div><div><b>CNC Lathe Calculator</b><p>CNC lathe calculator, lathe threading calculator, taper calculator and G-code</p><a href="../">More about the app</a></div></aside></div><section class="band alt"><div class="wrap"><div class="head"><h2>More guides</h2></div><ul class="cards"><li><a href="../chamfer-and-radius-calculator/">Chamfer and radius calculator for CNC lathes</a><small>Get the X and Z start and end points for a chamfer or corner radius on a lathe, outside or bore, with arc center, G02 or G03 and I/K.</small></li><li><a href="../g76-threading-calculator/">G76 threading calculator for CNC lathes</a><small>Thread depth, minor diameter, infeed passes, 3-wire size and G76 values for 60° ISO metric and UN threads, with a worked M20x2.5 example.</small></li><li><a href="../lathe-taper-calculator/">Lathe taper calculator: angle, ratio, diameter</a><small>Work out a tapers half angle, included angle, 1:x ratio or small diameter from your drawing, with formulas, examples and a G-code finish pass.</small></li><li><a href="../nose-radius-compensation/">Tool nose radius compensation calculator</a><small>How much error the inserts nose radius leaves on a taper or chamfer without G41/G42, how to correct the points, and which tip number to use.</small></li><li><a href="../surface-finish-feed-calculator/">Surface finish calculator: lathe feed for a target Ra</a><small>Find the highest feed per revolution that gives the Ra on your drawing with a given insert nose radius, or check the Ra of your planned feed.</small></li></ul></div></section><section class="band"><div class="wrap"><div class="head"><h2>More apps</h2></div><ul class="cards apps"><li style="--accent:#2f6f6b"><img src="../../adhd-routine-timer/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../adhd-routine-timer/">ADHD Routine Timer</a><small>ADHD routine timer with a visual timer for your morning routine, step by step</small></span></li><li style="--accent:#4355b9"><img src="../../alarm-clock/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../alarm-clock/">Alarm Clock for Heavy Sleepers</a><small>Alarm clock for heavy sleepers: math alarm clock and QR code missions to get up</small></span></li><li style="--accent:#3a6a2a"><img src="../../german-allotment-club-ledger/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../german-allotment-club-ledger/">Allotment Club Ledger</a><small>Allotment club ledger for allotment treasurers: plot rent, dues, cash audit</small></span></li></ul></div></section></main><footer class="foot"><div class="wrap"><nav aria-label="Footer"><a href="../">CNC Lathe Calculator</a><a href="../privacy/">Privacy policy</a><a href="../accessibility/">Accessibility</a><a href="../../">All apps</a><a href="https://werkalio.com/cnc-lathe-calculator/de/lathe-speeds-and-feeds-calculator/" hreflang="de-DE">DE</a><a href="https://werkalio.com/cnc-lathe-calculator/es/lathe-speeds-and-feeds-calculator/" hreflang="es-ES">ES</a></nav><span>© 2026 werkalio</span></div></footer></body></html>
