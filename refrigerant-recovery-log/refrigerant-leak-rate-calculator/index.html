@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Refrigerant Leak Rate Calculator and Formula</title><meta name="description" content="Work out an annualized refrigerant leak rate from pounds added, full charge and days since the last add, with EPA limits and examples."><meta name="theme-color" content="#00629d"><meta name="author" content="Gerrit Schimpf"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://werkalio.com/refrigerant-recovery-log/refrigerant-leak-rate-calculator/"><link rel="alternate" hreflang="en" href="https://werkalio.com/refrigerant-recovery-log/refrigerant-leak-rate-calculator/"><link rel="alternate" hreflang="de-DE" href="https://werkalio.com/refrigerant-recovery-log/de/refrigerant-leak-rate-calculator/"><link rel="alternate" hreflang="es-ES" href="https://werkalio.com/refrigerant-recovery-log/es/refrigerant-leak-rate-calculator/"><link rel="alternate" hreflang="x-default" href="https://werkalio.com/refrigerant-recovery-log/refrigerant-leak-rate-calculator/"><link rel="alternate" type="text/markdown" href="index.md"><meta property="og:type" content="website"><meta property="og:site_name" content="werkalio"><meta property="og:locale" content="en_US"><meta property="og:title" content="Refrigerant Leak Rate Calculator and Formula"><meta property="og:description" content="Work out an annualized refrigerant leak rate from pounds added, full charge and days since the last add, with EPA limits and examples."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Refrigerant Leak Rate Calculator and Formula"><meta name="twitter:description" content="Work out an annualized refrigerant leak rate from pounds added, full charge and days since the last add, with EPA limits and examples."><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:url" content="https://werkalio.com/refrigerant-recovery-log/refrigerant-leak-rate-calculator/"><meta property="og:image" content="https://werkalio.com/refrigerant-recovery-log/feature.png"><meta name="twitter:image" content="https://werkalio.com/refrigerant-recovery-log/feature.png"><meta property="og:image:width" content="1024"><meta property="og:image:height" content="500"><meta property="og:image:alt" content="Refrigerant Recovery Log: HVAC"><link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../icon.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Refrigerant Leak Rate Calculator and Formula","description":"Work out an annualized refrigerant leak rate from pounds added, full charge and days since the last add, with EPA limits and examples.","datePublished":"2026-12-30","dateModified":"2026-12-30","inLanguage":"en","author":{"@type":"Person","name":"Gerrit Schimpf"},"publisher":{"@type":"Person","name":"Gerrit Schimpf"},"about":{"@type":"MobileApplication","name":"Refrigerant Recovery Log: HVAC","operatingSystem":"Android","url":"https://werkalio.com/refrigerant-recovery-log/"},"url":"https://werkalio.com/refrigerant-recovery-log/refrigerant-leak-rate-calculator/","mainEntityOfPage":"https://werkalio.com/refrigerant-recovery-log/refrigerant-leak-rate-calculator/","image":"https://werkalio.com/refrigerant-recovery-log/feature.png"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"All apps","item":"https://werkalio.com/"},{"@type":"ListItem","position":2,"name":"Refrigerant Recovery Log: HVAC","item":"https://werkalio.com/refrigerant-recovery-log/"},{"@type":"ListItem","position":3,"name":"Refrigerant Leak Rate Calculator and Formula","item":"https://werkalio.com/refrigerant-recovery-log/refrigerant-leak-rate-calculator/"}]}</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4b109ced8c534fad864090261d3eb430"}'></script><style>
+:root{--bg:#0b0d0c;--bg2:#111413;--card:#161a19;--fg:#f2f4f3;--muted:#a1a8a4;--line:#252b29;--accent:#0f766e;--on:#fff;
+--hi:color-mix(in srgb,var(--accent) 55%,#fff);--soft:color-mix(in srgb,var(--accent) 18%,transparent);
+--frame:#050606;--edge:#2c3230;--shadow:0 40px 80px -30px rgba(0,0,0,.75);--navbg:rgba(11,13,12,.8)}
+@media (prefers-color-scheme:light){:root{--bg:#f7f7f5;--bg2:#eeefec;--card:#fff;--fg:#151816;--muted:#5a615d;--line:#e2e5e1;
+--hi:color-mix(in srgb,var(--accent) 80%,#000);--soft:color-mix(in srgb,var(--accent) 12%,transparent);
+--frame:#101312;--edge:#1f2422;--shadow:0 30px 60px -30px rgba(20,30,25,.45);--navbg:rgba(247,247,245,.85)}}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+@media (prefers-contrast:more){:root{--bg:#000;--bg2:#000;--card:#000;--fg:#fff;--muted:#fff;--line:#fff;--edge:#fff;--hi:#ffd60a;--soft:transparent;--navbg:#000}
+}
+@media (prefers-contrast:more) and (prefers-color-scheme:light){:root{--bg:#fff;--bg2:#fff;--card:#fff;--fg:#000;--muted:#000;--line:#000;--edge:#000;--hi:#0040c0;--navbg:#fff}
+:focus-visible{outline-color:#0040c0}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--hi)}img{max-width:100%;height:auto}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,5vw,3.6rem);overflow-wrap:break-word;font-weight:800}h2{font-size:clamp(1.7rem,3.5vw,2.6rem);font-weight:750}
+h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}@media (max-width:640px){.wrap{padding:0 16px}}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 12px;z-index:9}.skip:focus{left:8px}
+.nav{position:sticky;top:0;z-index:5;background:var(--navbg);
+backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-weight:700;min-width:0}
+.brand img{border-radius:9px;flex:none}.brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.links{display:flex;gap:22px;margin-left:auto}.links a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.werkalio-home{display:inline-flex;align-items:center;gap:8px;flex:none;color:var(--fg);text-decoration:none;font-weight:700}
+.werkalio-home svg{display:block;width:32px;height:32px}
+.nav .werkalio-home+.brand{border-left:1px solid var(--line);padding-left:14px}
+@media (max-width:760px){.nav .werkalio-home+.brand span{display:none}}
+.links a:hover{color:var(--fg)}@media (max-width:760px){.links{display:none}.nav .btn{margin-left:auto}}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--on);padding:12px 22px;
+border-radius:999px;text-decoration:none;font-weight:650;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px -10px var(--accent)}.nav .btn{padding:8px 16px;font-size:.9rem}
+.btn.ghost{background:transparent;color:var(--fg);box-shadow:inset 0 0 0 1px var(--soft)}
+.chip{display:inline-block;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--soft);
+color:var(--hi);font-weight:600;font-size:.95rem}
+.band{padding:96px 0;position:relative}.band.alt{background:var(--bg2)}@media (max-width:640px){.band{padding:64px 0}}
+.eyebrow{display:block;color:var(--hi);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.lead{color:var(--muted);font-size:clamp(1.05rem,1.8vw,1.3rem);max-width:640px}
+.hero{overflow:hidden;padding:72px 0 40px;background:
+radial-gradient(55% 60% at 78% 30%,color-mix(in srgb,var(--accent) 38%,transparent),transparent 70%),
+radial-gradient(40% 50% at 5% 100%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero .icon{border-radius:24px;box-shadow:0 20px 40px -18px var(--accent);margin-bottom:24px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
+.hero .actions .badge img{display:block;height:60px;width:auto}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);text-align:center}.hero .lead{margin:0 auto}
+.hero .actions{justify-content:center}.hero .icon{margin:0 auto 20px}}
+.stack{display:flex;justify-content:center;align-items:flex-end;padding:20px 0 40px}
+.stack .phone{width:250px}.stack .phone:nth-child(2){width:280px;z-index:2}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(40px,30px)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-40px,30px)}
+@media (max-width:640px){.stack .phone{width:32vw;padding:6px;border-radius:26px}.stack .phone img{border-radius:21px}
+.stack .phone:nth-child(2){width:46vw}.stack .phone::before{top:12px;width:7px;height:7px;margin-left:-3.5px}
+.stack .phone:nth-child(1){transform:rotate(-7deg) translate(9vw,4vw)}.stack .phone:nth-child(3){transform:rotate(7deg) translate(-9vw,4vw)}}
+.phone{position:relative;flex:none;margin:0;padding:9px;background:var(--frame);border-radius:42px;
+box-shadow:0 0 0 1.5px var(--edge),inset 0 0 0 1px #000,var(--shadow)}
+.phone::before{content:"";position:absolute;top:20px;left:50%;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;
+background:#000;box-shadow:0 0 0 2px #111;z-index:1}
+.phone picture,.tablet picture{display:block}.phone img{display:block;width:100%;height:auto;border-radius:33px;background:#000}
+.tablet{max-width:860px;margin:0 auto;padding:14px;background:var(--frame);border-radius:30px;
+box-shadow:0 0 0 1.5px var(--edge),var(--shadow)}.tablet img{display:block;width:100%;border-radius:18px}
+.tablets{display:grid;gap:32px}
+.gallery{display:flex;gap:32px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px max(24px,calc(50vw - 576px)) 40px;
+scrollbar-width:thin}.gallery figure{margin:0;flex:none;width:240px;scroll-snap-align:center;text-align:center}
+.gallery figcaption{margin-top:18px;color:var(--muted);font-size:.95rem;font-weight:500}
+@media (max-width:640px){.gallery{gap:20px;padding:16px 16px 32px}.gallery figure{width:200px}}
+.head{max-width:720px;margin-bottom:48px}.center{text-align:center;margin-left:auto;margin-right:auto}
+.about p{max-width:720px;color:var(--muted);font-size:1.1rem}
+.features{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;transition:transform .25s,border-color .25s}
+.fcard:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.num{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--soft);color:var(--hi);
+font-weight:800;margin-bottom:18px}.fcard p{color:var(--muted);margin:0 0 12px}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:9px}.checks li{position:relative;padding-left:28px;color:var(--muted);font-size:.97rem}
+.checks li::before{content:"";position:absolute;left:0;top:.42em;width:16px;height:16px;border-radius:50%;background:var(--soft);
+box-shadow:inset 0 0 0 1.5px var(--hi)}
+.checks li::after{content:"";position:absolute;left:5.5px;top:calc(.42em + 4px);width:4px;height:7px;border:solid var(--hi);
+border-width:0 2px 2px 0;transform:rotate(45deg)}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.cards li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;transition:transform .2s,border-color .2s}
+.cards li:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.cards a{color:var(--fg);font-weight:700;text-decoration:none;font-size:1.08rem}.cards a::after{content:"";position:absolute;inset:0}
+.cards small{display:block;color:var(--muted);margin-top:6px;font-size:.93rem}
+.apps li{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 16%,var(--card)),var(--card) 60%)}
+.apps img{border-radius:14px;flex:none}.apps small{margin-top:2px}
+.cta-band{border-radius:32px;padding:64px 32px;text-align:center;border:1px solid var(--line);background:
+radial-gradient(70% 90% at 50% 0%,color-mix(in srgb,var(--accent) 35%,transparent),transparent 70%),var(--card)}
+.cta-band img.icon{border-radius:22px;margin-bottom:20px}.cta-band .lead{margin:0 auto 28px}.cta-band .badge img{height:60px;width:auto}
+.foot{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.92rem}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between}.foot nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+.foot a{color:var(--muted)}.foot a:hover{color:var(--fg)}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 20px;font-size:.92rem;color:var(--muted)}
+.crumbs li+li::before{content:"›";margin-right:6px}.crumbs a{color:var(--muted)}
+.ghero{padding:64px 0 32px;background:radial-gradient(60% 80% at 85% 0%,color-mix(in srgb,var(--accent) 30%,transparent),transparent 70%)}
+.ghero h1{font-size:clamp(2rem,4.5vw,3.2rem);max-width:860px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start;padding-bottom:96px}
+@media (max-width:900px){.layout{grid-template-columns:1fr}}
+.guide{max-width:740px;font-size:1.06rem}.guide h2{font-size:1.7rem;margin-top:1.8em}.guide h3{margin-top:1.5em}
+.guide li{margin:.35em 0}.guide code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.9em}
+.table{overflow-x:auto;margin:20px 0;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;font-size:.96rem}th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--card);font-weight:700}tr:last-child td{border-bottom:0}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin:28px 0;box-shadow:var(--shadow)}
+.calc input,.calc select,.calc button{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.calc .ch{font-weight:700;font-size:1.1rem;margin:0 0 12px}.calc button{background:var(--accent);color:var(--on);border:0;font-weight:650;cursor:pointer}
+.tool-cta{display:flex;gap:16px;align-items:center;background:color-mix(in srgb,var(--accent) 10%,var(--card));border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));border-radius:20px;padding:18px 22px;margin:-12px 0 32px}
+.tool-cta img{border-radius:12px;flex:none}.tool-cta p{color:var(--muted);font-size:.95rem;margin:4px 0 8px}.tool-cta .badge img{height:48px;width:auto;display:block}
+.cta{position:sticky;top:88px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;text-align:center}
+.cta .phone{width:170px;margin:0 auto 20px}.cta img.icon{border-radius:14px}.cta p{color:var(--muted);font-size:.95rem;margin:6px 0 16px}
+.cta .badge img{height:52px;width:auto;margin:12px auto 0;display:block}
+.faq{max-width:820px;display:grid;gap:12px}.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.faq summary{cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--hi);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}.faq details p{color:var(--muted);margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-contrast:more){a:not(.btn){text-decoration:underline}}
+:root{--accent:#00629d;--on:#ffffff;--hi:#73a9c9;--soft:rgba(0,98,157,.18)}@media (prefers-color-scheme:light){:root{--hi:#004e7e;--soft:rgba(0,98,157,.12)}}</style></head><body><a class="skip" href="#main">Skip to content</a><header class="nav"><div class="wrap" data-werkalio-nav><a class="werkalio-home" href="../../"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#4355b9"/><path d="m10 17 6.5 15L24 21l7.5 11L38 17" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>werkalio</a><a class="brand" href="../"><img src="../icon.png" alt="" width="32" height="32"><span>Refrigerant Recovery Log: HVAC</span></a><a class="btn" href="../">More about the app</a></div></header><main id="main"><section class="ghero"><div class="wrap"><ol class="crumbs"><li><a href="../../">All apps</a></li><li><a href="../">Refrigerant Recovery Log: HVAC</a></li><li>Refrigerant Leak Rate Calculator and Formula</li></ol><h1>Refrigerant Leak Rate Calculator and Formula</h1><p class="lead">Work out an annualized refrigerant leak rate from pounds added, full charge and days since the last add, with EPA limits and examples.</p></div></section><div class="wrap layout"><article class="guide"><p>A leak rate turns one top-off into a yearly percentage of the appliance's full charge. That lets you compare a small add after two months with a larger add after a year, and hold both against a limit.</p>
+<h2>Calculator</h2>
+<div class="calc"><form id="lr-form" novalidate>
+  <p><label>Appliance category<br>
+    <select id="lr-category">
+      <option value="10">Comfort cooling (10%)</option>
+      <option value="20">Commercial refrigeration (20%)</option>
+      <option value="30">Industrial process refrigeration (30%)</option>
+      <option value="">Other (no limit)</option>
+    </select></label></p>
+  <p><label>Refrigerant<br>
+    <select id="lr-refrigerant">
+      <option value="2088">R-410A</option>
+      <option value="1810" data-ods="1">R-22</option>
+      <option value="1430">R-134a</option>
+      <option value="3922">R-404A</option>
+      <option value="1774">R-407C</option>
+      <option value="466">R-454B</option>
+      <option value="675">R-32</option>
+      <option value="1387">R-448A</option>
+      <option value="1397">R-449A</option>
+      <option value="3985">R-507A</option>
+      <option value="10900" data-ods="1">R-12 (legacy)</option>
+    </select></label></p>
+  <p><label>Full charge (lb)<br><input id="lr-charge" type="text" inputmode="decimal"></label></p>
+  <p><label>Pounds added on this visit (lb)<br><input id="lr-added" type="text" inputmode="decimal"></label></p>
+  <p><label>Date of this add<br><input id="lr-date" type="date"></label></p>
+  <p><label>Date of the previous add (leave empty if none)<br><input id="lr-previous" type="date"></label></p>
+  <p><button type="submit">Calculate leak rate</button></p>
+  <p id="lr-result" role="status" aria-live="polite"></p>
+</form>
+<script>
+(function () {
+  var form = document.getElementById('lr-form');
+  var out = document.getElementById('lr-result');
+  function el(id) { return document.getElementById(id); }
+  // Hundredths of a pound, parsed the way the app does it. Null when invalid.
+  function weight(text) {
+    var clean = text.trim().replace(',', '.');
+    var m = /^(\d*)(?:\.(\d{0,2}))?$/.exec(clean);
+    if (!m || clean === '' || clean === '.') return null;
+    var value = Number(m[1] || '0') * 100 + Number(((m[2] || '') + '00').slice(0, 2));
+    return value > 1000000 ? null : value;
+  }
+  function epochDay(text) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(text);
+    return m ? Math.floor(Date.UTC(+m[1], +m[2] - 1, +m[3]) / 86400000) : null;
+  }
+  function percent(v) {
+    var d = v >= 20 ? 0 : 1;
+    return v.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d }) + '%';
+  }
+  function calculate() {
+    var charge = weight(el('lr-charge').value);
+    var added = weight(el('lr-added').value);
+    if (charge === null || charge === 0 || added === null) {
+      return 'Enter the full charge and pounds added as numbers up to 10,000 with at most two decimals.';
+    }
+    var option = el('lr-refrigerant').selectedOptions[0];
+    var limit = el('lr-category').value;
+    var ods = option.getAttribute('data-ods') === '1';
+    if (charge < 1500 || Number(option.value) <= 53 || limit === '') {
+      return 'Not covered: below 15 lb charge, a low-GWP refrigerant, or a category without a limit.';
+    }
+    if (added <= 0) return 'No refrigerant added, so there is no leak rate.';
+    var date = epochDay(el('lr-date').value);
+    var previousText = el('lr-previous').value;
+    var previous = previousText ? epochDay(previousText) : null;
+    if (previousText && (previous === null || date === null)) return 'Enter both dates.';
+    if (previous !== null && previous > date) return 'The previous add must not be after this add.';
+    var raw = previous === null ? 365 : date - previous;
+    var days = Math.min(365, Math.max(1, raw));
+    var rate = ((added / charge) * 365 * 100) / days;
+    var threshold = Number(limit);
+    var status = rate >= threshold ? 'Over the limit' : rate >= threshold * 0.8 ? 'Near the limit' : 'Within the limit';
+    var text = 'Leak rate ' + percent(rate) + ', limit ' + threshold + '%. ' + status + ' (' + days + (days === 1 ? ' day' : ' days') + ' used). Check against current EPA rules.';
+    if (ods && charge < 5000) {
+      text += ' Note: for R-22 and R-12, the federal leak repair rule (40 CFR 82.157) starts at 50 lb.';
+    }
+    return text;
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    out.textContent = calculate();
+  });
+  form.addEventListener('input', function () { out.textContent = ''; });
+})();
+</script>
+</div>
+<p>The calculator runs the same arithmetic as the Refrigerant Recovery Log app. It is an aid and does not decide whether you comply. Check every result against the current rule.</p>
+<h2>The formula</h2>
+<p>This is the annualizing method in EPA's rules (40 CFR 84.102 for HFCs and substitutes, 40 CFR 82.152 for ozone-depleting refrigerants):</p>
+<p><strong>Leak rate % = (pounds added ÷ full charge) × (365 ÷ days) × 100</strong></p>
+<ul><li><strong>Pounds added</strong> is what you charged in on this visit.</li><li><strong>Full charge</strong> is the appliance's complete refrigerant charge in pounds.</li><li><strong>Days</strong> is the number of days since refrigerant was last added, capped at 365.</li></ul>
+<p>Two details match how the app handles edge cases. If there is no earlier add on record, it uses 365 days. If the previous add was on the same day, it uses 1 day, so it never divides by zero.</p>
+<p>The rules also allow a rolling average method. This calculator and the app use the annualizing method only. Neither one adjusts for seasonal variance or other adds that the rule may let you leave out.</p>
+<h2>Federal limits by appliance type</h2>
+<div class="table" tabindex="0" role="region" aria-label="Appliance category, Limit, Shown as near from"><table><thead><tr><th>Appliance category</th><th>Limit</th><th>Shown as near from</th></tr></thead><tbody><tr><td>Comfort cooling</td><td>10%</td><td>8%</td></tr><tr><td>Commercial refrigeration</td><td>20%</td><td>16%</td></tr><tr><td>Industrial process refrigeration</td><td>30%</td><td>24%</td></tr></tbody></table></div>
+<p>The limits come from 40 CFR 84.106 and 40 CFR 82.157. The "near" column is not part of any rule. It is an early warning at 80% of the limit.</p>
+<p>The rule acts when a rate <strong>exceeds</strong> the limit. The app and this calculator already mark a rate <strong>equal</strong> to the limit as over, which is the more cautious reading.</p>
+<h2>Which appliances are covered</h2>
+<p>The answer depends on the refrigerant.</p>
+<ul><li><strong>HFCs and substitutes with a GWP above 53</strong> (such as R-410A, R-404A, R-32 or R-454B): 40 CFR 84.106 applies from January 1, 2026 to appliances with a full charge of <strong>15 lb or more</strong>. It does not apply to appliances in the residential and light commercial air conditioning and heat pump subsector.</li><li><strong>Ozone-depleting refrigerants</strong> (such as R-22 or R-12): 40 CFR 82.157 applies to appliances with a full charge of <strong>50 lb or more</strong>.</li></ul>
+<p>The app applies the 15 lb and GWP above 53 test to every refrigerant in its list, including R-22 and R-12, and it does not ask about the subsector. So it can flag an appliance that the federal leak repair rule does not cover. State or local rules may be stricter than the federal ones.</p>
+<h2>Worked examples</h2>
+<h3>Rooftop unit topped off twice</h3>
+<p>A comfort cooling unit holds 40 lb of R-410A. You add 2 lb, and the last add was 90 days ago.</p>
+<p>2 ÷ 40 × 365 ÷ 90 × 100 = about <strong>20%</strong>, which is over the 10% limit.</p>
+<p>The same 2 lb with no add in the past year works out to <strong>5.0%</strong>.</p>
+<h3>Commercial rack</h3>
+<p>A commercial refrigeration system holds 120 lb of R-404A. You add 6 lb, 150 days after the last add.</p>
+<p>6 ÷ 120 × 365 ÷ 150 × 100 = about <strong>12.2%</strong>, which is under the 20% limit.</p>
+<h2>What to do when a rate is over</h2>
+<p>Under 40 CFR 84.106 and 82.157, the owner or operator generally has to repair the leak within 30 days, or 120 days where an industrial process shutdown is needed, and then verify the repair with tests. Leak inspections can follow. There are extensions and alternatives, so read the section that applies to your appliance.</p>
+<p>An appliance that leaks 125% or more of its full charge in a calendar year also has to be reported to EPA by March 1 of the following year. The app does not add up this yearly total for you.</p>
+<h2>Keep the numbers behind the rate</h2>
+<p>The rate depends on the dates and weights you record. Record every add, even small ones, with the date and appliance. See <a href="../refrigerant-recovery-log/">what to put in a refrigerant recovery log</a>.</p>
+<h2>Leak rates in Refrigerant Recovery Log</h2>
+<p>Refrigerant Recovery Log is an Android app for HVAC technicians. Enter each appliance's category, refrigerant and full charge once. When you log an add, the app finds the previous add for that appliance and shows the rate before you save. An Alerts tab lists appliances over or near their limit. The app works in pounds and keeps records on your phone.</p>
+<p>It is a private app, not affiliated with or endorsed by the EPA, and it does not certify compliance.</p></article><aside class="cta"><div class="phone"><img src="../screen-1.png" alt="Refrigerant Recovery Log: HVAC" width="1080" height="2160" loading="lazy" decoding="async"></div><div><b>Refrigerant Recovery Log: HVAC</b><p>Refrigerant recovery log for EPA 608 records, with refrigerant leak rate alerts</p><a href="../">More about the app</a></div></aside></div><section class="band alt"><div class="wrap"><div class="head"><h2>More guides</h2></div><ul class="cards"><li><a href="../recovery-cylinder-weight-calculator/">Recovery Cylinder Weight Calculator, Tare and Net</a><small>Work out the refrigerant in a recovery cylinder from scale and tare weight, compare it with your log and see the weight after the next job.</small></li><li><a href="../refrigerant-cylinder-inventory/">Refrigerant Cylinder Inventory Log: Tare and Net Weight</a><small>How to track each recovery cylinder by ID, tare and net weight, reconcile the log with the scale and avoid mixed refrigerants.</small></li><li><a href="../refrigerant-leak-limit-calculator/">Refrigerant Leak Limit Calculator, Pounds You Can Add</a><small>See how many pounds of refrigerant you can add before an appliance reaches a 10%, 20% or 30% annualized leak rate.</small></li><li><a href="../refrigerant-recovery-log/">Refrigerant Recovery Log: What to Record for EPA 608</a><small>Which refrigerant recovery and service records EPA rules call for, how long to keep them, and a job log layout you can copy.</small></li></ul></div></section><section class="band"><div class="wrap"><div class="head"><h2>More apps</h2></div><ul class="cards apps"><li style="--accent:#2f6f6b"><img src="../../adhd-routine-timer/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../adhd-routine-timer/">ADHD Routine Timer</a><small>ADHD routine timer with a visual timer for your morning routine, step by step</small></span></li><li style="--accent:#4355b9"><img src="../../alarm-clock/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../alarm-clock/">Alarm Clock for Heavy Sleepers</a><small>Alarm clock for heavy sleepers: math alarm clock and QR code missions to get up</small></span></li><li style="--accent:#3a6a2a"><img src="../../german-allotment-club-ledger/icon.png" alt="" width="60" height="60" loading="lazy"><span><a href="../../german-allotment-club-ledger/">Allotment Club Ledger</a><small>Allotment club ledger for allotment treasurers: plot rent, dues, cash audit</small></span></li></ul></div></section></main><footer class="foot"><div class="wrap"><nav aria-label="Footer"><a href="../">Refrigerant Recovery Log: HVAC</a><a href="../privacy/">Privacy policy</a><a href="../accessibility/">Accessibility</a><a href="../../">All apps</a><a href="https://werkalio.com/refrigerant-recovery-log/de/refrigerant-leak-rate-calculator/" hreflang="de-DE">DE</a><a href="https://werkalio.com/refrigerant-recovery-log/es/refrigerant-leak-rate-calculator/" hreflang="es-ES">ES</a></nav><span>© 2026 werkalio</span></div></footer></body></html>
